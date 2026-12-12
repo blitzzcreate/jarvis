@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T07:50:48.347Z",
+ "generatedAt": "2026-12-12T08:50:44.374Z",
  "sports": [
   {
    "league": "NFL",
@@ -1519,35 +1519,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 1561831
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 45,000",
-     "pct": 69
-    },
-    {
-     "label": "↓ 40,000",
-     "pct": 27
-    }
-   ],
-   "volume24h": 1178811
-  },
-  {
-   "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
-   "outcomes": [
-    {
-     "label": "Map 2 Rounds Handicap: FURIA (-3.5) vs THE ONE (+3.5)",
-     "pct": 56
-    },
-    {
-     "label": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
-     "pct": 55
-    }
-   ],
-   "volume24h": 1001493
+   "volume24h": 1564628
   },
   {
    "title": "Predict.fun FDV above ___ one day after launch?",
@@ -1561,7 +1533,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 977854
+   "volume24h": 1054800
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 45,000",
+     "pct": 69
+    },
+    {
+     "label": "↑ 55,000",
+     "pct": 28
+    }
+   ],
+   "volume24h": 1050646
+  },
+  {
+   "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 2 Rounds Handicap: FURIA (-3.5) vs THE ONE (+3.5)",
+     "pct": 56
+    },
+    {
+     "label": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
+     "pct": 55
+    }
+   ],
+   "volume24h": 1022388
   },
   {
    "title": "Fed Decision in January?",
@@ -1575,7 +1575,7 @@
      "pct": 24
     }
    ],
-   "volume24h": 858814
+   "volume24h": 824368
   },
   {
    "title": "Next French Presidential Election",
@@ -1589,7 +1589,7 @@
      "pct": 32
     }
    ],
-   "volume24h": 858248
+   "volume24h": 786073
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -1603,7 +1603,7 @@
      "pct": 13
     }
    ],
-   "volume24h": 736711
+   "volume24h": 738818
   },
   {
    "title": "PGL Major Singapore 2026: Winner",
@@ -1617,7 +1617,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 717333
+   "volume24h": 716386
   }
  ],
  "kalshi": [
@@ -1675,7 +1675,7 @@
      "pct": 5
     }
    ],
-   "volume24h": 6243
+   "volume24h": 6285
   },
   {
    "title": "2030 FIFA World Cup Champion",
@@ -1689,7 +1689,7 @@
      "pct": 13
     }
    ],
-   "volume24h": 5863
+   "volume24h": 5737
   },
   {
    "title": "When will Bill Belichick leave North Carolina?",
@@ -1717,7 +1717,7 @@
      "pct": 51
     }
    ],
-   "volume24h": 3177
+   "volume24h": 3189
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -1736,15 +1736,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-12T07:50:49.940Z",
+  "generatedAt": "2026-12-12T08:50:45.978Z",
   "hours": [
-   {
-    "t": "2026-12-11T23:00:00-08:00",
-    "temp": 41,
-    "pop": 12,
-    "text": "Mostly Cloudy",
-    "wind": "1 mph E"
-   },
    {
     "t": "2026-12-12T00:00:00-08:00",
     "temp": 41,
@@ -1863,19 +1856,26 @@
     "pop": 4,
     "text": "Partly Sunny",
     "wind": "2 mph S"
+   },
+   {
+    "t": "2026-12-12T17:00:00-08:00",
+    "temp": 43,
+    "pop": 5,
+    "text": "Mostly Cloudy",
+    "wind": "2 mph SSE"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-11T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-12T00:00:00-08:00",
     "end": "2026-12-12T06:00:00-08:00",
     "isDay": false,
     "temp": 38,
     "pop": 19,
     "wind": "2 mph SE",
-    "short": "Mostly Cloudy then Slight Chance Light Rain",
-    "detail": "A slight chance of rain between midnight and 3am. Mostly cloudy. Low around 38, with temperatures rising to around 40 overnight. Southeast wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
+    "short": "Slight Chance Light Rain",
+    "detail": "A slight chance of rain before 3am. Mostly cloudy. Low around 38, with temperatures rising to around 40 overnight. Southeast wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Saturday",
