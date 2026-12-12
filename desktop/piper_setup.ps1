@@ -72,13 +72,14 @@ try {
   }
   Emit "STEP`tvoice"
   Fetch ($HF + $v.path + $v.file + '.onnx') $model $v.sha 'voice'
-  # The voice's small settings file has no published checksum: accept it only if it is the matching Piper voice config.
+  # The voice's small settings file has no published SHA-256: accept it only if it reads as the matching Piper voice config.
+  # (Checked as text: Windows PowerShell's ConvertFrom-Json refuses it, because its phoneme table has keys "x" and "X".)
   $hc = New-Object System.Net.Http.HttpClient
-  $txt = $hc.GetStringAsync($HF + $v.path + $v.file + '.onnx.json').Result; $hc.Dispose()
-  if ($txt.Length -gt 65536) { throw 'the voice settings file was not what I expected' }
-  $cfg = $txt | ConvertFrom-Json
-  if ($cfg.dataset -ne $v.dataset -or [int]$cfg.audio.sample_rate -le 0 -or -not $cfg.phoneme_id_map) { throw 'the voice settings file was not what I expected' }
-  [IO.File]::WriteAllText($config, $txt, (New-Object System.Text.UTF8Encoding($false)))
+  $bytes = $hc.GetByteArrayAsync($HF + $v.path + $v.file + '.onnx.json').Result; $hc.Dispose()
+  if ($bytes.Length -gt 65536 -or $bytes.Length -lt 500) { throw 'the voice settings file was not what I expected' }
+  $txt = (New-Object System.Text.UTF8Encoding($false, $true)).GetString($bytes)
+  if ($txt -notmatch ('"dataset"\s*:\s*"' + [regex]::Escape($v.dataset) + '"') -or $txt -notmatch '"sample_rate"\s*:\s*\d+' -or $txt -notmatch '"phoneme_id_map"\s*:\s*\{' -or $txt.TrimStart()[0] -ne '{') { throw 'the voice settings file was not what I expected' }
+  [IO.File]::WriteAllBytes($config, $bytes)
   Get-ChildItem -LiteralPath $out -Filter '*.wav' -ErrorAction SilentlyContinue | Remove-Item -Force -ErrorAction SilentlyContinue
   Emit ("DONE`t" + $exe + "`t" + $model + "`t" + $out + "`t" + $name)
 } catch { Emit ("ERR`t" + ($_.Exception.Message -replace "[`r`n`t]", ' ')) ; exit 1 }
