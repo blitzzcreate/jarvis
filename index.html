@@ -324,13 +324,44 @@ let activated = false, busy = false;
 let listening = false, wantListen = false, needGesture = false, micDenied = false;
 let awakeUntil = 0;
 let muted = store.get("muted", false);
-let voice = store.get("voice", null);
+let voice = store.get("voice2", "british");   // "british" = browser voice, mic stays open
 let history = store.get("history", []);
 let notes = store.get("notes", []);
 let timers = [];
 let feed = null, league = null, mktSrc = "polymarket";
 const T0 = Date.now();
-const VOICES = [null, "buttery", "airy", "glassy", "rounded"];
+const VOICES = ["british", null, "buttery", "airy", "glassy", "rounded"];
+let deafUntil = 0, lastSpoken = "", listenSince = 0, drops = 0, stopSpeech = false;
+
+/* Browser speech: lets Jarvis talk without closing the microphone, in a British voice where one is installed. */
+const synth = window.speechSynthesis || null;
+let synthBroken = !synth, brit = null;
+function pickVoice() {
+  if (!synth) return;
+  const en = synth.getVoices().filter((v) => /^en[-_]GB/i.test(v.lang));
+  brit = en.find((v) => /\bmale\b/i.test(v.name)) || en.find((v) => /daniel|arthur|oliver|george|ryan|thomas/i.test(v.name)) || en[0] || null;
+  voxNote();
+}
+const synthOn = () => voice === "british" && !synthBroken;
+function voxNote() {
+  if (synthOn()) setSys("tts", "ok", brit ? brit.name.slice(0, 28) : "browser voice");
+  else if (cap.tts) setSys("tts", "ok", "Claude voice, mic pauses");
+  else if (cap.tts === null) setSys("tts", "off", "text only in this view");
+}
+function synthSpeak(text) {
+  return new Promise((res, rej) => {
+    const u = new SpeechSynthesisUtterance(text);
+    if (brit) u.voice = brit; u.lang = "en-GB"; u.rate = 1.03; u.pitch = 0.9;
+    let started = false;
+    const guard = setTimeout(() => { if (!started) { try { synth.cancel(); } catch {} rej(new Error("no_start")); } }, 3500);
+    u.onstart = () => { started = true; };
+    u.onend = () => { clearTimeout(guard); res(); };
+    u.onerror = (e) => { clearTimeout(guard); e.error === "interrupted" || e.error === "canceled" ? res() : rej(new Error(e.error)); };
+    try { synth.speak(u); } catch (e) { clearTimeout(guard); rej(e); }
+  });
+}
+const sentences = (t) => (t.match(/[^.!?]+[.!?]*\s*/g) || [t]).reduce((a, x) => { if (a.length && (a[a.length - 1] + x).length < 180) a[a.length - 1] += x; else a.push(x); return a; }, []);
+const norm = (t) => String(t).toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim();
 
 const sys = {
   mic:     { label: "Voice input",        s: "wait", note: "checking" },
@@ -347,7 +378,7 @@ function setSys(k, s, note) { sys[k].s = s; sys[k].note = note; renderSys(); rea
 function readouts() {
   const st = (c, on, busyTxt, isBusy) => c === undefined ? "--" : !c ? "OFF" : isBusy ? busyTxt : on;
   $("roMic").textContent = micDenied ? "OFF" : st(cap.dictation, listening ? "ARMED" : "IDLE", "HOT", mode === "listening");
-  $("roVox").textContent = muted ? "MUTED" : st(cap.tts, "READY", "LIVE", mode === "speaking");
+  $("roVox").textContent = muted ? "MUTED" : st(synthOn() ? true : cap.tts, "READY", "LIVE", mode === "speaking");
   $("roCore").textContent = st(cap.sample, "ONLINE", "BUSY", mode === "thinking");
   $("roLink").textContent = ["gmail", "outlook", "spotify"].filter((k) => sys[k].s === "ok").length + "/3";
 }
@@ -381,24 +412,33 @@ function loadCaps(tries = 0) {
   const c = window.claude;
   if (!c || typeof c.use !== "function") {
     if (tries < 10) return void setTimeout(() => loadCaps(tries + 1), 300);
+    cap.dictation = cap.tts = cap.sample = cap.mcp = null;
     for (const k of ["mic", "tts", "brain", "gmail", "outlook", "spotify"]) setSys(k, "off", NA);
+    voxNote(); render();
     return;
   }
   const use = (name, then) => c.use(name).then((v) => { cap[name] = v; then(v); render(); }, () => { cap[name] = null; then(null); render(); });
   use("dictation", (d) => {
     if (!d) return setSys("mic", "off", "typing only in this view");
     setSys("mic", "ok", "ready");
-    d.onPartial(({ text }) => { if (!busy) { $("heard").textContent = text; pulse = 1; } });
+    d.onPartial(({ text }) => {
+      if (busy || Date.now() < deafUntil) return;
+      $("heard").textContent = text; pulse = 1;
+      if (WAKE.test(text) && Date.now() > awakeUntil) { awakeUntil = Date.now() + 9000; render(); }   // light up the moment the name is heard
+    });
     d.onFinal(({ text }) => onHeard(text));
     d.onState(({ state }) => {
-      listening = state === "listening";
-      if (listening) needGesture = false;
-      else if (wantListen && !busy) needGesture = true;
+      const was = listening; listening = state === "listening";
+      if (listening) { needGesture = false; listenSince = Date.now(); }
+      else if (was && wantListen) {                 // the mic closed on its own: reopen it
+        if (Date.now() - listenSince > 4000) drops = 0;
+        if (++drops <= 4) setTimeout(() => { if (wantListen && !listening) startListening(); }, 400); else needGesture = true;
+      }
       render();
     });
     if (activated && !busy) resume();
   });
-  use("tts", (t) => setSys("tts", t ? "ok" : "off", t ? "ready" : "text only in this view"));
+  use("tts", () => voxNote());
   use("sample", (s) => setSys("brain", s ? "ok" : "off", s ? "online" : NA));
   use("mcp", async (m) => {
     if (!m) { for (const k of ["gmail", "outlook", "spotify"]) setSys(k, "off", NA); return; }
@@ -632,23 +672,40 @@ function resume() { if (activated && cap.dictation && !micDenied && !busy) start
 
 async function say(text) {
   $("caption").textContent = text;
-  if (!cap.tts || muted) return;
+  if (muted) return;
+  lastSpoken = norm(text); stopSpeech = false;
+  if (synthOn()) {                      // microphone stays open the whole time
+    mode = "speaking"; render();
+    try {
+      try { synth.cancel(); } catch {}
+      for (const part of sentences(text)) { if (stopSpeech) break; await synthSpeak(part); }
+      deafUntil = Date.now() + 1500; return;
+    } catch { synthBroken = true; voxNote(); }
+  }
+  if (!cap.tts) return;
   mode = "speaking"; render();
-  try { await cap.tts.speak(text.slice(0, 1900), voice ? { voice } : {}); }
-  catch (e) { if (e && e.code === "not_granted") { cap.tts = null; setSys("tts", "off", "turned off"); } }
+  await stopListening();                // the Claude voice cannot play while the mic is open
+  try { await cap.tts.speak(text.slice(0, 1900), voice && voice !== "british" ? { voice } : {}); }
+  catch (e) { if (e && e.code === "not_granted") { cap.tts = null; voxNote(); } }
+  deafUntil = Date.now() + 800;
 }
 async function announce(text) {
   if (busy) return void setTimeout(() => announce(text), 1500);
-  busy = true; await stopListening(); logLine("j", text); await say(text); busy = false; resume();
+  busy = true; logLine("j", text); await say(text); busy = false; resume();
+}
+async function wakeAck() {
+  busy = true; await say("Yes, sir?"); busy = false; awakeUntil = Date.now() + 10000; resume();
 }
 
-const WAKE = /\b(?:jarvis|jervis|jarvus|javis)\b[\s,.!?]*(.*)$/i;
+const WAKE = /\b(?:jarvis|jervis|jarvus|jarves|javis|garvis)\b[\s,.!?]*(.*)$/i;
 function onHeard(text) {
-  if (busy || !text) return;
+  if (busy || !text || Date.now() < deafUntil) return;
+  const h = norm(text);                 // ignore the console hearing its own voice
+  if (h.length > 8 && lastSpoken && (lastSpoken.includes(h.slice(0, 28)) || h.split(" ").filter((w) => lastSpoken.includes(w)).length > h.split(" ").length * 0.7)) return;
   $("heard").textContent = text;
   const m = text.match(WAKE);
   let cmd = null;
-  if (m) { cmd = m[1].trim(); if (!cmd) { awakeUntil = Date.now() + 9000; tone([[880, 0.08], [1320, 0.14]]); $("caption").textContent = "Sir?"; pulse = 1; render(); return; } }
+  if (m) { cmd = m[1].trim(); if (!cmd) { awakeUntil = Date.now() + 9000; tone([[880, 0.08], [1320, 0.14]]); pulse = 1; if (synthOn() && !muted) wakeAck(); else { $("caption").textContent = "Yes, sir?"; render(); } return; } }
   else if (Date.now() < awakeUntil) cmd = text.trim();
   if (cmd) ask(cmd);
 }
@@ -663,6 +720,7 @@ function persona() {
     "Keep replies to one to three sentences. For a briefing, stay under 130 words and cover: the time, calendar, mail that matters, notable scores or lines, and one or two markets.",
     "Use your tools for anything about mail, calendar, music, scores, betting lines, prediction markets, timers or notes. Never invent data. If a tool fails, say so briefly and give its reason.",
     "You can draft emails in Gmail but you never send them; say that the draft is waiting for review.",
+    "If the user only greets you or says your name, answer in a few words and ask what he needs.",
     "Not linked yet: weather sensors, a smart-home hub, and Spotify playback control (you can search Spotify, see what is playing and build playlists). If asked for those, say plainly that they are not linked yet.",
     `Scores and markets come from a snapshot taken ${feed ? ageText(feed.generatedAt) : "at an unknown time"}; mention its age when it matters.`,
     `Right now it is ${now.toLocaleString([], { weekday: "long", day: "numeric", month: "long", year: "numeric", hour: "numeric", minute: "2-digit" })}, time zone ${Intl.DateTimeFormat().resolvedOptions().timeZone}.`,
@@ -718,7 +776,6 @@ async function ask(text) {
   if (!text || busy) return;
   busy = true; awakeUntil = 0; $("heard").textContent = "";
   logLine("y", text); tone([[520, 0.07], [780, 0.09]]);
-  await stopListening();
   mode = "thinking"; render(); $("caption").textContent = "One moment, sir.";
   let reply;
   try {
@@ -753,7 +810,7 @@ function render() {
   else if (mode === "listening") hint = "Go ahead, sir";
   else if (cap.dictation === undefined) hint = "Voice input is starting up";
   else if (!cap.dictation || micDenied) hint = "Voice input is off here. Type below.";
-  else if (needGesture || !listening) hint = "Tap here or press Space to talk";
+  else if (needGesture || !listening) hint = "Microphone closed. Tap once to reopen it";
   else hint = 'Say "Jarvis" to wake me';
   $("mode").textContent = mode; $("hint").textContent = hint; $("coreBtn").dataset.mode = mode; readouts();
 }
@@ -765,7 +822,7 @@ function gesture() {                   // core tap or Space: start, interrupt, o
     announce(`Good ${h < 5 ? "evening" : h < 12 ? "morning" : h < 18 ? "afternoon" : "evening"}, sir. Systems are online. Say my name when you need me.`);
     loadPanels(); render(); return;
   }
-  if (mode === "speaking" && cap.tts) { try { cap.tts.stop(); } catch {} return; }
+  if (mode === "speaking") { stopSpeech = true; try { synth && synth.cancel(); } catch {} try { cap.tts && cap.tts.stop(); } catch {} return; }
   if (busy) return;
   awakeUntil = Date.now() + 10000; tone([[880, 0.08], [1320, 0.14]]);
   startListening(); render();
@@ -784,13 +841,16 @@ for (const c of document.querySelectorAll(".chip")) c.addEventListener("click", 
 $("commsBtn").addEventListener("click", () => { activated = true; render(); loadPanels(); });
 function renderCtl() {
   $("muteBtn").setAttribute("aria-pressed", String(muted)); $("muteBtn").textContent = muted ? "Speech muted" : "Mute speech";
-  $("voiceBtn").textContent = "Voice: " + (voice || "default");
+  $("voiceBtn").textContent = "Voice: " + (voice === "british" ? "British" : voice || "Claude");
 }
-$("muteBtn").addEventListener("click", () => { muted = !muted; store.set("muted", muted); if (muted && cap.tts) { try { cap.tts.stop(); } catch {} } renderCtl(); readouts(); });
+$("muteBtn").addEventListener("click", () => { muted = !muted; store.set("muted", muted); if (muted) { stopSpeech = true; try { synth && synth.cancel(); } catch {} try { cap.tts && cap.tts.stop(); } catch {} } renderCtl(); readouts(); });
 $("voiceBtn").addEventListener("click", () => {
-  voice = VOICES[(VOICES.indexOf(voice) + 1) % VOICES.length]; store.set("voice", voice); renderCtl();
-  if (cap.tts && !muted && !busy && !listening) cap.tts.speak("At your service, sir.", voice ? { voice } : {}).catch(() => {});
+  do { voice = VOICES[(VOICES.indexOf(voice) + 1) % VOICES.length]; } while (voice === "british" && synthBroken);
+  store.set("voice2", voice); renderCtl(); voxNote();
+  if (!muted && !busy) announce("At your service, sir.");
 });
+document.addEventListener("visibilitychange", () => { if (!document.hidden && activated && !busy) resume(); });
+if (synth) { pickVoice(); if (synth.addEventListener) synth.addEventListener("voiceschanged", pickVoice); }
 
 /* ---------- reactor core ---------- */
 let pulse = 0;
