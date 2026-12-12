@@ -558,7 +558,8 @@ function loadCaps(tries = 0) {
     if (!d) return setSys("mic", "off", "typing only in this view");
     setSys("mic", "ok", "ready");
     d.onPartial(({ text }) => {
-      if (busy || Date.now() < deafUntil) return;
+      if (busy) { if (isBargeIn(text)) bargeIn(); return; }
+      if (Date.now() < deafUntil) return;
       $("heard").textContent = text; pulse = 1;
       if (WAKE.test(text) && Date.now() > awakeUntil) { awakeUntil = Date.now() + 9000; render(); }   // light up the moment the name is heard
     });
@@ -736,7 +737,7 @@ function noteNewMail() {
 async function alertMail(text) {
   if (busy) return void setTimeout(() => alertMail(text), 1500);
   busy = true; logLine("j", text); tone([[660, 0.08], [990, 0.12]]); await say(text); busy = false;
-  awakeUntil = Date.now() + 15000; resume();                    // answer without the wake word
+  awakeUntil = Date.now() + 15000; resume(); afterTurn();                    // answer without the wake word
 }
 async function pollMail() {
   if (panelsLoading || !cap.mcp) return;
@@ -1386,7 +1387,7 @@ async function say(text) {
       try { synth.cancel(); } catch {}
       for (const part of sentences(text)) { if (stopSpeech) break; await synthSpeak(part); }
       if (synthFails) { synthFails = 0; voxNote(); }
-      deafUntil = Date.now() + 1500; return;
+      if (!stopSpeech) deafUntil = Date.now() + 1500; return;
     } catch {                           // a stalled browser voice: keep the reply on screen, never close the mic for it
       try { synth.cancel(); } catch {}
       synthFails++; voxNote(); return;
@@ -1401,15 +1402,52 @@ async function say(text) {
 }
 async function announce(text) {
   if (busy) return void setTimeout(() => announce(text), 1500);
-  busy = true; logLine("j", text); await say(text); busy = false; resume();
+  busy = true; logLine("j", text); await say(text); busy = false; resume(); afterTurn();
 }
 async function wakeAck() {
-  busy = true; await say("Yes, sir?"); busy = false; awakeUntil = Date.now() + 10000; resume();
+  busy = true; await say("Yes, sir?"); busy = false; awakeUntil = Date.now() + 10000; resume(); afterTurn();
 }
 
 const WAKE = /\b(?:jarvis|jervis|jarvus|jarves|javis|garvis)\b[\s,.!?]*(.*)$/i;
+/* ---------- barge-in: talk over Jarvis and he stops to listen ---------- */
+// The mic stays open while Jarvis speaks, so it also hears his own voice. Words he is not saying mean it is you.
+let barged = false, pending = null, thinkAbort = null;
+const STOP_WORDS = /^(?:stop|wait|hold on|hang on|enough|quiet|be quiet|shush|never ?mind|cancel|okay stop|ok stop|thats enough|that's enough)\b/i;
+function isBargeIn(text) {
+  if (barged || !text) return false;
+  if (mode === "thinking") return WAKE.test(text) || STOP_WORDS.test(text.trim());          // while thinking, only his name or "stop"
+  if (mode !== "speaking") return false;
+  if (WAKE.test(text) || STOP_WORDS.test(text.trim())) return true;
+  const said = new Set(lastSpoken.split(" ")), ws = norm(text).split(" ").filter((w) => w.length > 1);
+  const mine = ws.filter((w) => !said.has(w));
+  return mine.length >= 2 && mine.length >= ws.length * 0.5;
+}
+function bargeIn() {
+  barged = true; stopSpeech = true; deafUntil = 0;
+  try { synth && synth.cancel(); } catch {} try { cap.tts && cap.tts.stop(); } catch {}
+  if (thinkAbort) { try { thinkAbort.abort(); } catch {} }
+  tone([[700, 0.06]]); $("caption").textContent = "Go ahead, sir."; pulse = 1;
+}
+let bargeTimer = 0;
+function afterTurn() {                  // call whenever Jarvis has finished (or been stopped) and busy is false again
+  const t = pending; pending = null;
+  clearTimeout(bargeTimer);
+  if (barged && !t) {                   // stopped, but your words have not settled yet: wait for them
+    awakeUntil = Date.now() + 12000; render();
+    bargeTimer = setTimeout(() => { barged = false; }, 8000); return;
+  }
+  barged = false;
+  if (t) {
+    const m = t.match(WAKE), cmd = (m ? m[1] : t).trim();
+    if (!cmd || STOP_WORDS.test(cmd) && cmd.split(" ").length <= 3) { awakeUntil = Date.now() + 12000; $("caption").textContent = "Very good, sir. I'm listening."; render(); return; }
+    return void ask(cmd);
+  }
+}
 function onHeard(text) {
-  if (busy || !text || Date.now() < deafUntil) return;
+  if (!text) return;
+  if (busy) { if (barged || isBargeIn(text)) { if (!barged) bargeIn(); pending = (pending ? pending + " " : "") + text.trim(); } return; }
+  if (barged) { pending = (pending ? pending + " " : "") + text.trim(); return afterTurn(); }
+  if (Date.now() < deafUntil) return;
   const h = norm(text);                 // ignore the console hearing its own voice
   if (h.length > 8 && lastSpoken && (lastSpoken.includes(h.slice(0, 28)) || h.split(" ").filter((w) => lastSpoken.includes(w)).length > h.split(" ").length * 0.7)) return;
   $("heard").textContent = text;
@@ -1602,22 +1640,25 @@ async function ask(text, hidden) {
   busy = true; awakeUntil = 0; $("heard").textContent = "";
   logLine("y", text); tone([[520, 0.07], [780, 0.09]]);
   mode = "thinking"; render(); $("caption").textContent = "One moment, sir.";
-  let reply;
+  let reply; const ac = new AbortController(); thinkAbort = ac;
   try {
     if (!cap.sample) throw {};
     const turns = history.slice(-14).concat({ role: "user", content: hidden || text });
     while (turns.length && turns[0].role !== "user") turns.shift();
     turns[0] = { role: "user", content: persona(recall(text, { skipLast: Math.min(7, history.length >> 1), limit: 5, min: 2 })) + "\n\n---\n\n" + turns[0].content };
-    const r = await cap.sample(turns, { tools: TOOLS, onText: ({ text: t }) => { $("caption").textContent = clean(t); pulse = 1; } });
+    const r = await cap.sample(turns, { tools: TOOLS, signal: ac.signal, onText: ({ text: t }) => { $("caption").textContent = clean(t); pulse = 1; } });
     reply = clean(r.text) || "I have nothing to add, sir.";
     history.push({ role: "user", content: text }, { role: "assistant", content: reply });
     history = history.slice(-16); store.set("history", history);
-  } catch (e) { reply = brainProblem(e); }
+  } catch (e) { reply = ac.signal.aborted ? null : brainProblem(e); }
+  thinkAbort = null;
+  if (reply === null) { busy = false; awakeUntil = Date.now() + 12000; resume(); return void afterTurn(); }   // you spoke over the thinking: drop it and listen
   if (skipRemember) skipRemember = false; else remember(text, reply);
   logLine("j", reply);
   await say(reply);
+  if (barged) logLine("j", "(stopped to listen)");
   busy = false; awakeUntil = Date.now() + 12000;   // follow-up window: no wake word needed
-  resume();
+  resume(); afterTurn();
 }
 
 /* ---------- UI ---------- */
