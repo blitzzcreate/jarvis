@@ -205,8 +205,51 @@ button { cursor: pointer; }
 .tiles li small { display: block; font-size: 9px; letter-spacing: 0.02em; text-transform: none; color: var(--dim); overflow-wrap: anywhere; }
 .tiles li.ok { border: 1px solid var(--line); color: var(--ink); }
 .tiles li.warn { border: 1px solid var(--amber); color: var(--amber); }
-.deck[data-view="focus"] .wing, .deck[data-view="games"] .wing.left { display: none; }
-.deck[data-view="games"] .wing.right { order: -2; }
+.deck[data-view="focus"] .wing, .deck[data-view="games"] .wing { display: none; }
+.gn { display: none; min-width: 0; min-height: 0; gap: 14px; grid-template-columns: 1fr; }
+.deck[data-view="games"] .gn { display: grid; order: -2; }
+.gn-main, .gn-side { display: flex; flex-direction: column; gap: 14px; min-width: 0; min-height: 0; }
+.gn-title { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 6px 16px; }
+.gn-title h2 { margin: 0; font-size: clamp(28px, 2.8vw, 40px); font-weight: 600; line-height: 1.05; text-shadow: 0 0 22px rgba(47, 214, 230, 0.45); }
+.gn-title .meta { font-family: var(--font-data); font-size: 11px; letter-spacing: 0.12em; color: var(--dim); text-transform: uppercase; padding-bottom: 4px; }
+.slate { flex: 1; }
+.slate .cols, .gm { display: grid; grid-template-columns: 26px minmax(96px, 1.1fr) minmax(90px, 1.3fr) minmax(96px, 1.1fr) minmax(150px, 1.3fr); gap: 10px; align-items: center; }
+.slate .cols { font-family: var(--font-data); font-size: 10px; letter-spacing: 0.16em; color: var(--dim); text-transform: uppercase; padding: 0 0 6px; border-bottom: 1px solid var(--line-soft); }
+.gm { padding: 8px 0; border-bottom: 1px dashed rgba(47, 214, 230, 0.16); }
+.gm:last-child { border-bottom: 0; }
+.gm.pinned { background: linear-gradient(90deg, rgba(255, 180, 84, 0.12), transparent 70%); }
+.gm .star { width: 26px; height: 26px; padding: 0; border: 0; background: transparent; color: var(--dim); font-size: 16px; line-height: 1; }
+.gm .star[aria-pressed="true"] { color: var(--amber); text-shadow: 0 0 8px var(--amber); }
+.gm .tm { font-size: 18px; font-weight: 600; min-width: 0; display: flex; flex-wrap: wrap; gap: 0 7px; align-items: baseline; }
+.gm .tm.h { justify-content: flex-end; text-align: right; }
+.gm .tm small { font-family: var(--font-data); font-size: 10px; font-weight: 400; color: var(--dim); }
+.gm .tm .rk { font-family: var(--font-data); font-size: 10px; color: var(--amber); font-weight: 500; }
+.gm .tm .sc { font-family: var(--font-data); font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums; }
+.gm .tm.lose { color: var(--dim); }
+.gm .tm.fav-follow { color: var(--amber); }
+.prob { position: relative; height: 10px; background: rgba(47, 214, 230, 0.1); }
+.prob::before { content: ""; position: absolute; top: -4px; bottom: -4px; left: 50%; width: 1px; background: rgba(211, 248, 252, 0.5); }
+.prob i { position: absolute; top: 0; bottom: 0; background: var(--line); }
+.prob-l { font-family: var(--font-data); font-size: 10px; color: var(--dim); text-align: center; margin-top: 3px; }
+.gm .st { font-family: var(--font-data); font-size: 11px; text-align: center; color: var(--dim); }
+.gm .st b { color: var(--amber); font-weight: 500; }
+.gm .ln { font-family: var(--font-data); font-size: 12px; text-align: right; font-variant-numeric: tabular-nums; line-height: 1.45; }
+.gm .ln .sp { color: var(--line); }
+.gm .ln small { display: block; font-size: 10px; color: var(--dim); }
+.gm .ln .mv { color: var(--amber); }
+.finals { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
+@media (max-width: 700px) {
+  .slate .cols, .gm { grid-template-columns: 26px minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr); }
+  .slate .cols span:last-child { display: none; }
+  .gm .ln { grid-column: 2 / -1; text-align: left; }
+}
+.finals .p2 { border: 1px solid var(--line-soft); background: var(--glass); padding: 8px 12px; }
+.finals .p2 small { display: block; font-family: var(--font-data); font-size: 10px; letter-spacing: 0.16em; color: var(--dim); }
+.finals .p2 div { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.finals .p2 span { color: var(--dim); font-weight: 400; }
+.follow-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.follow-list button { font-family: var(--font-data); font-size: 12px; border: 1px solid var(--amber); color: var(--amber); background: transparent; padding: 5px 10px; }
+.follow-list button:hover { background: rgba(255, 180, 84, 0.15); }
 .deck[data-view="focus"] .caption { font-size: clamp(20px, 2.2vw, 28px); max-width: 30em; }
 /* Core */
 .core-wrap { position: relative; width: min(100%, 430px); aspect-ratio: 1; }
@@ -245,9 +288,12 @@ button { cursor: pointer; }
   .wing .panel.suggest { flex: 0 0 auto; }
   .deck[data-view="focus"] { grid-template-columns: 1fr; }
   .deck[data-view="focus"] .core-wrap { width: min(100%, 52vh, 560px); }
-  .deck[data-view="games"] { grid-template-columns: minmax(380px, 1fr) minmax(440px, 1.25fr); }
-  .deck[data-view="games"] .wing.right .panel:first-child { flex: 3 1 0; }
-  .deck[data-view="games"] .wing.right .panel:nth-child(2) { flex: 2 1 0; }
+  .deck[data-view="games"] { grid-template-columns: minmax(0, 1fr) minmax(300px, 340px); }
+  .deck[data-view="games"] .gn { grid-template-columns: minmax(0, 1.9fr) minmax(280px, 1fr); }
+  .deck[data-view="games"] .core-wrap { width: min(100%, 34vh, 300px); }
+  .deck[data-view="games"] .chips { display: none; }
+  .gn-side .panel { flex: 1 1 0; }
+  .gn-side .panel.fixed { flex: 0 0 auto; }
   .wing { transition: transform 0.3s ease-out; transform-style: preserve-3d; }
   .wing.left { transform: rotateY(calc(15deg + var(--px, 0) * 3deg)) rotateX(calc(var(--py, 0) * -2deg)); transform-origin: left center; }
   .wing.right { transform: rotateY(calc(-15deg + var(--px, 0) * 3deg)) rotateX(calc(var(--py, 0) * -2deg)); transform-origin: right center; }
@@ -330,6 +376,33 @@ button { cursor: pointer; }
         <button class="send" type="submit">Send</button>
       </form>
       <div class="log" id="log" aria-label="Conversation"></div>
+    </div>
+
+    <div class="gn" id="gn">
+      <div class="gn-main">
+        <div class="gn-title"><h2 id="gnTitle">Tonight's slate</h2><div class="tabs" id="gnTabs" role="tablist"></div><span class="meta" id="gnAge"></span><button class="ctl" id="gnRefresh" type="button" style="margin-left:auto">Refresh scores</button></div>
+        <section class="panel slate" aria-labelledby="h-slate">
+          <header><h2 id="h-slate">Slate</h2><span class="meta">Star a game to follow the home team. Bar: win chance from the moneyline.</span></header>
+          <div class="body">
+            <div class="cols"><span></span><span>Away</span><span style="text-align:center">Status</span><span style="text-align:right">Home</span><span style="text-align:right">Line</span></div>
+            <div id="slate"><p class="note">Loading the slate.</p></div>
+          </div>
+        </section>
+        <div class="finals" id="finals"></div>
+      </div>
+      <div class="gn-side">
+        <section class="panel fixed suggest" aria-labelledby="h-watch">
+          <header><h2 id="h-watch">Watchlist</h2><button class="ctl" id="alertBtn" type="button" aria-pressed="true" style="margin-left:auto">Alerts on</button></header>
+          <div class="body">
+            <div class="follow-list" id="follows"></div>
+            <p class="note" id="followHint">Say "Jarvis, follow the Chiefs", or star a game in the slate. Followed teams pin to the top, and Jarvis speaks up before kickoff and when their score changes.</p>
+          </div>
+        </section>
+        <section class="panel" aria-labelledby="h-smk">
+          <header><h2 id="h-smk">Sports markets</h2><span class="meta">Kalshi and Polymarket</span></header>
+          <div class="body" id="sportsMkts"></div>
+        </section>
+      </div>
     </div>
 
     <div class="wing right">
@@ -489,6 +562,7 @@ function loadCaps(tries = 0) {
     }
   });
   use("tts", () => voxNote());
+  use("db", (d) => { if (d) linkFeedDb(); });
   use("sample", (s) => setSys("brain", s ? "ok" : "off", s ? "online" : NA));
   use("mcp", async (m) => {
     if (!m) { for (const k of ["gmail", "outlook", "spotify"]) setSys(k, "off", NA); return; }
@@ -685,6 +759,12 @@ function suggestions() {
   const out = [], games = feed ? feed.sports.flatMap((s) => s.games) : [];
   const live = games.filter((g) => g.state === "in").length, lined = games.filter((g) => g.state === "pre" && g.line).length;
   const onGames = document.querySelector(".deck").dataset.view === "games";
+  const mine = feed ? feed.sports.flatMap((s) => s.games.filter((g) => g.state !== "post" && (isFollowed(g.away, s.league) || isFollowed(g.home, s.league)))) : [];
+  if (mine.length && !onGames) {
+    const g = mine.sort((a, b) => (b.state === "in") - (a.state === "in") || new Date(a.date) - new Date(b.date))[0];
+    const t = new Date(g.date).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" });
+    out.push({ id: "mine" + g.id + g.state, text: g.state === "in" ? `${say1(g.away)} at ${say1(g.home)} is under way, sir: ${g.away.score} to ${g.home.score}. Bring up Game night?` : `${say1(g.away)} at ${say1(g.home)} starts ${t}, sir${g.line ? ", " + g.line : ""}. Bring up Game night?`, yes: "Game night", run: () => setView("games") });
+  }
   if (live && !onGames) out.push({ id: "live", text: `${NUM[live] || live} game${live > 1 ? "s are" : " is"} in progress, sir. Shall I put the scores on the main screen?`, yes: "Show scores", run: () => setView("games") });
   else if (lined && !onGames) out.push({ id: "slate", text: `${NUM[lined] || lined} upcoming game${lined > 1 ? "s carry" : " carries"} a line, sir. Shall I put the slate on the main screen?`, yes: "Show slate", run: () => setView("games") });
   const unread = allMail().filter((m) => m.unread).length;
@@ -751,16 +831,231 @@ function renderMarkets() {
     box.append(d);
   }
 }
+const LEAGUE_ORDER = ["NFL", "NBA", "NHL", "CFB", "CBB"];
+const LEAGUE_NAME = { NFL: "NFL", NBA: "NBA", NHL: "NHL", CFB: "College football", CBB: "College basketball" };
+let feedSource = "file", gnLeague = null;
+function feedLoaded() {
+  if (!league || !feed.sports.some((s) => s.league === league)) league = (feed.sports.find((s) => s.games.some((g) => g.state === "in")) || feed.sports.find((s) => s.games.length > 2) || feed.sports[0] || {}).league;
+  const age = ageText(feed.generatedAt) + (feedSource === "db" ? ", live link" : "");
+  $("feedAge").textContent = "snapshot " + ageText(feed.generatedAt); $("gnAge").textContent = "Updated " + age;
+  setSys("feed", "ok", "updated " + ageText(feed.generatedAt));
+  renderScores(); renderMarkets(); renderTicker(); renderGameNight(); renderSuggest(); checkScoreAlerts();
+}
+// Live link: a scheduled task writes the latest snapshot into this page's database every hour.
+function linkFeedDb() {
+  const db = cap.db; if (!db) return;
+  try {
+    db.collection("feed").onSnapshot((snap) => {
+      const docs = {}; for (const d of snap.docs) docs[d.id] = d.data();
+      const sports = LEAGUE_ORDER.filter((k) => docs[k]).map((k) => ({ league: k, games: docs[k].games || [] }));
+      if (!sports.length) return;
+      const stamps = Object.values(docs).map((d) => d.generatedAt).filter(Boolean).sort();
+      const at = stamps[stamps.length - 1];
+      if (feed && new Date(at) < new Date(feed.generatedAt)) return;
+      feed = { generatedAt: at, sports, polymarket: (docs.markets || {}).polymarket || [], kalshi: (docs.markets || {}).kalshi || [] };
+      feedSource = "db"; feedLoaded();
+    }, () => {});
+    db.doc("prefs/follows").onSnapshot((snap) => {
+      if (!snap.exists || snap.metadata && snap.metadata.fromCache) return;
+      const t = (snap.data() || {}).teams;
+      if (Array.isArray(t)) { follows = t.slice(0, 40).map((x) => ({ ...x })); store.set("follows", follows); renderGameNight(); renderSuggest(); }
+    }, () => {});
+  } catch {}
+}
+
+/* ---------- followed teams ---------- */
+let follows = store.get("follows", []);
+let alertsOn = store.get("alertsOn", true);
+const tnames = (t) => [t.name, t.short, t.loc, t.abbr].filter(Boolean).map((n) => n.toLowerCase());
+const matches = (f, t, lg) => (f.id && f.id === t.id && f.league === lg) || (!f.id && f.name && (!f.league || f.league === lg) && tnames(t).includes(f.name.toLowerCase()));
+const isFollowed = (t, lg) => follows.some((f) => matches(f, t, lg));
+async function saveFollows() {
+  store.set("follows", follows); renderGameNight(); renderSuggest();
+  const db = cap.db; if (!db) return;
+  try { await db.doc("prefs/follows").set({ teams: follows, updatedAt: new Date().toISOString() }); } catch {}
+}
+function findTeam(q, lg) {
+  q = String(q || "").toLowerCase().replace(/^the /, "").trim(); if (!q || !feed) return null;
+  let loose = null;
+  for (const s of feed.sports) {
+    if (lg && s.league !== String(lg).toUpperCase()) continue;
+    for (const g of s.games) for (const t of [g.away, g.home]) {
+      const hit = { league: s.league, id: t.id, name: t.short || t.name, full: t.name, abbr: t.abbr };
+      if (tnames(t).includes(q)) return hit;
+      if (!loose && t.name.toLowerCase().includes(q)) loose = hit;
+    }
+  }
+  return loose;
+}
+function follow(q, lg) {
+  const t = findTeam(q, lg);
+  const entry = t || { league: lg ? String(lg).toUpperCase() : "", id: "", name: String(q).replace(/^the /i, "").trim().slice(0, 40), full: "", abbr: "" };
+  if (!entry.name) return "I need a team name, sir.";
+  if (follows.some((f) => f.name.toLowerCase() === entry.name.toLowerCase() && (!entry.league || !f.league || f.league === entry.league))) return `Already following the ${entry.name}.`;
+  follows.push(entry); saveFollows();
+  return t ? `Now following the ${t.full} (${t.league}).` : `Following "${entry.name}". They are not on today's board, so they will be matched by name when they appear.`;
+}
+function unfollow(q) {
+  q = String(q || "").toLowerCase().replace(/^the /, "").trim();
+  const before = follows.length;
+  follows = follows.filter((f) => ![f.name, f.full, f.abbr].filter(Boolean).some((n) => n.toLowerCase() === q || n.toLowerCase().includes(q)));
+  saveFollows();
+  return before === follows.length ? `No followed team matches ${q}.` : `Stopped following ${q}.`;
+}
+
+/* ---------- game night ---------- */
+const implied = (o) => { const n = Number(o); if (!Number.isFinite(n) || n === 0) return null; return n < 0 ? -n / (-n + 100) : 100 / (n + 100); };
+function winChance(g) {
+  if (!g.ml || !g.ml.away || !g.ml.home) return null;
+  const a = implied(g.ml.away.close), h = implied(g.ml.home.close); if (a == null || h == null) return null;
+  return a / (a + h);                   // chance the away team wins, with the bookmaker's margin removed
+}
+const fmtLine = (homeLine, g) => homeLine == null ? "" : homeLine === 0 ? "pick'em" : homeLine < 0 ? `${g.home.abbr} ${homeLine}` : `${g.away.abbr} -${homeLine}`;
+function gameRow(g, lg) {
+  const row = el("div", "gm");
+  const pin = isFollowed(g.away, lg) || isFollowed(g.home, lg); if (pin) row.classList.add("pinned");
+  const star = el("button", "star", pin ? "★" : "☆"); star.type = "button";
+  star.setAttribute("aria-pressed", String(pin)); star.setAttribute("aria-label", pin ? `Unfollow ${g.away.short} and ${g.home.short}` : `Follow ${g.home.short}`);
+  star.title = pin ? "Stop following the teams in this game" : `Follow ${g.home.short}`;
+  star.addEventListener("click", () => {
+    if (pin) { follows = follows.filter((f) => !matches(f, g.away, lg) && !matches(f, g.home, lg)); saveFollows(); }
+    else follow(g.home.name, lg);
+  });
+  const done = g.state !== "pre", as = Number(g.away.score), hs = Number(g.home.score);
+  const team = (t, home, lost) => {
+    const d = el("div", "tm" + (home ? " h" : "") + (lost ? " lose" : "") + (isFollowed(t, lg) ? " fav-follow" : ""));
+    const parts = [];
+    if (t.rank) parts.push(el("span", "rk", "#" + t.rank));
+    parts.push(document.createTextNode(t.abbr));
+    if (t.record) parts.push(el("small", null, t.record));
+    if (done) parts.push(el("span", "sc", t.score));
+    if (home) parts.reverse(); d.append(...parts); d.title = t.name; return d;
+  };
+  const mid = el("div");
+  const p = winChance(g);
+  if (g.state === "pre" && p != null) {
+    const bar = el("div", "prob"), fill = el("i"), awayFav = p >= 0.5, w = Math.abs(p - 0.5) * 100;
+    fill.style.width = Math.max(1, w) + "%"; if (awayFav) fill.style.right = "50%"; else fill.style.left = "50%";
+    bar.append(fill); mid.append(bar, el("div", "prob-l", `${(awayFav ? g.away : g.home).abbr} ${Math.round(Math.max(p, 1 - p) * 100)}%`));
+  }
+  const st = el("div", "st");
+  if (g.state === "in") st.append(el("b", null, g.detail)); else if (g.state === "post") st.append(document.createTextNode(g.detail));
+  else st.append(document.createTextNode(new Date(g.date).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) + (g.tv ? " · " + g.tv : "")));
+  mid.append(st);
+  const ln = el("div", "ln");
+  if (g.line) {
+    ln.append(el("span", "sp", g.line));
+    if (g.total != null) ln.append(document.createTextNode(" · O/U " + g.total));
+    const moves = [];
+    if (g.spread && g.spread.open != null && g.spread.close != null && g.spread.open !== g.spread.close) {
+      const flipped = g.spread.open * g.spread.close < 0;
+      moves.push((flipped ? "flipped from " : "opened ") + fmtLine(g.spread.open, g));
+    }
+    if (g.totalMove && g.totalMove.open != null && g.totalMove.close != null && g.totalMove.open !== g.totalMove.close) moves.push("total opened " + g.totalMove.open);
+    if (moves.length) ln.append(el("small", "mv", moves.join(" · ")));
+    if (g.ml && g.ml.away && g.ml.away.close && g.ml.home && g.ml.home.close) ln.append(el("small", null, `ML ${g.away.abbr} ${g.ml.away.close} · ${g.home.abbr} ${g.ml.home.close}`));
+  } else ln.append(el("small", null, g.state === "pre" ? "no line yet" : ""));
+  row.append(star, team(g.away, false, g.state === "post" && as < hs), mid, team(g.home, true, g.state === "post" && hs < as), ln);
+  return row;
+}
+function renderGameNight() {
+  if (!feed) return;
+  const sports = feed.sports.filter((s) => s.games.length);
+  if (!gnLeague || !sports.some((s) => s.league === gnLeague)) {
+    const pinnedLg = sports.find((s) => s.games.some((g) => g.state !== "post" && (isFollowed(g.away, s.league) || isFollowed(g.home, s.league))));
+    gnLeague = (pinnedLg || sports.find((s) => s.games.some((g) => g.state === "in")) || sports.find((s) => s.games.some((g) => g.state === "pre" && g.line)) || sports[0] || {}).league;
+  }
+  tabs($("gnTabs"), sports.map((s) => s.league), gnLeague, (n) => { gnLeague = n; renderGameNight(); });
+  for (const b of $("gnTabs").children) b.title = LEAGUE_NAME[b.textContent] || b.textContent;
+  const s = sports.find((x) => x.league === gnLeague);
+  $("gnTitle").textContent = s ? LEAGUE_NAME[s.league] + " slate" : "Slate";
+  const box = $("slate"); box.replaceChildren();
+  const fl = (g) => isFollowed(g.away, s.league) || isFollowed(g.home, s.league);
+  const upcoming = s ? s.games.filter((g) => g.state !== "post") : [];
+  upcoming.sort((a, b) => fl(b) - fl(a) || (b.state === "in") - (a.state === "in") || new Date(a.date) - new Date(b.date));
+  if (!upcoming.length) box.append(el("p", "note", "No upcoming games in this snapshot. Finals are below."));
+  for (const g of upcoming.slice(0, 18)) box.append(gameRow(g, s.league));
+  const fin = $("finals"); fin.replaceChildren();
+  const finals = feed.sports.flatMap((x) => x.games.filter((g) => g.state === "post").map((g) => ({ g, lg: x.league })));
+  const ff = (x) => isFollowed(x.g.away, x.lg) || isFollowed(x.g.home, x.lg);
+  finals.sort((a, b) => ff(b) - ff(a) || (b.lg === gnLeague) - (a.lg === gnLeague) || new Date(b.g.date) - new Date(a.g.date));
+  for (const { g, lg } of finals.slice(0, 6)) {
+    const aw = Number(g.away.score) >= Number(g.home.score), w = aw ? g.away : g.home, l = aw ? g.home : g.away;
+    const d = el("div", "p2"); d.append(el("small", null, lg + " " + g.detail.toUpperCase()));
+    const line = el("div", null, `${w.abbr} ${w.score} `); line.append(el("span", null, `${l.abbr} ${l.score}`)); d.append(line); fin.append(d);
+  }
+  const fbox = $("follows"); fbox.replaceChildren();
+  for (const f of follows) {
+    const b = el("button", null, (f.league ? f.league + " " : "") + f.name + "  ✕"); b.type = "button"; b.setAttribute("aria-label", "Stop following " + f.name);
+    b.addEventListener("click", () => { follows = follows.filter((x) => x !== f); saveFollows(); }); fbox.append(b);
+  }
+  $("followHint").hidden = follows.length > 2;
+  const alertBtn = $("alertBtn"); alertBtn.setAttribute("aria-pressed", String(alertsOn)); alertBtn.textContent = alertsOn ? "Alerts on" : "Alerts off";
+  const mk = $("sportsMkts"); mk.replaceChildren();
+  const SPORTY = /\b(nfl|nba|nhl|super bowl|playoffs?|championship|cup|ncaa|college|football|basketball|hockey|mvp|coach|draft|heisman|world series|champion|bowl|march madness|major|grand prix|open)\b/i;
+  const all = [...(feed.kalshi || []).map((m) => ({ ...m, src: "Kalshi" })), ...(feed.polymarket || []).map((m) => ({ ...m, src: "Polymarket" }))].filter((m) => SPORTY.test(m.title));
+  if (!all.length) mk.append(el("p", "note", "No sports markets among today's most traded."));
+  for (const m of all.slice(0, 5)) {
+    const d = el("div", "mkt"); d.append(el("div", "q", m.title));
+    const o = m.outcomes[0];
+    if (o) { const r = el("div", "o"), bar = el("div", "bar"), f = el("i"); f.style.width = Math.max(0, Math.min(100, Number(o.pct) || 0)) + "%"; bar.append(f, el("span", null, o.label)); r.append(bar, el("span", "p", o.pct + "%")); d.append(r); }
+    d.append(el("div", "prob-l", m.src)); mk.append(d);
+  }
+}
+
+/* ---------- alerts for followed teams ---------- */
+let seen = store.get("seenGames", {}), kicked = store.get("kickAlerts", {});
+const say1 = (t) => t.short || t.name || t.abbr;
+function checkScoreAlerts() {
+  if (!feed) return;
+  const lines = [];
+  for (const s of feed.sports) for (const g of s.games) {
+    if (!(isFollowed(g.away, s.league) || isFollowed(g.home, s.league))) continue;
+    const key = `${g.state}|${g.away.score}|${g.home.score}`, was = seen[g.id];
+    seen[g.id] = key;
+    if (!was || was === key || g.state === "pre") continue;
+    const sc = `${say1(g.away)} ${g.away.score}, ${say1(g.home)} ${g.home.score}`;
+    if (g.state === "post") lines.push(`Final: ${sc}.`);
+    else if (was.startsWith("pre")) lines.push(`${say1(g.away)} at ${say1(g.home)} is under way: ${sc}, ${g.detail}.`);
+    else lines.push(`Score update: ${sc}, ${g.detail}.`);
+  }
+  const ids = Object.keys(seen); for (const id of ids.slice(0, Math.max(0, ids.length - 300))) delete seen[id];
+  store.set("seenGames", seen);
+  if (alertsOn && lines.length) announce("Sir, " + lines.slice(0, 3).join(" "));
+}
+function checkKickoffs() {
+  if (!feed || !alertsOn || !activated) return;
+  const now = Date.now();
+  for (const s of feed.sports) for (const g of s.games) {
+    if (g.state !== "pre" || kicked[g.id] || !(isFollowed(g.away, s.league) || isFollowed(g.home, s.league))) continue;
+    const mins = Math.round((new Date(g.date).getTime() - now) / 60000);
+    if (mins > 15 || mins < -5) continue;
+    kicked[g.id] = now; store.set("kickAlerts", kicked);
+    announce(`Sir, ${say1(g.away)} at ${say1(g.home)} starts ${mins > 0 ? "in " + mins + " minutes" : "about now"}${g.tv ? " on " + g.tv : ""}.${g.line ? " The line is " + g.line.replace("-", "minus ") + "." : ""}`);
+  }
+}
+setInterval(checkKickoffs, 30000);
+
+/* ---------- refresh on request ---------- */
+const REFRESH_TRIGGER = "trig_01X9WXh5rjmEE84sizbhiBkf";
+async function requestRefresh() {
+  if (!cap.mcp) throw new Error("Refreshing from here is " + NA + ". Ask Claude in the chat to refresh the scores.");
+  try { await cap.mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: REFRESH_TRIGGER }); }
+  catch (e) {
+    const c = e && e.code;
+    const why = c === "server_not_connected" || c === "not_in_manifest" || c === "blocked_by_policy" || c === "needs_reauth" ? "the refresh task is out of reach from this page" : c === "approval_required" || c === "consent_required" ? "the refresh needs your approval" : "the request failed";
+    throw new Error(`Could not start a refresh: ${why}. Ask Claude in the chat to refresh the scores instead.`);
+  }
+  return "Refresh started, sir. New numbers usually arrive within a few minutes and the board updates by itself.";
+}
+
 async function loadFeed() {
   try {
     const res = await fetch("data/feed.json", { cache: "no-store" });
     if (!res.ok) throw new Error(String(res.status));
-    feed = await res.json();
-    league = (feed.sports.find((s) => s.games.some((g) => g.state === "in")) || feed.sports.find((s) => s.games.length > 2) || feed.sports[0] || {}).league;
-    $("feedAge").textContent = "snapshot " + ageText(feed.generatedAt);
-    setSys("feed", "ok", "snapshot " + ageText(feed.generatedAt));
-  } catch { setSys("feed", "warn", "feed file missing"); }
-  renderScores(); renderMarkets(); renderTicker(); renderSuggest();
+    const f = await res.json();
+    if (!feed || new Date(f.generatedAt) > new Date(feed.generatedAt)) { feed = f; feedSource = "file"; feedLoaded(); }
+  } catch { if (!feed) setSys("feed", "warn", "feed file missing"); }
 }
 function renderTicker() {
   const track = $("ticker"); track.replaceChildren();
@@ -873,9 +1168,11 @@ function persona() {
     "You can draft emails in Gmail but you never send them; say that the draft is waiting for review.",
     "If the user only greets you or says your name, answer in a few words and ask what he needs.",
     "Not linked yet: weather sensors, a smart-home hub, and Spotify playback control (you can search Spotify, see what is playing and build playlists). If asked for those, say plainly that they are not linked yet.",
-    `Scores and markets come from a snapshot taken ${feed ? ageText(feed.generatedAt) : "at an unknown time"}; mention its age when it matters.`,
+    `Scores and markets come from a snapshot taken ${feed ? ageText(feed.generatedAt) : "at an unknown time"} that refreshes hourly; mention its age when it matters, and offer refresh_scores when it is stale.`,
     `Right now it is ${now.toLocaleString([], { weekday: "long", day: "numeric", month: "long", year: "numeric", hour: "numeric", minute: "2-digit" })}, time zone ${Intl.DateTimeFormat().resolvedOptions().timeZone}.`,
     notes.length ? "The user's saved notes: " + notes.join(" | ") : "",
+    follows.length ? "Teams the user follows: " + follows.map((f) => (f.league ? f.league + " " : "") + f.name).join(", ") + "." : "The user follows no teams yet.",
+    "When reading betting lines aloud, say them naturally, for example: Kansas City are favoured by two and a half. You give information only and never place bets.",
   ].filter(Boolean).join("\n");
 }
 const obj = (properties, required = []) => ({ type: "object", properties, required });
@@ -900,9 +1197,35 @@ const TOOLS = [
   { name: "spotify_make_playlist", description: "Create a private Spotify playlist from a description. Only when the user asks for a playlist.",
     inputSchema: obj({ prompt: { type: "string", description: "Starts with 'Create a playlist ...'" } }, ["prompt"]),
     execute: async (i) => forBrain(await mcpCall("Spotify", "generate_playlist", { prompt: String(i.prompt).slice(0, 900), language: navigator.language || "en-US" }, false)) },
-  { name: "sports_scores", description: "Scores, schedule and betting lines (spread, over/under) from the snapshot. Leagues: NFL, NBA, NHL.",
+  { name: "sports_scores", description: "Scores, schedule, betting lines (spread, total, moneyline, opening numbers) and which teams the user follows. Leagues: NFL, NBA, NHL, CFB (college football), CBB (men's college basketball).",
     inputSchema: obj({ league: { type: "string" } }),
-    execute: async (i) => { if (!feed) throw new Error("The score feed is not loaded."); const want = i && i.league ? String(i.league).toUpperCase() : null; return JSON.stringify({ snapshotTaken: feed.generatedAt, sports: feed.sports.filter((s) => !want || s.league === want) }).slice(0, 7000); } },
+    execute: async (i) => {
+      if (!feed) throw new Error("The score feed is not loaded.");
+      const want = i && i.league ? String(i.league).toUpperCase() : null;
+      const lines = [`Snapshot taken ${feed.generatedAt}.`];
+      for (const s of feed.sports) {
+        if (want && s.league !== want) continue;
+        lines.push(s.league + ":");
+        for (const g of s.games) {
+          const f = isFollowed(g.away, s.league) || isFollowed(g.home, s.league) ? " [followed]" : "";
+          const t = (x) => `${x.rank ? "#" + x.rank + " " : ""}${x.name}${x.record ? " (" + x.record + ")" : ""}`;
+          let txt = `${t(g.away)} at ${t(g.home)}${f}: `;
+          if (g.state === "pre") txt += `${g.date}${g.tv ? ", " + g.tv : ""}. ${g.line ? `Line ${g.line}, total ${g.total}` : "No line"}${g.spread && g.spread.open != null && g.spread.open !== g.spread.close ? `, spread opened ${fmtLine(g.spread.open, g)}` : ""}${g.totalMove && g.totalMove.open != null && g.totalMove.open !== g.totalMove.close ? `, total opened ${g.totalMove.open}` : ""}${g.ml && g.ml.away && g.ml.home ? `, moneyline ${g.away.abbr} ${g.ml.away.close} / ${g.home.abbr} ${g.ml.home.close}` : ""}.`;
+          else txt += `${g.away.score}-${g.home.score}, ${g.detail}.`;
+          lines.push(txt);
+        }
+      }
+      return lines.join("\n").slice(0, 9000);
+    } },
+  { name: "follow_team", description: "Follow a team: it pins to the top of Game night and Jarvis announces its kickoffs and score changes.",
+    inputSchema: obj({ team: { type: "string", description: "Team name, nickname or city, e.g. 'Chiefs'" }, league: { type: "string", description: "Optional: NFL, NBA, NHL, CFB or CBB" } }, ["team"]),
+    execute: async (i) => follow(i.team, i.league) },
+  { name: "unfollow_team", description: "Stop following a team.", inputSchema: obj({ team: { type: "string" } }, ["team"]),
+    execute: async (i) => unfollow(i.team) },
+  { name: "show_game_night", description: "Put the Game night board on screen, optionally for one league.", inputSchema: obj({ league: { type: "string" } }),
+    execute: async (i) => { if (i && i.league) gnLeague = String(i.league).toUpperCase(); setView("games"); renderGameNight(); return "Game night is on screen."; } },
+  { name: "refresh_scores", description: "Ask for fresh scores, lines and markets right now (they otherwise update hourly).", inputSchema: obj({}),
+    execute: async () => requestRefresh() },
   { name: "prediction_markets", description: "Most traded Polymarket and Kalshi markets with implied chances, from the snapshot.", inputSchema: obj({}),
     execute: async () => { if (!feed) throw new Error("The market feed is not loaded."); return JSON.stringify({ snapshotTaken: feed.generatedAt, polymarket: feed.polymarket, kalshi: feed.kalshi }); } },
   { name: "set_timer", description: "Start a countdown timer shown on the console.",
@@ -914,7 +1237,7 @@ const TOOLS = [
   { name: "clear_notes", description: "Delete all saved notes. Only when the user asks.", inputSchema: obj({}),
     execute: async () => { notes = []; store.set("notes", notes); renderNotes(); return "Notes cleared."; } },
 ];
-const TOOL_LABEL = { check_gmail: "Gmail", check_outlook_mail: "Outlook", check_calendar: "Calendar", draft_email: "Gmail draft", spotify_search: "Spotify", spotify_now_playing: "Spotify", spotify_make_playlist: "Spotify playlist", sports_scores: "Scores", prediction_markets: "Markets", set_timer: "Timer", add_note: "Notes", clear_notes: "Notes" };
+const TOOL_LABEL = { follow_team: "Watchlist", unfollow_team: "Watchlist", show_game_night: "Game night", refresh_scores: "Refresh", check_gmail: "Gmail", check_outlook_mail: "Outlook", check_calendar: "Calendar", draft_email: "Gmail draft", spotify_search: "Spotify", spotify_now_playing: "Spotify", spotify_make_playlist: "Spotify playlist", sports_scores: "Scores", prediction_markets: "Markets", set_timer: "Timer", add_note: "Notes", clear_notes: "Notes" };
 for (const t of TOOLS) {
   const run = t.execute;
   t.execute = async (i) => { const done = act(TOOL_LABEL[t.name] || t.name, "working"); try { const r = await run(i); done("done"); return r; } catch (e) { done("failed"); throw e; } };
@@ -1004,6 +1327,12 @@ $("askForm").addEventListener("submit", (ev) => {
 });
 for (const c of document.querySelectorAll(".chip")) c.addEventListener("click", () => { if (!activated) { activated = true; loadPanels(); } ask(c.textContent); });
 $("commsBtn").addEventListener("click", () => { activated = true; render(); loadPanels(); });
+$("alertBtn").addEventListener("click", () => { alertsOn = !alertsOn; store.set("alertsOn", alertsOn); renderGameNight(); });
+$("gnRefresh").addEventListener("click", async () => {
+  const b = $("gnRefresh"); b.disabled = true; b.textContent = "Refreshing";
+  try { $("caption").textContent = await requestRefresh(); } catch (e) { $("caption").textContent = e.message; }
+  setTimeout(() => { b.disabled = false; b.textContent = "Refresh scores"; }, 60000);
+});
 $("sugNo").addEventListener("click", () => { if (currentSug) dismissed.add(currentSug.id); renderSuggest(); });
 $("sugYes").addEventListener("click", () => { const sg = currentSug; if (!sg) return; dismissed.add(sg.id); if (!activated) { activated = true; loadPanels(); } sg.run(); renderSuggest(); });
 for (const b of document.querySelectorAll(".tabbtn")) b.addEventListener("click", () => {

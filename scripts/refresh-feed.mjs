@@ -1,16 +1,26 @@
 #!/usr/bin/env node
 // Builds data/feed.json: today's scores and lines (ESPN) plus the most traded
 // prediction markets (Polymarket, Kalshi). The HUD reads this file on load.
+// It also writes one JSON file per database document to data/db/ (NFL.json,
+// NBA.json, ..., markets.json), which a scheduled task copies into the
+// artifact's database so an open Jarvis page updates without reloading.
+//
+// FOLLOW="Chiefs,Purdue" keeps those teams' college games even when the
+// college list is trimmed to ranked games and games with lines.
 import { writeFile, mkdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 const OUT = join(dirname(fileURLToPath(import.meta.url)), "..", "data", "feed.json");
 const LEAGUES = [
-  ["NFL", "football/nfl"],
-  ["NBA", "basketball/nba"],
-  ["NHL", "hockey/nhl"],
+  ["NFL", "football/nfl", ""],
+  ["NBA", "basketball/nba", ""],
+  ["NHL", "hockey/nhl", ""],
+  ["CFB", "football/college-football", "?groups=80"],
+  ["CBB", "basketball/mens-college-basketball", "?groups=50&limit=300"],
 ];
+const COLLEGE_CAP = 30;
+const FOLLOW = (process.env.FOLLOW || "").split(",").map((x) => x.trim().toLowerCase()).filter(Boolean);
 
 async function getJson(url) {
   const res = await fetch(url, { signal: AbortSignal.timeout(25000) });
@@ -18,31 +28,51 @@ async function getJson(url) {
   return res.json();
 }
 
-async function league([name, path]) {
-  const j = await getJson(`https://site.api.espn.com/apis/site/v2/sports/${path}/scoreboard`);
-  const games = (j.events || []).map((e) => {
+const num = (x) => { const n = parseFloat(String(x ?? "").replace(/^[ou]/i, "")); return Number.isFinite(n) ? n : null; };
+const oc = (side) => side ? { open: side.open?.odds ?? null, close: side.close?.odds ?? null } : null;
+
+async function league([name, path, query]) {
+  const j = await getJson(`https://site.api.espn.com/apis/site/v2/sports/${path}/scoreboard${query}`);
+  let games = (j.events || []).map((e) => {
     const c = e.competitions?.[0] || {};
     const side = (ha) => {
       const t = (c.competitors || []).find((x) => x.homeAway === ha) || {};
+      const rank = t.curatedRank?.current;
       return {
+        id: t.team?.id || "",
         abbr: t.team?.abbreviation || "?",
         name: t.team?.displayName || "",
+        short: t.team?.shortDisplayName || "",
+        loc: t.team?.location || "",
+        rank: rank && rank <= 25 ? rank : null,
         score: t.score ?? "",
         record: t.records?.[0]?.summary || "",
       };
     };
     const o = c.odds?.[0];
+    const ps = o?.pointSpread, tot = o?.total;
     return {
       id: e.id,
       date: e.date,
       state: e.status?.type?.state || "pre",
       detail: e.status?.type?.shortDetail || "",
+      tv: (c.broadcasts || []).flatMap((b) => b.names || []).slice(0, 2).join(", "),
       away: side("away"),
       home: side("home"),
       line: o?.details || "",
       total: o?.overUnder ?? null,
+      book: o?.provider?.name || "",
+      // Opening and current numbers, for line movement. Spread is from the home side.
+      spread: ps ? { open: num(ps.home?.open?.line), close: num(ps.home?.close?.line) } : null,
+      totalMove: tot ? { open: num(tot.over?.open?.line), close: num(tot.over?.close?.line) } : null,
+      ml: o?.moneyline ? { away: oc(o.moneyline.away), home: oc(o.moneyline.home) } : null,
     };
   });
+  if (path.includes("college") && games.length > COLLEGE_CAP) {
+    const followed = (g) => [g.away, g.home].some((t) => FOLLOW.some((f) => [t.name, t.short, t.loc, t.abbr].some((n) => n && n.toLowerCase() === f)));
+    const score = (g) => (followed(g) ? 4 : 0) + (g.away.rank || g.home.rank ? 2 : 0) + (g.line ? 1 : 0) + (g.state === "in" ? 1 : 0);
+    games = games.sort((a, b) => score(b) - score(a)).slice(0, COLLEGE_CAP);
+  }
   return { league: name, games };
 }
 
@@ -108,6 +138,10 @@ const feed = {
 
 await mkdir(dirname(OUT), { recursive: true });
 await writeFile(OUT, JSON.stringify(feed, null, 1));
+const DB = join(dirname(OUT), "db");
+await mkdir(DB, { recursive: true });
+for (const s of feed.sports) await writeFile(join(DB, `${s.league}.json`), JSON.stringify({ generatedAt: feed.generatedAt, ...s }));
+await writeFile(join(DB, "markets.json"), JSON.stringify({ generatedAt: feed.generatedAt, polymarket: feed.polymarket, kalshi: feed.kalshi }));
 console.log(
   `feed.json: ${feed.sports.map((s) => `${s.league} ${s.games.length}`).join(", ")}; ` +
     `Polymarket ${feed.polymarket.length}, Kalshi ${feed.kalshi.length}`,
