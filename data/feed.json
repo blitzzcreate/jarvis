@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T17:50:46.326Z",
+ "generatedAt": "2026-12-12T18:50:51.865Z",
  "sports": [
   {
    "league": "NFL",
@@ -125,7 +125,7 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+145"
+       "close": "+146"
       },
       "home": {
        "open": "-118",
@@ -365,11 +365,11 @@
      "ml": {
       "away": {
        "open": "-130",
-       "close": "-160"
+       "close": "-159"
       },
       "home": {
        "open": "+110",
-       "close": "+135"
+       "close": "+134"
       }
      }
     },
@@ -413,7 +413,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+204"
+       "close": "+203"
       },
       "home": {
        "open": "-142",
@@ -701,11 +701,11 @@
      "ml": {
       "away": {
        "open": "+140",
-       "close": "+247"
+       "close": "+244"
       },
       "home": {
        "open": "-166",
-       "close": "-303"
+       "close": "-299"
       }
      }
     }
@@ -850,11 +850,11 @@
      "ml": {
       "away": {
        "open": "+128",
-       "close": "+120"
+       "close": "+114"
       },
       "home": {
        "open": "-152",
-       "close": "-142"
+       "close": "-135"
       }
      }
     },
@@ -885,7 +885,7 @@
       "record": "10-14"
      },
      "line": "CLE -2.5",
-     "total": 234.5,
+     "total": 233.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
@@ -893,7 +893,7 @@
      },
      "totalMove": {
       "open": 234.5,
-      "close": 234.5
+      "close": 233.5
      },
      "ml": {
       "away": {
@@ -933,7 +933,7 @@
       "record": "15-8"
      },
      "line": "MIA -2.5",
-     "total": 222.5,
+     "total": 221.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -941,7 +941,7 @@
      },
      "totalMove": {
       "open": 225.5,
-      "close": 222.5
+      "close": 221.5
      },
      "ml": {
       "away": {
@@ -1028,12 +1028,12 @@
       "score": "0",
       "record": "7-18"
      },
-     "line": "DEN -6.5",
+     "line": "DEN -5.5",
      "total": 236.5,
      "book": "DraftKings",
      "spread": {
       "open": 6.5,
-      "close": 6.5
+      "close": 5.5
      },
      "totalMove": {
       "open": 231.5,
@@ -1077,7 +1077,7 @@
       "record": "15-9"
      },
      "line": "POR -1.5",
-     "total": 225.5,
+     "total": 227.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -1085,7 +1085,7 @@
      },
      "totalMove": {
       "open": 225.5,
-      "close": 225.5
+      "close": 227.5
      },
      "ml": {
       "away": {
@@ -1106,8 +1106,8 @@
     {
      "id": "401892909",
      "date": "2026-12-12T18:00Z",
-     "state": "pre",
-     "detail": "12/12 - 1:00 PM EST",
+     "state": "in",
+     "detail": "0:37 - 1st",
      "tv": "MSGSN, NHL Net",
      "away": {
       "id": "11",
@@ -1116,7 +1116,7 @@
       "short": "Devils",
       "loc": "New Jersey",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "24-8-0"
      },
      "home": {
@@ -1126,36 +1126,21 @@
       "short": "Bruins",
       "loc": "Boston",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "18-11-1"
      },
-     "line": "NJ -162",
-     "total": 6.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 1.5,
-      "close": 1.5
-     },
-     "totalMove": {
-      "open": 6.5,
-      "close": 6.5
-     },
-     "ml": {
-      "away": {
-       "open": "-135",
-       "close": "-162"
-      },
-      "home": {
-       "open": "+114",
-       "close": "+136"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401892910",
      "date": "2026-12-12T18:00Z",
-     "state": "pre",
-     "detail": "12/12 - 1:00 PM EST",
+     "state": "in",
+     "detail": "End of 1st",
      "tv": "ESPN+, CBJNHL",
      "away": {
       "id": "10",
@@ -1164,7 +1149,7 @@
       "short": "Canadiens",
       "loc": "Montreal",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "15-12-6"
      },
      "home": {
@@ -1174,30 +1159,15 @@
       "short": "Blue Jackets",
       "loc": "Columbus",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "14-14-1"
      },
-     "line": "MTL -135",
-     "total": 6.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 1.5,
-      "close": 1.5
-     },
-     "totalMove": {
-      "open": 5.5,
-      "close": 6.5
-     },
-     "ml": {
-      "away": {
-       "open": "-120",
-       "close": "-135"
-      },
-      "home": {
-       "open": "+100",
-       "close": "+114"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401892911",
@@ -1273,7 +1243,7 @@
       "score": "0",
       "record": "21-7-6"
      },
-     "line": "MIN -205",
+     "line": "MIN -192",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -1287,11 +1257,11 @@
      "ml": {
       "away": {
        "open": "+160",
-       "close": "+170"
+       "close": "+160"
       },
       "home": {
        "open": "-192",
-       "close": "-205"
+       "close": "-192"
       }
      }
     },
@@ -1789,7 +1759,7 @@
      "id": "401920313",
      "date": "2026-12-12T17:00Z",
      "state": "in",
-     "detail": "3:59 - 1st",
+     "detail": "10:00 - 2nd",
      "tv": "ESPNU",
      "away": {
       "id": "59",
@@ -1798,7 +1768,7 @@
       "short": "Georgia Tech",
       "loc": "Georgia Tech",
       "rank": null,
-      "score": "28",
+      "score": "55",
       "record": "7-4"
      },
      "home": {
@@ -1808,7 +1778,7 @@
       "short": "Florida",
       "loc": "Florida",
       "rank": 9,
-      "score": "33",
+      "score": "70",
       "record": "8-2"
      },
      "line": "",
@@ -1822,7 +1792,7 @@
      "id": "401916293",
      "date": "2026-12-12T17:00Z",
      "state": "in",
-     "detail": "1:38 - 1st",
+     "detail": "5:24 - 2nd",
      "tv": "FS1",
      "away": {
       "id": "2116",
@@ -1831,7 +1801,7 @@
       "short": "UCF",
       "loc": "UCF",
       "rank": null,
-      "score": "34",
+      "score": "72",
       "record": "7-3"
      },
      "home": {
@@ -1841,7 +1811,7 @@
       "short": "Indiana",
       "loc": "Indiana",
       "rank": 15,
-      "score": "37",
+      "score": "69",
       "record": "11-0"
      },
      "line": "",
@@ -1877,12 +1847,12 @@
       "score": "0",
       "record": "9-1"
      },
-     "line": "ILL -28.5",
+     "line": "ILL -27.5",
      "total": 177.5,
      "book": "DraftKings",
      "spread": {
       "open": -29.5,
-      "close": -28.5
+      "close": -27.5
      },
      "totalMove": {
       "open": 172.5,
@@ -1926,7 +1896,7 @@
       "record": "9-1"
      },
      "line": "MSU -28.5",
-     "total": 133.5,
+     "total": 134.5,
      "book": "DraftKings",
      "spread": {
       "open": -27.5,
@@ -1934,7 +1904,7 @@
      },
      "totalMove": {
       "open": 131.5,
-      "close": 133.5
+      "close": 134.5
      },
      "ml": {
       "away": {
@@ -1974,7 +1944,7 @@
       "record": "10-0"
      },
      "line": "VAN -40.5",
-     "total": 158.5,
+     "total": 159.5,
      "book": "DraftKings",
      "spread": {
       "open": -42.5,
@@ -1982,7 +1952,7 @@
      },
      "totalMove": {
       "open": 156.5,
-      "close": 158.5
+      "close": 159.5
      },
      "ml": {
       "away": {
@@ -2083,11 +2053,11 @@
      "ml": {
       "away": {
        "open": "+2300",
-       "close": "+2400"
+       "close": "+2200"
       },
       "home": {
        "open": "-5700",
-       "close": "-6200"
+       "close": "-5300"
       }
      }
     },
@@ -2179,11 +2149,11 @@
      "ml": {
       "away": {
        "open": "-129",
-       "close": "-145"
+       "close": "-150"
       },
       "home": {
        "open": "+107",
-       "close": "+120"
+       "close": "+124"
       }
      }
     },
@@ -2358,7 +2328,7 @@
       "record": "6-3"
      },
      "line": "CONN -4.5",
-     "total": 148.5,
+     "total": 147.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -2366,7 +2336,7 @@
      },
      "totalMove": {
       "open": 149.5,
-      "close": 148.5
+      "close": 147.5
      },
      "ml": {
       "away": {
@@ -2431,7 +2401,7 @@
      "id": "401920897",
      "date": "2026-12-12T17:00Z",
      "state": "in",
-     "detail": "0:05 - 1st",
+     "detail": "4:15 - 2nd",
      "tv": "Fox",
      "away": {
       "id": "275",
@@ -2440,7 +2410,7 @@
       "short": "Wisconsin",
       "loc": "Wisconsin",
       "rank": null,
-      "score": "29",
+      "score": "52",
       "record": "6-4"
      },
      "home": {
@@ -2450,7 +2420,7 @@
       "short": "Villanova",
       "loc": "Villanova",
       "rank": null,
-      "score": "31",
+      "score": "54",
       "record": "7-3"
      },
      "line": "",
@@ -2464,7 +2434,7 @@
      "id": "401909559",
      "date": "2026-12-12T17:00Z",
      "state": "in",
-     "detail": "1:01 - 1st",
+     "detail": "7:50 - 2nd",
      "tv": "ACC Network",
      "away": {
       "id": "45",
@@ -2473,7 +2443,7 @@
       "short": "G Washington",
       "loc": "George Washington",
       "rank": null,
-      "score": "34",
+      "score": "59",
       "record": "9-2"
      },
      "home": {
@@ -2483,7 +2453,7 @@
       "short": "Boston College",
       "loc": "Boston College",
       "rank": null,
-      "score": "42",
+      "score": "64",
       "record": "9-2"
      },
      "line": "",
@@ -2497,7 +2467,7 @@
      "id": "401909520",
      "date": "2026-12-12T17:00Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "3:35 - 2nd",
      "tv": "Peacock",
      "away": {
       "id": "153",
@@ -2506,7 +2476,7 @@
       "short": "North Carolina",
       "loc": "North Carolina",
       "rank": null,
-      "score": "36",
+      "score": "69",
       "record": "6-3"
      },
      "home": {
@@ -2516,7 +2486,7 @@
       "short": "Georgetown",
       "loc": "Georgetown",
       "rank": null,
-      "score": "32",
+      "score": "65",
       "record": "8-2"
      },
      "line": "",
@@ -2530,7 +2500,7 @@
      "id": "401920080",
      "date": "2026-12-12T17:30Z",
      "state": "in",
-     "detail": "11:54 - 1st",
+     "detail": "13:37 - 2nd",
      "tv": "USA Net",
      "away": {
       "id": "295",
@@ -2539,7 +2509,7 @@
       "short": "Old Dominion",
       "loc": "Old Dominion",
       "rank": null,
-      "score": "8",
+      "score": "32",
       "record": "8-2"
      },
      "home": {
@@ -2549,7 +2519,7 @@
       "short": "George Mason",
       "loc": "George Mason",
       "rank": null,
-      "score": "13",
+      "score": "37",
       "record": "8-2"
      },
      "line": "",
@@ -2562,8 +2532,8 @@
     {
      "id": "401928627",
      "date": "2026-12-12T18:00Z",
-     "state": "pre",
-     "detail": "12/12 - 1:00 PM EST",
+     "state": "in",
+     "detail": "Halftime",
      "tv": "ESPN+",
      "away": {
       "id": "2623",
@@ -2572,7 +2542,7 @@
       "short": "Missouri St",
       "loc": "Missouri State",
       "rank": null,
-      "score": "0",
+      "score": "32",
       "record": "5-4"
      },
      "home": {
@@ -2582,36 +2552,54 @@
       "short": "Tarleton St",
       "loc": "Tarleton State",
       "rank": null,
-      "score": "0",
+      "score": "24",
       "record": "7-4"
      },
-     "line": "TAR -6.5",
-     "total": 136.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -8.5,
-      "close": -6.5
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401926213",
+     "date": "2026-12-12T18:00Z",
+     "state": "in",
+     "detail": "Halftime",
+     "tv": "ESPN+",
+     "away": {
+      "id": "3229",
+      "abbr": "VUL",
+      "name": "Virginia Lynchburg Dragons",
+      "short": "VA Lynchburg",
+      "loc": "Virginia Lynchburg",
+      "rank": null,
+      "score": "14",
+      "record": ""
      },
-     "totalMove": {
-      "open": 139.5,
-      "close": 136.5
+     "home": {
+      "id": "2747",
+      "abbr": "WOF",
+      "name": "Wofford Terriers",
+      "short": "Wofford",
+      "loc": "Wofford",
+      "rank": null,
+      "score": "68",
+      "record": "5-7"
      },
-     "ml": {
-      "away": {
-       "open": "+311",
-       "close": "+231"
-      },
-      "home": {
-       "open": "-393",
-       "close": "-287"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401923309",
      "date": "2026-12-12T18:00Z",
-     "state": "pre",
-     "detail": "12/12 - 1:00 PM EST",
+     "state": "in",
+     "detail": "Halftime",
      "tv": "ESPN+, Patriot League TV",
      "away": {
       "id": "104",
@@ -2620,7 +2608,7 @@
       "short": "Boston U",
       "loc": "Boston University",
       "rank": null,
-      "score": "0",
+      "score": "34",
       "record": "7-4"
      },
      "home": {
@@ -2630,36 +2618,21 @@
       "short": "Maine",
       "loc": "Maine",
       "rank": null,
-      "score": "0",
+      "score": "28",
       "record": "5-8"
      },
-     "line": "BU -5.5",
-     "total": 135.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 6.5,
-      "close": 5.5
-     },
-     "totalMove": {
-      "open": 138.5,
-      "close": 135.5
-     },
-     "ml": {
-      "away": {
-       "open": "-282",
-       "close": "-246"
-      },
-      "home": {
-       "open": "+228",
-       "close": "+200"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401921091",
      "date": "2026-12-12T18:00Z",
-     "state": "pre",
-     "detail": "12/12 - 1:00 PM EST",
+     "state": "in",
+     "detail": "Halftime",
      "tv": "NEC Front Row",
      "away": {
       "id": "2378",
@@ -2668,7 +2641,7 @@
       "short": "UMBC",
       "loc": "UMBC",
       "rank": null,
-      "score": "0",
+      "score": "28",
       "record": "6-7"
      },
      "home": {
@@ -2678,36 +2651,21 @@
       "short": "Wagner",
       "loc": "Wagner",
       "rank": null,
-      "score": "0",
+      "score": "32",
       "record": "2-8"
      },
-     "line": "WAG -1.5",
-     "total": 130.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 1.5,
-      "close": -1.5
-     },
-     "totalMove": {
-      "open": 134.5,
-      "close": 130.5
-     },
-     "ml": {
-      "away": {
-       "open": "-115",
-       "close": "-104"
-      },
-      "home": {
-       "open": "-105",
-       "close": "-116"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401920241",
      "date": "2026-12-12T18:00Z",
-     "state": "pre",
-     "detail": "12/12 - 1:00 PM EST",
+     "state": "in",
+     "detail": "Halftime",
      "tv": "ESPN+",
      "away": {
       "id": "159",
@@ -2716,7 +2674,7 @@
       "short": "Dartmouth",
       "loc": "Dartmouth",
       "rank": null,
-      "score": "0",
+      "score": "48",
       "record": "5-5"
      },
      "home": {
@@ -2726,36 +2684,21 @@
       "short": "New Hampshire",
       "loc": "New Hampshire",
       "rank": null,
-      "score": "0",
+      "score": "43",
       "record": "6-6"
      },
-     "line": "DART -1.5",
-     "total": 141.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 2.5,
-      "close": 1.5
-     },
-     "totalMove": {
-      "open": 141.5,
-      "close": 141.5
-     },
-     "ml": {
-      "away": {
-       "open": "-132",
-       "close": "-128"
-      },
-      "home": {
-       "open": "+109",
-       "close": "+106"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401919813",
      "date": "2026-12-12T18:00Z",
-     "state": "pre",
-     "detail": "12/12 - 1:00 PM EST",
+     "state": "in",
+     "detail": "1:03 - 1st",
      "tv": "NEC Front Row",
      "away": {
       "id": "163",
@@ -2764,7 +2707,7 @@
       "short": "Princeton",
       "loc": "Princeton",
       "rank": null,
-      "score": "0",
+      "score": "24",
       "record": "8-4"
      },
      "home": {
@@ -2774,36 +2717,21 @@
       "short": "Long Island",
       "loc": "Long Island University",
       "rank": null,
-      "score": "0",
+      "score": "39",
       "record": "1-10"
      },
-     "line": "PRIN -6.5",
-     "total": 143.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 6.5,
-      "close": 6.5
-     },
-     "totalMove": {
-      "open": 144.5,
-      "close": 143.5
-     },
-     "ml": {
-      "away": {
-       "open": "-247",
-       "close": "-264"
-      },
-      "home": {
-       "open": "+201",
-       "close": "+214"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401911398",
      "date": "2026-12-12T18:00Z",
-     "state": "pre",
-     "detail": "12/12 - 1:00 PM EST",
+     "state": "in",
+     "detail": "2:49 - 1st",
      "tv": "ESPN+",
      "away": {
       "id": "2097",
@@ -2812,7 +2740,7 @@
       "short": "Campbell",
       "loc": "Campbell",
       "rank": null,
-      "score": "0",
+      "score": "36",
       "record": "4-6"
      },
      "home": {
@@ -2822,36 +2750,21 @@
       "short": "Gardner-Webb",
       "loc": "Gardner-Webb",
       "rank": null,
-      "score": "0",
+      "score": "23",
       "record": "3-7"
      },
-     "line": "CAM -6.5",
-     "total": 146.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 9.5,
-      "close": 6.5
-     },
-     "totalMove": {
-      "open": 146.5,
-      "close": 146.5
-     },
-     "ml": {
-      "away": {
-       "open": "-433",
-       "close": "-290"
-      },
-      "home": {
-       "open": "+340",
-       "close": "+234"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401911052",
      "date": "2026-12-12T18:00Z",
-     "state": "pre",
-     "detail": "12/12 - 1:00 PM EST",
+     "state": "in",
+     "detail": "Halftime",
      "tv": "ESPN+",
      "away": {
       "id": "193",
@@ -2860,7 +2773,7 @@
       "short": "Miami OH",
       "loc": "Miami (OH)",
       "rank": null,
-      "score": "0",
+      "score": "40",
       "record": "7-1"
      },
      "home": {
@@ -2870,36 +2783,21 @@
       "short": "High Point",
       "loc": "High Point",
       "rank": null,
-      "score": "0",
+      "score": "42",
       "record": "11-0"
      },
-     "line": "HPU -7.5",
-     "total": 156.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -10.5,
-      "close": -7.5
-     },
-     "totalMove": {
-      "open": 156.5,
-      "close": 156.5
-     },
-     "ml": {
-      "away": {
-       "open": "+333",
-       "close": "+308"
-      },
-      "home": {
-       "open": "-424",
-       "close": "-390"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401916309",
      "date": "2026-12-12T18:30Z",
-     "state": "pre",
-     "detail": "12/12 - 1:30 PM EST",
+     "state": "in",
+     "detail": "11:54 - 1st",
      "tv": "CW",
      "away": {
       "id": "135",
@@ -2908,7 +2806,7 @@
       "short": "Minnesota",
       "loc": "Minnesota",
       "rank": null,
-      "score": "0",
+      "score": "11",
       "record": "7-3"
      },
      "home": {
@@ -2918,30 +2816,15 @@
       "short": "SMU",
       "loc": "SMU",
       "rank": null,
-      "score": "0",
+      "score": "20",
       "record": "9-2"
      },
-     "line": "MINN -1.5",
-     "total": 144.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 2.5,
-      "close": 1.5
-     },
-     "totalMove": {
-      "open": 145.5,
-      "close": 144.5
-     },
-     "ml": {
-      "away": {
-       "open": "-146",
-       "close": "-125"
-      },
-      "home": {
-       "open": "+120",
-       "close": "+104"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401925860",
@@ -2969,12 +2852,12 @@
       "score": "0",
       "record": "4-6"
      },
-     "line": "SBU -1.5",
+     "line": "SBU -2.5",
      "total": 141.5,
      "book": "DraftKings",
      "spread": {
       "open": 3.5,
-      "close": 1.5
+      "close": 2.5
      },
      "totalMove": {
       "open": 144.5,
@@ -3086,73 +2969,11 @@
        "close": "+115"
       }
      }
-    },
-    {
-     "id": "401922227",
-     "date": "2026-12-12T19:00Z",
-     "state": "pre",
-     "detail": "12/12 - 2:00 PM EST",
-     "tv": "Summit League Network, Midco Sports Plus",
-     "away": {
-      "id": "2454",
-      "abbr": "UNF",
-      "name": "North Florida Ospreys",
-      "short": "North Florida",
-      "loc": "North Florida",
-      "rank": null,
-      "score": "0",
-      "record": "6-5"
-     },
-     "home": {
-      "id": "233",
-      "abbr": "SDAK",
-      "name": "South Dakota Coyotes",
-      "short": "South Dakota",
-      "loc": "South Dakota",
-      "rank": null,
-      "score": "0",
-      "record": "7-7"
-     },
-     "line": "SDAK -7.5",
-     "total": 157.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -8.5,
-      "close": -7.5
-     },
-     "totalMove": {
-      "open": 156.5,
-      "close": 157.5
-     },
-     "ml": {
-      "away": {
-       "open": "+324",
-       "close": "+261"
-      },
-      "home": {
-       "open": "-412",
-       "close": "-326"
-      }
-     }
     }
    ]
   }
  ],
  "polymarket": [
-  {
-   "title": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
-   "outcomes": [
-    {
-     "label": "Game 2 Winner",
-     "pct": 100
-    },
-    {
-     "label": "Match Winner",
-     "pct": 100
-    }
-   ],
-   "volume24h": 4093952
-  },
   {
    "title": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
    "outcomes": [
@@ -3161,24 +2982,42 @@
      "pct": 100
     },
     {
-     "label": "Total Kills Over/Under 55.5 in Game 1?",
+     "label": "Game 2 Winner",
      "pct": 100
     }
    ],
-   "volume24h": 3762523
+   "volume24h": 4350154
   },
   {
-   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+   "title": "Málaga CF vs. FC Barcelona",
    "outcomes": [
     {
-     "label": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez Game Spread +/-3.5",
-     "pct": 50
+     "label": "FC Barcelona",
+     "pct": 100
+    },
+    {
+     "label": "Málaga CF",
+     "pct": 0
     }
    ],
-   "volume24h": 966182
+   "volume24h": 1295059
   },
   {
    "title": "Paris Saint-Germain FC vs. Paris FC - More Markets",
+   "outcomes": [
+    {
+     "label": "Paris Saint-Germain FC (-1.5)",
+     "pct": 100
+    },
+    {
+     "label": "O/U 0.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 1135329
+  },
+  {
+   "title": "Málaga CF vs. FC Barcelona - More Markets",
    "outcomes": [
     {
      "label": "O/U 0.5",
@@ -3189,21 +3028,31 @@
      "pct": 100
     }
    ],
-   "volume24h": 918582
+   "volume24h": 1038293
+  },
+  {
+   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+   "outcomes": [
+    {
+     "label": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez Game Spread +/-3.5",
+     "pct": 50
+    }
+   ],
+   "volume24h": 966130
   },
   {
    "title": "Next French Presidential Election",
    "outcomes": [
     {
      "label": "Marine Le Pen",
-     "pct": 44
+     "pct": 43
     },
     {
      "label": "David Lisnard",
-     "pct": 32
+     "pct": 34
     }
    ],
-   "volume24h": 811558
+   "volume24h": 941207
   },
   {
    "title": "BV Borussia 09 Dortmund vs. FC Augsburg",
@@ -3213,35 +3062,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 799286
+   "volume24h": 799669
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 45,000",
-     "pct": 67
+     "pct": 69
     },
     {
      "label": "↑ 55,000",
      "pct": 28
     }
    ],
-   "volume24h": 785442
-  },
-  {
-   "title": "Presidential Election Winner 2028",
-   "outcomes": [
-    {
-     "label": "Jon Ossoff",
-     "pct": 18
-    },
-    {
-     "label": "Marco Rubio",
-     "pct": 10
-    }
-   ],
-   "volume24h": 747424
+   "volume24h": 766676
   }
  ],
  "kalshi": [
@@ -3271,7 +3106,7 @@
      "pct": 7
     }
    ],
-   "volume24h": 40736
+   "volume24h": 42164
   },
   {
    "title": "Will the Collatz conjecture be resolved?",
@@ -3316,20 +3151,6 @@
    "volume24h": 3305
   },
   {
-   "title": "When will Bill Belichick leave North Carolina?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2028",
-     "pct": 76
-    },
-    {
-     "label": "Before Feb 1, 2027",
-     "pct": 43
-    }
-   ],
-   "volume24h": 3004
-  },
-  {
    "title": "When will P vs NP be resolved?",
    "outcomes": [
     {
@@ -3355,32 +3176,39 @@
      "pct": 19
     }
    ],
-   "volume24h": 2749
+   "volume24h": 2751
+  },
+  {
+   "title": "When will Bill Belichick leave North Carolina?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2028",
+     "pct": 76
+    },
+    {
+     "label": "Before Feb 1, 2027",
+     "pct": 43
+    }
+   ],
+   "volume24h": 2037
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-12T17:50:47.827Z",
+  "generatedAt": "2026-12-12T18:50:54.494Z",
   "hours": [
-   {
-    "t": "2026-12-12T09:00:00-08:00",
-    "temp": 39,
-    "pop": 0,
-    "text": "Mostly Sunny",
-    "wind": "2 mph SSE"
-   },
    {
     "t": "2026-12-12T10:00:00-08:00",
     "temp": 40,
     "pop": 0,
-    "text": "Partly Sunny",
-    "wind": "2 mph SSE"
+    "text": "Patchy Fog",
+    "wind": "1 mph S"
    },
    {
     "t": "2026-12-12T11:00:00-08:00",
-    "temp": 41,
+    "temp": 42,
     "pop": 0,
-    "text": "Mostly Sunny",
+    "text": "Partly Sunny",
     "wind": "2 mph S"
    },
    {
@@ -3393,113 +3221,120 @@
    {
     "t": "2026-12-12T13:00:00-08:00",
     "temp": 44,
-    "pop": 1,
+    "pop": 0,
     "text": "Partly Sunny",
-    "wind": "2 mph S"
+    "wind": "3 mph SSW"
    },
    {
     "t": "2026-12-12T14:00:00-08:00",
     "temp": 44,
     "pop": 1,
-    "text": "Partly Sunny",
+    "text": "Mostly Cloudy",
     "wind": "2 mph S"
    },
    {
     "t": "2026-12-12T15:00:00-08:00",
     "temp": 45,
     "pop": 2,
-    "text": "Partly Sunny",
+    "text": "Mostly Cloudy",
     "wind": "2 mph S"
    },
    {
     "t": "2026-12-12T16:00:00-08:00",
-    "temp": 44,
+    "temp": 45,
     "pop": 4,
-    "text": "Partly Sunny",
+    "text": "Mostly Cloudy",
     "wind": "2 mph S"
    },
    {
     "t": "2026-12-12T17:00:00-08:00",
-    "temp": 43,
-    "pop": 5,
+    "temp": 44,
+    "pop": 4,
     "text": "Mostly Cloudy",
     "wind": "2 mph SSE"
    },
    {
     "t": "2026-12-12T18:00:00-08:00",
-    "temp": 43,
-    "pop": 7,
+    "temp": 44,
+    "pop": 5,
     "text": "Mostly Cloudy",
     "wind": "3 mph SSE"
    },
    {
     "t": "2026-12-12T19:00:00-08:00",
-    "temp": 43,
-    "pop": 11,
-    "text": "Cloudy",
-    "wind": "3 mph SSE"
+    "temp": 44,
+    "pop": 12,
+    "text": "Mostly Cloudy",
+    "wind": "5 mph SSE"
    },
    {
     "t": "2026-12-12T20:00:00-08:00",
     "temp": 43,
-    "pop": 25,
+    "pop": 27,
     "text": "Chance Light Rain",
-    "wind": "6 mph S"
+    "wind": "6 mph SSE"
    },
    {
     "t": "2026-12-12T21:00:00-08:00",
     "temp": 43,
-    "pop": 52,
+    "pop": 49,
     "text": "Chance Light Rain",
     "wind": "8 mph S"
    },
    {
     "t": "2026-12-12T22:00:00-08:00",
     "temp": 42,
-    "pop": 75,
-    "text": "Light Rain",
-    "wind": "9 mph S"
-   },
-   {
-    "t": "2026-12-12T23:00:00-08:00",
-    "temp": 43,
-    "pop": 61,
+    "pop": 73,
     "text": "Light Rain Likely",
     "wind": "12 mph S"
    },
    {
-    "t": "2026-12-13T00:00:00-08:00",
+    "t": "2026-12-12T23:00:00-08:00",
     "temp": 43,
-    "pop": 62,
-    "text": "Light Rain Likely",
+    "pop": 76,
+    "text": "Light Rain",
     "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-13T00:00:00-08:00",
+    "temp": 44,
+    "pop": 77,
+    "text": "Light Rain",
+    "wind": "14 mph S"
    },
    {
     "t": "2026-12-13T01:00:00-08:00",
     "temp": 44,
-    "pop": 54,
-    "text": "Chance Light Rain",
-    "wind": "14 mph S"
+    "pop": 63,
+    "text": "Light Rain Likely",
+    "wind": "15 mph S"
    },
    {
     "t": "2026-12-13T02:00:00-08:00",
     "temp": 45,
-    "pop": 32,
-    "text": "Chance Light Rain",
+    "pop": 57,
+    "text": "Light Rain Likely",
+    "wind": "15 mph S"
+   },
+   {
+    "t": "2026-12-13T03:00:00-08:00",
+    "temp": 46,
+    "pop": 61,
+    "text": "Light Rain Likely",
     "wind": "14 mph S"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-12T09:00:00-08:00",
+    "start": "2026-12-12T10:00:00-08:00",
     "end": "2026-12-12T18:00:00-08:00",
     "isDay": true,
     "temp": 45,
-    "pop": 5,
-    "wind": "2 mph SSE",
-    "short": "Partly Sunny",
-    "detail": "Partly sunny. High near 45, with temperatures falling to around 43 in the afternoon. South southeast wind around 2 mph. New rainfall amounts less than a tenth of an inch possible."
+    "pop": 4,
+    "wind": "3 mph S",
+    "short": "Patchy Fog then Partly Sunny",
+    "detail": "Patchy fog before 11am. Partly sunny, with a high near 45. South wind around 3 mph. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Tonight",
@@ -3507,21 +3342,21 @@
     "end": "2026-12-13T06:00:00-08:00",
     "isDay": false,
     "temp": 41,
-    "pop": 75,
-    "wind": "3 to 14 mph S",
+    "pop": 77,
+    "wind": "3 to 15 mph S",
     "short": "Light Rain",
-    "detail": "Rain after 8pm. Cloudy. Low around 41, with temperatures rising to around 45 overnight. South wind 3 to 14 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain after 8pm. Cloudy. Low around 41, with temperatures rising to around 46 overnight. South wind 3 to 15 mph, with gusts as high as 24 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Sunday",
     "start": "2026-12-13T06:00:00-08:00",
     "end": "2026-12-13T18:00:00-08:00",
     "isDay": true,
-    "temp": 48,
-    "pop": 100,
-    "wind": "2 to 12 mph S",
+    "temp": 50,
+    "pop": 96,
+    "wind": "2 to 9 mph SSE",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a high near 48. South wind 2 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+    "detail": "Rain. Cloudy, with a high near 50. South southeast wind 2 to 9 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
    },
    {
     "name": "Sunday Night",
@@ -3529,32 +3364,32 @@
     "end": "2026-12-14T06:00:00-08:00",
     "isDay": false,
     "temp": 46,
-    "pop": 74,
-    "wind": "2 to 13 mph SSE",
+    "pop": 66,
+    "wind": "3 to 15 mph SSE",
     "short": "Light Rain Likely",
-    "detail": "Rain likely. Cloudy, with a low around 46. South southeast wind 2 to 13 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain likely. Cloudy, with a low around 46. South southeast wind 3 to 15 mph, with gusts as high as 23 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Monday",
     "start": "2026-12-14T06:00:00-08:00",
     "end": "2026-12-14T18:00:00-08:00",
     "isDay": true,
-    "temp": 54,
-    "pop": 95,
-    "wind": "15 mph S",
+    "temp": 53,
+    "pop": 99,
+    "wind": "12 to 15 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a high near 54. South wind around 15 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Cloudy, with a high near 53. South wind 12 to 15 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Monday Night",
     "start": "2026-12-14T18:00:00-08:00",
     "end": "2026-12-15T06:00:00-08:00",
     "isDay": false,
-    "temp": 44,
-    "pop": 95,
-    "wind": "7 to 16 mph S",
+    "temp": 43,
+    "pop": 99,
+    "wind": "7 to 17 mph SSW",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a low around 44. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+    "detail": "Rain. Mostly cloudy, with a low around 43. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Tuesday",
@@ -3562,10 +3397,10 @@
     "end": "2026-12-15T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
-    "pop": 39,
+    "pop": 24,
     "wind": "1 to 7 mph S",
-    "short": "Chance Light Rain then Partly Sunny",
-    "detail": "A chance of rain before 10am. Partly sunny, with a high near 49."
+    "short": "Slight Chance Light Rain then Mostly Sunny",
+    "detail": "A slight chance of rain before 10am. Mostly sunny, with a high near 49."
    },
    {
     "name": "Tuesday Night",
@@ -3573,7 +3408,7 @@
     "end": "2026-12-16T06:00:00-08:00",
     "isDay": false,
     "temp": 38,
-    "pop": 1,
+    "pop": 3,
     "wind": "3 mph ESE",
     "short": "Mostly Cloudy",
     "detail": "Mostly cloudy, with a low around 38."
