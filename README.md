@@ -34,7 +34,8 @@ Jarvis reads every Google calendar the user has (including subscribed ones such 
 The same page installs as a Windows app from the Claude desktop app ("Install desktop app" button at the top, or Install as app in the artifact's menu). Updates arrive on their own; after each update, one click in the window re-allows desktop access.
 
 In the installed app:
-- **Always-on listening** through Windows' own speech recognizer (`desktop/listen.ps1`, embedded in the page and run by PowerShell): no click and no one-hour limit once desktop access is allowed. Wake grammar biases recognition towards "Jarvis".
+- **Always-on listening** through Windows speech, run by PowerShell and embedded in the page: by default Windows online speech (`desktop/listen_online.ps1`, the accurate engine; needs Online speech recognition on in Windows privacy settings), falling back automatically to offline System.Speech (`desktop/listen.ps1`, with a wake grammar for "Jarvis"). Switch engines from the tray. No click and no one-hour limit once desktop access is allowed.
+- **Hearing corrections**: tell Jarvis what he keeps mishearing ("when I say Seahawks you hear sea hawks") and he rewrites it from then on (the `hearing` ability, stored in localStorage `hearFix`).
 - **Tray icon** (listening on/off, mute, brief me, start with Windows), **Ctrl+Shift+J** to talk without the wake word, and **Windows notifications** for mail, timers and score alerts when the window is in the background.
 - **computer** ability (`desktop/act.ps1`): open programs, websites, files and folders, media keys (play/pause/next/previous, volume, mute), lock the PC. It never deletes anything, and it won't launch programs or scripts through `open_file`.
 
