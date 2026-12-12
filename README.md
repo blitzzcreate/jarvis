@@ -3,11 +3,16 @@
 A voice-driven assistant console, published as a Claude artifact.
 
 - `index.html` is the whole HUD: reactor core, wake-word listening, spoken replies, and the panels.
-- `data/feed.json` is the scores and prediction-market snapshot the page loads.
-- `scripts/refresh-feed.mjs` rebuilds that snapshot from ESPN, Polymarket and Kalshi: `node scripts/refresh-feed.mjs`.
+- `data/feed.json` is the snapshot the page loads: scores, betting lines, prediction markets and the
+  Kirkland, Washington forecast.
+- `scripts/refresh-feed.mjs` rebuilds that snapshot from ESPN, Polymarket, Kalshi and the US National
+  Weather Service: `NODE_USE_ENV_PROXY=1 node scripts/refresh-feed.mjs`.
   It also writes `data/db/*.json`, one file per document of the artifact's `feed` database collection.
-  An hourly scheduled task runs it, writes those documents and republishes `data/feed.json`, so an open
-  page updates by itself. Followed teams live in the database document `prefs/follows`.
+  An hourly scheduled task runs it and writes those documents, so an open page updates by itself.
+- Followed teams live in the database document `prefs/follows`.
+- Long-term memory: every exchange with Jarvis is saved in the viewer's private database space,
+  `data/users/<id>/lists/memory` (one document per sitting), with the latest 300 also kept in the browser.
+- "Good morning, Jarvis" gathers weather, calendar, mail, games and markets and reads a morning briefing.
 
 The page relies on artifact capabilities (speech in and out, asking Claude, and the Gmail,
 Microsoft 365 and Spotify connectors), so those parts only work when it is opened on claude.ai.

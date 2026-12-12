@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 // Builds data/feed.json: today's scores and lines (ESPN) plus the most traded
-// prediction markets (Polymarket, Kalshi). The HUD reads this file on load.
+// prediction markets (Polymarket, Kalshi) and the Kirkland, Washington forecast
+// (US National Weather Service). The HUD reads this file on load.
 // It also writes one JSON file per database document to data/db/ (NFL.json,
 // NBA.json, ..., markets.json), which a scheduled task copies into the
 // artifact's database so an open Jarvis page updates without reloading.
 //
 // FOLLOW="Chiefs,Purdue" keeps those teams' college games even when the
 // college list is trimmed to ranked games and games with lines.
-import { writeFile, mkdir } from "node:fs/promises";
+import { writeFile, readFile, mkdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -22,8 +23,8 @@ const LEAGUES = [
 const COLLEGE_CAP = 30;
 const FOLLOW = (process.env.FOLLOW || "").split(",").map((x) => x.trim().toLowerCase()).filter(Boolean);
 
-async function getJson(url) {
-  const res = await fetch(url, { signal: AbortSignal.timeout(25000) });
+async function getJson(url, headers) {
+  const res = await fetch(url, { signal: AbortSignal.timeout(25000), headers });
   if (!res.ok) throw new Error(`${res.status} from ${new URL(url).host}`);
   return res.json();
 }
@@ -125,6 +126,24 @@ async function kalshi() {
     .slice(0, 8);
 }
 
+// Kirkland, WA sits in the Seattle office's forecast grid cell 129,70.
+const WX = { place: "Kirkland, WA", grid: "SEW/129,70" };
+async function weather() {
+  const h = { "User-Agent": "jarvis-home-console", Accept: "application/geo+json" };
+  const base = `https://api.weather.gov/gridpoints/${WX.grid}/forecast`;
+  const [hourly, daily] = await Promise.all([getJson(`${base}/hourly`, h), getJson(base, h)]);
+  const pop = (p) => p.probabilityOfPrecipitation?.value ?? 0;
+  const now = Date.now();
+  return {
+    place: WX.place,
+    generatedAt: new Date().toISOString(),
+    hours: (hourly.properties?.periods || []).filter((p) => new Date(p.endTime) > now).slice(0, 18)
+      .map((p) => ({ t: p.startTime, temp: p.temperature, pop: pop(p), text: p.shortForecast, wind: `${p.windSpeed} ${p.windDirection}`.trim() })),
+    periods: (daily.properties?.periods || []).slice(0, 8)
+      .map((p) => ({ name: p.name, start: p.startTime, end: p.endTime, isDay: p.isDaytime, temp: p.temperature, pop: pop(p), wind: `${p.windSpeed} ${p.windDirection}`.trim(), short: p.shortForecast, detail: p.detailedForecast })),
+  };
+}
+
 const settle = async (label, p) => {
   try { return await p; } catch (err) { console.error(`${label}: ${err.message}`); return null; }
 };
@@ -134,7 +153,11 @@ const feed = {
   sports: (await Promise.all(LEAGUES.map((l) => settle(l[0], league(l))))).filter(Boolean),
   polymarket: (await settle("Polymarket", polymarket())) || [],
   kalshi: (await settle("Kalshi", kalshi())) || [],
+  weather: await settle("Weather", weather()),
 };
+if (!feed.weather || !feed.weather.hours.length) {      // the weather service has off moments: keep the last forecast
+  try { feed.weather = JSON.parse(await readFile(OUT, "utf8")).weather || null; } catch { feed.weather = null; }
+}
 
 await mkdir(dirname(OUT), { recursive: true });
 await writeFile(OUT, JSON.stringify(feed, null, 1));
@@ -142,7 +165,9 @@ const DB = join(dirname(OUT), "db");
 await mkdir(DB, { recursive: true });
 for (const s of feed.sports) await writeFile(join(DB, `${s.league}.json`), JSON.stringify({ generatedAt: feed.generatedAt, ...s }));
 await writeFile(join(DB, "markets.json"), JSON.stringify({ generatedAt: feed.generatedAt, polymarket: feed.polymarket, kalshi: feed.kalshi }));
+if (feed.weather) await writeFile(join(DB, "weather.json"), JSON.stringify(feed.weather));
 console.log(
   `feed.json: ${feed.sports.map((s) => `${s.league} ${s.games.length}`).join(", ")}; ` +
-    `Polymarket ${feed.polymarket.length}, Kalshi ${feed.kalshi.length}`,
+    `Polymarket ${feed.polymarket.length}, Kalshi ${feed.kalshi.length}; ` +
+    `weather ${feed.weather ? feed.weather.hours.length + " h from " + feed.weather.generatedAt : "none"}`,
 );

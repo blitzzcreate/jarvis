@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T06:47:18.814Z",
+ "generatedAt": "2026-12-12T06:59:47.566Z",
  "sports": [
   {
    "league": "NFL",
@@ -1519,7 +1519,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 1497067
+   "volume24h": 1495666
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -1530,24 +1530,10 @@
     },
     {
      "label": "↓ 40,000",
-     "pct": 28
+     "pct": 27
     }
    ],
-   "volume24h": 1167482
-  },
-  {
-   "title": "Predict.fun FDV above ___ one day after launch?",
-   "outcomes": [
-    {
-     "label": "$50M",
-     "pct": 100
-    },
-    {
-     "label": "$100M",
-     "pct": 100
-    }
-   ],
-   "volume24h": 952832
+   "volume24h": 1171879
   },
   {
    "title": "Fed Decision in January?",
@@ -1561,7 +1547,21 @@
      "pct": 24
     }
    ],
-   "volume24h": 950750
+   "volume24h": 984048
+  },
+  {
+   "title": "Predict.fun FDV above ___ one day after launch?",
+   "outcomes": [
+    {
+     "label": "$50M",
+     "pct": 100
+    },
+    {
+     "label": "$100M",
+     "pct": 100
+    }
+   ],
+   "volume24h": 951404
   },
   {
    "title": "Next French Presidential Election",
@@ -1575,7 +1575,7 @@
      "pct": 32
     }
    ],
-   "volume24h": 899308
+   "volume24h": 895834
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -1589,7 +1589,7 @@
      "pct": 13
     }
    ],
-   "volume24h": 747298
+   "volume24h": 738904
   },
   {
    "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
@@ -1603,21 +1603,21 @@
      "pct": 55
     }
    ],
-   "volume24h": 733466
+   "volume24h": 734909
   },
   {
-   "title": "Kings vs. Sharks",
+   "title": "PGL Major Singapore 2026: Winner",
    "outcomes": [
     {
-     "label": "Spread -2.5",
-     "pct": 100
+     "label": "FURIA",
+     "pct": 55
     },
     {
-     "label": "Spread -1.5",
-     "pct": 100
+     "label": "A",
+     "pct": 50
     }
    ],
-   "volume24h": 666846
+   "volume24h": 706927
   }
  ],
  "kalshi": [
@@ -1700,10 +1700,10 @@
     },
     {
      "label": "Before Feb 1, 2027",
-     "pct": 52
+     "pct": 40
     }
    ],
-   "volume24h": 3265
+   "volume24h": 3267
   },
   {
    "title": "When will any company achieve AGI?",
@@ -1720,14 +1720,240 @@
    "volume24h": 2763
   },
   {
-   "title": "Will there be a new Pro Basketball team added before 2030?",
+   "title": "When will nuclear fusion be achieved?",
    "outcomes": [
     {
-     "label": "Yes",
-     "pct": 98
+     "label": "Before 2040",
+     "pct": 61
+    },
+    {
+     "label": "Before 2035",
+     "pct": 56
     }
    ],
-   "volume24h": 1217
+   "volume24h": 1043
   }
- ]
+ ],
+ "weather": {
+  "place": "Kirkland, WA",
+  "generatedAt": "2026-12-12T06:59:49.173Z",
+  "hours": [
+   {
+    "t": "2026-12-11T22:00:00-08:00",
+    "temp": 41,
+    "pop": 7,
+    "text": "Mostly Cloudy",
+    "wind": "1 mph ENE"
+   },
+   {
+    "t": "2026-12-11T23:00:00-08:00",
+    "temp": 41,
+    "pop": 12,
+    "text": "Mostly Cloudy",
+    "wind": "1 mph E"
+   },
+   {
+    "t": "2026-12-12T00:00:00-08:00",
+    "temp": 41,
+    "pop": 15,
+    "text": "Slight Chance Light Rain",
+    "wind": "1 mph E"
+   },
+   {
+    "t": "2026-12-12T01:00:00-08:00",
+    "temp": 41,
+    "pop": 19,
+    "text": "Slight Chance Light Rain",
+    "wind": "1 mph E"
+   },
+   {
+    "t": "2026-12-12T02:00:00-08:00",
+    "temp": 40,
+    "pop": 16,
+    "text": "Slight Chance Light Rain",
+    "wind": "1 mph E"
+   },
+   {
+    "t": "2026-12-12T03:00:00-08:00",
+    "temp": 40,
+    "pop": 10,
+    "text": "Mostly Cloudy",
+    "wind": "1 mph SE"
+   },
+   {
+    "t": "2026-12-12T04:00:00-08:00",
+    "temp": 40,
+    "pop": 5,
+    "text": "Mostly Cloudy",
+    "wind": "1 mph SSE"
+   },
+   {
+    "t": "2026-12-12T05:00:00-08:00",
+    "temp": 40,
+    "pop": 5,
+    "text": "Mostly Cloudy",
+    "wind": "2 mph S"
+   },
+   {
+    "t": "2026-12-12T06:00:00-08:00",
+    "temp": 40,
+    "pop": 3,
+    "text": "Partly Sunny",
+    "wind": "2 mph S"
+   },
+   {
+    "t": "2026-12-12T07:00:00-08:00",
+    "temp": 40,
+    "pop": 1,
+    "text": "Partly Sunny",
+    "wind": "2 mph SSE"
+   },
+   {
+    "t": "2026-12-12T08:00:00-08:00",
+    "temp": 38,
+    "pop": 0,
+    "text": "Partly Sunny",
+    "wind": "2 mph SSE"
+   },
+   {
+    "t": "2026-12-12T09:00:00-08:00",
+    "temp": 39,
+    "pop": 0,
+    "text": "Mostly Sunny",
+    "wind": "2 mph SSE"
+   },
+   {
+    "t": "2026-12-12T10:00:00-08:00",
+    "temp": 40,
+    "pop": 0,
+    "text": "Partly Sunny",
+    "wind": "2 mph SSE"
+   },
+   {
+    "t": "2026-12-12T11:00:00-08:00",
+    "temp": 41,
+    "pop": 0,
+    "text": "Mostly Sunny",
+    "wind": "2 mph S"
+   },
+   {
+    "t": "2026-12-12T12:00:00-08:00",
+    "temp": 43,
+    "pop": 0,
+    "text": "Partly Sunny",
+    "wind": "2 mph S"
+   },
+   {
+    "t": "2026-12-12T13:00:00-08:00",
+    "temp": 44,
+    "pop": 1,
+    "text": "Partly Sunny",
+    "wind": "2 mph S"
+   },
+   {
+    "t": "2026-12-12T14:00:00-08:00",
+    "temp": 44,
+    "pop": 1,
+    "text": "Partly Sunny",
+    "wind": "2 mph S"
+   },
+   {
+    "t": "2026-12-12T15:00:00-08:00",
+    "temp": 45,
+    "pop": 2,
+    "text": "Partly Sunny",
+    "wind": "2 mph S"
+   }
+  ],
+  "periods": [
+   {
+    "name": "Tonight",
+    "start": "2026-12-11T22:00:00-08:00",
+    "end": "2026-12-12T06:00:00-08:00",
+    "isDay": false,
+    "temp": 38,
+    "pop": 19,
+    "wind": "2 mph ESE",
+    "short": "Mostly Cloudy then Slight Chance Light Rain",
+    "detail": "A slight chance of rain between midnight and 3am. Mostly cloudy. Low around 38, with temperatures rising to around 40 overnight. East southeast wind around 2 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
+   },
+   {
+    "name": "Saturday",
+    "start": "2026-12-12T06:00:00-08:00",
+    "end": "2026-12-12T18:00:00-08:00",
+    "isDay": true,
+    "temp": 45,
+    "pop": 5,
+    "wind": "2 mph SSE",
+    "short": "Partly Sunny",
+    "detail": "Partly sunny. High near 45, with temperatures falling to around 43 in the afternoon. South southeast wind around 2 mph. New rainfall amounts less than a tenth of an inch possible."
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-12T18:00:00-08:00",
+    "end": "2026-12-13T06:00:00-08:00",
+    "isDay": false,
+    "temp": 41,
+    "pop": 75,
+    "wind": "3 to 14 mph S",
+    "short": "Light Rain",
+    "detail": "Rain after 8pm. Cloudy. Low around 41, with temperatures rising to around 45 overnight. South wind 3 to 14 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
+   },
+   {
+    "name": "Sunday",
+    "start": "2026-12-13T06:00:00-08:00",
+    "end": "2026-12-13T18:00:00-08:00",
+    "isDay": true,
+    "temp": 48,
+    "pop": 100,
+    "wind": "2 to 12 mph S",
+    "short": "Light Rain",
+    "detail": "Rain. Cloudy, with a high near 48. South wind 2 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+   },
+   {
+    "name": "Sunday Night",
+    "start": "2026-12-13T18:00:00-08:00",
+    "end": "2026-12-14T06:00:00-08:00",
+    "isDay": false,
+    "temp": 46,
+    "pop": 74,
+    "wind": "2 to 13 mph SSE",
+    "short": "Light Rain Likely",
+    "detail": "Rain likely. Cloudy, with a low around 46. South southeast wind 2 to 13 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-14T06:00:00-08:00",
+    "end": "2026-12-14T18:00:00-08:00",
+    "isDay": true,
+    "temp": 54,
+    "pop": 95,
+    "wind": "15 mph S",
+    "short": "Light Rain",
+    "detail": "Rain. Cloudy, with a high near 54. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-14T18:00:00-08:00",
+    "end": "2026-12-15T06:00:00-08:00",
+    "isDay": false,
+    "temp": 44,
+    "pop": 95,
+    "wind": "7 to 16 mph S",
+    "short": "Light Rain",
+    "detail": "Rain. Mostly cloudy, with a low around 44."
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-15T06:00:00-08:00",
+    "end": "2026-12-15T18:00:00-08:00",
+    "isDay": true,
+    "temp": 49,
+    "pop": 39,
+    "wind": "1 to 7 mph S",
+    "short": "Chance Light Rain then Partly Sunny",
+    "detail": "A chance of rain before 10am. Partly sunny, with a high near 49."
+   }
+  ]
+ }
 }
