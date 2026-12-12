@@ -28,3 +28,14 @@ Ask "Jarvis, how's Apple doing?" or "watch Apple and Tesla". Quotes (real-time o
 ## Google Calendar and Canvas
 
 Jarvis reads every Google calendar the user has (including subscribed ones such as the school's Canvas feed, which carries assignment and test due dates) alongside the Outlook calendar. The Today panel shows both, with Canvas items in amber. "What do I have to do this week?" lists everything for the next 7 days by day and class, and the morning briefing mentions schoolwork due today or tomorrow. New events go to Google Calendar by default ("add it to Outlook" to choose Outlook).
+
+## Desktop app (Windows)
+
+The same page installs as a Windows app from the Claude desktop app ("Install desktop app" button at the top, or Install as app in the artifact's menu). Updates arrive on their own; after each update, one click in the window re-allows desktop access.
+
+In the installed app:
+- **Always-on listening** through Windows' own speech recognizer (`desktop/listen.ps1`, embedded in the page and run by PowerShell): no click and no one-hour limit once desktop access is allowed. Wake grammar biases recognition towards "Jarvis".
+- **Tray icon** (listening on/off, mute, brief me, start with Windows), **Ctrl+Shift+J** to talk without the wake word, and **Windows notifications** for mail, timers and score alerts when the window is in the background.
+- **computer** ability (`desktop/act.ps1`): open programs, websites, files and folders, media keys (play/pause/next/previous, volume, mute), lock the PC. It never deletes anything, and it won't launch programs or scripts through `open_file`.
+
+`desktop/*.ps1` are the readable sources of the scripts embedded in `index.html`; keep them in step.
