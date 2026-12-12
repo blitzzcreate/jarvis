@@ -16,6 +16,9 @@ A voice-driven assistant console, published as a Claude artifact.
   "draft a reply" saves a threaded reply in that account's Drafts. Nothing is ever sent.
 - Microsoft 365 also gives calendar adds (no invitations), contact lookup and OneDrive search;
   Spotify can save to and remove from the library.
+- Stay awake: once woken, Jarvis keeps listening for follow-ups without his name until told "go to sleep"
+  (or "standby", "that's all"). Words heard without his name are checked first, and side talk or a TV is
+  ignored. "Only respond to your name" turns this off; "stay on" turns it back on (also in the tray menu).
 - "Good morning, Jarvis" gathers weather, calendar, mail, games and markets and reads a morning briefing.
 
 The page relies on artifact capabilities (speech in and out, asking Claude, and the Gmail,

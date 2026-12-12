@@ -465,6 +465,12 @@ let mode = "offline";                 // offline | standby | listening | thinkin
 let activated = false, busy = false;
 let listening = false, wantListen = false, needGesture = false, micDenied = false;
 let awakeUntil = 0;
+let stayOn = store.get("stayOn", true);   // once woken, stay awake until told to sleep (no wake word for each request)
+let openEar = false;                  // the current request was heard without the wake word
+function wakeFor(ms) { awakeUntil = Date.now() + (stayOn ? 864e5 : ms); }
+const SLEEP_WORDS = /^(?:(?:go to |back to )?sleep|stand ?by|go on standby|that(?:'s| is| will be) all|that'?ll be all|stop listening|goodnight|good night|dismissed)[\s,.!?]*(?:sir|jarvis|thanks|thank you)?[\s.!?]*$/i;
+const STAYON_ON = /^(?:stay (?:on|awake)|keep listening|always listen|don'?t go to sleep|stop going (?:to sleep|on standby))\b/i;
+const STAYON_OFF = /^(?:only (?:respond|listen|answer) (?:to|when you hear) (?:your name|jarvis)|(?:sleep|go to standby) after (?:each|every) (?:answer|reply|question))\b/i;
 let muted = store.get("muted", false);
 let voice = store.get("voice3", "british");   // "british" or "b:<name>" = browser voice (mic stays open); "c:<name>" = Claude voice (mic pauses)
 let history = store.get("history", []);
@@ -762,7 +768,7 @@ function noteNewMail() {
 async function alertMail(text) {
   if (busy) return void setTimeout(() => alertMail(text), 1500);
   busy = true; logLine("j", text); notify(text); tone([[660, 0.08], [990, 0.12]]); await say(text); busy = false;
-  awakeUntil = Date.now() + 15000; resume(); afterTurn();                    // answer without the wake word
+  wakeFor(15000); resume(); afterTurn();                    // answer without the wake word
 }
 async function pollMail() {
   if (panelsLoading || !cap.mcp) return;
@@ -2050,6 +2056,7 @@ async function setTray() {
         { label: "Offline speech", type: "radio", checked: earsEngine === "classic", click: () => setEngine("classic") },
         { type: "separator" },
         piper ? { label: "Jarvis voice (Piper)", type: "checkbox", checked: String(voice) === "piper", click: () => { voice = String(voice) === "piper" ? "british" : "piper"; store.set("voice3", voice); renderCtl(); voxNote(); setTray(); } } : { label: piperBusy ? "Installing Jarvis voice…" : "Install Jarvis voice (download)", enabled: !piperBusy, click: () => installPiper("alan").catch(() => {}) },
+        { label: "Stay awake after I answer", type: "checkbox", checked: stayOn, click: () => setStayOn(!stayOn) },
         { label: "Start with Windows", type: "checkbox", checked: !!startupOn, click: () => setStartup(!startupOn) },
       ],
     });
@@ -2088,7 +2095,7 @@ async function deskExtras() {
   setTray();
   try {
     if (await desk.permissions.state("shortcuts") === "granted") {
-      const hot = () => { if (stopAgent()) { $("caption").textContent = "Stopped, sir."; return; } desk.window.show().catch(() => {}); if (earsPaused) toggleEars(true); if (!busy) { awakeUntil = Date.now() + 10000; tone([[880, 0.08], [1320, 0.14]]); $("caption").textContent = "Yes, sir?"; render(); } };
+      const hot = () => { if (stopAgent()) { $("caption").textContent = "Stopped, sir."; return; } desk.window.show().catch(() => {}); if (earsPaused) toggleEars(true); if (!busy) { wakeFor(10000); tone([[880, 0.08], [1320, 0.14]]); $("caption").textContent = "Yes, sir?"; render(); } };
       if (!(await desk.globalShortcut.register("Control+Shift+J", hot).catch(() => false))) await desk.globalShortcut.register("Alt+Shift+J", hot).catch(() => false);
     }
   } catch {}
@@ -2208,7 +2215,7 @@ async function announce(text) {
   busy = true; logLine("j", text); await say(text); busy = false; resume(); afterTurn();
 }
 async function wakeAck() {
-  busy = true; await say("Yes, sir?"); busy = false; awakeUntil = Date.now() + 10000; resume(); afterTurn();
+  busy = true; await say("Yes, sir?"); busy = false; wakeFor(10000); resume(); afterTurn();
 }
 
 const WAKE = /\b(?:jarvis|jervis|jarvus|jarves|javis|garvis)\b[\s,.!?]*(.*)$/i;
@@ -2235,14 +2242,14 @@ function afterTurn() {                  // call whenever Jarvis has finished (or
   const t = pending; pending = null;
   clearTimeout(bargeTimer);
   if (barged && !t) {                   // stopped, but your words have not settled yet: wait for them
-    awakeUntil = Date.now() + 12000; render();
+    wakeFor(12000); render();
     bargeTimer = setTimeout(() => { barged = false; }, 8000); return;
   }
   barged = false;
   if (t) {
     const m = t.match(WAKE), cmd = (m ? m[1] : t).trim();
     if (cmd && STOP_WORDS.test(cmd) && stopScreenWork()) { $("caption").textContent = "Stopped, sir."; render(); return; }
-    if (!cmd || STOP_WORDS.test(cmd) && cmd.split(" ").length <= 3) { awakeUntil = Date.now() + 12000; $("caption").textContent = "Very good, sir. I'm listening."; render(); return; }
+    if (!cmd || STOP_WORDS.test(cmd) && cmd.split(" ").length <= 3) { wakeFor(12000); $("caption").textContent = "Very good, sir. I'm listening."; render(); return; }
     return void ask(cmd);
   }
 }
@@ -2263,9 +2270,21 @@ function onHeard(text) {
       if (before.split(/\s+/).length >= 2) cmd = before;
     }
   }
-  if (m) { if (!cmd) { awakeUntil = Date.now() + 9000; tone([[880, 0.08], [1320, 0.14]]); pulse = 1; if (synthOn() && !muted) wakeAck(); else { $("caption").textContent = "Yes, sir?"; render(); } return; } }
+  if (m) { if (!cmd) { wakeFor(9000); tone([[880, 0.08], [1320, 0.14]]); pulse = 1; if (synthOn() && !muted) wakeAck(); else { $("caption").textContent = "Yes, sir?"; render(); } return; } }
   else if (Date.now() < awakeUntil) cmd = text.trim();
-  if (cmd) ask(cmd);
+  if (!cmd) return;
+  if (SLEEP_WORDS.test(cmd)) { awakeUntil = 0; tone([[660, 0.08], [440, 0.14]]); logLine("y", cmd); announce("Very good, sir. Say my name when you need me."); render(); return; }
+  if (STAYON_ON.test(cmd) || STAYON_OFF.test(cmd)) { logLine("y", cmd); setStayOn(STAYON_ON.test(cmd)); return; }
+  if (!m && stayOn && cmd.split(/\s+/).length < 2 && !STOP_WORDS.test(cmd)) return;   // a stray "yeah" or "okay" in the room is not a request
+  openEar = !m && stayOn;
+  ask(cmd);
+}
+let lastReplyAt = 0;
+function setStayOn(on) {
+  stayOn = !!on; store.set("stayOn", stayOn);
+  if (stayOn) wakeFor(0); else awakeUntil = Math.min(awakeUntil, Date.now() + 12000);
+  const line = stayOn ? "Very good, sir. I'll stay awake after we speak, until you tell me to go to sleep." : "Understood, sir. I'll wait for my name before each request.";
+  announce(line); render(); setTray();
 }
 
 /* ---------- brain ---------- */
@@ -2582,21 +2601,23 @@ async function ask(text, hidden) {
   let reply; const ac = new AbortController(); thinkAbort = ac;
   try {
     if (!cap.sample) throw {};
-    const turns = history.slice(-14).concat({ role: "user", content: hidden || text });
+    const overheard = openEar && !hidden; openEar = false;
+    const turns = history.slice(-14).concat({ role: "user", content: (hidden || text) + (overheard ? "\n\n(Heard without your name while you stay awake. If these words are clearly not meant for you, such as a side conversation, a phone call or a television, reply with exactly the single word QUIET and nothing else. If they could be a request or a reply to you, answer normally.)" : "") });
     while (turns.length && turns[0].role !== "user") turns.shift();
     turns[0] = { role: "user", content: persona(recall(text, { skipLast: Math.min(7, history.length >> 1), limit: 5, min: 2 })) + "\n\n---\n\n" + turns[0].content };
     const r = await cap.sample(turns, { tools: BRAIN_TOOLS, signal: ac.signal, onText: ({ text: t }) => { $("caption").textContent = clean(t); pulse = 1; } });
     reply = clean(r.text) || "I have nothing to add, sir.";
+    if (/^\W*quiet\W*$/i.test(reply)) { const lg = $("log"); if (lg.lastChild) lg.lastChild.remove(); openEar = false; busy = false; $("caption").textContent = ""; thinkAbort = null; wakeFor(12000); resume(); render(); return; }   // overheard talk that was not meant for Jarvis
     history.push({ role: "user", content: text }, { role: "assistant", content: reply });
     history = history.slice(-16); store.set("history", history);
   } catch (e) { reply = ac.signal.aborted ? null : brainProblem(e); }
   thinkAbort = null;
-  if (reply === null) { busy = false; awakeUntil = Date.now() + 12000; resume(); return void afterTurn(); }   // you spoke over the thinking: drop it and listen
+  if (reply === null) { busy = false; wakeFor(12000); resume(); return void afterTurn(); }   // you spoke over the thinking: drop it and listen
   if (skipRemember) skipRemember = false; else remember(text, reply);
   logLine("j", reply);
   await say(reply);
   if (barged) logLine("j", "(stopped to listen)");
-  busy = false; awakeUntil = Date.now() + 12000;   // follow-up window: no wake word needed
+  lastReplyAt = Date.now(); busy = false; wakeFor(12000);   // follow-up window: no wake word needed (stays open when "stay on" is set)
   resume(); afterTurn();
 }
 
@@ -2613,7 +2634,7 @@ function render() {
   if (mode === "offline") hint = cap.dictation === undefined ? "Starting up" : "Click anywhere or press any key once to switch me on";
   else if (mode === "thinking") hint = "Working on it";
   else if (mode === "speaking") hint = "Tap to interrupt";
-  else if (mode === "listening") hint = "Go ahead, sir";
+  else if (mode === "listening") hint = stayOn && awakeUntil - Date.now() > 60000 ? 'Listening, sir. Say "go to sleep" for standby' : "Go ahead, sir";
   else if (cap.dictation === undefined) hint = "Voice input is starting up";
   else if (!cap.dictation || micDenied) hint = "Voice input is off here. Type below.";
   else if (deskMode && handsOnly) hint = "Standing by as the PC hands for Jarvis in your browser";
@@ -2643,7 +2664,7 @@ function gesture() {                   // core tap or Space: interrupt, or talk 
   if (Date.now() - armedAt < 700) return;
   if (mode === "speaking") { hush(); return; }
   if (busy) return;
-  awakeUntil = Date.now() + 10000; tone([[880, 0.08], [1320, 0.14]]);
+  wakeFor(10000); tone([[880, 0.08], [1320, 0.14]]);
   startListening(); render();
 }
 $("coreBtn").addEventListener("click", gesture);
