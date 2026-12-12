@@ -1116,18 +1116,29 @@ function remember(you, jarvis) {
 // command in "cmd"; the desktop app runs it through the same computer tool and answers in "res". While the browser
 // Jarvis is listening ("voice" heartbeat), the desktop app stops listening and speaking so only one Jarvis answers.
 let deskSettled; const deskKnown = new Promise((r) => { deskSettled = r; });
-let handsOnly = false, hands = { at: 0, ready: false }, voiceBeat = null, bridgeUp = false, remoteAgent = false, yielded = false;
+let handsOnly = false, relay = false, hands = { at: 0, ready: false, ears: false }, voiceBeat = null, bridgeUp = false, remoteAgent = false, yielded = false;
 const BRIDGE_FRESH = 50000;
 const handsFresh = () => !deskMode && Date.now() - (hands.at || 0) < BRIDGE_FRESH;
+const relayLive = () => handsFresh() && hands.ears === true;   // the desktop app is listening on this page's behalf
+const hearing = () => listening || relayLive();
+let relayB = null;
+function relayHeard(text) {           // desktop app: pass what it heard to Jarvis in the browser, say nothing itself
+  text = String(text || "").trim(); if (!text || !relayB || !cap.db) return;
+  $("heard").textContent = text;
+  cap.db.doc(relayB + "heard").set({ id: Math.random().toString(36).slice(2) + Date.now().toString(36), at: Date.now(), text: text.slice(0, 1000) }).catch(() => {});
+}
 async function startBridge() {
   if (bridgeUp || !memBase || !cap.db) return;
   bridgeUp = true;
   await deskKnown;
   const B = memBase + "bridge/", db = cap.db;
   if (deskMode) {
+    relayB = B;
+    let lastEars = null;
     const beat = () => desk.permissions.state("full-access").catch(() => "unavailable")
-      .then((s) => db.doc(B + "hands").set({ at: Date.now(), ready: s === "granted" })).catch(() => {});
+      .then((s) => { lastEars = !!(relay && listening && !earsPaused); return db.doc(B + "hands").set({ at: Date.now(), ready: s === "granted", ears: lastEars }); }).catch(() => {});
     beat(); setInterval(beat, 20000);
+    setInterval(() => { if (lastEars !== null && lastEars !== !!(relay && listening && !earsPaused)) beat(); }, 1500);
     const seen = new Set(); let primed = false;
     db.doc(B + "cmd").onSnapshot((snap) => {
       const c = snap.exists ? snap.data() : null;
@@ -1136,11 +1147,20 @@ async function startBridge() {
       seen.add(c.id); runRemote(B, c);
     }, () => {});
     let voice = null;
-    const check = () => setHands(!!voice && voice.on === true && Date.now() - (voice.at || 0) < BRIDGE_FRESH);
+    const check = () => { const fresh = !!voice && Date.now() - (voice.at || 0) < BRIDGE_FRESH; setHands(fresh && voice.on === true ? "hands" : fresh && voice.talk === true && Date.now() - voice.at < 25000 ? "relay" : "self"); };
     db.doc(B + "voice").onSnapshot((snap) => { voice = snap.exists ? snap.data() : null; check(); }, () => {});
     setInterval(check, 10000);
   } else {
-    db.doc(B + "hands").onSnapshot((snap) => { const h = snap.exists ? snap.data() : null; hands = { at: (h && h.at) || 0, ready: !!(h && h.ready) }; }, () => {});
+    db.doc(B + "hands").onSnapshot((snap) => { const h = snap.exists ? snap.data() : null; hands = { at: (h && h.at) || 0, ready: !!(h && h.ready), ears: !!(h && h.ears) }; render(); }, () => {});
+    const seenHeard = new Set(); let heardPrimed = false;
+    db.doc(B + "heard").onSnapshot((snap) => {                 // words the desktop app heard for this page
+      const h = snap.exists ? snap.data() : null;
+      if (!heardPrimed) { heardPrimed = true; if (h && h.id) seenHeard.add(h.id); return; }
+      if (!h || !h.id || seenHeard.has(h.id) || Math.abs(Date.now() - (h.at || 0)) > 15000) return;
+      seenHeard.add(h.id);
+      if (listening && !document.hidden) return;              // this page heard it itself
+      pulse = 1; onHeard(fixText(String(h.text || "")));
+    }, () => {});
     const seenNotes = new Set(); let notesPrimed = false;
     db.doc(B + "note").onSnapshot((snap) => {                  // the desktop app finished a screen task
       const n = snap.exists ? snap.data() : null;
@@ -1150,20 +1170,26 @@ async function startBridge() {
     }, () => {});
     // "on" while this page is showing and listening; the desktop app listens whenever it is not.
     let lastOn = null;
-    const beat = (force) => { const on = !!(listening && !micDenied && !document.hidden); if (!force && on === lastOn) return; lastOn = on; db.doc(B + "voice").set({ at: Date.now(), on }).catch(() => {}); };
-    beat(true); voiceBeat = setInterval(() => beat(false), 1500); setInterval(() => beat(true), 20000);
+    // "talk": this page can answer out loud (clicked once), so the desktop app only listens for it and stays silent.
+    const beat = (force) => { const on = !!(listening && !micDenied && !document.hidden), talk = !!(interacted && activated), k = on + "/" + talk; if (!force && k === lastOn) return; lastOn = k; db.doc(B + "voice").set({ at: Date.now(), on, talk }).catch(() => {}); };
+    beat(true); voiceBeat = setInterval(() => beat(false), 1500); setInterval(() => beat(true), 10000);
     addEventListener("pagehide", () => { try { db.doc(B + "voice").set({ at: Date.now(), on: false }); } catch {} });
-    document.addEventListener("visibilitychange", () => {      // another tab or window in front: hand the listening to the desktop app
-      if (document.hidden && handsFresh() && hands.ready && activated) { yielded = true; hush(); stopListening(); beat(true); render(); }
-      else if (!document.hidden && yielded) { yielded = false; resume(); setTimeout(() => beat(true), 300); }
+    document.addEventListener("visibilitychange", () => {      // another tab in front: the browser closes this page's mic, the desktop app listens for it
+      if (document.hidden) beat(true);
+      else { resume(); setTimeout(() => beat(true), 300); }
     });
   }
 }
-function setHands(on) {
-  if (!deskMode || on === handsOnly) return;
-  handsOnly = on;
-  if (on) { hush(); stopListening(); $("caption").textContent = "Jarvis in your browser is listening, sir. I'm standing by here as his hands."; }
-  else { $("caption").textContent = "Listening here while my browser window is out of sight, sir."; if (!earsPaused) { wantListen = true; startListening(); } }
+let deskRole = "self";
+function setHands(role) {             // desktop app: "hands" (browser hears and talks), "relay" (I hear, browser talks), "self"
+  if (!deskMode || role === deskRole) return;
+  deskRole = role; handsOnly = role === "hands"; relay = role === "relay";
+  if (role === "hands") { hush(); stopListening(); $("caption").textContent = "Jarvis in your browser is listening, sir. I'm standing by here as his hands."; }
+  else {
+    if (role === "relay") { hush(); $("caption").textContent = "Listening for Jarvis in your browser, sir. He answers there."; }
+    else $("caption").textContent = "Listening here, sir.";
+    if (!earsPaused) { wantListen = true; startListening(); }
+  }
   render(); setTray();
 }
 async function runRemote(B, c) {
@@ -1931,7 +1957,7 @@ async function controlScreen(goal, approved) {
 }
 function stopAgent() { if (agentRun) { try { agentRun.ctl.abort(); } catch {} return true; } return false; }
 function agentReport(text) {
-  if (handsOnly && memBase && cap.db) { logLine("j", text); cap.db.doc(memBase + "bridge/note").set({ id: Math.random().toString(36).slice(2), at: Date.now(), text }).catch(() => {}); }
+  if ((handsOnly || relay) && memBase && cap.db) { logLine("j", text); cap.db.doc(memBase + "bridge/note").set({ id: Math.random().toString(36).slice(2), at: Date.now(), text }).catch(() => {}); }
   else announce(text);
 }
 async function deskAct(args) {
@@ -2045,7 +2071,7 @@ async function setTray() {
     const on = listening && !earsPaused;
     await desk.tray.set({
       icon: drawReactor(32, !on), iconIsTemplate: false, title: "Jarvis",
-      toolTip: handsOnly ? "Standing by as PC hands for the browser Jarvis" : on ? "Listening. Say \"Jarvis\"." : earsPaused ? "Paused. Not listening." : "Not listening",
+      toolTip: handsOnly ? "Standing by as PC hands for the browser Jarvis" : relay ? "Listening for Jarvis in your browser" : on ? "Listening. Say \"Jarvis\"." : earsPaused ? "Paused. Not listening." : "Not listening",
       menu: [
         { label: "Listening", type: "checkbox", checked: on, click: () => toggleEars() },
         { label: "Mute speech", type: "checkbox", checked: muted, click: () => $("muteBtn").click() },
@@ -2159,7 +2185,7 @@ function startListening() {            // call synchronously from a click or key
     const c = e && e.code;
     if (c === "not_granted" && interacted) { micDenied = true; wantListen = false; setSys("mic", "off", "microphone declined"); }
     else if (c === "unavailable") { wantListen = false; setSys("mic", "off", "dictation unavailable"); }
-    else if (!listening) { needGesture = c === "no_gesture" || c === "dismissed" || needGesture; if (c && c !== "stopped") micReason = c; }
+    else if (!listening) { needGesture = c === "no_gesture" || c === "dismissed" || needGesture; if (c && c !== "stopped" && !micReason) micReason = c; }
     render();
   });
 }
@@ -2180,7 +2206,7 @@ function resume() { if (activated && cap.dictation && !micDenied && !busy && !ea
 
 async function say(text) {
   $("caption").textContent = text;
-  if (muted || handsOnly || yielded) return;
+  if (muted || handsOnly || relay || yielded) return;
   lastSpoken = norm(text); stopSpeech = false;
   if (piperOn()) {                      // the installed Piper voice; the microphone stays open
     mode = "speaking"; render();
@@ -2255,6 +2281,7 @@ function afterTurn() {                  // call whenever Jarvis has finished (or
 }
 function onHeard(text) {
   if (!text) return;
+  if (deskMode && relay) return void relayHeard(text);
   if (busy) { if (barged || isBargeIn(text)) { if (!barged) bargeIn(); pending = (pending ? pending + " " : "") + text.trim(); } return; }
   if (barged) { pending = (pending ? pending + " " : "") + text.trim(); return afterTurn(); }
   if (Date.now() < deafUntil) return;
@@ -2629,7 +2656,7 @@ function logLine(who, text) {
 function render() {
   if (!activated) mode = "offline";
   else if (busy) { if (mode !== "speaking") mode = "thinking"; }
-  else mode = listening && Date.now() < awakeUntil ? "listening" : "standby";
+  else mode = hearing() && Date.now() < awakeUntil ? "listening" : "standby";
   let hint;
   if (mode === "offline") hint = cap.dictation === undefined ? "Starting up" : "Click anywhere or press any key once to switch me on";
   else if (mode === "thinking") hint = "Working on it";
@@ -2638,8 +2665,10 @@ function render() {
   else if (cap.dictation === undefined) hint = "Voice input is starting up";
   else if (!cap.dictation || micDenied) hint = "Voice input is off here. Type below.";
   else if (deskMode && handsOnly) hint = "Standing by as the PC hands for Jarvis in your browser";
+  else if (deskMode && relay && listening) hint = "Listening for Jarvis in your browser; he answers there";
   else if (deskMode && earsPaused) hint = "Listening paused. Press Ctrl+Shift+J or use my tray icon";
   else if (deskMode && needGesture) hint = "Click anywhere once to allow desktop access and switch my hearing on";
+  else if (!listening && relayLive()) hint = 'Hearing you through the desktop app. Say "Jarvis"';
   else if (!interacted && (needGesture || !listening)) hint = "Click anywhere or press any key once to switch me on";
   else if (needGesture || !listening) hint = "Microphone closed" + (micReason ? " (" + micReason.replace(/_/g, " ") + ")" : "") + ". Click anywhere or press any key";
   else hint = 'Say "Jarvis" to wake me';
