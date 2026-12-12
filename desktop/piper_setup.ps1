@@ -8,8 +8,8 @@ $BIN_URL = 'https://github.com/rhasspy/piper/releases/download/2023.11.14-2/pipe
 $BIN_SHA = 'F3C58906402B24F3A96D92145F58ACBA6D86C9B5DB896D207F78DC80811EFCEA'
 $HF = 'https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/'
 $VOICES = @{
-  'alan'     = @{ file = 'en_GB-alan-medium'; path = 'alan/medium/'; dataset = 'alan'; sha = '0A309668932205E762801F1EFC2736CD4B0120329622ADF62BE09E56339D3330' }
-  'northern' = @{ file = 'en_GB-northern_english_male-medium'; path = 'northern_english_male/medium/'; dataset = 'northern_english_male'; sha = '57A219AE8E638873DB7D18893304BE5069C42868F392BB95C3FF17F0690D0689' }
+  'alan'     = @{ file = 'en_GB-alan-medium'; path = 'alan/medium/'; dataset = 'alan'; sha = '149984FF0AEDB53D9D5A0051F5CE5D0532BCA5237D7A8F16EC624D4D98904DD1' }
+  'northern' = @{ file = 'en_GB-northern_english_male-medium'; path = 'northern_english_male/medium/'; dataset = 'northern_english_male'; sha = '41199D55776C142C151E018CF77BEA80CA5F01B7B834F81CD781DF5B751BF2FB' }
 }
 try {
   [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -41,7 +41,7 @@ try {
         if ($total) { $pct = [int][math]::Floor(100 * $done / $total); if ($pct -ne $last -and $pct % 5 -eq 0) { Emit ("PROG`t" + $label + "`t" + $pct); $last = $pct } }
       }
     } finally { $o.Close(); $in.Close(); $hc.Dispose() }
-    if ((Hash $part) -ne $sha) { Remove-Item -LiteralPath $part -Force; throw ("checksum mismatch for " + $label + "; nothing was installed") }
+    if ((Hash $part) -ne $sha) { $got = (Get-Item -LiteralPath $part).Length; Remove-Item -LiteralPath $part -Force; throw ("checksum mismatch for " + $label + " (" + $got + " bytes" + $(if ($total) { " of " + $total } else { "" }) + "); nothing was installed") }
     Move-Item -LiteralPath $part -Destination $dest -Force
   }
   if ($a.op -eq 'status') {
