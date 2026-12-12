@@ -31,6 +31,8 @@ Jarvis reads every Google calendar the user has (including subscribed ones such 
 
 ## Desktop app (Windows)
 
+**Browser + PC bridge.** Jarvis can run in Chrome (for example as a Chrome "Install page as app" window) and still control the PC: keep the desktop app open, even minimized in the tray. Both use the user's private db folder `data/users/<id>/lists/bridge/`: the browser writes a computer command to `cmd`, the desktop app runs it with the same computer tool and answers in `res`, and it writes a `hands` heartbeat (with whether desktop access is allowed). While the browser Jarvis is listening it writes a `voice` heartbeat, and the desktop app stops listening and speaking (it becomes the "hands"); when the browser closes or goes quiet for 50 seconds, the desktop app listens again.
+
 The same page installs as a Windows app from the Claude desktop app ("Install desktop app" button at the top, or Install as app in the artifact's menu). Updates arrive on their own; after each update, one click in the window re-allows desktop access.
 
 In the installed app:
