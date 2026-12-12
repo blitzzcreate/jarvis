@@ -20,3 +20,7 @@ A voice-driven assistant console, published as a Claude artifact.
 
 The page relies on artifact capabilities (speech in and out, asking Claude, and the Gmail,
 Microsoft 365 and Spotify connectors), so those parts only work when it is opened on claude.ai.
+
+## Stocks
+
+Ask "Jarvis, how's Apple doing?" or "watch Apple and Tesla". Quotes (real-time or 15-minute delayed) and headlines come from stockanalysis.com pages read through the Parallel Search connector. Watched tickers show on the Today panel and the ticker, refresh every 25 minutes while US markets (including pre- and after-hours) are open, and are included in the briefing. The watchlist is saved per user in the database (`jarvis/stocks`).
