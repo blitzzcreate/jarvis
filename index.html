@@ -6,7 +6,7 @@
 <title>Jarvis</title>
 <meta name="claude:search" content="Jarvis is a voice-driven personal assistant console. You wake it by saying its name or typing, and it answers out loud as a dry British butler while panels show the clock, mail, calendar, sports scores with betting lines, and prediction markets. It looks like a dark teal holographic heads-up display with glass panels angled around a glowing reactor core. Also called an AI butler, voice assistant HUD or home command console.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: a desk-arc of glass screens. Two wings of panels tilt inward
    around a central reactor core; teal hologram light, amber for attention. */
@@ -22,7 +22,7 @@
   --dim: #6aa9b5;
   --amber: #ffb454;
   --alert: #ff6b78;
-  --font-display: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Oxanium", "Segoe UI", system-ui, sans-serif;
   --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
 * { box-sizing: border-box; }
@@ -52,8 +52,9 @@ button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
 
+#bg { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
 .console {
-  position: relative; min-height: 100%;
+  position: relative; z-index: 1; min-height: 100%;
   display: flex; flex-direction: column; gap: 12px;
   padding: 12px 16px 16px;
 }
@@ -73,16 +74,31 @@ button { cursor: pointer; }
 .ctl:hover { background: var(--glass-strong); border-color: var(--line); }
 .ctl[aria-pressed="true"] { color: var(--amber); border-color: var(--amber); }
 
-.deck { flex: 1; display: grid; gap: 16px; grid-template-columns: 1fr; min-height: 0; }
+.deck { counter-reset: pnl; flex: 1; display: grid; gap: 16px; grid-template-columns: 1fr; min-height: 0; }
 .wing { display: flex; flex-direction: column; gap: 14px; min-width: 0; min-height: 0; }
 .center { display: flex; flex-direction: column; align-items: center; gap: 10px; min-width: 0; order: -1; }
 
 .panel {
   position: relative; min-height: 0; display: flex; flex-direction: column;
-  background: linear-gradient(160deg, var(--glass-strong), var(--glass) 45%, rgba(34, 168, 190, 0.04));
   border: 1px solid var(--line-soft);
-  box-shadow: 0 0 24px rgba(47, 214, 230, 0.08), inset 0 0 30px rgba(47, 214, 230, 0.05);
-  backdrop-filter: blur(3px);
+  background:
+    linear-gradient(to bottom left, transparent 50%, var(--line) 50%, var(--line) calc(50% + 1.5px), transparent calc(50% + 1.5px)) top right / 16px 16px no-repeat border-box,
+    linear-gradient(to top right, transparent 50%, var(--line) 50%, var(--line) calc(50% + 1.5px), transparent calc(50% + 1.5px)) bottom left / 16px 16px no-repeat border-box,
+    repeating-linear-gradient(0deg, rgba(47, 214, 230, 0.04) 0 1px, transparent 1px 3px),
+    linear-gradient(160deg, var(--glass-strong), var(--glass) 45%, rgba(34, 168, 190, 0.04));
+  clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 16px 100%, 0 calc(100% - 16px));
+  box-shadow: inset 0 0 34px rgba(47, 214, 230, 0.09), inset 0 1px 0 rgba(190, 250, 255, 0.12);
+  backdrop-filter: blur(4px);
+  counter-increment: pnl;
+  animation: boot 0.9s both;
+}
+.wing .panel:nth-child(2) { animation-delay: 0.18s; }
+.wing .panel:nth-child(3) { animation-delay: 0.36s; }
+@keyframes boot {
+  0% { opacity: 0.2; transform: scaleY(0.04); filter: brightness(2.6); }
+  55% { opacity: 1; transform: scaleY(1); filter: brightness(1.8); }
+  68% { opacity: 0.55; }
+  100% { opacity: 1; transform: none; filter: none; }
 }
 .panel::before, .panel::after { /* corner brackets */
   content: ""; position: absolute; width: 14px; height: 14px; pointer-events: none;
@@ -92,8 +108,17 @@ button { cursor: pointer; }
 .panel::after { bottom: -1px; right: -1px; border-left: 0; border-top: 0; }
 .panel > header {
   display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
-  padding: 8px 12px 6px; border-bottom: 1px solid var(--line-soft);
+  padding: 8px 20px 6px 12px; border-bottom: 1px solid var(--line-soft);
+  position: relative; background: linear-gradient(90deg, rgba(47, 214, 230, 0.16), transparent 65%);
 }
+.panel > header::after { /* light running along the header rule */
+  content: ""; position: absolute; bottom: -1px; left: 0; width: 70px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--ink), transparent);
+  animation: run 7s linear infinite;
+}
+.wing.right .panel > header::after { animation-delay: -3.5s; }
+@keyframes run { from { left: -70px; } to { left: 100%; } }
+.panel h2::before { content: "0" counter(pnl) " // "; color: var(--dim); }
 .panel h2 {
   margin: 0; font-family: var(--font-data); font-size: 11px; font-weight: 500;
   letter-spacing: 0.22em; text-transform: uppercase; color: var(--line);
@@ -108,7 +133,7 @@ button { cursor: pointer; }
 .tab[aria-selected="true"] { color: var(--void); background: var(--line); }
 .tab:hover { border-color: var(--line-soft); }
 
-.clock { font-family: var(--font-data); font-size: clamp(30px, 4.2vw, 44px); font-weight: 500; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; color: var(--ink); text-shadow: 0 0 18px rgba(47, 214, 230, 0.55); line-height: 1.1; }
+.clock { font-family: var(--font-display); font-size: clamp(30px, 4.2vw, 44px); font-weight: 500; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; color: var(--ink); text-shadow: 0 0 18px rgba(47, 214, 230, 0.7), 2px 0 0 rgba(255, 107, 120, 0.25), -2px 0 0 rgba(47, 214, 230, 0.35); line-height: 1.1; }
 .date { font-family: var(--font-data); font-size: 12px; color: var(--dim); letter-spacing: 0.14em; text-transform: uppercase; }
 .sub { margin: 10px 0 4px; font-family: var(--font-data); font-size: 10px; letter-spacing: 0.18em; color: var(--dim); text-transform: uppercase; }
 .rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
@@ -142,6 +167,15 @@ button { cursor: pointer; }
 .mkt .bar span { position: relative; padding-left: 5px; line-height: 14px; color: var(--ink); white-space: nowrap; }
 .mkt .p { text-align: right; color: var(--ink); }
 
+.ro { position: absolute; display: flex; flex-direction: column; font-family: var(--font-data); font-size: 10px; letter-spacing: 0.2em; color: var(--dim); pointer-events: none; }
+.ro b { color: var(--ink); font-weight: 500; text-shadow: 0 0 8px var(--line); }
+.ro.tl { top: 3%; left: 0; } .ro.tr { top: 3%; right: 0; text-align: right; }
+.ro.bl { bottom: 3%; left: 0; } .ro.br { bottom: 3%; right: 0; text-align: right; }
+.ticker { overflow: hidden; border-top: 1px solid var(--line-soft); padding-top: 7px; font-family: var(--font-data); font-size: 11px; letter-spacing: 0.1em; color: var(--dim); white-space: nowrap; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.ticker .track { display: inline-flex; gap: 34px; animation: slide var(--dur, 90s) linear infinite; }
+.ticker b { color: var(--line); font-weight: 500; margin-right: 8px; }
+.ticker i { font-style: normal; color: var(--ink); }
+@keyframes slide { to { transform: translateX(-50%); } }
 /* Core */
 .core-wrap { position: relative; width: min(100%, 430px); aspect-ratio: 1; }
 #core { width: 100%; height: 100%; display: block; }
@@ -150,7 +184,7 @@ button { cursor: pointer; }
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
   text-align: center;
 }
-.core-btn .mode { font-family: var(--font-data); font-size: 13px; letter-spacing: 0.3em; color: var(--ink); text-shadow: 0 0 12px var(--line); text-transform: uppercase; }
+.core-btn .mode { font-family: var(--font-display); font-weight: 600; font-size: 17px; letter-spacing: 0.34em; margin-right: -0.34em; color: var(--ink); text-shadow: 0 0 12px var(--line); text-transform: uppercase; }
 .core-btn .hint { font-size: 12px; color: var(--dim); max-width: 15em; text-wrap: balance; }
 .core-btn[data-mode="listening"] .mode { color: var(--amber); text-shadow: 0 0 12px var(--amber); }
 .caption { min-height: 3.2em; max-width: 34em; text-align: center; font-size: clamp(16px, 1.5vw, 19px); font-weight: 500; text-wrap: balance; text-shadow: 0 0 14px rgba(47, 214, 230, 0.35); }
@@ -176,19 +210,24 @@ button { cursor: pointer; }
   .deck { grid-template-columns: minmax(270px, 1fr) minmax(380px, 1.2fr) minmax(270px, 1fr); perspective: 1600px; }
   .center { order: 0; justify-content: center; }
   .wing .panel { flex: 1 1 0; }
-  .wing.left { transform: rotateY(13deg); transform-origin: left center; }
-  .wing.right { transform: rotateY(-13deg); transform-origin: right center; }
+  .wing { transition: transform 0.3s ease-out; transform-style: preserve-3d; }
+  .wing.left { transform: rotateY(calc(15deg + var(--px, 0) * 3deg)) rotateX(calc(var(--py, 0) * -2deg)); transform-origin: left center; }
+  .wing.right { transform: rotateY(calc(-15deg + var(--px, 0) * 3deg)) rotateX(calc(var(--py, 0) * -2deg)); transform-origin: right center; }
+  .core-wrap { transition: transform 0.3s ease-out; transform: translate(calc(var(--px, 0) * -8px), calc(var(--py, 0) * -8px)); }
   .core-wrap { width: min(100%, 46vh, 430px); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .wing.left, .wing.right { transform: none; }
+  .wing.left, .wing.right, .core-wrap { transform: none; }
+  .panel, .panel > header::after, .ticker .track { animation: none; }
+  .ticker { overflow-x: auto; }
 }
 </style>
 </head>
 <body>
+<canvas id="bg" aria-hidden="true"></canvas>
 <div class="console">
   <div class="topbar">
-    <strong>Jarvis</strong><span>Home console</span>
+    <strong>Jarvis</strong><span>Home console</span><span id="uptime">T+00:00:00</span>
     <span class="spacer"></span>
     <button class="ctl" id="voiceBtn" type="button" title="Change the speaking voice">Voice: default</button>
     <button class="ctl" id="muteBtn" type="button" aria-pressed="false">Mute speech</button>
@@ -225,6 +264,10 @@ button { cursor: pointer; }
     <div class="center">
       <div class="core-wrap">
         <canvas id="core" aria-hidden="true"></canvas>
+        <div class="ro tl"><span>MIC</span><b id="roMic">--</b></div>
+        <div class="ro tr"><span>VOX</span><b id="roVox">--</b></div>
+        <div class="ro bl"><span>CORE</span><b id="roCore">--</b></div>
+        <div class="ro br"><span>LINKS</span><b id="roLink">0/3</b></div>
         <button class="core-btn" id="coreBtn" type="button" data-mode="offline">
           <span class="mode" id="mode">Offline</span>
           <span class="hint" id="hint">Tap to start Jarvis</span>
@@ -260,6 +303,7 @@ button { cursor: pointer; }
       </section>
     </div>
   </div>
+  <div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
 </div>
 
 <script>
@@ -285,6 +329,7 @@ let history = store.get("history", []);
 let notes = store.get("notes", []);
 let timers = [];
 let feed = null, league = null, mktSrc = "polymarket";
+const T0 = Date.now();
 const VOICES = [null, "buttery", "airy", "glassy", "rounded"];
 
 const sys = {
@@ -298,7 +343,28 @@ const sys = {
   weather: { label: "Weather",            s: "off",  note: "no source linked yet" },
   home:    { label: "Smart home",         s: "off",  note: "no hub linked yet" },
 };
-function setSys(k, s, note) { sys[k].s = s; sys[k].note = note; renderSys(); }
+function setSys(k, s, note) { sys[k].s = s; sys[k].note = note; renderSys(); readouts(); }
+function readouts() {
+  const st = (c, on, busyTxt, isBusy) => c === undefined ? "--" : !c ? "OFF" : isBusy ? busyTxt : on;
+  $("roMic").textContent = micDenied ? "OFF" : st(cap.dictation, listening ? "ARMED" : "IDLE", "HOT", mode === "listening");
+  $("roVox").textContent = muted ? "MUTED" : st(cap.tts, "READY", "LIVE", mode === "speaking");
+  $("roCore").textContent = st(cap.sample, "ONLINE", "BUSY", mode === "thinking");
+  $("roLink").textContent = ["gmail", "outlook", "spotify"].filter((k) => sys[k].s === "ok").length + "/3";
+}
+let ac = null;
+function tone(seq) {                   // short interface chirps
+  if (muted) return;
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    let t = ac.currentTime;
+    for (const [f, d] of seq) {
+      const o = ac.createOscillator(), g = ac.createGain();
+      o.type = "sine"; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(0.05, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0001, t + d);
+      o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + d + 0.03); t += d * 0.7;
+    }
+  } catch {}
+}
 function renderSys() {
   const ul = $("sys"); ul.replaceChildren();
   for (const k in sys) {
@@ -508,7 +574,19 @@ async function loadFeed() {
     $("feedAge").textContent = "snapshot " + ageText(feed.generatedAt);
     setSys("feed", "ok", "snapshot " + ageText(feed.generatedAt));
   } catch { setSys("feed", "warn", "feed file missing"); }
-  renderScores(); renderMarkets();
+  renderScores(); renderMarkets(); renderTicker();
+}
+function renderTicker() {
+  const track = $("ticker"); track.replaceChildren();
+  if (!feed) return;
+  const bits = [];
+  for (const s of feed.sports) for (const g of s.games) {
+    if (g.state === "pre") { if (g.line) bits.push([s.league, `${g.away.abbr} @ ${g.home.abbr}`, g.line + (g.total != null ? "  O/U " + g.total : "")]); }
+    else bits.push([s.league, `${g.away.abbr} ${g.away.score}  ${g.home.abbr} ${g.home.score}`, g.detail]);
+  }
+  for (const src of ["polymarket", "kalshi"]) for (const m of (feed[src] || []).slice(0, 5)) if (m.outcomes[0]) bits.push([src === "kalshi" ? "KALSHI" : "POLY", m.title, `${m.outcomes[0].label} ${m.outcomes[0].pct}%`]);
+  for (let pass = 0; pass < 2; pass++) for (const [tag, a, b] of bits) { const sp = el("span"); sp.append(el("b", null, tag), document.createTextNode(a + "  "), el("i", null, b)); track.append(sp); }
+  track.style.setProperty("--dur", Math.max(40, bits.length * 4) + "s");
 }
 
 /* ---------- chrono, timers, notes ---------- */
@@ -524,7 +602,8 @@ function renderNotes() {
   for (const n of notes.slice(-5)) { const li = el("li"); li.append(el("span", "main", n)); ul.append(li); }
 }
 function tick() {
-  const now = new Date();
+  const now = new Date(), up = Math.floor((Date.now() - T0) / 1000);
+  $("uptime").textContent = "T+" + [Math.floor(up / 3600), Math.floor(up / 60) % 60, up % 60].map((n) => String(n).padStart(2, "0")).join(":");
   $("clock").textContent = now.toLocaleTimeString([], { hour12: false });
   $("date").textContent = now.toLocaleDateString([], { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const due = timers.filter((t) => t.end <= Date.now());
@@ -569,7 +648,7 @@ function onHeard(text) {
   $("heard").textContent = text;
   const m = text.match(WAKE);
   let cmd = null;
-  if (m) { cmd = m[1].trim(); if (!cmd) { awakeUntil = Date.now() + 9000; $("caption").textContent = "Sir?"; pulse = 1; render(); return; } }
+  if (m) { cmd = m[1].trim(); if (!cmd) { awakeUntil = Date.now() + 9000; tone([[880, 0.08], [1320, 0.14]]); $("caption").textContent = "Sir?"; pulse = 1; render(); return; } }
   else if (Date.now() < awakeUntil) cmd = text.trim();
   if (cmd) ask(cmd);
 }
@@ -638,7 +717,7 @@ async function ask(text) {
   text = String(text || "").trim();
   if (!text || busy) return;
   busy = true; awakeUntil = 0; $("heard").textContent = "";
-  logLine("y", text);
+  logLine("y", text); tone([[520, 0.07], [780, 0.09]]);
   await stopListening();
   mode = "thinking"; render(); $("caption").textContent = "One moment, sir.";
   let reply;
@@ -676,11 +755,11 @@ function render() {
   else if (!cap.dictation || micDenied) hint = "Voice input is off here. Type below.";
   else if (needGesture || !listening) hint = "Tap here or press Space to talk";
   else hint = 'Say "Jarvis" to wake me';
-  $("mode").textContent = mode; $("hint").textContent = hint; $("coreBtn").dataset.mode = mode;
+  $("mode").textContent = mode; $("hint").textContent = hint; $("coreBtn").dataset.mode = mode; readouts();
 }
 function gesture() {                   // core tap or Space: start, interrupt, or push-to-talk
   if (!activated) {
-    activated = true;
+    activated = true; tone([[440, 0.12], [660, 0.12], [990, 0.24]]);
     if (cap.dictation) startListening();          // inside the click, so the mic prompt can show
     const h = new Date().getHours();
     announce(`Good ${h < 5 ? "evening" : h < 12 ? "morning" : h < 18 ? "afternoon" : "evening"}, sir. Systems are online. Say my name when you need me.`);
@@ -688,7 +767,7 @@ function gesture() {                   // core tap or Space: start, interrupt, o
   }
   if (mode === "speaking" && cap.tts) { try { cap.tts.stop(); } catch {} return; }
   if (busy) return;
-  awakeUntil = Date.now() + 10000;
+  awakeUntil = Date.now() + 10000; tone([[880, 0.08], [1320, 0.14]]);
   startListening(); render();
 }
 $("coreBtn").addEventListener("click", gesture);
@@ -707,7 +786,7 @@ function renderCtl() {
   $("muteBtn").setAttribute("aria-pressed", String(muted)); $("muteBtn").textContent = muted ? "Speech muted" : "Mute speech";
   $("voiceBtn").textContent = "Voice: " + (voice || "default");
 }
-$("muteBtn").addEventListener("click", () => { muted = !muted; store.set("muted", muted); if (muted && cap.tts) { try { cap.tts.stop(); } catch {} } renderCtl(); });
+$("muteBtn").addEventListener("click", () => { muted = !muted; store.set("muted", muted); if (muted && cap.tts) { try { cap.tts.stop(); } catch {} } renderCtl(); readouts(); });
 $("voiceBtn").addEventListener("click", () => {
   voice = VOICES[(VOICES.indexOf(voice) + 1) % VOICES.length]; store.set("voice", voice); renderCtl();
   if (cap.tts && !muted && !busy && !listening) cap.tts.speak("At your service, sir.", voice ? { voice } : {}).catch(() => {});
@@ -736,6 +815,24 @@ function draw(t) {
   for (let i = 0; i < 3; i++) ring(R * 0.84, spin * 0.6 + i * 2.094, 1.45, 5, teal, 0.55);
   for (let i = 0; i < 2; i++) ring(R * 0.76, -spin * 0.9 + i * 3.1416, 2.3, 2, teal, 0.8);
   for (let i = 0; i < 5; i++) ring(R * 0.69, spin * 1.4 + i * 1.2566, 0.5, 7, hot, 0.35 + energy * 0.4);
+  ring(R * 0.99, -1.5708, energy * 6.2832, 2, hot, 0.9);            // energy gauge
+  if (mode === "thinking" && ctx.createConicGradient) {              // radar sweep
+    const cg = ctx.createConicGradient(spin * 2.2, 0, 0);
+    cg.addColorStop(0, "rgba(47,214,230,0)"); cg.addColorStop(0.8, "rgba(47,214,230,0)"); cg.addColorStop(1, "rgba(47,214,230,0.4)");
+    ctx.globalAlpha = 1; ctx.fillStyle = cg; ctx.beginPath(); ctx.arc(0, 0, R * 0.9, 0, 7); ctx.fill();
+  }
+  for (let i = 0; i < 3; i++) {                                      // gyroscope orbits with satellites
+    ctx.save(); ctx.rotate(spin * 0.2 + i * 1.047); ctx.scale(1, 0.3 + 0.06 * i);
+    ring(R * 0.63, 0, 6.2832, 1, teal, 0.3);
+    const a = spin * (1.1 + i * 0.45) + i * 2;
+    ctx.globalAlpha = 0.95; ctx.fillStyle = i === 1 ? "#ffb454" : "#d3f8fc"; ctx.shadowColor = ctx.fillStyle; ctx.shadowBlur = 10;
+    ctx.beginPath(); ctx.arc(Math.cos(a) * R * 0.63, Math.sin(a) * R * 0.63, 3, 0, 7); ctx.fill(); ctx.restore();
+  }
+  for (let h = 0; h < 2; h++) {                                      // counter-rotating hex frame
+    ctx.beginPath();
+    for (let i = 0; i <= 6; i++) { const a = i * 1.0472 + (h ? -spin * 0.45 : spin * 0.3); const r = R * (h ? 0.41 : 0.445); ctx[i ? "lineTo" : "moveTo"](Math.cos(a) * r, Math.sin(a) * r); }
+    ctx.lineWidth = 1; ctx.strokeStyle = teal; ctx.globalAlpha = 0.22 + energy * 0.3; ctx.stroke();
+  }
   const bars = 64;                      // voice ring
   for (let i = 0; i < bars; i++) {
     const a = (i / bars) * 6.2832 - 1.5708;
@@ -747,8 +844,45 @@ function draw(t) {
   ring(R * 0.47, 0, 6.2832, 1.5, teal, 0.5 + energy * 0.4);
   ctx.restore(); ctx.globalAlpha = 1;
 }
-function loop(t) { draw(t); if (!reduceMotion) requestAnimationFrame(loop); }
-if (reduceMotion) setInterval(() => draw(performance.now()), 400); else requestAnimationFrame(loop);
+
+/* ---------- ambient hologram field ---------- */
+const bg = $("bg"), bx = bg.getContext("2d");
+let BW = 0, BH = 0, parX = 0, parY = 0, lastBg = 0;
+const pts = Array.from({ length: 70 }, () => ({ x: Math.random(), y: Math.random(), z: 0.3 + Math.random() * 0.7, v: 0.004 + Math.random() * 0.012, p: Math.random() * 6.28, amber: Math.random() < 0.18 }));
+function bsize() { const d = Math.min(devicePixelRatio || 1, 1.5); BW = innerWidth; BH = innerHeight; bg.width = Math.round(BW * d); bg.height = Math.round(BH * d); bx.setTransform(d, 0, 0, d, 0, 0); }
+addEventListener("resize", () => { bsize(); drawBg(performance.now()); }); bsize();
+function drawBg(t) {
+  const dt = Math.min(0.05, (t - lastBg) / 1000 || 0); lastBg = t;
+  bx.clearRect(0, 0, BW, BH); bx.lineWidth = 1;
+  const hz = BH * 0.6, cx = BW / 2 - parX * 24;                      // floor grid running to a horizon
+  for (let i = -16; i <= 16; i++) { bx.strokeStyle = "rgba(47,214,230,0.09)"; bx.beginPath(); bx.moveTo(cx + i * 16, hz); bx.lineTo(cx + i * BW * 0.17, BH); bx.stroke(); }
+  const off = (t / 2600) % 1;
+  for (let k = 0; k < 12; k++) { const f = (k + off) / 12, y = hz + (BH - hz) * f * f; bx.strokeStyle = `rgba(47,214,230,${0.02 + 0.15 * f})`; bx.beginPath(); bx.moveTo(0, y); bx.lineTo(BW, y); bx.stroke(); }
+  const hg = bx.createLinearGradient(0, hz - 40, 0, hz + 6);
+  hg.addColorStop(0, "rgba(47,214,230,0)"); hg.addColorStop(1, "rgba(47,214,230,0.10)"); bx.fillStyle = hg; bx.fillRect(0, hz - 40, BW, 46);
+  const pos = pts.map((p) => {                                        // drifting light points
+    p.y -= p.v * dt; if (p.y < -0.05) { p.y = 1.05; p.x = Math.random(); }
+    return [p.x * BW - parX * 30 * p.z, p.y * BH - parY * 20 * p.z];
+  });
+  for (let i = 0; i < pts.length; i++) {
+    for (let j = i + 1; j < pts.length; j++) {
+      const dx = pos[i][0] - pos[j][0], dy = pos[i][1] - pos[j][1], d2 = dx * dx + dy * dy;
+      if (d2 < 12100) { bx.strokeStyle = `rgba(47,214,230,${0.12 * (1 - d2 / 12100)})`; bx.beginPath(); bx.moveTo(pos[i][0], pos[i][1]); bx.lineTo(pos[j][0], pos[j][1]); bx.stroke(); }
+    }
+    const p = pts[i], a = 0.25 + 0.55 * (0.5 + 0.5 * Math.sin(t / 900 + p.p)) * p.z;
+    bx.fillStyle = p.amber ? `rgba(255,180,84,${a})` : `rgba(140,240,250,${a})`;
+    bx.beginPath(); bx.arc(pos[i][0], pos[i][1], 0.8 + p.z * 1.6, 0, 7); bx.fill();
+  }
+  const sy = ((t / 9000) % 1) * (BH + 160) - 80;                      // slow scan beam
+  const sg = bx.createLinearGradient(0, sy - 80, 0, sy);
+  sg.addColorStop(0, "rgba(47,214,230,0)"); sg.addColorStop(1, "rgba(47,214,230,0.07)"); bx.fillStyle = sg; bx.fillRect(0, sy - 80, BW, 80);
+}
+if (matchMedia("(hover: hover)").matches && !reduceMotion) addEventListener("pointermove", (e) => {
+  parX = (e.clientX / innerWidth) * 2 - 1; parY = (e.clientY / innerHeight) * 2 - 1;
+  const d = document.querySelector(".deck"); d.style.setProperty("--px", parX.toFixed(3)); d.style.setProperty("--py", parY.toFixed(3));
+});
+function loop(t) { draw(t); drawBg(t); if (!reduceMotion) requestAnimationFrame(loop); }
+if (reduceMotion) { drawBg(0); setInterval(() => draw(performance.now()), 400); } else requestAnimationFrame(loop);
 
 /* ---------- boot ---------- */
 $("tz").textContent = Intl.DateTimeFormat().resolvedOptions().timeZone.replace(/_/g, " ");
