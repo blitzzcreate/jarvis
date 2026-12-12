@@ -455,41 +455,43 @@ let activated = false, busy = false;
 let listening = false, wantListen = false, needGesture = false, micDenied = false;
 let awakeUntil = 0;
 let muted = store.get("muted", false);
-let voice = store.get("voice2", "british");   // "british" = browser voice, mic stays open
+let voice = store.get("voice3", "british");   // "british" or "b:<name>" = browser voice (mic stays open); "c:<name>" = Claude voice (mic pauses)
 let history = store.get("history", []);
 let notes = store.get("notes", []);
 let timers = [];
 let feed = null, league = null, mktSrc = "polymarket";
 const T0 = Date.now();
-const VOICES = ["british", null, "buttery", "airy", "glassy", "rounded"];
+const CLAUDE_VOICES = ["c:", "c:buttery", "c:airy", "c:glassy", "c:rounded"];
 let interacted = false, greeted = false, armedAt = 0;   // browsers gate mic and speech behind one interaction per page load
 let deafUntil = 0, lastSpoken = "", listenSince = 0, drops = 0, stopSpeech = false;
 
 /* Browser speech: lets Jarvis talk without closing the microphone, in a British voice where one is installed. */
 const synth = window.speechSynthesis || null;
-let synthBroken = !synth, brit = null;
+let synthBroken = !synth, brit = null, synthFails = 0, enVoices = [];
 function pickVoice() {
   if (!synth) return;
-  const en = synth.getVoices().filter((v) => /^en[-_]GB/i.test(v.lang));
+  const all = synth.getVoices(), en = all.filter((v) => /^en[-_]GB/i.test(v.lang));
   brit = en.find((v) => /\bmale\b/i.test(v.name)) || en.find((v) => /daniel|arthur|oliver|george|ryan|thomas/i.test(v.name)) || en[0] || null;
+  enVoices = en.concat(all.filter((v) => /^en[-_](US|AU|IE|IN|ZA|NZ)/i.test(v.lang))).slice(0, 8);
   voxNote();
 }
-const synthOn = () => voice === "british" && !synthBroken;
+const synthOn = () => !String(voice).startsWith("c:") && !synthBroken;
+const synthVoice = () => (String(voice).startsWith("b:") && synth ? synth.getVoices().find((v) => v.name === voice.slice(2)) : null) || brit;
 function voxNote() {
-  if (synthOn()) setSys("tts", "ok", brit ? brit.name.slice(0, 28) : "browser voice");
+  if (synthOn()) setSys("tts", synthFails ? "warn" : "ok", synthFails ? "voice stalled, replies on screen" : (synthVoice() ? synthVoice().name.slice(0, 28) : "browser voice"));
   else if (cap.tts) setSys("tts", "ok", "Claude voice, mic pauses");
   else if (cap.tts === null) setSys("tts", "off", "text only in this view");
 }
 function synthSpeak(text) {
   return new Promise((res, rej) => {
     const u = new SpeechSynthesisUtterance(text);
-    if (brit) u.voice = brit; u.lang = "en-GB"; u.rate = 1.03; u.pitch = 0.9;
+    const sv = synthVoice(); if (sv) { u.voice = sv; u.lang = sv.lang; } else u.lang = "en-GB"; u.rate = 1.03; u.pitch = 0.9;
     let started = false;
     const guard = setTimeout(() => { if (!started) { try { synth.cancel(); } catch {} rej(new Error("no_start")); } }, 3500);
     u.onstart = () => { started = true; };
     u.onend = () => { clearTimeout(guard); res(); };
     u.onerror = (e) => { clearTimeout(guard); e.error === "interrupted" || e.error === "canceled" ? res() : rej(new Error(e.error)); };
-    try { synth.speak(u); } catch (e) { clearTimeout(guard); rej(e); }
+    try { if (synth.paused) synth.resume(); synth.speak(u); } catch (e) { clearTimeout(guard); rej(e); }
   });
 }
 const sentences = (t) => (t.match(/[^.!?]+[.!?]*\s*/g) || [t]).reduce((a, x) => { if (a.length && (a[a.length - 1] + x).length < 180) a[a.length - 1] += x; else a.push(x); return a; }, []);
@@ -561,12 +563,17 @@ function loadCaps(tries = 0) {
       if (WAKE.test(text) && Date.now() > awakeUntil) { awakeUntil = Date.now() + 9000; render(); }   // light up the moment the name is heard
     });
     d.onFinal(({ text }) => onHeard(text));
-    d.onState(({ state }) => {
+    d.onState(({ state, reason }) => {
       const was = listening; listening = state === "listening";
-      if (listening) { needGesture = false; listenSince = Date.now(); }
-      else if (was && wantListen) {                 // the mic closed on its own: reopen it
-        if (Date.now() - listenSince > 4000) drops = 0;
-        if (++drops <= 4) setTimeout(() => { if (wantListen && !listening) startListening(); }, 400); else needGesture = true;
+      if (listening) { needGesture = false; listenSince = Date.now(); micReason = ""; }
+      else if (state === "idle" && was) {
+        micReason = reason || "";
+        if (reason === "viewer_stopped") { wantListen = false; logLine("j", "Microphone switched off with the Stop button. Click anywhere or press any key to turn me back on."); }
+        else if (reason === "not_granted" || reason === "unavailable") { wantListen = false; micDenied = reason === "not_granted"; setSys("mic", "off", reason === "not_granted" ? "microphone blocked" : "dictation unavailable"); }
+        else if (wantListen) {                    // closed on its own (time limit, a hiccup, the tab hidden): reopen it straight away
+          if (Date.now() - listenSince > 10000) drops = 0;
+          drops++; setTimeout(() => { if (wantListen && !listening && !document.hidden) startListening(); }, [300, 1500, 4000][Math.min(drops - 1, 2)]);
+        }
       }
       render();
     });
@@ -1343,14 +1350,25 @@ function startListening() {            // call synchronously from a click or key
   let p;
   try { p = cap.dictation.start(); } catch { needGesture = true; render(); return; }
   Promise.resolve(p).catch((e) => {
-    if (e && e.code === "not_granted" && interacted) { micDenied = true; wantListen = false; setSys("mic", "off", "microphone declined"); }
-    else if (!listening) needGesture = true;
+    const c = e && e.code;
+    if (c === "not_granted" && interacted) { micDenied = true; wantListen = false; setSys("mic", "off", "microphone declined"); }
+    else if (c === "unavailable") { wantListen = false; setSys("mic", "off", "dictation unavailable"); }
+    else if (!listening) { needGesture = c === "no_gesture" || c === "dismissed" || needGesture; if (c && c !== "stopped") micReason = c; }
     render();
   });
 }
 async function stopListening() {
   wantListen = false;
   if (cap.dictation && listening) { try { await cap.dictation.stop(); } catch {} }
+}
+// Watchdog: whenever the mic should be open and is not, try again every 15 seconds. The browser may still insist on a
+// click or key press; then any click or key anywhere reopens it at once.
+let micReason = "";
+setInterval(() => { if (activated && wantListen && !listening && !micDenied && !busy && !document.hidden && cap.dictation && !cap.dictation.active()) startListening(); }, 15000);
+// One listening session lasts at most an hour: any click or key after 50 minutes renews it quietly, inside that gesture.
+function renewMic() {
+  if (!cap.dictation || !listening || Date.now() - listenSince < 50 * 60000) return;
+  try { cap.dictation.stop(); cap.dictation.start().catch(() => {}); } catch {}
 }
 function resume() { if (activated && cap.dictation && !micDenied && !busy) startListening(); render(); }
 
@@ -1367,13 +1385,17 @@ async function say(text) {
     try {
       try { synth.cancel(); } catch {}
       for (const part of sentences(text)) { if (stopSpeech) break; await synthSpeak(part); }
+      if (synthFails) { synthFails = 0; voxNote(); }
       deafUntil = Date.now() + 1500; return;
-    } catch { synthBroken = true; voxNote(); }
+    } catch {                           // a stalled browser voice: keep the reply on screen, never close the mic for it
+      try { synth.cancel(); } catch {}
+      synthFails++; voxNote(); return;
+    }
   }
   if (!cap.tts) return;
   mode = "speaking"; render();
   await stopListening();                // the Claude voice cannot play while the mic is open
-  try { await cap.tts.speak(text.slice(0, 1900), voice && voice !== "british" ? { voice } : {}); }
+  try { await cap.tts.speak(text.slice(0, 1900), String(voice).slice(2) ? { voice: String(voice).slice(2) } : {}); }
   catch (e) { if (e && e.code === "not_granted") { cap.tts = null; voxNote(); } }
   deafUntil = Date.now() + 800;
 }
@@ -1615,7 +1637,7 @@ function render() {
   else if (cap.dictation === undefined) hint = "Voice input is starting up";
   else if (!cap.dictation || micDenied) hint = "Voice input is off here. Type below.";
   else if (!interacted && (needGesture || !listening)) hint = "Click anywhere or press any key once to switch me on";
-  else if (needGesture || !listening) hint = "Microphone closed. Click anywhere to reopen it";
+  else if (needGesture || !listening) hint = "Microphone closed" + (micReason ? " (" + micReason.replace(/_/g, " ") + ")" : "") + ". Click anywhere or press any key";
   else hint = 'Say "Jarvis" to wake me';
   $("mode").textContent = mode; $("hint").textContent = hint; $("coreBtn").dataset.mode = mode; readouts();
 }
@@ -1666,15 +1688,20 @@ for (const b of document.querySelectorAll(".tabbtn")) b.addEventListener("click"
 });
 function renderCtl() {
   $("muteBtn").setAttribute("aria-pressed", String(muted)); $("muteBtn").textContent = muted ? "Speech muted" : "Mute speech";
-  $("voiceBtn").textContent = "Voice: " + (voice === "british" ? "British" : voice || "Claude");
+  const v = String(voice);
+  $("voiceBtn").textContent = "Voice: " + (v === "british" ? "British" : v.startsWith("b:") ? v.slice(2).replace(/^(Microsoft|Google)\s+/, "").split(/\s[-(]/)[0].slice(0, 18) : "Claude " + (v.slice(2) || "default") + " (mic pauses)");
 }
 $("muteBtn").addEventListener("click", () => { muted = !muted; store.set("muted", muted); if (muted) { stopSpeech = true; try { synth && synth.cancel(); } catch {} try { cap.tts && cap.tts.stop(); } catch {} } renderCtl(); readouts(); });
 $("voiceBtn").addEventListener("click", () => {
-  do { voice = VOICES[(VOICES.indexOf(voice) + 1) % VOICES.length]; } while (voice === "british" && synthBroken);
-  store.set("voice2", voice); renderCtl(); voxNote();
+  const list = (synthBroken ? [] : ["british"].concat(enVoices.filter((v) => v !== brit).map((v) => "b:" + v.name))).concat(cap.tts ? CLAUDE_VOICES : []);
+  if (!list.length) return;
+  voice = list[(list.indexOf(voice) + 1) % list.length];
+  store.set("voice3", voice); renderCtl(); voxNote();
   if (!muted && !busy) announce("At your service, sir.");
 });
-document.addEventListener("pointerdown", () => { if (interacted && activated && needGesture && !busy && !listening) startListening(); }, true);
+const reopen = () => { if (!interacted || !activated || micDenied) return; if (!listening) { wantListen = true; startListening(); } else renewMic(); };
+document.addEventListener("pointerdown", reopen, true);
+document.addEventListener("keydown", reopen, true);
 document.addEventListener("visibilitychange", () => { if (!document.hidden && activated && !busy) resume(); });
 if (synth) { pickVoice(); if (synth.addEventListener) synth.addEventListener("voiceschanged", pickVoice); }
 
