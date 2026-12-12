@@ -24,3 +24,7 @@ Microsoft 365 and Spotify connectors), so those parts only work when it is opene
 ## Stocks
 
 Ask "Jarvis, how's Apple doing?" or "watch Apple and Tesla". Quotes (real-time or 15-minute delayed) and headlines come from stockanalysis.com pages read through the Parallel Search connector. Watched tickers show on the Today panel and the ticker, refresh every 25 minutes while US markets (including pre- and after-hours) are open, and are included in the briefing. The watchlist is saved per user in the database (`jarvis/stocks`).
+
+## Google Calendar and Canvas
+
+Jarvis reads every Google calendar the user has (including subscribed ones such as the school's Canvas feed, which carries assignment and test due dates) alongside the Outlook calendar. The Today panel shows both, with Canvas items in amber. "What do I have to do this week?" lists everything for the next 7 days by day and class, and the morning briefing mentions schoolwork due today or tomorrow. New events go to Google Calendar by default ("add it to Outlook" to choose Outlook).
