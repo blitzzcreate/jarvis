@@ -577,7 +577,7 @@ function wireDictation(d) {
       else if (reason === "not_granted" || reason === "unavailable") { wantListen = false; micDenied = reason === "not_granted"; setSys("mic", "off", reason === "not_granted" ? "microphone blocked" : "dictation unavailable"); }
       else if (wantListen) {                    // closed on its own (time limit, a hiccup, the tab hidden): reopen it straight away
         if (Date.now() - listenSince > 10000) drops = 0;
-        drops++; setTimeout(() => { if (wantListen && !listening && (!document.hidden || deskMode)) startListening(); }, [300, 1500, 4000][Math.min(drops - 1, 2)]);
+        drops++; setTimeout(() => { if (wantListen && !listening && (!document.hidden || deskMode || !yielded)) startListening(); }, [300, 1500, 4000][Math.min(drops - 1, 2)]);
       }
     }
     render(); setTray();
@@ -1110,7 +1110,7 @@ function remember(you, jarvis) {
 // command in "cmd"; the desktop app runs it through the same computer tool and answers in "res". While the browser
 // Jarvis is listening ("voice" heartbeat), the desktop app stops listening and speaking so only one Jarvis answers.
 let deskSettled; const deskKnown = new Promise((r) => { deskSettled = r; });
-let handsOnly = false, hands = { at: 0, ready: false }, voiceBeat = null, bridgeUp = false, remoteAgent = false;
+let handsOnly = false, hands = { at: 0, ready: false }, voiceBeat = null, bridgeUp = false, remoteAgent = false, yielded = false;
 const BRIDGE_FRESH = 50000;
 const handsFresh = () => !deskMode && Date.now() - (hands.at || 0) < BRIDGE_FRESH;
 async function startBridge() {
@@ -1142,16 +1142,22 @@ async function startBridge() {
       if (!n || !n.id || seenNotes.has(n.id) || Math.abs(Date.now() - (n.at || 0)) > 180000) return;
       seenNotes.add(n.id); remoteAgent = false; announce(String(n.text || "").slice(0, 500));
     }, () => {});
-    const beat = () => { if (listening && !micDenied) db.doc(B + "voice").set({ at: Date.now(), on: true }).catch(() => {}); };
-    beat(); voiceBeat = setInterval(beat, 20000);
+    // "on" while this page is showing and listening; the desktop app listens whenever it is not.
+    let lastOn = null;
+    const beat = (force) => { const on = !!(listening && !micDenied && !document.hidden); if (!force && on === lastOn) return; lastOn = on; db.doc(B + "voice").set({ at: Date.now(), on }).catch(() => {}); };
+    beat(true); voiceBeat = setInterval(() => beat(false), 1500); setInterval(() => beat(true), 20000);
     addEventListener("pagehide", () => { try { db.doc(B + "voice").set({ at: Date.now(), on: false }); } catch {} });
+    document.addEventListener("visibilitychange", () => {      // another tab or window in front: hand the listening to the desktop app
+      if (document.hidden && handsFresh() && hands.ready && activated) { yielded = true; hush(); stopListening(); beat(true); render(); }
+      else if (!document.hidden && yielded) { yielded = false; resume(); setTimeout(() => beat(true), 300); }
+    });
   }
 }
 function setHands(on) {
   if (!deskMode || on === handsOnly) return;
   handsOnly = on;
   if (on) { hush(); stopListening(); $("caption").textContent = "Jarvis in your browser is listening, sir. I'm standing by here as his hands."; }
-  else { $("caption").textContent = "The browser Jarvis has gone quiet, so I'm listening here again, sir."; if (!earsPaused) { wantListen = true; startListening(); } }
+  else { $("caption").textContent = "Listening here while my browser window is out of sight, sir."; if (!earsPaused) { wantListen = true; startListening(); } }
   render(); setTray();
 }
 async function runRemote(B, c) {
@@ -2138,7 +2144,7 @@ async function installOffer(inst) {
 
 /* ---------- voice ---------- */
 function startListening() {            // call synchronously from a click or key press when possible
-  if (!cap.dictation || micDenied || listening || handsOnly) return;
+  if (!cap.dictation || micDenied || listening || handsOnly || yielded) return;
   wantListen = true;
   let p;
   try { p = cap.dictation.start(); } catch { needGesture = true; render(); return; }
@@ -2157,7 +2163,7 @@ async function stopListening() {
 // Watchdog: whenever the mic should be open and is not, try again every 15 seconds. The browser may still insist on a
 // click or key press; then any click or key anywhere reopens it at once.
 let micReason = "";
-setInterval(() => { if (activated && wantListen && !earsPaused && !listening && !micDenied && !busy && (!document.hidden || deskMode) && cap.dictation && !cap.dictation.active()) startListening(); }, 15000);
+setInterval(() => { if (activated && wantListen && !earsPaused && !listening && !micDenied && !busy && !yielded && cap.dictation && !cap.dictation.active()) startListening(); }, 15000);
 // One listening session lasts at most an hour: any click or key after 50 minutes renews it quietly, inside that gesture.
 function renewMic() {
   if (!cap.dictation || !listening || Date.now() - listenSince < 50 * 60000) return;
@@ -2167,7 +2173,7 @@ function resume() { if (activated && cap.dictation && !micDenied && !busy && !ea
 
 async function say(text) {
   $("caption").textContent = text;
-  if (muted || handsOnly) return;
+  if (muted || handsOnly || yielded) return;
   lastSpoken = norm(text); stopSpeech = false;
   if (piperOn()) {                      // the installed Piper voice; the microphone stays open
     mode = "speaking"; render();
