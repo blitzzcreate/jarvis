@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T08:50:44.374Z",
+ "generatedAt": "2026-12-12T09:50:47.948Z",
  "sports": [
   {
    "league": "NFL",
@@ -125,7 +125,7 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+146"
+       "close": "+145"
       },
       "home": {
        "open": "-118",
@@ -321,7 +321,7 @@
       },
       "home": {
        "open": "-245",
-       "close": "-151"
+       "close": "-152"
       }
      }
     },
@@ -509,11 +509,11 @@
      "ml": {
       "away": {
        "open": "-245",
-       "close": "+144"
+       "close": "+146"
       },
       "home": {
        "open": "+200",
-       "close": "-171"
+       "close": "-173"
       }
      }
     },
@@ -915,12 +915,12 @@
       "score": "0",
       "record": "6-5"
      },
-     "line": "NAVY -3",
+     "line": "NAVY -2.5",
      "total": 36.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
-      "close": 3
+      "close": 2.5
      },
      "totalMove": {
       "open": 37.5,
@@ -1508,6 +1508,20 @@
  ],
  "polymarket": [
   {
+   "title": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 1 Total Rounds: Over/Under 21.5",
+     "pct": 71
+    },
+    {
+     "label": "Map 1 Rounds Handicap: Natus Vincere (-3.5) vs G2 (+3.5)",
+     "pct": 57
+    }
+   ],
+   "volume24h": 2117519
+  },
+  {
    "title": "Presidential Election Winner 2028",
    "outcomes": [
     {
@@ -1519,35 +1533,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 1564628
-  },
-  {
-   "title": "Predict.fun FDV above ___ one day after launch?",
-   "outcomes": [
-    {
-     "label": "$50M",
-     "pct": 100
-    },
-    {
-     "label": "$100M",
-     "pct": 100
-    }
-   ],
-   "volume24h": 1054800
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 45,000",
-     "pct": 69
-    },
-    {
-     "label": "↑ 55,000",
-     "pct": 28
-    }
-   ],
-   "volume24h": 1050646
+   "volume24h": 1559593
   },
   {
    "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
@@ -1558,10 +1544,24 @@
     },
     {
      "label": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
-     "pct": 55
+     "pct": 54
     }
    ],
-   "volume24h": 1022388
+   "volume24h": 1125779
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 45,000",
+     "pct": 70
+    },
+    {
+     "label": "↑ 55,000",
+     "pct": 28
+    }
+   ],
+   "volume24h": 1057477
   },
   {
    "title": "Fed Decision in January?",
@@ -1575,7 +1575,21 @@
      "pct": 24
     }
    ],
-   "volume24h": 824368
+   "volume24h": 889751
+  },
+  {
+   "title": "Predict.fun FDV above ___ one day after launch?",
+   "outcomes": [
+    {
+     "label": "$50M",
+     "pct": 100
+    },
+    {
+     "label": "$100M",
+     "pct": 100
+    }
+   ],
+   "volume24h": 889528
   },
   {
    "title": "Next French Presidential Election",
@@ -1586,10 +1600,10 @@
     },
     {
      "label": "David Lisnard",
-     "pct": 32
+     "pct": 31
     }
    ],
-   "volume24h": 786073
+   "volume24h": 788955
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -1603,21 +1617,7 @@
      "pct": 13
     }
    ],
-   "volume24h": 738818
-  },
-  {
-   "title": "PGL Major Singapore 2026: Winner",
-   "outcomes": [
-    {
-     "label": "FURIA",
-     "pct": 55
-    },
-    {
-     "label": "A",
-     "pct": 50
-    }
-   ],
-   "volume24h": 716386
+   "volume24h": 731998
   }
  ],
  "kalshi": [
@@ -1647,7 +1647,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 8074
+   "volume24h": 8049
   },
   {
    "title": "Will the Collatz conjecture be resolved?",
@@ -1675,7 +1675,7 @@
      "pct": 5
     }
    ],
-   "volume24h": 6285
+   "volume24h": 6359
   },
   {
    "title": "2030 FIFA World Cup Champion",
@@ -1689,7 +1689,7 @@
      "pct": 13
     }
    ],
-   "volume24h": 5737
+   "volume24h": 5727
   },
   {
    "title": "When will Bill Belichick leave North Carolina?",
@@ -1736,15 +1736,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-12T08:50:45.978Z",
+  "generatedAt": "2026-12-12T09:50:50.038Z",
   "hours": [
-   {
-    "t": "2026-12-12T00:00:00-08:00",
-    "temp": 41,
-    "pop": 15,
-    "text": "Slight Chance Light Rain",
-    "wind": "1 mph E"
-   },
    {
     "t": "2026-12-12T01:00:00-08:00",
     "temp": 41,
@@ -1863,6 +1856,13 @@
     "pop": 5,
     "text": "Mostly Cloudy",
     "wind": "2 mph SSE"
+   },
+   {
+    "t": "2026-12-12T18:00:00-08:00",
+    "temp": 43,
+    "pop": 7,
+    "text": "Mostly Cloudy",
+    "wind": "3 mph SSE"
    }
   ],
   "periods": [
