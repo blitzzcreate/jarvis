@@ -598,7 +598,8 @@ function loadCaps(tries = 0) {
     return;
   }
   const use = (name, then) => c.use(name).then((v) => { cap[name] = v; then(v); render(); }, () => { cap[name] = null; then(null); render(); });
-  use("dictation", (d) => { if (!deskMode) wireDictation(d); });
+  // In the desktop app Windows speech (ears) is the voice input: the browser's dictation, whenever it answers, must not replace it.
+  c.use("dictation").then((d) => d, () => null).then((d) => { if (deskMode) return; cap.dictation = d; wireDictation(d); render(); });
   c.use("desktop").then((d) => { if (d && d.fs) deskBoot(d); else if (d && d.install) installOffer(d.install); }, () => {});
   use("tts", () => voxNote());
   use("db", (d) => { if (d) { linkFeedDb(); linkMemory(); } else memNote(); });
@@ -1679,6 +1680,7 @@ async function deskBoot(d) {
   desk.app.dock.setIcon(drawReactor(256)).catch(() => {});
   if (cap.dictation && cap.dictation !== ears) { try { cap.dictation.stop(); } catch {} }
   ears = makeEars(); cap.dictation = ears; wireDictation(ears);
+  setInterval(() => { if (cap.dictation !== ears) { cap.dictation = ears; micDenied = false; render(); if (activated && !earsPaused) { wantListen = true; startListening(); } } }, 2000);
   $("deskBtn").onclick = powersClick; renderPowers();
   const st = await desk.permissions.state("full-access").catch(() => "unavailable");
   if (st === "granted") deskExtras();
