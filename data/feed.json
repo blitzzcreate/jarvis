@@ -1,0 +1,648 @@
+{
+ "generatedAt": "2026-12-12T05:31:15.743Z",
+ "sports": [
+  {
+   "league": "NFL",
+   "games": [
+    {
+     "id": "401873109",
+     "date": "2026-12-11T01:15Z",
+     "state": "post",
+     "detail": "Final",
+     "away": {
+      "abbr": "MIN",
+      "name": "Minnesota Vikings",
+      "score": "10",
+      "record": "10-3"
+     },
+     "home": {
+      "abbr": "NE",
+      "name": "New England Patriots",
+      "score": "9",
+      "record": "7-6"
+     },
+     "line": "",
+     "total": null
+    },
+    {
+     "id": "401873119",
+     "date": "2026-12-13T18:00Z",
+     "state": "pre",
+     "detail": "12/13 - 1:00 PM EST",
+     "away": {
+      "abbr": "KC",
+      "name": "Kansas City Chiefs",
+      "score": "0",
+      "record": "9-3"
+     },
+     "home": {
+      "abbr": "CIN",
+      "name": "Cincinnati Bengals",
+      "score": "0",
+      "record": "8-4"
+     },
+     "line": "KC -2.5",
+     "total": 48.5
+    },
+    {
+     "id": "401873110",
+     "date": "2026-12-13T18:00Z",
+     "state": "pre",
+     "detail": "12/13 - 1:00 PM EST",
+     "away": {
+      "abbr": "ATL",
+      "name": "Atlanta Falcons",
+      "score": "0",
+      "record": "3-9"
+     },
+     "home": {
+      "abbr": "CLE",
+      "name": "Cleveland Browns",
+      "score": "0",
+      "record": "7-5"
+     },
+     "line": "CLE -3",
+     "total": 35.5
+    },
+    {
+     "id": "401873117",
+     "date": "2026-12-13T18:00Z",
+     "state": "pre",
+     "detail": "12/13 - 1:00 PM EST",
+     "away": {
+      "abbr": "TEN",
+      "name": "Tennessee Titans",
+      "score": "0",
+      "record": "2-10"
+     },
+     "home": {
+      "abbr": "DET",
+      "name": "Detroit Lions",
+      "score": "0",
+      "record": "9-3"
+     },
+     "line": "DET -10",
+     "total": 53.5
+    },
+    {
+     "id": "401873111",
+     "date": "2026-12-13T18:00Z",
+     "state": "pre",
+     "detail": "12/13 - 1:00 PM EST",
+     "away": {
+      "abbr": "CHI",
+      "name": "Chicago Bears",
+      "score": "0",
+      "record": "10-2"
+     },
+     "home": {
+      "abbr": "MIA",
+      "name": "Miami Dolphins",
+      "score": "0",
+      "record": "1-11"
+     },
+     "line": "CHI -15.5",
+     "total": 40.5
+    },
+    {
+     "id": "401873112",
+     "date": "2026-12-13T18:00Z",
+     "state": "pre",
+     "detail": "12/13 - 1:00 PM EST",
+     "away": {
+      "abbr": "DEN",
+      "name": "Denver Broncos",
+      "score": "0",
+      "record": "9-3"
+     },
+     "home": {
+      "abbr": "NYJ",
+      "name": "New York Jets",
+      "score": "0",
+      "record": "4-8"
+     },
+     "line": "DEN -3",
+     "total": 42.5
+    },
+    {
+     "id": "401873114",
+     "date": "2026-12-13T18:00Z",
+     "state": "pre",
+     "detail": "12/13 - 1:00 PM EST",
+     "away": {
+      "abbr": "IND",
+      "name": "Indianapolis Colts",
+      "score": "0",
+      "record": "3-9"
+     },
+     "home": {
+      "abbr": "PHI",
+      "name": "Philadelphia Eagles",
+      "score": "0",
+      "record": "4-8"
+     },
+     "line": "PHI -3",
+     "total": 42.5
+    },
+    {
+     "id": "401873113",
+     "date": "2026-12-13T18:00Z",
+     "state": "pre",
+     "detail": "12/13 - 1:00 PM EST",
+     "away": {
+      "abbr": "HOU",
+      "name": "Houston Texans",
+      "score": "0",
+      "record": "5-7"
+     },
+     "home": {
+      "abbr": "WSH",
+      "name": "Washington Commanders",
+      "score": "0",
+      "record": "5-6-1"
+     },
+     "line": "HOU -3",
+     "total": 45.5
+    },
+    {
+     "id": "401873115",
+     "date": "2026-12-13T18:00Z",
+     "state": "pre",
+     "detail": "12/13 - 1:00 PM EST",
+     "away": {
+      "abbr": "NO",
+      "name": "New Orleans Saints",
+      "score": "0",
+      "record": "3-9"
+     },
+     "home": {
+      "abbr": "CAR",
+      "name": "Carolina Panthers",
+      "score": "0",
+      "record": "6-6"
+     },
+     "line": "CAR -5.5",
+     "total": 45.5
+    },
+    {
+     "id": "401873116",
+     "date": "2026-12-13T18:00Z",
+     "state": "pre",
+     "detail": "12/13 - 1:00 PM EST",
+     "away": {
+      "abbr": "TB",
+      "name": "Tampa Bay Buccaneers",
+      "score": "0",
+      "record": "4-8"
+     },
+     "home": {
+      "abbr": "BAL",
+      "name": "Baltimore Ravens",
+      "score": "0",
+      "record": "4-8"
+     },
+     "line": "BAL -2.5",
+     "total": 43.5
+    },
+    {
+     "id": "401873118",
+     "date": "2026-12-13T21:05Z",
+     "state": "pre",
+     "detail": "12/13 - 4:05 PM EST",
+     "away": {
+      "abbr": "LAC",
+      "name": "Los Angeles Chargers",
+      "score": "0",
+      "record": "1-11"
+     },
+     "home": {
+      "abbr": "LV",
+      "name": "Las Vegas Raiders",
+      "score": "0",
+      "record": "5-7"
+     },
+     "line": "LV -3",
+     "total": 43.5
+    },
+    {
+     "id": "401873120",
+     "date": "2026-12-13T21:25Z",
+     "state": "pre",
+     "detail": "12/13 - 4:25 PM EST",
+     "away": {
+      "abbr": "LAR",
+      "name": "Los Angeles Rams",
+      "score": "0",
+      "record": "7-5"
+     },
+     "home": {
+      "abbr": "SF",
+      "name": "San Francisco 49ers",
+      "score": "0",
+      "record": "11-1"
+     },
+     "line": "SF -5.5",
+     "total": 46.5
+    },
+    {
+     "id": "401873121",
+     "date": "2026-12-13T21:25Z",
+     "state": "pre",
+     "detail": "12/13 - 4:25 PM EST",
+     "away": {
+      "abbr": "NYG",
+      "name": "New York Giants",
+      "score": "0",
+      "record": "7-4-1"
+     },
+     "home": {
+      "abbr": "SEA",
+      "name": "Seattle Seahawks",
+      "score": "0",
+      "record": "7-5"
+     },
+     "line": "SEA -9.5",
+     "total": 39.5
+    },
+    {
+     "id": "401873122",
+     "date": "2026-12-14T01:20Z",
+     "state": "pre",
+     "detail": "12/13 - 8:20 PM EST",
+     "away": {
+      "abbr": "BUF",
+      "name": "Buffalo Bills",
+      "score": "0",
+      "record": "10-2"
+     },
+     "home": {
+      "abbr": "GB",
+      "name": "Green Bay Packers",
+      "score": "0",
+      "record": "7-5"
+     },
+     "line": "BUF -2.5",
+     "total": 50.5
+    },
+    {
+     "id": "401873123",
+     "date": "2026-12-15T01:15Z",
+     "state": "pre",
+     "detail": "12/14 - 8:15 PM EST",
+     "away": {
+      "abbr": "PIT",
+      "name": "Pittsburgh Steelers",
+      "score": "0",
+      "record": "8-4"
+     },
+     "home": {
+      "abbr": "JAX",
+      "name": "Jacksonville Jaguars",
+      "score": "0",
+      "record": "8-4"
+     },
+     "line": "JAX -6.5",
+     "total": 38.5
+    }
+   ]
+  },
+  {
+   "league": "NBA",
+   "games": [
+    {
+     "id": "401909456",
+     "date": "2026-12-12T01:00Z",
+     "state": "post",
+     "detail": "Final",
+     "away": {
+      "abbr": "SA",
+      "name": "San Antonio Spurs",
+      "score": "84",
+      "record": ""
+     },
+     "home": {
+      "abbr": "BOS",
+      "name": "Boston Celtics",
+      "score": "94",
+      "record": ""
+     },
+     "line": "",
+     "total": null
+    }
+   ]
+  },
+  {
+   "league": "NHL",
+   "games": [
+    {
+     "id": "401892905",
+     "date": "2026-12-12T00:00Z",
+     "state": "post",
+     "detail": "Final/OT",
+     "away": {
+      "abbr": "NYR",
+      "name": "New York Rangers",
+      "score": "5",
+      "record": "16-14-2"
+     },
+     "home": {
+      "abbr": "DET",
+      "name": "Detroit Red Wings",
+      "score": "4",
+      "record": "10-17-4"
+     },
+     "line": "",
+     "total": null
+    },
+    {
+     "id": "401892906",
+     "date": "2026-12-12T00:00Z",
+     "state": "post",
+     "detail": "Final",
+     "away": {
+      "abbr": "CGY",
+      "name": "Calgary Flames",
+      "score": "0",
+      "record": "14-18-2"
+     },
+     "home": {
+      "abbr": "PHI",
+      "name": "Philadelphia Flyers",
+      "score": "4",
+      "record": "11-17-6"
+     },
+     "line": "",
+     "total": null
+    },
+    {
+     "id": "401892907",
+     "date": "2026-12-12T00:00Z",
+     "state": "post",
+     "detail": "Final/OT",
+     "away": {
+      "abbr": "NYI",
+      "name": "New York Islanders",
+      "score": "2",
+      "record": "14-11-7"
+     },
+     "home": {
+      "abbr": "CAR",
+      "name": "Carolina Hurricanes",
+      "score": "3",
+      "record": "24-4-3"
+     },
+     "line": "",
+     "total": null
+    },
+    {
+     "id": "401892908",
+     "date": "2026-12-12T03:00Z",
+     "state": "in",
+     "detail": "13:20 - 3rd",
+     "away": {
+      "abbr": "LA",
+      "name": "Los Angeles Kings",
+      "score": "2",
+      "record": "13-13-2"
+     },
+     "home": {
+      "abbr": "SJ",
+      "name": "San Jose Sharks",
+      "score": "3",
+      "record": "14-18-3"
+     },
+     "line": "",
+     "total": null
+    }
+   ]
+  }
+ ],
+ "polymarket": [
+  {
+   "title": "Presidential Election Winner 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 18
+    },
+    {
+     "label": "Marco Rubio",
+     "pct": 10
+    }
+   ],
+   "volume24h": 1507103
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 45,000",
+     "pct": 72
+    },
+    {
+     "label": "↓ 40,000",
+     "pct": 30
+    }
+   ],
+   "volume24h": 1111678
+  },
+  {
+   "title": "Fed Decision in January?",
+   "outcomes": [
+    {
+     "label": "25 bps increase",
+     "pct": 75
+    },
+    {
+     "label": "No change",
+     "pct": 24
+    }
+   ],
+   "volume24h": 966754
+  },
+  {
+   "title": "Predict.fun FDV above ___ one day after launch?",
+   "outcomes": [
+    {
+     "label": "$50M",
+     "pct": 100
+    },
+    {
+     "label": "$100M",
+     "pct": 100
+    }
+   ],
+   "volume24h": 947452
+  },
+  {
+   "title": "Next French Presidential Election",
+   "outcomes": [
+    {
+     "label": "Marine Le Pen",
+     "pct": 42
+    },
+    {
+     "label": "David Lisnard",
+     "pct": 32
+    }
+   ],
+   "volume24h": 908156
+  },
+  {
+   "title": "Democratic Presidential Nominee 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 22
+    },
+    {
+     "label": "Gavin Newsom",
+     "pct": 13
+    }
+   ],
+   "volume24h": 758088
+  },
+  {
+   "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 2 Total Rounds: Over/Under 21.5",
+     "pct": 67
+    },
+    {
+     "label": "Map 2 Rounds Handicap: FURIA (-3.5) vs THE ONE (+3.5)",
+     "pct": 66
+    }
+   ],
+   "volume24h": 710836
+  },
+  {
+   "title": "PGL Major Singapore 2026: Winner",
+   "outcomes": [
+    {
+     "label": "FURIA",
+     "pct": 54
+    },
+    {
+     "label": "A",
+     "pct": 50
+    }
+   ],
+   "volume24h": 680135
+  }
+ ],
+ "kalshi": [
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Jim Jordan",
+     "pct": 1
+    }
+   ],
+   "volume24h": 34367
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 32
+    },
+    {
+     "label": "Zendaya",
+     "pct": 18
+    }
+   ],
+   "volume24h": 7848
+  },
+  {
+   "title": "When will Kalen DeBoer leave Alabama?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2028",
+     "pct": 24
+    },
+    {
+     "label": "Before Dec 20, 2026",
+     "pct": 3
+    }
+   ],
+   "volume24h": 6812
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 18
+    },
+    {
+     "label": "France",
+     "pct": 13
+    }
+   ],
+   "volume24h": 5861
+  },
+  {
+   "title": "Will the Collatz conjecture be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 65
+    },
+    {
+     "label": "Before 2035",
+     "pct": 65
+    }
+   ],
+   "volume24h": 4695
+  },
+  {
+   "title": "When will Bill Belichick leave North Carolina?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2028",
+     "pct": 76
+    },
+    {
+     "label": "Before Feb 1, 2027",
+     "pct": 52
+    }
+   ],
+   "volume24h": 3265
+  },
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 83
+    },
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 79
+    }
+   ],
+   "volume24h": 2764
+  },
+  {
+   "title": "Which country will be the next to send humans to the Moon?",
+   "outcomes": [
+    {
+     "label": "United States",
+     "pct": 61
+    },
+    {
+     "label": "China",
+     "pct": 37
+    }
+   ],
+   "volume24h": 2379
+  }
+ ]
+}
