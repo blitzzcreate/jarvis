@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T08:50:44.999Z",
+ "generatedAt": "2026-12-13T09:50:47.068Z",
  "sports": [
   {
    "league": "NFL",
@@ -92,7 +92,7 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+143"
+       "close": "+144"
       },
       "home": {
        "open": "-118",
@@ -524,7 +524,7 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "+201"
+       "close": "+200"
       },
       "home": {
        "open": "+100",
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "+280",
-       "close": "+362"
+       "close": "+361"
       },
       "home": {
        "open": "-355",
-       "close": "-468"
+       "close": "-466"
       }
      }
     },
@@ -3804,25 +3804,11 @@
      "pct": 100
     },
     {
-     "label": "O/U 2.5 Games",
+     "label": "Match Winner",
      "pct": 100
     }
    ],
-   "volume24h": 6533347
-  },
-  {
-   "title": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 100
-    },
-    {
-     "label": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok Set 2 Winner",
-     "pct": 100
-    }
-   ],
-   "volume24h": 1321350
+   "volume24h": 7666003
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3833,10 +3819,10 @@
     },
     {
      "label": "Marco Rubio",
-     "pct": 10
+     "pct": 11
     }
    ],
-   "volume24h": 1246894
+   "volume24h": 1247902
   },
   {
    "title": "Next French Presidential Election",
@@ -3850,7 +3836,7 @@
      "pct": 36
     }
    ],
-   "volume24h": 1018242
+   "volume24h": 994567
   },
   {
    "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
@@ -3860,7 +3846,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 963107
+   "volume24h": 963105
   },
   {
    "title": "Fed Decision in January?",
@@ -3874,7 +3860,7 @@
      "pct": 24
     }
    ],
-   "volume24h": 941142
+   "volume24h": 952246
   },
   {
    "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
@@ -3885,24 +3871,38 @@
     },
     {
      "label": "Map 1 Total Rounds: Over/Under 21.5",
-     "pct": 52
+     "pct": 53
     }
    ],
-   "volume24h": 854371
+   "volume24h": 942079
   },
   {
    "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
    "outcomes": [
     {
      "label": "O/U 0.5 Rounds",
-     "pct": 70
+     "pct": 75
     },
     {
      "label": "O/U 2.5 Rounds",
      "pct": 34
     }
    ],
-   "volume24h": 649651
+   "volume24h": 649597
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 45,000",
+     "pct": 63
+    },
+    {
+     "label": "↑ 55,000",
+     "pct": 30
+    }
+   ],
+   "volume24h": 587710
   }
  ],
  "kalshi": [
@@ -3935,6 +3935,20 @@
    "volume24h": 18125
   },
   {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 72
+    },
+    {
+     "label": "Before 2035",
+     "pct": 68
+    }
+   ],
+   "volume24h": 8905
+  },
+  {
    "title": "Next James Bond film: Actress cast as a Bond girl",
    "outcomes": [
     {
@@ -3947,20 +3961,6 @@
     }
    ],
    "volume24h": 8581
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 72
-    },
-    {
-     "label": "Before 2035",
-     "pct": 68
-    }
-   ],
-   "volume24h": 6666
   },
   {
    "title": "When will any company achieve AGI?",
@@ -4021,15 +4021,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-13T08:50:46.308Z",
+  "generatedAt": "2026-12-13T09:50:48.657Z",
   "hours": [
-   {
-    "t": "2026-12-13T00:00:00-08:00",
-    "temp": 44,
-    "pop": 42,
-    "text": "Chance Light Rain",
-    "wind": "12 mph S"
-   },
    {
     "t": "2026-12-13T01:00:00-08:00",
     "temp": 44,
@@ -4148,19 +4141,26 @@
     "pop": 66,
     "text": "Light Rain Likely",
     "wind": "3 mph S"
+   },
+   {
+    "t": "2026-12-13T18:00:00-08:00",
+    "temp": 48,
+    "pop": 62,
+    "text": "Light Rain Likely",
+    "wind": "3 mph S"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-12T22:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-13T00:00:00-08:00",
     "end": "2026-12-13T06:00:00-08:00",
     "isDay": false,
     "temp": 41,
-    "pop": 85,
+    "pop": 51,
     "wind": "9 to 13 mph S",
-    "short": "Light Rain",
-    "detail": "Rain. Cloudy. Low around 41, with temperatures rising to around 46 overnight. South wind 9 to 13 mph, with gusts as high as 21 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
+    "short": "Chance Light Rain",
+    "detail": "A chance of rain. Cloudy. Low around 41, with temperatures rising to around 46 overnight. South wind 9 to 13 mph, with gusts as high as 21 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Sunday",
