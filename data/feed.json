@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T07:50:48.319Z",
+ "generatedAt": "2026-12-13T08:50:44.999Z",
  "sports": [
   {
    "league": "NFL",
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+280",
-       "close": "+432"
+       "close": "+431"
       },
       "home": {
        "open": "-355",
-       "close": "-576"
+       "close": "-575"
       }
      }
     },
@@ -188,7 +188,7 @@
      "ml": {
       "away": {
        "open": "-245",
-       "close": "-1760"
+       "close": "-1780"
       },
       "home": {
        "open": "+200",
@@ -524,7 +524,7 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "+200"
+       "close": "+201"
       },
       "home": {
        "open": "+100",
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "+280",
-       "close": "+361"
+       "close": "+362"
       },
       "home": {
        "open": "-355",
-       "close": "-466"
+       "close": "-468"
       }
      }
     },
@@ -3800,15 +3800,29 @@
    "title": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
    "outcomes": [
     {
-     "label": "Map 1 Total Rounds: Over/Under 21.5",
+     "label": "Map 2 Winner",
      "pct": 100
     },
     {
-     "label": "Map 1 Rounds Handicap: THE ONE (-3.5) vs G2 (+3.5)",
+     "label": "O/U 2.5 Games",
      "pct": 100
     }
    ],
-   "volume24h": 5615451
+   "volume24h": 6533347
+  },
+  {
+   "title": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 100
+    },
+    {
+     "label": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok Set 2 Winner",
+     "pct": 100
+    }
+   ],
+   "volume24h": 1321350
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3822,7 +3836,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 1252082
+   "volume24h": 1246894
   },
   {
    "title": "Next French Presidential Election",
@@ -3836,7 +3850,7 @@
      "pct": 36
     }
    ],
-   "volume24h": 994803
+   "volume24h": 1018242
   },
   {
    "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
@@ -3846,7 +3860,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 963387
+   "volume24h": 963107
   },
   {
    "title": "Fed Decision in January?",
@@ -3860,35 +3874,21 @@
      "pct": 24
     }
    ],
-   "volume24h": 939349
-  },
-  {
-   "title": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
-   "outcomes": [
-    {
-     "label": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok Set 1 Winner",
-     "pct": 100
-    },
-    {
-     "label": "Yes",
-     "pct": 66
-    }
-   ],
-   "volume24h": 896730
+   "volume24h": 941142
   },
   {
    "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
    "outcomes": [
     {
      "label": "O/U 3.5 Games",
-     "pct": 73
+     "pct": 72
     },
     {
      "label": "Map 1 Total Rounds: Over/Under 21.5",
      "pct": 52
     }
    ],
-   "volume24h": 782463
+   "volume24h": 854371
   },
   {
    "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
@@ -3899,10 +3899,10 @@
     },
     {
      "label": "O/U 2.5 Rounds",
-     "pct": 33
+     "pct": 34
     }
    ],
-   "volume24h": 649646
+   "volume24h": 649651
   }
  ],
  "kalshi": [
@@ -3946,7 +3946,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 8461
+   "volume24h": 8581
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3988,7 +3988,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 3875
+   "volume24h": 3883
   },
   {
    "title": "2030 FIFA World Cup Champion",
@@ -4016,20 +4016,13 @@
      "pct": 63
     }
    ],
-   "volume24h": 3304
+   "volume24h": 3292
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-13T07:50:49.843Z",
+  "generatedAt": "2026-12-13T08:50:46.308Z",
   "hours": [
-   {
-    "t": "2026-12-12T23:00:00-08:00",
-    "temp": 43,
-    "pop": 58,
-    "text": "Light Rain Likely",
-    "wind": "10 mph S"
-   },
    {
     "t": "2026-12-13T00:00:00-08:00",
     "temp": 44,
@@ -4148,6 +4141,13 @@
     "pop": 73,
     "text": "Light Rain Likely",
     "wind": "2 mph S"
+   },
+   {
+    "t": "2026-12-13T17:00:00-08:00",
+    "temp": 49,
+    "pop": 66,
+    "text": "Light Rain Likely",
+    "wind": "3 mph S"
    }
   ],
   "periods": [
