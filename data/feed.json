@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T06:50:57.815Z",
+ "generatedAt": "2026-12-13T07:50:48.319Z",
  "sports": [
   {
    "league": "NFL",
@@ -144,7 +144,7 @@
       },
       "home": {
        "open": "-355",
-       "close": "-577"
+       "close": "-576"
       }
      }
     },
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "-245",
-       "close": "-158"
+       "close": "-161"
       },
       "home": {
        "open": "+200",
-       "close": "+133"
+       "close": "+136"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "+206"
+       "close": "+200"
       },
       "home": {
        "open": "+100",
-       "close": "-250"
+       "close": "-242"
       }
      }
     },
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "+280",
-       "close": "+362"
+       "close": "+361"
       },
       "home": {
        "open": "-355",
-       "close": "-467"
+       "close": "-466"
       }
      }
     },
@@ -3265,72 +3265,6 @@
      "ml": null
     },
     {
-     "id": "401929007",
-     "date": "2026-12-13T04:59Z",
-     "state": "in",
-     "detail": "6:25 - 2nd",
-     "tv": "MW+",
-     "away": {
-      "id": "2545",
-      "abbr": "SELA",
-      "name": "SE Louisiana Lions",
-      "short": "SE Louisiana",
-      "loc": "SE Louisiana",
-      "rank": null,
-      "score": "38",
-      "record": "5-6"
-     },
-     "home": {
-      "id": "62",
-      "abbr": "HAW",
-      "name": "Hawai'i Rainbow Warriors",
-      "short": "Hawai'i",
-      "loc": "Hawai'i",
-      "rank": null,
-      "score": "63",
-      "record": "6-3"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401917570",
-     "date": "2026-12-13T04:59Z",
-     "state": "in",
-     "detail": "11:05 - 2nd",
-     "tv": "CW",
-     "away": {
-      "id": "2541",
-      "abbr": "SCU",
-      "name": "Santa Clara Broncos",
-      "short": "Santa Clara",
-      "loc": "Santa Clara",
-      "rank": null,
-      "score": "48",
-      "record": "8-3"
-     },
-     "home": {
-      "id": "93",
-      "abbr": "MUR",
-      "name": "Murray State Racers",
-      "short": "Murray St",
-      "loc": "Murray State",
-      "rank": null,
-      "score": "62",
-      "record": "10-1"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401920897",
      "date": "2026-12-12T17:00Z",
      "state": "post",
@@ -3791,6 +3725,72 @@
      "spread": null,
      "totalMove": null,
      "ml": null
+    },
+    {
+     "id": "401925816",
+     "date": "2026-12-12T19:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "SNY, FloSports",
+     "away": {
+      "id": "2325",
+      "abbr": "LAS",
+      "name": "La Salle Explorers",
+      "short": "La Salle",
+      "loc": "La Salle",
+      "rank": null,
+      "score": "51",
+      "record": "7-5"
+     },
+     "home": {
+      "id": "2619",
+      "abbr": "STBK",
+      "name": "Stony Brook Seawolves",
+      "short": "Stony Brook",
+      "loc": "Stony Brook",
+      "rank": null,
+      "score": "77",
+      "record": "9-2"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401924861",
+     "date": "2026-12-12T19:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN+",
+     "away": {
+      "id": "2275",
+      "abbr": "HOF",
+      "name": "Hofstra Pride",
+      "short": "Hofstra",
+      "loc": "Hofstra",
+      "rank": null,
+      "score": "63",
+      "record": "4-8"
+     },
+     "home": {
+      "id": "2514",
+      "abbr": "QUIN",
+      "name": "Quinnipiac Bobcats",
+      "short": "Quinnipiac",
+      "loc": "Quinnipiac",
+      "rank": null,
+      "score": "66",
+      "record": "4-7"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   }
@@ -3800,15 +3800,15 @@
    "title": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
    "outcomes": [
     {
-     "label": "Map 1 Winner",
-     "pct": 77
+     "label": "Map 1 Total Rounds: Over/Under 21.5",
+     "pct": 100
     },
     {
-     "label": "Match Winner",
-     "pct": 76
+     "label": "Map 1 Rounds Handicap: THE ONE (-3.5) vs G2 (+3.5)",
+     "pct": 100
     }
    ],
-   "volume24h": 3766023
+   "volume24h": 5615451
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3822,7 +3822,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 1319398
+   "volume24h": 1252082
   },
   {
    "title": "Next French Presidential Election",
@@ -3836,7 +3836,17 @@
      "pct": 36
     }
    ],
-   "volume24h": 982332
+   "volume24h": 994803
+  },
+  {
+   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+   "outcomes": [
+    {
+     "label": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez Game Spread +/-3.5",
+     "pct": 50
+    }
+   ],
+   "volume24h": 963387
   },
   {
    "title": "Fed Decision in January?",
@@ -3850,17 +3860,21 @@
      "pct": 24
     }
    ],
-   "volume24h": 972200
+   "volume24h": 939349
   },
   {
-   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+   "title": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
    "outcomes": [
     {
-     "label": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez Game Spread +/-3.5",
-     "pct": 50
+     "label": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok Set 1 Winner",
+     "pct": 100
+    },
+    {
+     "label": "Yes",
+     "pct": 66
     }
    ],
-   "volume24h": 964442
+   "volume24h": 896730
   },
   {
    "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
@@ -3874,7 +3888,7 @@
      "pct": 52
     }
    ],
-   "volume24h": 761410
+   "volume24h": 782463
   },
   {
    "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
@@ -3888,153 +3902,252 @@
      "pct": 33
     }
    ],
-   "volume24h": 649680
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 45,000",
-     "pct": 60
-    },
-    {
-     "label": "↑ 55,000",
-     "pct": 32
-    }
-   ],
-   "volume24h": 637400
+   "volume24h": 649646
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "When will Texas enact a state income tax?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 14
+    },
+    {
+     "label": "Before 2029",
+     "pct": 7
+    }
+   ],
+   "volume24h": 43138
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 18125
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 32
+    },
+    {
+     "label": "Zendaya",
+     "pct": 18
+    }
+   ],
+   "volume24h": 8461
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 72
+    },
+    {
+     "label": "Before 2035",
+     "pct": 68
+    }
+   ],
+   "volume24h": 6666
+  },
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    },
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 80
+    }
+   ],
+   "volume24h": 4943
+  },
+  {
+   "title": "When will all Millennium Prize Problems be solved?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 78
+    },
+    {
+     "label": "Before 2040",
+     "pct": 71
+    }
+   ],
+   "volume24h": 3875
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 18
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 3528
+  },
+  {
+   "title": "Will the RSA-2048 challenge number be factored?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 70
+    },
+    {
+     "label": "Before 2032",
+     "pct": 63
+    }
+   ],
+   "volume24h": 3304
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-13T06:50:59.053Z",
+  "generatedAt": "2026-12-13T07:50:49.843Z",
   "hours": [
-   {
-    "t": "2026-12-12T22:00:00-08:00",
-    "temp": 42,
-    "pop": 73,
-    "text": "Light Rain Likely",
-    "wind": "12 mph S"
-   },
    {
     "t": "2026-12-12T23:00:00-08:00",
     "temp": 43,
-    "pop": 76,
-    "text": "Light Rain",
-    "wind": "13 mph S"
-   },
-   {
-    "t": "2026-12-13T00:00:00-08:00",
-    "temp": 44,
-    "pop": 77,
-    "text": "Light Rain",
-    "wind": "14 mph S"
-   },
-   {
-    "t": "2026-12-13T01:00:00-08:00",
-    "temp": 44,
-    "pop": 63,
-    "text": "Light Rain Likely",
-    "wind": "15 mph S"
-   },
-   {
-    "t": "2026-12-13T02:00:00-08:00",
-    "temp": 45,
-    "pop": 57,
-    "text": "Light Rain Likely",
-    "wind": "15 mph S"
-   },
-   {
-    "t": "2026-12-13T03:00:00-08:00",
-    "temp": 46,
-    "pop": 61,
-    "text": "Light Rain Likely",
-    "wind": "14 mph S"
-   },
-   {
-    "t": "2026-12-13T04:00:00-08:00",
-    "temp": 46,
-    "pop": 70,
-    "text": "Light Rain Likely",
-    "wind": "13 mph S"
-   },
-   {
-    "t": "2026-12-13T05:00:00-08:00",
-    "temp": 46,
-    "pop": 67,
+    "pop": 58,
     "text": "Light Rain Likely",
     "wind": "10 mph S"
    },
    {
+    "t": "2026-12-13T00:00:00-08:00",
+    "temp": 44,
+    "pop": 42,
+    "text": "Chance Light Rain",
+    "wind": "12 mph S"
+   },
+   {
+    "t": "2026-12-13T01:00:00-08:00",
+    "temp": 44,
+    "pop": 40,
+    "text": "Chance Light Rain",
+    "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-13T02:00:00-08:00",
+    "temp": 45,
+    "pop": 40,
+    "text": "Chance Light Rain",
+    "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-13T03:00:00-08:00",
+    "temp": 46,
+    "pop": 49,
+    "text": "Chance Light Rain",
+    "wind": "12 mph S"
+   },
+   {
+    "t": "2026-12-13T04:00:00-08:00",
+    "temp": 46,
+    "pop": 46,
+    "text": "Chance Light Rain",
+    "wind": "10 mph S"
+   },
+   {
+    "t": "2026-12-13T05:00:00-08:00",
+    "temp": 46,
+    "pop": 51,
+    "text": "Chance Light Rain",
+    "wind": "9 mph S"
+   },
+   {
     "t": "2026-12-13T06:00:00-08:00",
     "temp": 47,
-    "pop": 71,
+    "pop": 60,
     "text": "Light Rain Likely",
-    "wind": "9 mph S"
+    "wind": "8 mph S"
    },
    {
     "t": "2026-12-13T07:00:00-08:00",
     "temp": 47,
-    "pop": 67,
+    "pop": 70,
     "text": "Light Rain Likely",
-    "wind": "8 mph SSW"
+    "wind": "7 mph S"
    },
    {
     "t": "2026-12-13T08:00:00-08:00",
     "temp": 47,
     "pop": 67,
     "text": "Light Rain Likely",
-    "wind": "6 mph SSW"
+    "wind": "6 mph S"
    },
    {
     "t": "2026-12-13T09:00:00-08:00",
     "temp": 46,
-    "pop": 83,
-    "text": "Light Rain",
-    "wind": "5 mph S"
+    "pop": 66,
+    "text": "Light Rain Likely",
+    "wind": "6 mph S"
    },
    {
     "t": "2026-12-13T10:00:00-08:00",
     "temp": 46,
-    "pop": 96,
-    "text": "Light Rain",
-    "wind": "5 mph S"
+    "pop": 62,
+    "text": "Light Rain Likely",
+    "wind": "6 mph S"
    },
    {
     "t": "2026-12-13T11:00:00-08:00",
-    "temp": 46,
-    "pop": 94,
-    "text": "Light Rain",
+    "temp": 47,
+    "pop": 58,
+    "text": "Light Rain Likely",
     "wind": "5 mph S"
    },
    {
     "t": "2026-12-13T12:00:00-08:00",
     "temp": 47,
-    "pop": 86,
+    "pop": 78,
     "text": "Light Rain",
-    "wind": "5 mph SE"
+    "wind": "3 mph S"
    },
    {
     "t": "2026-12-13T13:00:00-08:00",
     "temp": 47,
     "pop": 83,
     "text": "Light Rain",
-    "wind": "3 mph ESE"
+    "wind": "3 mph S"
    },
    {
     "t": "2026-12-13T14:00:00-08:00",
     "temp": 48,
-    "pop": 72,
-    "text": "Light Rain Likely",
-    "wind": "3 mph ESE"
+    "pop": 83,
+    "text": "Light Rain",
+    "wind": "2 mph S"
    },
    {
     "t": "2026-12-13T15:00:00-08:00",
     "temp": 48,
-    "pop": 79,
+    "pop": 84,
     "text": "Light Rain",
-    "wind": "2 mph ESE"
+    "wind": "2 mph S"
+   },
+   {
+    "t": "2026-12-13T16:00:00-08:00",
+    "temp": 48,
+    "pop": 73,
+    "text": "Light Rain Likely",
+    "wind": "2 mph S"
    }
   ],
   "periods": [
