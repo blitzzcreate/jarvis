@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T13:50:45.163Z",
+ "generatedAt": "2026-12-13T14:50:45.161Z",
  "sports": [
   {
    "league": "NFL",
@@ -31,7 +31,7 @@
       "record": "8-4"
      },
      "line": "KC -2.5",
-     "total": 48.5,
+     "total": 49.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -39,16 +39,16 @@
      },
      "totalMove": {
       "open": 48.5,
-      "close": 48.5
+      "close": 49.5
      },
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-143"
+       "close": "-141"
       },
       "home": {
        "open": "-115",
-       "close": "+121"
+       "close": "+119"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+280",
-       "close": "+420"
+       "close": "+378"
       },
       "home": {
        "open": "-355",
-       "close": "-558"
+       "close": "-491"
       }
      }
     },
@@ -188,11 +188,11 @@
      "ml": {
       "away": {
        "open": "-245",
-       "close": "-1760"
+       "close": "-2200"
       },
       "home": {
        "open": "+200",
-       "close": "+960"
+       "close": "+1080"
       }
      }
     },
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "-245",
-       "close": "-161"
+       "close": "-173"
       },
       "home": {
        "open": "+200",
-       "close": "+136"
+       "close": "+146"
       }
      }
     },
@@ -271,7 +271,7 @@
       "record": "4-8"
      },
      "line": "PHI -3",
-     "total": 42.5,
+     "total": 41.5,
      "book": "DraftKings",
      "spread": {
       "open": -5.5,
@@ -279,16 +279,16 @@
      },
      "totalMove": {
       "open": 46.5,
-      "close": 42.5
+      "close": 41.5
      },
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+127"
+       "close": "+126"
       },
       "home": {
        "open": "-245",
-       "close": "-150"
+       "close": "-149"
       }
      }
     },
@@ -367,7 +367,7 @@
       "record": "6-6"
      },
      "line": "CAR -5.5",
-     "total": 44.5,
+     "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -375,16 +375,16 @@
      },
      "totalMove": {
       "open": 43.5,
-      "close": 44.5
+      "close": 45.5
      },
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+213"
+       "close": "+214"
       },
       "home": {
        "open": "-142",
-       "close": "-258"
+       "close": "-260"
       }
      }
     },
@@ -476,11 +476,11 @@
      "ml": {
       "away": {
        "open": "-245",
-       "close": "+144"
+       "close": "+141"
       },
       "home": {
        "open": "+200",
-       "close": "-171"
+       "close": "-168"
       }
      }
     },
@@ -620,11 +620,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "-150"
+       "close": "-145"
       },
       "home": {
        "open": "-120",
-       "close": "+127"
+       "close": "+122"
       }
      }
     },
@@ -705,7 +705,7 @@
       },
       "home": {
        "open": "-166",
-       "close": "-299"
+       "close": "-300"
       }
      }
     }
@@ -3800,15 +3800,15 @@
    "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
    "outcomes": [
     {
-     "label": "Map 3 Winner",
+     "label": "O/U 3.5 Games",
      "pct": 100
     },
     {
-     "label": "O/U 3.5 Games",
+     "label": "Map Handicap: FURIA (-1.5) vs Natus Vincere (+1.5)",
      "pct": 100
     }
    ],
-   "volume24h": 15692930
+   "volume24h": 21157731
   },
   {
    "title": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
@@ -3818,11 +3818,25 @@
      "pct": 100
     },
     {
-     "label": "O/U 2.5 Games",
+     "label": "Match Winner",
      "pct": 100
     }
    ],
-   "volume24h": 2493069
+   "volume24h": 3745758
+  },
+  {
+   "title": "Arsenal FC vs. AFC Bournemouth",
+   "outcomes": [
+    {
+     "label": "Arsenal FC",
+     "pct": 53
+    },
+    {
+     "label": "Draw (Arsenal FC vs. AFC Bournemouth)",
+     "pct": 32
+    }
+   ],
+   "volume24h": 1461611
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3836,7 +3850,21 @@
      "pct": 10
     }
    ],
-   "volume24h": 1288867
+   "volume24h": 1303222
+  },
+  {
+   "title": "Fed Decision in January?",
+   "outcomes": [
+    {
+     "label": "25 bps increase",
+     "pct": 76
+    },
+    {
+     "label": "No change",
+     "pct": 23
+    }
+   ],
+   "volume24h": 1060758
   },
   {
    "title": "Next French Presidential Election",
@@ -3850,45 +3878,7 @@
      "pct": 35
     }
    ],
-   "volume24h": 984369
-  },
-  {
-   "title": "Fed Decision in January?",
-   "outcomes": [
-    {
-     "label": "25 bps increase",
-     "pct": 75
-    },
-    {
-     "label": "No change",
-     "pct": 24
-    }
-   ],
-   "volume24h": 975290
-  },
-  {
-   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
-   "outcomes": [
-    {
-     "label": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez Game Spread +/-3.5",
-     "pct": 50
-    }
-   ],
-   "volume24h": 960943
-  },
-  {
-   "title": "SS Lazio vs. AS Roma",
-   "outcomes": [
-    {
-     "label": "SS Lazio",
-     "pct": 100
-    },
-    {
-     "label": "Draw (SS Lazio vs. AS Roma)",
-     "pct": 0
-    }
-   ],
-   "volume24h": 770852
+   "volume24h": 988822
   },
   {
    "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
@@ -3902,7 +3892,21 @@
      "pct": 34
     }
    ],
-   "volume24h": 649518
+   "volume24h": 645224
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 45,000",
+     "pct": 67
+    },
+    {
+     "label": "↑ 55,000",
+     "pct": 28
+    }
+   ],
+   "volume24h": 615235
   }
  ],
  "kalshi": [
@@ -3932,7 +3936,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 17324
+   "volume24h": 17431
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
@@ -3943,10 +3947,10 @@
     },
     {
      "label": "Zendaya",
-     "pct": 18
+     "pct": 19
     }
    ],
-   "volume24h": 11082
+   "volume24h": 11129
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3960,7 +3964,7 @@
      "pct": 68
     }
    ],
-   "volume24h": 8905
+   "volume24h": 9234
   },
   {
    "title": "When will any company achieve AGI?",
@@ -3974,7 +3978,7 @@
      "pct": 80
     }
    ],
-   "volume24h": 5230
+   "volume24h": 5259
   },
   {
    "title": "When will all Millennium Prize Problems be solved?",
@@ -4002,34 +4006,27 @@
      "pct": 14
     }
    ],
-   "volume24h": 3585
+   "volume24h": 3843
   },
   {
    "title": "Will the RSA-2048 challenge number be factored?",
    "outcomes": [
     {
-     "label": "Before 2035",
-     "pct": 70
+     "label": "Before 2032",
+     "pct": 90
     },
     {
-     "label": "Before 2032",
-     "pct": 63
+     "label": "Before 2030",
+     "pct": 78
     }
    ],
-   "volume24h": 3249
+   "volume24h": 3556
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-13T13:50:46.549Z",
+  "generatedAt": "2026-12-13T14:50:46.691Z",
   "hours": [
-   {
-    "t": "2026-12-13T05:00:00-08:00",
-    "temp": 46,
-    "pop": 51,
-    "text": "Chance Light Rain",
-    "wind": "9 mph S"
-   },
    {
     "t": "2026-12-13T06:00:00-08:00",
     "temp": 47,
@@ -4148,22 +4145,18 @@
     "pop": 30,
     "text": "Chance Light Rain",
     "wind": "6 mph S"
+   },
+   {
+    "t": "2026-12-13T23:00:00-08:00",
+    "temp": 49,
+    "pop": 29,
+    "text": "Chance Light Rain",
+    "wind": "7 mph SSW"
    }
   ],
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-13T04:00:00-08:00",
-    "end": "2026-12-13T06:00:00-08:00",
-    "isDay": false,
-    "temp": 41,
-    "pop": 51,
-    "wind": "10 mph S",
-    "short": "Chance Light Rain",
-    "detail": "A chance of rain. Cloudy. Low around 41, with temperatures rising to around 46 overnight. South wind around 10 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
-   },
-   {
-    "name": "Sunday",
+    "name": "Today",
     "start": "2026-12-13T06:00:00-08:00",
     "end": "2026-12-13T18:00:00-08:00",
     "isDay": true,
@@ -4174,7 +4167,7 @@
     "detail": "Rain. Cloudy, with a high near 49. South wind 2 to 8 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
-    "name": "Sunday Night",
+    "name": "Tonight",
     "start": "2026-12-13T18:00:00-08:00",
     "end": "2026-12-14T06:00:00-08:00",
     "isDay": false,
@@ -4215,7 +4208,7 @@
     "pop": 17,
     "wind": "2 to 7 mph S",
     "short": "Slight Chance Light Rain then Mostly Sunny",
-    "detail": "A slight chance of rain before 10am. Mostly sunny, with a high near 50. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "A slight chance of rain before 10am. Mostly sunny, with a high near 50. South wind 2 to 7 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Tuesday Night",
@@ -4238,6 +4231,17 @@
     "wind": "3 mph SE",
     "short": "Light Rain Likely",
     "detail": "Rain likely after 10am. Mostly cloudy, with a high near 49."
+   },
+   {
+    "name": "Wednesday Night",
+    "start": "2026-12-16T18:00:00-08:00",
+    "end": "2026-12-17T06:00:00-08:00",
+    "isDay": false,
+    "temp": 44,
+    "pop": 70,
+    "wind": "3 to 10 mph SSE",
+    "short": "Light Rain Likely",
+    "detail": "Rain likely. Mostly cloudy, with a low around 44."
    }
   ]
  }
