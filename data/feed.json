@@ -1,311 +1,14 @@
 {
- "generatedAt": "2026-12-13T20:50:46.992Z",
+ "generatedAt": "2026-12-13T21:50:45.937Z",
  "sports": [
   {
    "league": "NFL",
    "games": [
     {
-     "id": "401873119",
-     "date": "2026-12-13T18:00Z",
-     "state": "in",
-     "detail": "3:53 - 4th",
-     "tv": "Fox",
-     "away": {
-      "id": "12",
-      "abbr": "KC",
-      "name": "Kansas City Chiefs",
-      "short": "Chiefs",
-      "loc": "Kansas City",
-      "rank": null,
-      "score": "20",
-      "record": "9-3"
-     },
-     "home": {
-      "id": "4",
-      "abbr": "CIN",
-      "name": "Cincinnati Bengals",
-      "short": "Bengals",
-      "loc": "Cincinnati",
-      "rank": null,
-      "score": "23",
-      "record": "8-4"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873110",
-     "date": "2026-12-13T18:00Z",
-     "state": "in",
-     "detail": "1:57 - 4th",
-     "tv": "CBS",
-     "away": {
-      "id": "1",
-      "abbr": "ATL",
-      "name": "Atlanta Falcons",
-      "short": "Falcons",
-      "loc": "Atlanta",
-      "rank": null,
-      "score": "13",
-      "record": "3-9"
-     },
-     "home": {
-      "id": "5",
-      "abbr": "CLE",
-      "name": "Cleveland Browns",
-      "short": "Browns",
-      "loc": "Cleveland",
-      "rank": null,
-      "score": "27",
-      "record": "7-5"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873117",
-     "date": "2026-12-13T18:00Z",
-     "state": "in",
-     "detail": "3:53 - 4th",
-     "tv": "Fox",
-     "away": {
-      "id": "10",
-      "abbr": "TEN",
-      "name": "Tennessee Titans",
-      "short": "Titans",
-      "loc": "Tennessee",
-      "rank": null,
-      "score": "17",
-      "record": "2-10"
-     },
-     "home": {
-      "id": "8",
-      "abbr": "DET",
-      "name": "Detroit Lions",
-      "short": "Lions",
-      "loc": "Detroit",
-      "rank": null,
-      "score": "31",
-      "record": "9-3"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873111",
-     "date": "2026-12-13T18:00Z",
-     "state": "in",
-     "detail": "4:46 - 4th",
-     "tv": "CBS",
-     "away": {
-      "id": "3",
-      "abbr": "CHI",
-      "name": "Chicago Bears",
-      "short": "Bears",
-      "loc": "Chicago",
-      "rank": null,
-      "score": "26",
-      "record": "10-2"
-     },
-     "home": {
-      "id": "15",
-      "abbr": "MIA",
-      "name": "Miami Dolphins",
-      "short": "Dolphins",
-      "loc": "Miami",
-      "rank": null,
-      "score": "20",
-      "record": "1-11"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873112",
-     "date": "2026-12-13T18:00Z",
-     "state": "in",
-     "detail": "7:03 - 4th",
-     "tv": "CBS",
-     "away": {
-      "id": "7",
-      "abbr": "DEN",
-      "name": "Denver Broncos",
-      "short": "Broncos",
-      "loc": "Denver",
-      "rank": null,
-      "score": "13",
-      "record": "9-3"
-     },
-     "home": {
-      "id": "20",
-      "abbr": "NYJ",
-      "name": "New York Jets",
-      "short": "Jets",
-      "loc": "New York",
-      "rank": null,
-      "score": "15",
-      "record": "4-8"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873114",
-     "date": "2026-12-13T18:00Z",
-     "state": "in",
-     "detail": "End of 4th",
-     "tv": "Fox",
-     "away": {
-      "id": "11",
-      "abbr": "IND",
-      "name": "Indianapolis Colts",
-      "short": "Colts",
-      "loc": "Indianapolis",
-      "rank": null,
-      "score": "27",
-      "record": "3-9"
-     },
-     "home": {
-      "id": "21",
-      "abbr": "PHI",
-      "name": "Philadelphia Eagles",
-      "short": "Eagles",
-      "loc": "Philadelphia",
-      "rank": null,
-      "score": "0",
-      "record": "4-8"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873113",
-     "date": "2026-12-13T18:00Z",
-     "state": "in",
-     "detail": "1:27 - 4th",
-     "tv": "CBS",
-     "away": {
-      "id": "34",
-      "abbr": "HOU",
-      "name": "Houston Texans",
-      "short": "Texans",
-      "loc": "Houston",
-      "rank": null,
-      "score": "19",
-      "record": "5-7"
-     },
-     "home": {
-      "id": "28",
-      "abbr": "WSH",
-      "name": "Washington Commanders",
-      "short": "Commanders",
-      "loc": "Washington",
-      "rank": null,
-      "score": "19",
-      "record": "5-6-1"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873115",
-     "date": "2026-12-13T18:00Z",
-     "state": "in",
-     "detail": "7:27 - 4th",
-     "tv": "CBS",
-     "away": {
-      "id": "18",
-      "abbr": "NO",
-      "name": "New Orleans Saints",
-      "short": "Saints",
-      "loc": "New Orleans",
-      "rank": null,
-      "score": "35",
-      "record": "3-9"
-     },
-     "home": {
-      "id": "29",
-      "abbr": "CAR",
-      "name": "Carolina Panthers",
-      "short": "Panthers",
-      "loc": "Carolina",
-      "rank": null,
-      "score": "45",
-      "record": "6-6"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873116",
-     "date": "2026-12-13T18:00Z",
-     "state": "in",
-     "detail": "8:18 - 4th",
-     "tv": "Fox",
-     "away": {
-      "id": "27",
-      "abbr": "TB",
-      "name": "Tampa Bay Buccaneers",
-      "short": "Buccaneers",
-      "loc": "Tampa Bay",
-      "rank": null,
-      "score": "21",
-      "record": "4-8"
-     },
-     "home": {
-      "id": "33",
-      "abbr": "BAL",
-      "name": "Baltimore Ravens",
-      "short": "Ravens",
-      "loc": "Baltimore",
-      "rank": null,
-      "score": "30",
-      "record": "4-8"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401873118",
      "date": "2026-12-13T21:05Z",
-     "state": "pre",
-     "detail": "12/13 - 4:05 PM EST",
+     "state": "in",
+     "detail": "13:07 - 2nd",
      "tv": "CBS",
      "away": {
       "id": "24",
@@ -314,7 +17,7 @@
       "short": "Chargers",
       "loc": "Los Angeles",
       "rank": null,
-      "score": "0",
+      "score": "14",
       "record": "1-11"
      },
      "home": {
@@ -324,36 +27,21 @@
       "short": "Raiders",
       "loc": "Las Vegas",
       "rank": null,
-      "score": "0",
+      "score": "6",
       "record": "5-7"
      },
-     "line": "LV -3",
-     "total": 43.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 5.5,
-      "close": -3
-     },
-     "totalMove": {
-      "open": 43.5,
-      "close": 43.5
-     },
-     "ml": {
-      "away": {
-       "open": "-245",
-       "close": "+141"
-      },
-      "home": {
-       "open": "+200",
-       "close": "-168"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401873120",
      "date": "2026-12-13T21:25Z",
-     "state": "pre",
-     "detail": "12/13 - 4:25 PM EST",
+     "state": "in",
+     "detail": "4:15 - 1st",
      "tv": "Fox",
      "away": {
       "id": "14",
@@ -362,7 +50,7 @@
       "short": "Rams",
       "loc": "Los Angeles",
       "rank": null,
-      "score": "0",
+      "score": "3",
       "record": "7-5"
      },
      "home": {
@@ -372,36 +60,21 @@
       "short": "49ers",
       "loc": "San Francisco",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "11-1"
      },
-     "line": "SF -4.5",
-     "total": 46.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 1.5,
-      "close": -4.5
-     },
-     "totalMove": {
-      "open": 49.5,
-      "close": 46.5
-     },
-     "ml": {
-      "away": {
-       "open": "-120",
-       "close": "+197"
-      },
-      "home": {
-       "open": "+100",
-       "close": "-238"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401873121",
      "date": "2026-12-13T21:25Z",
-     "state": "pre",
-     "detail": "12/13 - 4:25 PM EST",
+     "state": "in",
+     "detail": "4:17 - 1st",
      "tv": "Fox",
      "away": {
       "id": "19",
@@ -420,30 +93,312 @@
       "short": "Seahawks",
       "loc": "Seattle",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "7-5"
      },
-     "line": "SEA -9.5",
-     "total": 39.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -7.5,
-      "close": -9.5
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873119",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "Fox",
+     "away": {
+      "id": "12",
+      "abbr": "KC",
+      "name": "Kansas City Chiefs",
+      "short": "Chiefs",
+      "loc": "Kansas City",
+      "rank": null,
+      "score": "20",
+      "record": "9-4"
      },
-     "totalMove": {
-      "open": 45.5,
-      "close": 39.5
+     "home": {
+      "id": "4",
+      "abbr": "CIN",
+      "name": "Cincinnati Bengals",
+      "short": "Bengals",
+      "loc": "Cincinnati",
+      "rank": null,
+      "score": "30",
+      "record": "9-4"
      },
-     "ml": {
-      "away": {
-       "open": "+280",
-       "close": "+363"
-      },
-      "home": {
-       "open": "-355",
-       "close": "-469"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873110",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "CBS",
+     "away": {
+      "id": "1",
+      "abbr": "ATL",
+      "name": "Atlanta Falcons",
+      "short": "Falcons",
+      "loc": "Atlanta",
+      "rank": null,
+      "score": "13",
+      "record": "3-10"
+     },
+     "home": {
+      "id": "5",
+      "abbr": "CLE",
+      "name": "Cleveland Browns",
+      "short": "Browns",
+      "loc": "Cleveland",
+      "rank": null,
+      "score": "27",
+      "record": "8-5"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873117",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "Fox",
+     "away": {
+      "id": "10",
+      "abbr": "TEN",
+      "name": "Tennessee Titans",
+      "short": "Titans",
+      "loc": "Tennessee",
+      "rank": null,
+      "score": "24",
+      "record": "2-11"
+     },
+     "home": {
+      "id": "8",
+      "abbr": "DET",
+      "name": "Detroit Lions",
+      "short": "Lions",
+      "loc": "Detroit",
+      "rank": null,
+      "score": "31",
+      "record": "10-3"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873111",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "CBS",
+     "away": {
+      "id": "3",
+      "abbr": "CHI",
+      "name": "Chicago Bears",
+      "short": "Bears",
+      "loc": "Chicago",
+      "rank": null,
+      "score": "29",
+      "record": "11-2"
+     },
+     "home": {
+      "id": "15",
+      "abbr": "MIA",
+      "name": "Miami Dolphins",
+      "short": "Dolphins",
+      "loc": "Miami",
+      "rank": null,
+      "score": "23",
+      "record": "1-12"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873112",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "CBS",
+     "away": {
+      "id": "7",
+      "abbr": "DEN",
+      "name": "Denver Broncos",
+      "short": "Broncos",
+      "loc": "Denver",
+      "rank": null,
+      "score": "24",
+      "record": "10-3"
+     },
+     "home": {
+      "id": "20",
+      "abbr": "NYJ",
+      "name": "New York Jets",
+      "short": "Jets",
+      "loc": "New York",
+      "rank": null,
+      "score": "22",
+      "record": "4-9"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873114",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "Fox",
+     "away": {
+      "id": "11",
+      "abbr": "IND",
+      "name": "Indianapolis Colts",
+      "short": "Colts",
+      "loc": "Indianapolis",
+      "rank": null,
+      "score": "27",
+      "record": "4-9"
+     },
+     "home": {
+      "id": "21",
+      "abbr": "PHI",
+      "name": "Philadelphia Eagles",
+      "short": "Eagles",
+      "loc": "Philadelphia",
+      "rank": null,
+      "score": "0",
+      "record": "4-9"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873113",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final/OT",
+     "tv": "CBS",
+     "away": {
+      "id": "34",
+      "abbr": "HOU",
+      "name": "Houston Texans",
+      "short": "Texans",
+      "loc": "Houston",
+      "rank": null,
+      "score": "19",
+      "record": "5-8"
+     },
+     "home": {
+      "id": "28",
+      "abbr": "WSH",
+      "name": "Washington Commanders",
+      "short": "Commanders",
+      "loc": "Washington",
+      "rank": null,
+      "score": "22",
+      "record": "6-6-1"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873115",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "CBS",
+     "away": {
+      "id": "18",
+      "abbr": "NO",
+      "name": "New Orleans Saints",
+      "short": "Saints",
+      "loc": "New Orleans",
+      "rank": null,
+      "score": "35",
+      "record": "3-10"
+     },
+     "home": {
+      "id": "29",
+      "abbr": "CAR",
+      "name": "Carolina Panthers",
+      "short": "Panthers",
+      "loc": "Carolina",
+      "rank": null,
+      "score": "52",
+      "record": "7-6"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873116",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "Fox",
+     "away": {
+      "id": "27",
+      "abbr": "TB",
+      "name": "Tampa Bay Buccaneers",
+      "short": "Buccaneers",
+      "loc": "Tampa Bay",
+      "rank": null,
+      "score": "33",
+      "record": "5-8"
+     },
+     "home": {
+      "id": "33",
+      "abbr": "BAL",
+      "name": "Baltimore Ravens",
+      "short": "Ravens",
+      "loc": "Baltimore",
+      "rank": null,
+      "score": "32",
+      "record": "4-9"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401873122",
@@ -583,7 +538,7 @@
      "id": "401910098",
      "date": "2026-12-13T20:00Z",
      "state": "in",
-     "detail": "6:50 - 2nd",
+     "detail": "39.6 - 3rd",
      "tv": "DAZN (YES)",
      "away": {
       "id": "2",
@@ -592,7 +547,7 @@
       "short": "Celtics",
       "loc": "Boston",
       "rank": null,
-      "score": "34",
+      "score": "85",
       "record": "16-8"
      },
      "home": {
@@ -602,7 +557,7 @@
       "short": "Nets",
       "loc": "Brooklyn",
       "rank": null,
-      "score": "39",
+      "score": "75",
       "record": "8-15"
      },
      "line": "",
@@ -616,7 +571,7 @@
      "id": "401910099",
      "date": "2026-12-13T20:30Z",
      "state": "in",
-     "detail": "7:16 - 1st",
+     "detail": "Halftime",
      "tv": "KSBI, Thunder App",
      "away": {
       "id": "28",
@@ -625,7 +580,7 @@
       "short": "Raptors",
       "loc": "Toronto",
       "rank": null,
-      "score": "14",
+      "score": "54",
       "record": "10-13"
      },
      "home": {
@@ -635,7 +590,7 @@
       "short": "Thunder",
       "loc": "Oklahoma City",
       "rank": null,
-      "score": "12",
+      "score": "59",
       "record": "12-12"
      },
      "line": "",
@@ -672,7 +627,7 @@
       "record": "9-15"
      },
      "line": "DET -1.5",
-     "total": 216.5,
+     "total": 215.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -680,7 +635,7 @@
      },
      "totalMove": {
       "open": 216.5,
-      "close": 216.5
+      "close": 215.5
      },
      "ml": {
       "away": {
@@ -781,11 +736,11 @@
      "ml": {
       "away": {
        "open": "+214",
-       "close": "+228"
+       "close": "+200"
       },
       "home": {
        "open": "-260",
-       "close": "-279"
+       "close": "-243"
       }
      }
     },
@@ -816,7 +771,7 @@
       "record": "3-20"
      },
      "line": "NO -4.5",
-     "total": 230.5,
+     "total": 229.5,
      "book": "DraftKings",
      "spread": {
       "open": 4.5,
@@ -824,16 +779,16 @@
      },
      "totalMove": {
       "open": 229.5,
-      "close": 230.5
+      "close": 229.5
      },
      "ml": {
       "away": {
        "open": "-176",
-       "close": "-179"
+       "close": "-185"
       },
       "home": {
        "open": "+147",
-       "close": "+150"
+       "close": "+155"
       }
      }
     }
@@ -2413,7 +2368,7 @@
      "id": "401921705",
      "date": "2026-12-13T20:30Z",
      "state": "in",
-     "detail": "13:02 - 1st",
+     "detail": "16:54 - 2nd",
      "tv": "ESPN",
      "away": {
       "id": "99",
@@ -2422,7 +2377,7 @@
       "short": "LSU",
       "loc": "LSU",
       "rank": 14,
-      "score": "10",
+      "score": "41",
       "record": "10-0"
      },
      "home": {
@@ -2432,41 +2387,8 @@
       "short": "Houston",
       "loc": "Houston",
       "rank": 1,
-      "score": "12",
+      "score": "39",
       "record": "11-0"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401921136",
-     "date": "2026-12-13T19:00Z",
-     "state": "in",
-     "detail": "6:26 - 2nd",
-     "tv": "ESPN2",
-     "away": {
-      "id": "30",
-      "abbr": "USC",
-      "name": "USC Trojans",
-      "short": "USC",
-      "loc": "USC",
-      "rank": 22,
-      "score": "54",
-      "record": "10-1"
-     },
-     "home": {
-      "id": "2641",
-      "abbr": "TTU",
-      "name": "Texas Tech Red Raiders",
-      "short": "Texas Tech",
-      "loc": "Texas Tech",
-      "rank": 8,
-      "score": "54",
-      "record": "8-1"
      },
      "line": "",
      "total": null,
@@ -2524,6 +2446,39 @@
      }
     },
     {
+     "id": "401921136",
+     "date": "2026-12-13T19:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN2",
+     "away": {
+      "id": "30",
+      "abbr": "USC",
+      "name": "USC Trojans",
+      "short": "USC",
+      "loc": "USC",
+      "rank": 22,
+      "score": "69",
+      "record": "11-1"
+     },
+     "home": {
+      "id": "2641",
+      "abbr": "TTU",
+      "name": "Texas Tech Red Raiders",
+      "short": "Texas Tech",
+      "loc": "Texas Tech",
+      "rank": 8,
+      "score": "63",
+      "record": "8-2"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
      "id": "401920432",
      "date": "2026-12-13T17:00Z",
      "state": "post",
@@ -2557,208 +2512,10 @@
      "ml": null
     },
     {
-     "id": "401926832",
-     "date": "2026-12-13T19:00Z",
-     "state": "in",
-     "detail": "0:01 - 2nd",
-     "tv": "ESPN+",
-     "away": {
-      "id": "2405",
-      "abbr": "MONM",
-      "name": "Monmouth Hawks",
-      "short": "Monmouth",
-      "loc": "Monmouth",
-      "rank": null,
-      "score": "57",
-      "record": "1-9"
-     },
-     "home": {
-      "id": "2523",
-      "abbr": "RMU",
-      "name": "Robert Morris Colonials",
-      "short": "Robert Morris",
-      "loc": "Robert Morris",
-      "rank": null,
-      "score": "76",
-      "record": "2-9"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401924847",
-     "date": "2026-12-13T19:00Z",
-     "state": "in",
-     "detail": "0:17 - 2nd",
-     "tv": "ESPN+",
-     "away": {
-      "id": "2365",
-      "abbr": "MNFD",
-      "name": "Mansfield Mountaineers",
-      "short": "Mansfield",
-      "loc": "Mansfield",
-      "rank": null,
-      "score": "70",
-      "record": ""
-     },
-     "home": {
-      "id": "315",
-      "abbr": "NIA",
-      "name": "Niagara Purple Eagles",
-      "short": "Niagara",
-      "loc": "Niagara",
-      "rank": null,
-      "score": "94",
-      "record": "4-6"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401921171",
-     "date": "2026-12-13T19:00Z",
-     "state": "in",
-     "detail": "3:52 - 2nd",
-     "tv": "ESPN+",
-     "away": {
-      "id": "478",
-      "abbr": "PSAL",
-      "name": "Penn State Altoona Nittany Lions",
-      "short": "PSU Altoona",
-      "loc": "Penn State Altoona",
-      "rank": null,
-      "score": "56",
-      "record": ""
-     },
-     "home": {
-      "id": "325",
-      "abbr": "CLE",
-      "name": "Cleveland State Vikings",
-      "short": "Cleveland St",
-      "loc": "Cleveland State",
-      "rank": null,
-      "score": "79",
-      "record": "5-5"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401912218",
-     "date": "2026-12-13T19:00Z",
-     "state": "in",
-     "detail": "2:02 - 2nd",
-     "tv": "MEAC Network",
-     "away": {
-      "id": "44",
-      "abbr": "AMER",
-      "name": "American University Eagles",
-      "short": "American",
-      "loc": "American University",
-      "rank": null,
-      "score": "71",
-      "record": "6-6"
-     },
-     "home": {
-      "id": "2379",
-      "abbr": "UMES",
-      "name": "Maryland Eastern Shore Hawks",
-      "short": "MD Eastern",
-      "loc": "Maryland Eastern Shore",
-      "rank": null,
-      "score": "42",
-      "record": "2-11"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401906787",
-     "date": "2026-12-13T19:00Z",
-     "state": "in",
-     "detail": "4:16 - 2nd",
-     "tv": "SECN+",
-     "away": {
-      "id": "2010",
-      "abbr": "AAMU",
-      "name": "Alabama A&M Bulldogs",
-      "short": "Alabama A&M",
-      "loc": "Alabama A&M",
-      "rank": null,
-      "score": "50",
-      "record": "5-4"
-     },
-     "home": {
-      "id": "61",
-      "abbr": "UGA",
-      "name": "Georgia Bulldogs",
-      "short": "Georgia",
-      "loc": "Georgia",
-      "rank": null,
-      "score": "86",
-      "record": "7-3"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401929448",
-     "date": "2026-12-13T20:00Z",
-     "state": "in",
-     "detail": "Halftime",
-     "tv": "ESPN+",
-     "away": {
-      "id": "108942",
-      "abbr": "CU",
-      "name": "Carolina University Bruins",
-      "short": "Carolina U",
-      "loc": "Carolina University",
-      "rank": null,
-      "score": "14",
-      "record": ""
-     },
-     "home": {
-      "id": "324",
-      "abbr": "CCU",
-      "name": "Coastal Carolina Chanticleers",
-      "short": "Coastal",
-      "loc": "Coastal Carolina",
-      "rank": null,
-      "score": "45",
-      "record": "5-6"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401925824",
      "date": "2026-12-13T20:00Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "2:19 - 2nd",
      "tv": "ESPN+",
      "away": {
       "id": "2304",
@@ -2767,7 +2524,7 @@
       "short": "Johnson C Smth",
       "loc": "Johnson C. Smith",
       "rank": null,
-      "score": "15",
+      "score": "47",
       "record": ""
      },
      "home": {
@@ -2777,7 +2534,7 @@
       "short": "Charlotte",
       "loc": "Charlotte",
       "rank": null,
-      "score": "41",
+      "score": "95",
       "record": "8-2"
      },
      "line": "",
@@ -2791,7 +2548,7 @@
      "id": "401925053",
      "date": "2026-12-13T20:00Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "3:04 - OT",
      "tv": "",
      "away": {
       "id": "2443",
@@ -2800,7 +2557,7 @@
       "short": "LSU N Orleans",
       "loc": "LSU New Orleans",
       "rank": null,
-      "score": "39",
+      "score": "77",
       "record": "3-7"
      },
      "home": {
@@ -2810,7 +2567,7 @@
       "short": "Grambling",
       "loc": "Grambling",
       "rank": null,
-      "score": "37",
+      "score": "75",
       "record": "5-5"
      },
      "line": "",
@@ -2824,7 +2581,7 @@
      "id": "401921769",
      "date": "2026-12-13T20:00Z",
      "state": "in",
-     "detail": "2:23 - 1st",
+     "detail": "3:54 - 2nd",
      "tv": "ESPN+",
      "away": {
       "id": "2154",
@@ -2833,7 +2590,7 @@
       "short": "Coppin St",
       "loc": "Coppin State",
       "rank": null,
-      "score": "29",
+      "score": "47",
       "record": "3-9"
      },
      "home": {
@@ -2843,7 +2600,7 @@
       "short": "West Virginia",
       "loc": "West Virginia",
       "rank": null,
-      "score": "50",
+      "score": "85",
       "record": "8-2"
      },
      "line": "",
@@ -2857,7 +2614,7 @@
      "id": "401917972",
      "date": "2026-12-13T20:00Z",
      "state": "in",
-     "detail": "4:11 - 1st",
+     "detail": "7:30 - 2nd",
      "tv": "ESPN+",
      "away": {
       "id": "2000",
@@ -2866,7 +2623,7 @@
       "short": "Abilene Chrstn",
       "loc": "Abilene Christian",
       "rank": null,
-      "score": "29",
+      "score": "58",
       "record": "7-4"
      },
      "home": {
@@ -2876,8 +2633,107 @@
       "short": "Utah",
       "loc": "Utah",
       "rank": null,
-      "score": "36",
+      "score": "69",
       "record": "4-5"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401928846",
+     "date": "2026-12-13T21:00Z",
+     "state": "in",
+     "detail": "Halftime",
+     "tv": "ESPN+",
+     "away": {
+      "id": "134939",
+      "abbr": "KSUT",
+      "name": "Kent State Tuscarawas Golden Eagles",
+      "short": "Kent St Tusc",
+      "loc": "Kent State Tuscarawas",
+      "rank": null,
+      "score": "29",
+      "record": ""
+     },
+     "home": {
+      "id": "195",
+      "abbr": "OHIO",
+      "name": "Ohio Bobcats",
+      "short": "Ohio",
+      "loc": "Ohio",
+      "rank": null,
+      "score": "56",
+      "record": "5-3"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401928805",
+     "date": "2026-12-13T21:00Z",
+     "state": "in",
+     "detail": "Halftime",
+     "tv": "ESPN+",
+     "away": {
+      "id": "128438",
+      "abbr": "CLRY",
+      "name": "Cleary University Cougars",
+      "short": "Cleary",
+      "loc": "Cleary University",
+      "rank": null,
+      "score": "27",
+      "record": ""
+     },
+     "home": {
+      "id": "2174",
+      "abbr": "DETM",
+      "name": "Detroit Mercy Titans",
+      "short": "Detroit Mercy",
+      "loc": "Detroit Mercy",
+      "rank": null,
+      "score": "48",
+      "record": "1-8"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401926149",
+     "date": "2026-12-13T21:00Z",
+     "state": "in",
+     "detail": "Halftime",
+     "tv": "ESPN+",
+     "away": {
+      "id": "2880",
+      "abbr": "MOBU",
+      "name": "Missouri Baptist Spartans",
+      "short": "Missouri Bapt",
+      "loc": "Missouri Baptist",
+      "rank": null,
+      "score": "22",
+      "record": ""
+     },
+     "home": {
+      "id": "2565",
+      "abbr": "SIUE",
+      "name": "SIU Edwardsville Cougars",
+      "short": "SIUE",
+      "loc": "SIU Edwardsville",
+      "rank": null,
+      "score": "48",
+      "record": "6-6"
      },
      "line": "",
      "total": null,
@@ -2889,8 +2745,8 @@
     {
      "id": "401920873",
      "date": "2026-12-13T21:00Z",
-     "state": "pre",
-     "detail": "12/13 - 4:00 PM EST",
+     "state": "in",
+     "detail": "0:00 - 1st",
      "tv": "ESPN+",
      "away": {
       "id": "2182",
@@ -2899,7 +2755,7 @@
       "short": "Drexel",
       "loc": "Drexel",
       "rank": null,
-      "score": "0",
+      "score": "34",
       "record": "4-5"
      },
      "home": {
@@ -2909,36 +2765,21 @@
       "short": "NJIT",
       "loc": "NJIT",
       "rank": null,
-      "score": "0",
+      "score": "18",
       "record": "3-10"
      },
-     "line": "DREX -3.5",
-     "total": 134.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 3.5,
-      "close": 3.5
-     },
-     "totalMove": {
-      "open": 133.5,
-      "close": 134.5
-     },
-     "ml": {
-      "away": {
-       "open": "-189",
-       "close": "-177"
-      },
-      "home": {
-       "open": "+156",
-       "close": "+146"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401920801",
      "date": "2026-12-13T21:00Z",
-     "state": "pre",
-     "detail": "12/13 - 4:00 PM EST",
+     "state": "in",
+     "detail": "Halftime",
      "tv": "SECN+",
      "away": {
       "id": "2011",
@@ -2947,7 +2788,7 @@
       "short": "Alabama St",
       "loc": "Alabama State",
       "rank": null,
-      "score": "0",
+      "score": "25",
       "record": "3-7"
      },
      "home": {
@@ -2957,36 +2798,21 @@
       "short": "Auburn",
       "loc": "Auburn",
       "rank": null,
-      "score": "0",
+      "score": "34",
       "record": "6-3"
      },
-     "line": "AUB -36.5",
-     "total": 142.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -35.5,
-      "close": -36.5
-     },
-     "totalMove": {
-      "open": 142.5,
-      "close": 142.5
-     },
-     "ml": {
-      "away": {
-       "open": "+9800",
-       "close": "OFF"
-      },
-      "home": {
-       "open": "OFF",
-       "close": "OFF"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401920712",
      "date": "2026-12-13T21:00Z",
-     "state": "pre",
-     "detail": "12/13 - 4:00 PM EST",
+     "state": "in",
+     "detail": "Halftime",
      "tv": "ESPN+",
      "away": {
       "id": "288",
@@ -2995,7 +2821,7 @@
       "short": "Lipscomb",
       "loc": "Lipscomb",
       "rank": null,
-      "score": "0",
+      "score": "47",
       "record": "5-7"
      },
      "home": {
@@ -3005,36 +2831,21 @@
       "short": "E Kentucky",
       "loc": "Eastern Kentucky",
       "rank": null,
-      "score": "0",
+      "score": "42",
       "record": "5-6"
      },
-     "line": "LIP -1.5",
-     "total": 159.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -1.5,
-      "close": 1.5
-     },
-     "totalMove": {
-      "open": 157.5,
-      "close": 159.5
-     },
-     "ml": {
-      "away": {
-       "open": "+108",
-       "close": "-119"
-      },
-      "home": {
-       "open": "-130",
-       "close": "-101"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401920698",
      "date": "2026-12-13T21:00Z",
-     "state": "pre",
-     "detail": "12/13 - 4:00 PM EST",
+     "state": "in",
+     "detail": "4:26 - 1st",
      "tv": "ESPN+",
      "away": {
       "id": "111",
@@ -3043,7 +2854,7 @@
       "short": "Northeastern",
       "loc": "Northeastern",
       "rank": null,
-      "score": "0",
+      "score": "30",
       "record": "4-7"
      },
      "home": {
@@ -3053,36 +2864,21 @@
       "short": "Vermont",
       "loc": "Vermont",
       "rank": null,
-      "score": "0",
+      "score": "27",
       "record": "4-9"
      },
-     "line": "UVM -3.5",
-     "total": 146.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -3.5,
-      "close": -3.5
-     },
-     "totalMove": {
-      "open": 148.5,
-      "close": 146.5
-     },
-     "ml": {
-      "away": {
-       "open": "+144",
-       "close": "+144"
-      },
-      "home": {
-       "open": "-175",
-       "close": "-175"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401917572",
      "date": "2026-12-13T21:00Z",
-     "state": "pre",
-     "detail": "12/13 - 4:00 PM EST",
+     "state": "in",
+     "detail": "0:33 - 1st",
      "tv": "ESPN+",
      "away": {
       "id": "331",
@@ -3091,7 +2887,7 @@
       "short": "E Washington",
       "loc": "Eastern Washington",
       "rank": null,
-      "score": "0",
+      "score": "50",
       "record": "3-8"
      },
      "home": {
@@ -3101,36 +2897,21 @@
       "short": "Portland",
       "loc": "Portland",
       "rank": null,
-      "score": "0",
+      "score": "31",
       "record": "6-5"
      },
-     "line": "PORT -3.5",
-     "total": 158.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -4.5,
-      "close": -3.5
-     },
-     "totalMove": {
-      "open": 153.5,
-      "close": 158.5
-     },
-     "ml": {
-      "away": {
-       "open": "+144",
-       "close": "+136"
-      },
-      "home": {
-       "open": "-175",
-       "close": "-164"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401921421",
      "date": "2026-12-13T21:30Z",
-     "state": "pre",
-     "detail": "12/13 - 4:30 PM EST",
+     "state": "in",
+     "detail": "15:50 - 1st",
      "tv": "ESPN2",
      "away": {
       "id": "326",
@@ -3139,7 +2920,7 @@
       "short": "Texas St",
       "loc": "Texas State",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "12-1"
      },
      "home": {
@@ -3149,30 +2930,15 @@
       "short": "North Texas",
       "loc": "North Texas",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "7-3"
      },
-     "line": "TXST -3.5",
-     "total": 135.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 1.5,
-      "close": 3.5
-     },
-     "totalMove": {
-      "open": 133.5,
-      "close": 135.5
-     },
-     "ml": {
-      "away": {
-       "open": "-146",
-       "close": "-177"
-      },
-      "home": {
-       "open": "+120",
-       "close": "+146"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401929360",
@@ -3249,7 +3015,7 @@
       "record": "6-5"
      },
      "line": "ILST -13.5",
-     "total": 147.5,
+     "total": 146.5,
      "book": "DraftKings",
      "spread": {
       "open": -11.5,
@@ -3257,7 +3023,7 @@
      },
      "totalMove": {
       "open": 146.5,
-      "close": 147.5
+      "close": 146.5
      },
      "ml": {
       "away": {
@@ -3441,7 +3207,7 @@
       "record": "6-4"
      },
      "line": "IOWA -31.5",
-     "total": 131.5,
+     "total": 132.5,
      "book": "DraftKings",
      "spread": {
       "open": -33.5,
@@ -3449,7 +3215,7 @@
      },
      "totalMove": {
       "open": 132.5,
-      "close": 131.5
+      "close": 132.5
      },
      "ml": {
       "away": {
@@ -3559,30 +3325,30 @@
      }
     },
     {
-     "id": "401928837",
-     "date": "2026-12-13T19:00Z",
+     "id": "401929448",
+     "date": "2026-12-13T20:00Z",
      "state": "post",
      "detail": "Final",
-     "tv": "",
+     "tv": "ESPN+",
      "away": {
-      "id": "341",
-      "abbr": "FSTU",
-      "name": "Frostburg State Bobcats",
-      "short": "Frostburg St",
-      "loc": "Frostburg State",
+      "id": "108942",
+      "abbr": "CU",
+      "name": "Carolina University Bruins",
+      "short": "Carolina U",
+      "loc": "Carolina University",
       "rank": null,
-      "score": "54",
+      "score": "49",
       "record": ""
      },
      "home": {
-      "id": "2006",
-      "abbr": "AKR",
-      "name": "Akron Zips",
-      "short": "Akron",
-      "loc": "Akron",
+      "id": "324",
+      "abbr": "CCU",
+      "name": "Coastal Carolina Chanticleers",
+      "short": "Coastal",
+      "loc": "Coastal Carolina",
       "rank": null,
-      "score": "124",
-      "record": "7-3"
+      "score": "91",
+      "record": "6-6"
      },
      "line": "",
      "total": null,
@@ -3623,6 +3389,105 @@
      "spread": null,
      "totalMove": null,
      "ml": null
+    },
+    {
+     "id": "401921246",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN+, Patriot League TV",
+     "away": {
+      "id": "2426",
+      "abbr": "NAVY",
+      "name": "Navy Midshipmen",
+      "short": "Navy",
+      "loc": "Navy",
+      "rank": null,
+      "score": "76",
+      "record": "7-6"
+     },
+     "home": {
+      "id": "2697",
+      "abbr": "UWF",
+      "name": "West Florida Argonauts",
+      "short": "West Florida",
+      "loc": "West Florida",
+      "rank": null,
+      "score": "73",
+      "record": "4-8"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401920386",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ACCNX",
+     "away": {
+      "id": "2515",
+      "abbr": "RAD",
+      "name": "Radford Highlanders",
+      "short": "Radford",
+      "loc": "Radford",
+      "rank": null,
+      "score": "48",
+      "record": "5-7"
+     },
+     "home": {
+      "id": "259",
+      "abbr": "VT",
+      "name": "Virginia Tech Hokies",
+      "short": "Virginia Tech",
+      "loc": "Virginia Tech",
+      "rank": null,
+      "score": "86",
+      "record": "9-3"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401918983",
+     "date": "2026-12-13T18:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN+",
+     "away": {
+      "id": "151",
+      "abbr": "ECU",
+      "name": "East Carolina Pirates",
+      "short": "East Carolina",
+      "loc": "East Carolina",
+      "rank": null,
+      "score": "62",
+      "record": "5-7"
+     },
+     "home": {
+      "id": "2026",
+      "abbr": "APP",
+      "name": "App State Mountaineers",
+      "short": "App State",
+      "loc": "App State",
+      "rank": null,
+      "score": "89",
+      "record": "8-4"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   }
@@ -3632,127 +3497,229 @@
    "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
    "outcomes": [
     {
-     "label": "Game 1 Winner",
-     "pct": 100
-    },
-    {
      "label": "Game 2 Winner",
      "pct": 100
-    }
-   ],
-   "volume24h": 6683339
-  },
-  {
-   "title": "Colts vs. Eagles",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 100
     },
     {
-     "label": "Spread -1.5",
+     "label": "O/U 3.5 Games",
      "pct": 100
     }
    ],
-   "volume24h": 3100828
-  },
-  {
-   "title": "Broncos vs. Jets",
-   "outcomes": [
-    {
-     "label": "O/U 28.5",
-     "pct": 89
-    },
-    {
-     "label": "4Q O/U 6.5",
-     "pct": 70
-    }
-   ],
-   "volume24h": 2117001
+   "volume24h": 8227667
   },
   {
    "title": "Chiefs vs. Bengals",
    "outcomes": [
     {
-     "label": "O/U 44.5",
-     "pct": 97
-    },
-    {
-     "label": "O/U 46.5",
-     "pct": 96
+     "label": "Bengals Total Touchdowns: O/U 2.5",
+     "pct": 100
     }
    ],
-   "volume24h": 1859566
+   "volume24h": 2268122
   },
   {
-   "title": "Crystal Palace FC vs. Manchester United FC - More Markets",
+   "title": "Pistons vs. Pacers",
    "outcomes": [
     {
-     "label": "O/U 0.5",
-     "pct": 100
+     "label": "1Q O/U 44.5",
+     "pct": 93
     },
     {
-     "label": "O/U 1.5",
-     "pct": 100
+     "label": "1H O/U 96.5",
+     "pct": 90
     }
    ],
-   "volume24h": 1380659
+   "volume24h": 1148467
   },
   {
-   "title": "Falcons vs. Browns",
+   "title": "Raptors vs. Thunder",
    "outcomes": [
     {
-     "label": "Spread -1.5",
+     "label": "Jakob Poeltl: Points O/U 4.5",
      "pct": 100
     },
     {
-     "label": "Spread -2.5",
+     "label": "Ja'Kobe Walter: Rebounds O/U 3.5",
      "pct": 100
     }
    ],
-   "volume24h": 1378442
+   "volume24h": 1118041
   },
   {
-   "title": "Titans vs. Lions",
+   "title": "Celtics vs. Nets",
    "outcomes": [
     {
-     "label": "O/U 42.5",
+     "label": "O/U 190.5",
      "pct": 100
     },
     {
-     "label": "O/U 44.5",
+     "label": "O/U 186.5",
      "pct": 100
     }
    ],
-   "volume24h": 1187015
+   "volume24h": 974919
   },
   {
-   "title": "Bears vs. Dolphins",
+   "title": "Real Madrid CF vs. CA Osasuna",
    "outcomes": [
     {
-     "label": "Yes",
-     "pct": 96
+     "label": "Real Madrid CF",
+     "pct": 100
     },
     {
-     "label": "Spread -3.5",
-     "pct": 91
+     "label": "Draw (Real Madrid CF vs. CA Osasuna)",
+     "pct": 0
     }
    ],
-   "volume24h": 1169986
+   "volume24h": 939697
+  },
+  {
+   "title": "Fed Decision in January?",
+   "outcomes": [
+    {
+     "label": "25 bps increase",
+     "pct": 78
+    },
+    {
+     "label": "No change",
+     "pct": 21
+    }
+   ],
+   "volume24h": 871906
+  },
+  {
+   "title": "Rams vs. 49ers",
+   "outcomes": [
+    {
+     "label": "O/U 26.5",
+     "pct": 94
+    },
+    {
+     "label": "49ers O/U 10.5",
+     "pct": 92
+    }
+   ],
+   "volume24h": 852262
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "Will the Onion Futures Act be repealed?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 25
+    },
+    {
+     "label": "Before 2029",
+     "pct": 15
+    }
+   ],
+   "volume24h": 24743
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 11316
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 68
+    }
+   ],
+   "volume24h": 9277
+  },
+  {
+   "title": "When will Texas enact a state income tax?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 14
+    },
+    {
+     "label": "Before 2029",
+     "pct": 7
+    }
+   ],
+   "volume24h": 8821
+  },
+  {
+   "title": "When will all Millennium Prize Problems be solved?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 78
+    },
+    {
+     "label": "Before 2040",
+     "pct": 71
+    }
+   ],
+   "volume24h": 3911
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 32
+    },
+    {
+     "label": "Zendaya",
+     "pct": 18
+    }
+   ],
+   "volume24h": 3871
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 18
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 3830
+  },
+  {
+   "title": "Will the RSA-2048 challenge number be factored?",
+   "outcomes": [
+    {
+     "label": "Before 2032",
+     "pct": 90
+    },
+    {
+     "label": "Before 2030",
+     "pct": 78
+    }
+   ],
+   "volume24h": 3056
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-13T20:50:52.421Z",
+  "generatedAt": "2026-12-13T21:50:47.518Z",
   "hours": [
-   {
-    "t": "2026-12-13T12:00:00-08:00",
-    "temp": 47,
-    "pop": 78,
-    "text": "Light Rain",
-    "wind": "3 mph S"
-   },
    {
     "t": "2026-12-13T13:00:00-08:00",
     "temp": 47,
@@ -3871,12 +3838,19 @@
     "pop": 24,
     "text": "Slight Chance Light Rain",
     "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-14T06:00:00-08:00",
+    "temp": 53,
+    "pop": 13,
+    "text": "Cloudy",
+    "wind": "13 mph S"
    }
   ],
   "periods": [
    {
     "name": "This Afternoon",
-    "start": "2026-12-13T12:00:00-08:00",
+    "start": "2026-12-13T13:00:00-08:00",
     "end": "2026-12-13T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
