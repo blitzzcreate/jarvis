@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T05:50:54.199Z",
+ "generatedAt": "2026-12-13T06:50:57.815Z",
  "sports": [
   {
    "league": "NFL",
@@ -92,7 +92,7 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+144"
+       "close": "+143"
       },
       "home": {
        "open": "-118",
@@ -223,7 +223,7 @@
       "record": "4-8"
      },
      "line": "DEN -3",
-     "total": 42.5,
+     "total": 43.5,
      "book": "DraftKings",
      "spread": {
       "open": 5.5,
@@ -231,7 +231,7 @@
      },
      "totalMove": {
       "open": 40.5,
-      "close": 42.5
+      "close": 43.5
      },
      "ml": {
       "away": {
@@ -240,7 +240,7 @@
       },
       "home": {
        "open": "+200",
-       "close": "+134"
+       "close": "+133"
       }
      }
     },
@@ -270,12 +270,12 @@
       "score": "0",
       "record": "4-8"
      },
-     "line": "PHI -3",
+     "line": "PHI -2.5",
      "total": 42.5,
      "book": "DraftKings",
      "spread": {
       "open": -5.5,
-      "close": -3
+      "close": -2.5
      },
      "totalMove": {
       "open": 46.5,
@@ -284,7 +284,7 @@
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+127"
+       "close": "+126"
       },
       "home": {
        "open": "-245",
@@ -476,11 +476,11 @@
      "ml": {
       "away": {
        "open": "-245",
-       "close": "+149"
+       "close": "+144"
       },
       "home": {
        "open": "+200",
-       "close": "-177"
+       "close": "-171"
       }
      }
     },
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "+280",
-       "close": "+361"
+       "close": "+362"
       },
       "home": {
        "open": "-355",
-       "close": "-466"
+       "close": "-467"
       }
      }
     },
@@ -3268,7 +3268,7 @@
      "id": "401929007",
      "date": "2026-12-13T04:59Z",
      "state": "in",
-     "detail": "3:40 - 1st",
+     "detail": "6:25 - 2nd",
      "tv": "MW+",
      "away": {
       "id": "2545",
@@ -3277,7 +3277,7 @@
       "short": "SE Louisiana",
       "loc": "SE Louisiana",
       "rank": null,
-      "score": "18",
+      "score": "38",
       "record": "5-6"
      },
      "home": {
@@ -3287,7 +3287,7 @@
       "short": "Hawai'i",
       "loc": "Hawai'i",
       "rank": null,
-      "score": "24",
+      "score": "63",
       "record": "6-3"
      },
      "line": "",
@@ -3301,7 +3301,7 @@
      "id": "401917570",
      "date": "2026-12-13T04:59Z",
      "state": "in",
-     "detail": "5:45 - 1st",
+     "detail": "11:05 - 2nd",
      "tv": "CW",
      "away": {
       "id": "2541",
@@ -3310,7 +3310,7 @@
       "short": "Santa Clara",
       "loc": "Santa Clara",
       "rank": null,
-      "score": "21",
+      "score": "48",
       "record": "8-3"
      },
      "home": {
@@ -3320,7 +3320,7 @@
       "short": "Murray St",
       "loc": "Murray State",
       "rank": null,
-      "score": "28",
+      "score": "62",
       "record": "10-1"
      },
      "line": "",
@@ -3797,6 +3797,20 @@
  ],
  "polymarket": [
   {
+   "title": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 1 Winner",
+     "pct": 77
+    },
+    {
+     "label": "Match Winner",
+     "pct": 76
+    }
+   ],
+   "volume24h": 3766023
+  },
+  {
    "title": "Presidential Election Winner 2028",
    "outcomes": [
     {
@@ -3808,7 +3822,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 1317392
+   "volume24h": 1319398
   },
   {
    "title": "Next French Presidential Election",
@@ -3822,7 +3836,7 @@
      "pct": 36
     }
    ],
-   "volume24h": 988643
+   "volume24h": 982332
   },
   {
    "title": "Fed Decision in January?",
@@ -3836,7 +3850,7 @@
      "pct": 24
     }
    ],
-   "volume24h": 968870
+   "volume24h": 972200
   },
   {
    "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
@@ -3846,21 +3860,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 964497
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 45,000",
-     "pct": 61
-    },
-    {
-     "label": "↑ 55,000",
-     "pct": 31
-    }
-   ],
-   "volume24h": 687117
+   "volume24h": 964442
   },
   {
    "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
@@ -3874,162 +3874,42 @@
      "pct": 52
     }
    ],
-   "volume24h": 661011
-  },
-  {
-   "title": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
-   "outcomes": [
-    {
-     "label": "Match Winner",
-     "pct": 66
-    },
-    {
-     "label": "Map 2 Winner",
-     "pct": 62
-    }
-   ],
-   "volume24h": 652572
+   "volume24h": 761410
   },
   {
    "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
    "outcomes": [
     {
      "label": "O/U 0.5 Rounds",
-     "pct": 65
+     "pct": 70
     },
     {
      "label": "O/U 2.5 Rounds",
-     "pct": 50
+     "pct": 33
     }
    ],
-   "volume24h": 649705
-  }
- ],
- "kalshi": [
-  {
-   "title": "When will Texas enact a state income tax?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 14
-    },
-    {
-     "label": "Before 2029",
-     "pct": 7
-    }
-   ],
-   "volume24h": 43138
+   "volume24h": 649680
   },
   {
-   "title": "Who will be the next Speaker of the House?",
+   "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
-     "label": "Hakeem Jeffries",
-     "pct": 100
+     "label": "↓ 45,000",
+     "pct": 60
     },
     {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 14615
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
+     "label": "↑ 55,000",
      "pct": 32
-    },
-    {
-     "label": "Zendaya",
-     "pct": 18
     }
    ],
-   "volume24h": 8710
-  },
-  {
-   "title": "Will the RSA-2048 challenge number be factored?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 72
-    },
-    {
-     "label": "Before 2035",
-     "pct": 70
-    }
-   ],
-   "volume24h": 6288
-  },
-  {
-   "title": "When will all Millennium Prize Problems be solved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 78
-    },
-    {
-     "label": "Before 2040",
-     "pct": 71
-    }
-   ],
-   "volume24h": 4912
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    },
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 80
-    }
-   ],
-   "volume24h": 4869
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 72
-    },
-    {
-     "label": "Before 2035",
-     "pct": 68
-    }
-   ],
-   "volume24h": 3659
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 18
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 2614
+   "volume24h": 637400
   }
  ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-13T05:50:55.655Z",
+  "generatedAt": "2026-12-13T06:50:59.053Z",
   "hours": [
-   {
-    "t": "2026-12-12T21:00:00-08:00",
-    "temp": 43,
-    "pop": 49,
-    "text": "Chance Light Rain",
-    "wind": "8 mph S"
-   },
    {
     "t": "2026-12-12T22:00:00-08:00",
     "temp": 42,
@@ -4148,30 +4028,37 @@
     "pop": 72,
     "text": "Light Rain Likely",
     "wind": "3 mph ESE"
+   },
+   {
+    "t": "2026-12-13T15:00:00-08:00",
+    "temp": 48,
+    "pop": 79,
+    "text": "Light Rain",
+    "wind": "2 mph ESE"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-12T19:00:00-08:00",
+    "start": "2026-12-12T22:00:00-08:00",
     "end": "2026-12-13T06:00:00-08:00",
     "isDay": false,
     "temp": 41,
-    "pop": 77,
-    "wind": "5 to 15 mph S",
+    "pop": 85,
+    "wind": "9 to 13 mph S",
     "short": "Light Rain",
-    "detail": "Rain after 8pm. Cloudy. Low around 41, with temperatures rising to around 46 overnight. South wind 5 to 15 mph, with gusts as high as 24 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Cloudy. Low around 41, with temperatures rising to around 46 overnight. South wind 9 to 13 mph, with gusts as high as 21 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Sunday",
     "start": "2026-12-13T06:00:00-08:00",
     "end": "2026-12-13T18:00:00-08:00",
     "isDay": true,
-    "temp": 50,
-    "pop": 96,
-    "wind": "2 to 9 mph SSE",
+    "temp": 49,
+    "pop": 84,
+    "wind": "2 to 8 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a high near 50. South southeast wind 2 to 9 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+    "detail": "Rain. Cloudy, with a high near 49. South wind 2 to 8 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Sunday Night",
@@ -4179,10 +4066,10 @@
     "end": "2026-12-14T06:00:00-08:00",
     "isDay": false,
     "temp": 46,
-    "pop": 66,
-    "wind": "3 to 15 mph SSE",
+    "pop": 62,
+    "wind": "3 to 13 mph S",
     "short": "Light Rain Likely",
-    "detail": "Rain likely. Cloudy. Low around 46, with temperatures rising to around 53 overnight. South southeast wind 3 to 15 mph, with gusts as high as 23 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain likely. Cloudy. Low around 46, with temperatures rising to around 53 overnight. South wind 3 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Monday",
@@ -4191,9 +4078,9 @@
     "isDay": true,
     "temp": 53,
     "pop": 99,
-    "wind": "12 to 15 mph S",
+    "wind": "15 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a high near 53. South wind 12 to 15 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain after 8am. Cloudy, with a high near 53. South wind around 15 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Monday Night",
@@ -4211,22 +4098,22 @@
     "start": "2026-12-15T06:00:00-08:00",
     "end": "2026-12-15T18:00:00-08:00",
     "isDay": true,
-    "temp": 49,
-    "pop": 24,
-    "wind": "1 to 7 mph S",
+    "temp": 50,
+    "pop": 17,
+    "wind": "2 to 7 mph S",
     "short": "Slight Chance Light Rain then Mostly Sunny",
-    "detail": "A slight chance of rain before 10am. Mostly sunny, with a high near 49. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "A slight chance of rain before 10am. Mostly sunny, with a high near 50. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Tuesday Night",
     "start": "2026-12-15T18:00:00-08:00",
     "end": "2026-12-16T06:00:00-08:00",
     "isDay": false,
-    "temp": 38,
-    "pop": 3,
-    "wind": "3 mph ESE",
+    "temp": 39,
+    "pop": 1,
+    "wind": "3 mph SE",
     "short": "Mostly Cloudy",
-    "detail": "Mostly cloudy, with a low around 38."
+    "detail": "Mostly cloudy, with a low around 39."
    },
    {
     "name": "Wednesday",
@@ -4234,7 +4121,7 @@
     "end": "2026-12-16T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
-    "pop": 72,
+    "pop": 70,
     "wind": "3 mph SE",
     "short": "Light Rain Likely",
     "detail": "Rain likely after 10am. Mostly cloudy, with a high near 49."
