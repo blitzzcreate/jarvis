@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T14:50:45.161Z",
+ "generatedAt": "2026-12-13T15:50:43.129Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-141"
+       "close": "-139"
       },
       "home": {
        "open": "-115",
-       "close": "+119"
+       "close": "+117"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+280",
-       "close": "+378"
+       "close": "+392"
       },
       "home": {
        "open": "-355",
-       "close": "-491"
+       "close": "-514"
       }
      }
     },
@@ -188,11 +188,11 @@
      "ml": {
       "away": {
        "open": "-245",
-       "close": "-2200"
+       "close": "-2100"
       },
       "home": {
        "open": "+200",
-       "close": "+1080"
+       "close": "+1060"
       }
      }
     },
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "-245",
-       "close": "-173"
+       "close": "-174"
       },
       "home": {
        "open": "+200",
-       "close": "+146"
+       "close": "+147"
       }
      }
     },
@@ -284,11 +284,11 @@
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+126"
+       "close": "+132"
       },
       "home": {
        "open": "-245",
-       "close": "-149"
+       "close": "-157"
       }
      }
     },
@@ -332,11 +332,11 @@
      "ml": {
       "away": {
        "open": "-130",
-       "close": "-168"
+       "close": "-163"
       },
       "home": {
        "open": "+110",
-       "close": "+141"
+       "close": "+137"
       }
      }
     },
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+215",
-       "close": "+113"
+       "close": "+115"
       },
       "home": {
        "open": "-265",
-       "close": "-133"
+       "close": "-135"
       }
      }
     },
@@ -480,7 +480,7 @@
       },
       "home": {
        "open": "+200",
-       "close": "-168"
+       "close": "-167"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "+196"
+       "close": "+195"
       },
       "home": {
        "open": "+100",
-       "close": "-236"
+       "close": "-235"
       }
      }
     },
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "+280",
-       "close": "+361"
+       "close": "+337"
       },
       "home": {
        "open": "-355",
-       "close": "-467"
+       "close": "-431"
       }
      }
     },
@@ -1587,12 +1587,12 @@
       "score": "0",
       "record": "10-3"
      },
-     "line": "TEX -20.5",
+     "line": "TEX -18.5",
      "total": 51.5,
      "book": "DraftKings",
      "spread": {
       "open": -21,
-      "close": -20.5
+      "close": -18.5
      },
      "totalMove": {
       "open": 50.5,
@@ -1601,11 +1601,11 @@
      "ml": {
       "away": {
        "open": "+950",
-       "close": "+850"
+       "close": "+800"
       },
       "home": {
        "open": "-1650",
-       "close": "-1450"
+       "close": "-1350"
       }
      }
     },
@@ -3808,7 +3808,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 21157731
+   "volume24h": 24519008
   },
   {
    "title": "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
@@ -3822,21 +3822,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 3745758
+   "volume24h": 4006855
   },
   {
    "title": "Arsenal FC vs. AFC Bournemouth",
    "outcomes": [
     {
      "label": "Arsenal FC",
-     "pct": 53
+     "pct": 100
     },
     {
      "label": "Draw (Arsenal FC vs. AFC Bournemouth)",
-     "pct": 32
+     "pct": 0
     }
    ],
-   "volume24h": 1461611
+   "volume24h": 2021220
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3850,7 +3850,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 1303222
+   "volume24h": 1289622
   },
   {
    "title": "Fed Decision in January?",
@@ -3864,7 +3864,21 @@
      "pct": 23
     }
    ],
-   "volume24h": 1060758
+   "volume24h": 1040545
+  },
+  {
+   "title": "FC Internazionale Milano vs. Torino FC",
+   "outcomes": [
+    {
+     "label": "Draw (FC Internazionale Milano vs. Torino FC)",
+     "pct": 76
+    },
+    {
+     "label": "FC Internazionale Milano",
+     "pct": 23
+    }
+   ],
+   "volume24h": 900225
   },
   {
    "title": "Next French Presidential Election",
@@ -3878,35 +3892,21 @@
      "pct": 35
     }
    ],
-   "volume24h": 988822
+   "volume24h": 863302
   },
   {
-   "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+   "title": "Blumenau: Joao Hinsching vs Ignacio Carou",
    "outcomes": [
     {
-     "label": "O/U 0.5 Rounds",
-     "pct": 71
+     "label": "Blumenau: Joao Hinsching vs Ignacio Carou Set 1 Winner",
+     "pct": 100
     },
     {
-     "label": "O/U 2.5 Rounds",
-     "pct": 34
+     "label": "Blumenau: Joao Hinsching vs Ignacio Carou Total Sets: O/U 2.5",
+     "pct": 50
     }
    ],
-   "volume24h": 645224
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 45,000",
-     "pct": 67
-    },
-    {
-     "label": "↑ 55,000",
-     "pct": 28
-    }
-   ],
-   "volume24h": 615235
+   "volume24h": 795685
   }
  ],
  "kalshi": [
@@ -3922,7 +3922,7 @@
      "pct": 7
     }
    ],
-   "volume24h": 17844
+   "volume24h": 17825
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3936,7 +3936,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 17431
+   "volume24h": 17452
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
@@ -3964,21 +3964,7 @@
      "pct": 68
     }
    ],
-   "volume24h": 9234
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    },
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 80
-    }
-   ],
-   "volume24h": 5259
+   "volume24h": 9948
   },
   {
    "title": "When will all Millennium Prize Problems be solved?",
@@ -4009,6 +3995,20 @@
    "volume24h": 3843
   },
   {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    },
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 80
+    }
+   ],
+   "volume24h": 3725
+  },
+  {
    "title": "Will the RSA-2048 challenge number be factored?",
    "outcomes": [
     {
@@ -4025,15 +4025,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-13T14:50:46.691Z",
+  "generatedAt": "2026-12-13T15:50:45.000Z",
   "hours": [
-   {
-    "t": "2026-12-13T06:00:00-08:00",
-    "temp": 47,
-    "pop": 60,
-    "text": "Light Rain Likely",
-    "wind": "8 mph S"
-   },
    {
     "t": "2026-12-13T07:00:00-08:00",
     "temp": 47,
@@ -4152,19 +4145,26 @@
     "pop": 29,
     "text": "Chance Light Rain",
     "wind": "7 mph SSW"
+   },
+   {
+    "t": "2026-12-14T00:00:00-08:00",
+    "temp": 49,
+    "pop": 20,
+    "text": "Slight Chance Light Rain",
+    "wind": "9 mph SSW"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-13T06:00:00-08:00",
+    "start": "2026-12-13T07:00:00-08:00",
     "end": "2026-12-13T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
     "pop": 84,
-    "wind": "2 to 8 mph S",
+    "wind": "2 to 7 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a high near 49. South wind 2 to 8 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Cloudy, with a high near 49. South wind 2 to 7 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Tonight",
