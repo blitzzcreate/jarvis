@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:50:47.068Z",
+ "generatedAt": "2026-12-13T10:50:47.534Z",
  "sports": [
   {
    "league": "NFL",
@@ -528,7 +528,7 @@
       },
       "home": {
        "open": "+100",
-       "close": "-242"
+       "close": "-241"
       }
      }
     },
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "+280",
-       "close": "+361"
+       "close": "+360"
       },
       "home": {
        "open": "-355",
-       "close": "-466"
+       "close": "-465"
       }
      }
     },
@@ -3804,11 +3804,25 @@
      "pct": 100
     },
     {
-     "label": "Match Winner",
+     "label": "Map 1 Total Rounds: Over/Under 21.5",
      "pct": 100
     }
    ],
-   "volume24h": 7666003
+   "volume24h": 7867204
+  },
+  {
+   "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
+   "outcomes": [
+    {
+     "label": "O/U 3.5 Games",
+     "pct": 74
+    },
+    {
+     "label": "Map 2 Total Rounds: Over/Under 21.5",
+     "pct": 59
+    }
+   ],
+   "volume24h": 4805614
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3822,7 +3836,7 @@
      "pct": 11
     }
    ],
-   "volume24h": 1247902
+   "volume24h": 1235274
   },
   {
    "title": "Next French Presidential Election",
@@ -3836,7 +3850,7 @@
      "pct": 36
     }
    ],
-   "volume24h": 994567
+   "volume24h": 999091
   },
   {
    "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
@@ -3860,21 +3874,7 @@
      "pct": 24
     }
    ],
-   "volume24h": 952246
-  },
-  {
-   "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
-   "outcomes": [
-    {
-     "label": "O/U 3.5 Games",
-     "pct": 72
-    },
-    {
-     "label": "Map 1 Total Rounds: Over/Under 21.5",
-     "pct": 53
-    }
-   ],
-   "volume24h": 942079
+   "volume24h": 953641
   },
   {
    "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
@@ -3888,21 +3888,21 @@
      "pct": 34
     }
    ],
-   "volume24h": 649597
+   "volume24h": 649495
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 45,000",
-     "pct": 63
+     "pct": 70
     },
     {
      "label": "↑ 55,000",
-     "pct": 30
+     "pct": 27
     }
    ],
-   "volume24h": 587710
+   "volume24h": 625862
   }
  ],
  "kalshi": [
@@ -3918,7 +3918,7 @@
      "pct": 7
     }
    ],
-   "volume24h": 43138
+   "volume24h": 43388
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3928,11 +3928,25 @@
      "pct": 100
     },
     {
-     "label": "Katherine Clark",
+     "label": "Jim Jordan",
      "pct": 1
     }
    ],
-   "volume24h": 18125
+   "volume24h": 18624
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 32
+    },
+    {
+     "label": "Zendaya",
+     "pct": 18
+    }
+   ],
+   "volume24h": 10034
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3949,20 +3963,6 @@
    "volume24h": 8905
   },
   {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 32
-    },
-    {
-     "label": "Zendaya",
-     "pct": 18
-    }
-   ],
-   "volume24h": 8581
-  },
-  {
    "title": "When will any company achieve AGI?",
    "outcomes": [
     {
@@ -3974,7 +3974,7 @@
      "pct": 80
     }
    ],
-   "volume24h": 4943
+   "volume24h": 5230
   },
   {
    "title": "When will all Millennium Prize Problems be solved?",
@@ -4002,7 +4002,7 @@
      "pct": 14
     }
    ],
-   "volume24h": 3528
+   "volume24h": 3585
   },
   {
    "title": "Will the RSA-2048 challenge number be factored?",
@@ -4016,20 +4016,13 @@
      "pct": 63
     }
    ],
-   "volume24h": 3292
+   "volume24h": 2992
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-13T09:50:48.657Z",
+  "generatedAt": "2026-12-13T10:50:49.273Z",
   "hours": [
-   {
-    "t": "2026-12-13T01:00:00-08:00",
-    "temp": 44,
-    "pop": 40,
-    "text": "Chance Light Rain",
-    "wind": "13 mph S"
-   },
    {
     "t": "2026-12-13T02:00:00-08:00",
     "temp": 45,
@@ -4148,12 +4141,19 @@
     "pop": 62,
     "text": "Light Rain Likely",
     "wind": "3 mph S"
+   },
+   {
+    "t": "2026-12-13T19:00:00-08:00",
+    "temp": 48,
+    "pop": 42,
+    "text": "Chance Light Rain",
+    "wind": "5 mph S"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-13T00:00:00-08:00",
+    "start": "2026-12-13T02:00:00-08:00",
     "end": "2026-12-13T06:00:00-08:00",
     "isDay": false,
     "temp": 41,
