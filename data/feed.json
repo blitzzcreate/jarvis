@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T06:50:50.241Z",
+ "generatedAt": "2026-12-14T07:50:46.632Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+140",
-       "close": "+224"
+       "close": "+229"
       },
       "home": {
        "open": "-166",
-       "close": "-273"
+       "close": "-280"
       }
      }
     },
@@ -3250,7 +3250,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 828899
+   "volume24h": 828896
   },
   {
    "title": "Fed Decision in January?",
@@ -3264,7 +3264,7 @@
      "pct": 22
     }
    ],
-   "volume24h": 821181
+   "volume24h": 818268
   },
   {
    "title": "Next French Presidential Election",
@@ -3278,21 +3278,7 @@
      "pct": 35
     }
    ],
-   "volume24h": 806966
-  },
-  {
-   "title": "Valorant: Fnatic vs G2 Esports (BO5) - Red Bull Home Ground Playoffs",
-   "outcomes": [
-    {
-     "label": "Map 1 Winner",
-     "pct": 100
-    },
-    {
-     "label": "Map 2 Winner",
-     "pct": 100
-    }
-   ],
-   "volume24h": 574218
+   "volume24h": 794175
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3306,7 +3292,7 @@
      "pct": 26
     }
    ],
-   "volume24h": 573999
+   "volume24h": 564447
   },
   {
    "title": "What price will Bitcoin hit December 7-13?",
@@ -3320,7 +3306,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 527121
+   "volume24h": 481311
   },
   {
    "title": "EPL: 2027 Champion",
@@ -3334,7 +3320,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 463892
+   "volume24h": 461879
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3348,21 +3334,141 @@
      "pct": 48
     }
    ],
-   "volume24h": 442841
+   "volume24h": 442527
+  },
+  {
+   "title": "Venezuela leader end of 2026?",
+   "outcomes": [
+    {
+     "label": "Nicolás Maduro",
+     "pct": 94
+    },
+    {
+     "label": "Delcy Rodríguez",
+     "pct": 6
+    }
+   ],
+   "volume24h": 399038
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "Will the Onion Futures Act be repealed?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 25
+    },
+    {
+     "label": "Before 2029",
+     "pct": 15
+    }
+   ],
+   "volume24h": 24738
+  },
+  {
+   "title": "When will Texas enact a state income tax?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 14
+    },
+    {
+     "label": "Before 2029",
+     "pct": 7
+    }
+   ],
+   "volume24h": 7923
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 68
+    }
+   ],
+   "volume24h": 5892
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 34
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 5837
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 2290
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 18
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 2085
+  },
+  {
+   "title": "When will Aaron Glenn leave New York J?",
+   "outcomes": [
+    {
+     "label": "Before Sep 1, 2027",
+     "pct": 66
+    },
+    {
+     "label": "Before Feb 1, 2027",
+     "pct": 64
+    }
+   ],
+   "volume24h": 2078
+  },
+  {
+   "title": "Will the RSA-1024 challenge number be factored?",
+   "outcomes": [
+    {
+     "label": "Before 2029",
+     "pct": 87
+    },
+    {
+     "label": "Before 2028",
+     "pct": 38
+    }
+   ],
+   "volume24h": 1242
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-14T06:50:51.605Z",
+  "generatedAt": "2026-12-14T07:50:48.239Z",
   "hours": [
-   {
-    "t": "2026-12-13T22:00:00-08:00",
-    "temp": 48,
-    "pop": 20,
-    "text": "Slight Chance Light Rain",
-    "wind": "7 mph S"
-   },
    {
     "t": "2026-12-13T23:00:00-08:00",
     "temp": 49,
@@ -3481,19 +3587,26 @@
     "pop": 23,
     "text": "Slight Chance Light Rain",
     "wind": "12 mph S"
+   },
+   {
+    "t": "2026-12-14T16:00:00-08:00",
+    "temp": 53,
+    "pop": 23,
+    "text": "Slight Chance Light Rain",
+    "wind": "12 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-13T22:00:00-08:00",
+    "start": "2026-12-13T23:00:00-08:00",
     "end": "2026-12-14T06:00:00-08:00",
     "isDay": false,
     "temp": 46,
     "pop": 30,
-    "wind": "7 to 13 mph S",
+    "wind": "9 to 13 mph S",
     "short": "Chance Light Rain",
-    "detail": "A chance of rain. Cloudy. Low around 46, with temperatures rising to around 52 overnight. South wind 7 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 30%."
+    "detail": "A chance of rain. Cloudy. Low around 46, with temperatures rising to around 52 overnight. South wind 9 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 30%."
    },
    {
     "name": "Monday",
