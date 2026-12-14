@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T19:50:53.819Z",
+ "generatedAt": "2026-12-14T20:50:51.673Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+140",
-       "close": "+229"
+       "close": "+230"
       },
       "home": {
        "open": "-166",
-       "close": "-279"
+       "close": "-281"
       }
      }
     },
@@ -751,11 +751,11 @@
      "ml": {
       "away": {
        "open": "-297",
-       "close": "-300"
+       "close": "-322"
       },
       "home": {
        "open": "+242",
-       "close": "+243"
+       "close": "+260"
       }
      }
     },
@@ -786,7 +786,7 @@
       "record": "13-10"
      },
      "line": "DAL -6.5",
-     "total": 231.5,
+     "total": 232.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
@@ -794,7 +794,7 @@
      },
      "totalMove": {
       "open": 230.5,
-      "close": 231.5
+      "close": 232.5
      },
      "ml": {
       "away": {
@@ -847,11 +847,11 @@
      "ml": {
       "away": {
        "open": "-113",
-       "close": "-111"
+       "close": "-107"
       },
       "home": {
        "open": "-105",
-       "close": "-107"
+       "close": "-110"
       }
      }
     },
@@ -882,7 +882,7 @@
       "record": "19-6"
      },
      "line": "HOU -3.5",
-     "total": 212.5,
+     "total": 213.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
@@ -890,7 +890,7 @@
      },
      "totalMove": {
       "open": 212.5,
-      "close": 212.5
+      "close": 213.5
      },
      "ml": {
       "away": {
@@ -978,7 +978,7 @@
       "record": "7-19"
      },
      "line": "MIN -4.5",
-     "total": 225.5,
+     "total": 226.5,
      "book": "DraftKings",
      "spread": {
       "open": 6.5,
@@ -986,16 +986,16 @@
      },
      "totalMove": {
       "open": 222.5,
-      "close": 225.5
+      "close": 226.5
      },
      "ml": {
       "away": {
        "open": "-219",
-       "close": "-184"
+       "close": "-178"
       },
       "home": {
        "open": "+182",
-       "close": "+154"
+       "close": "+149"
       }
      }
     },
@@ -1025,12 +1025,12 @@
       "score": "0",
       "record": "18-6"
      },
-     "line": "LAL -6.5",
+     "line": "LAL -7.5",
      "total": 226.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
-      "close": -6.5
+      "close": -7.5
      },
      "totalMove": {
       "open": 228.5,
@@ -1039,11 +1039,11 @@
      "ml": {
       "away": {
        "open": "+199",
-       "close": "+217"
+       "close": "+227"
       },
       "home": {
        "open": "-241",
-       "close": "-265"
+       "close": "-277"
       }
      }
     }
@@ -1056,7 +1056,7 @@
      "id": "401892926",
      "date": "2026-12-14T19:00Z",
      "state": "in",
-     "detail": "End of 1st",
+     "detail": "End of 2nd",
      "tv": "ESPN+, NHL Net",
      "away": {
       "id": "2",
@@ -1065,7 +1065,7 @@
       "short": "Sabres",
       "loc": "Buffalo",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "14-13-5"
      },
      "home": {
@@ -1075,7 +1075,7 @@
       "short": "Senators",
       "loc": "Ottawa",
       "rank": null,
-      "score": "2",
+      "score": "3",
       "record": "22-9-4"
      },
      "line": "",
@@ -2112,12 +2112,12 @@
       "score": "0",
       "record": "7-5"
      },
-     "line": "TLSA -6",
+     "line": "TLSA -5.5",
      "total": 53.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
-      "close": -6
+      "close": -5.5
      },
      "totalMove": {
       "open": 53.5,
@@ -2160,16 +2160,16 @@
       "score": "0",
       "record": "8-5"
      },
-     "line": "UNT -11.5",
-     "total": 57.5,
+     "line": "UNT -12.5",
+     "total": 56.5,
      "book": "DraftKings",
      "spread": {
       "open": -11.5,
-      "close": -11.5
+      "close": -12.5
      },
      "totalMove": {
       "open": 58.5,
-      "close": 57.5
+      "close": 56.5
      },
      "ml": {
       "away": {
@@ -2668,39 +2668,6 @@
    "league": "CBB",
    "games": [
     {
-     "id": "401919833",
-     "date": "2026-12-14T17:00Z",
-     "state": "in",
-     "detail": "3:12 - 2nd",
-     "tv": "NEC Front Row",
-     "away": {
-      "id": "111943",
-      "abbr": "MTAL",
-      "name": "Mount Aloysius Mounties",
-      "short": "Mt Aloysius",
-      "loc": "Mount Aloysius",
-      "rank": null,
-      "score": "48",
-      "record": ""
-     },
-     "home": {
-      "id": "2385",
-      "abbr": "MERC",
-      "name": "Mercyhurst Lakers",
-      "short": "Mercyhurst",
-      "loc": "Mercyhurst",
-      "rank": null,
-      "score": "76",
-      "record": "6-7"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401922235",
      "date": "2026-12-14T16:00Z",
      "state": "post",
@@ -2758,6 +2725,39 @@
       "rank": null,
       "score": "93",
       "record": "5-6"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401919833",
+     "date": "2026-12-14T17:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "NEC Front Row",
+     "away": {
+      "id": "111943",
+      "abbr": "MTAL",
+      "name": "Mount Aloysius Mounties",
+      "short": "Mt Aloysius",
+      "loc": "Mount Aloysius",
+      "rank": null,
+      "score": "51",
+      "record": ""
+     },
+     "home": {
+      "id": "2385",
+      "abbr": "MERC",
+      "name": "Mercyhurst Lakers",
+      "short": "Mercyhurst",
+      "loc": "Mercyhurst",
+      "rank": null,
+      "score": "87",
+      "record": "7-7"
      },
      "line": "",
      "total": null,
@@ -2840,12 +2840,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "UTM -8.5",
+     "line": "UTM -9.5",
      "total": 131.5,
      "book": "DraftKings",
      "spread": {
       "open": -10.5,
-      "close": -8.5
+      "close": -9.5
      },
      "totalMove": {
       "open": 128.5,
@@ -2937,7 +2937,7 @@
       "record": "7-4"
      },
      "line": "COFC -1.5",
-     "total": 152.5,
+     "total": 151.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -2945,7 +2945,7 @@
      },
      "totalMove": {
       "open": 155.5,
-      "close": 152.5
+      "close": 151.5
      },
      "ml": {
       "away": {
@@ -3084,7 +3084,7 @@
       "record": "8-3"
      },
      "line": "WYO -21.5",
-     "total": 161.5,
+     "total": 162.5,
      "book": "DraftKings",
      "spread": {
       "open": -20.5,
@@ -3092,7 +3092,7 @@
      },
      "totalMove": {
       "open": 155.5,
-      "close": 161.5
+      "close": 162.5
      },
      "ml": {
       "away": {
@@ -3131,12 +3131,12 @@
       "score": "0",
       "record": "5-6"
      },
-     "line": "UTU -2.5",
+     "line": "UTU -1.5",
      "total": 146.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
-      "close": -2.5
+      "close": -1.5
      },
      "totalMove": {
       "open": 146.5,
@@ -3145,11 +3145,11 @@
      "ml": {
       "away": {
        "open": "+115",
-       "close": "+115"
+       "close": "+112"
       },
       "home": {
        "open": "-139",
-       "close": "-139"
+       "close": "-135"
       }
      }
     },
@@ -3275,16 +3275,16 @@
       "score": "0",
       "record": "11-0"
      },
-     "line": "ORST -1.5",
-     "total": 154.5,
+     "line": "ASU -1.5",
+     "total": 155.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
-      "close": -1.5
+      "close": 1.5
      },
      "totalMove": {
       "open": 151.5,
-      "close": 154.5
+      "close": 155.5
      },
      "ml": {
       "away": {
@@ -3361,49 +3361,63 @@
      "pct": 19
     }
    ],
-   "volume24h": 2152865
+   "volume24h": 2156011
   },
   {
-   "title": "Atalanta BC vs. Genoa CFC",
+   "title": "Hull City AFC vs. Tottenham Hotspur FC",
    "outcomes": [
     {
-     "label": "Atalanta BC",
+     "label": "Hull City AFC",
+     "pct": 75
+    },
+    {
+     "label": "Draw (Hull City AFC vs. Tottenham Hotspur FC)",
+     "pct": 17
+    }
+   ],
+   "volume24h": 2012960
+  },
+  {
+   "title": "Hull City AFC vs. Tottenham Hotspur FC - More Markets",
+   "outcomes": [
+    {
+     "label": "O/U 0.5",
      "pct": 100
     },
     {
-     "label": "Draw (Atalanta BC vs. Genoa CFC)",
-     "pct": 0
+     "label": "O/U 1.5",
+     "pct": 100
     }
    ],
-   "volume24h": 1134142
+   "volume24h": 977344
+  },
+  {
+   "title": "Juventus FC vs. AC Monza - More Markets",
+   "outcomes": [
+    {
+     "label": "O/U 0.5",
+     "pct": 100
+    },
+    {
+     "label": "1st Half O/U 0.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 769163
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 45,000",
-     "pct": 76
+     "pct": 79
     },
     {
      "label": "↓ 40,000",
-     "pct": 28
+     "pct": 29
     }
    ],
-   "volume24h": 868873
-  },
-  {
-   "title": "Hull City AFC vs. Tottenham Hotspur FC",
-   "outcomes": [
-    {
-     "label": "Tottenham Hotspur FC",
-     "pct": 55
-    },
-    {
-     "label": "Draw (Hull City AFC vs. Tottenham Hotspur FC)",
-     "pct": 27
-    }
-   ],
-   "volume24h": 831187
+   "volume24h": 756119
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3417,7 +3431,21 @@
      "pct": 28
     }
    ],
-   "volume24h": 704337
+   "volume24h": 704137
+  },
+  {
+   "title": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
+   "outcomes": [
+    {
+     "label": "RCD Espanyol de Barcelona",
+     "pct": 64
+    },
+    {
+     "label": "Draw (RCD Espanyol de Barcelona vs. RC Celta de Vigo)",
+     "pct": 25
+    }
+   ],
+   "volume24h": 696573
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3431,49 +3459,14 @@
      "pct": 10
     }
    ],
-   "volume24h": 692750
-  },
-  {
-   "title": "Atalanta BC vs. Genoa CFC - More Markets",
-   "outcomes": [
-    {
-     "label": "Atalanta BC (-1.5)",
-     "pct": 100
-    },
-    {
-     "label": "Atalanta BC (-2.5)",
-     "pct": 100
-    }
-   ],
-   "volume24h": 663872
-  },
-  {
-   "title": "Next French Presidential Election",
-   "outcomes": [
-    {
-     "label": "Marine Le Pen",
-     "pct": 42
-    },
-    {
-     "label": "David Lisnard",
-     "pct": 36
-    }
-   ],
-   "volume24h": 646060
+   "volume24h": 688605
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-14T19:50:55.557Z",
+  "generatedAt": "2026-12-14T20:50:54.358Z",
   "hours": [
-   {
-    "t": "2026-12-14T11:00:00-08:00",
-    "temp": 51,
-    "pop": 49,
-    "text": "Chance Light Rain",
-    "wind": "12 mph S"
-   },
    {
     "t": "2026-12-14T12:00:00-08:00",
     "temp": 52,
@@ -3592,6 +3585,13 @@
     "pop": 33,
     "text": "Chance Light Rain",
     "wind": "7 mph SW"
+   },
+   {
+    "t": "2026-12-15T05:00:00-08:00",
+    "temp": 44,
+    "pop": 15,
+    "text": "Slight Chance Light Rain",
+    "wind": "7 mph S"
    }
   ],
   "periods": [
