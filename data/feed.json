@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T13:50:54.590Z",
+ "generatedAt": "2026-12-14T14:50:50.214Z",
  "sports": [
   {
    "league": "NFL",
@@ -1847,11 +1847,11 @@
      "ml": {
       "away": {
        "open": "-155",
-       "close": "-142"
+       "close": "-135"
       },
       "home": {
        "open": "+130",
-       "close": "+120"
+       "close": "+114"
       }
      }
     },
@@ -3243,14 +3243,14 @@
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 78
+     "pct": 80
     },
     {
      "label": "No change",
-     "pct": 22
+     "pct": 20
     }
    ],
-   "volume24h": 748064
+   "volume24h": 797816
   },
   {
    "title": "Next French Presidential Election",
@@ -3264,7 +3264,7 @@
      "pct": 36
     }
    ],
-   "volume24h": 722643
+   "volume24h": 708132
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3278,35 +3278,35 @@
      "pct": 10
     }
    ],
-   "volume24h": 702723
+   "volume24h": 702178
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 45,000",
-     "pct": 71
+     "pct": 76
     },
     {
      "label": "↓ 40,000",
-     "pct": 28
+     "pct": 29
     }
    ],
-   "volume24h": 661420
+   "volume24h": 686619
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 59
+     "pct": 56
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 40
+     "pct": 44
     }
    ],
-   "volume24h": 608954
+   "volume24h": 636295
   },
   {
    "title": "Venezuela leader end of 2026?",
@@ -3317,10 +3317,24 @@
     },
     {
      "label": "Delcy Rodríguez",
-     "pct": 8
+     "pct": 7
     }
    ],
-   "volume24h": 454467
+   "volume24h": 457834
+  },
+  {
+   "title": "Democratic Presidential Nominee 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 23
+    },
+    {
+     "label": "Gavin Newsom",
+     "pct": 13
+    }
+   ],
+   "volume24h": 438895
   },
   {
    "title": "EPL: 2027 Champion",
@@ -3334,21 +3348,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 445411
-  },
-  {
-   "title": "Limoges: Jenny Lim vs Lucrezia Stefanini",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 100
-    },
-    {
-     "label": "Limoges: Jenny Lim vs Lucrezia Stefanini Set 2 Winner",
-     "pct": 100
-    }
-   ],
-   "volume24h": 441268
+   "volume24h": 421656
   }
  ],
  "kalshi": [
@@ -3385,14 +3385,14 @@
    "outcomes": [
     {
      "label": "Margaret Qualley",
-     "pct": 34
+     "pct": 33
     },
     {
      "label": "Zendaya",
-     "pct": 18
+     "pct": 19
     }
    ],
-   "volume24h": 3991
+   "volume24h": 3982
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3406,21 +3406,7 @@
      "pct": 68
     }
    ],
-   "volume24h": 3698
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 16
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 2321
+   "volume24h": 3436
   },
   {
    "title": "When will Aaron Glenn leave New York J?",
@@ -3437,6 +3423,20 @@
    "volume24h": 2094
   },
   {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 16
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 2063
+  },
+  {
    "title": "Who will be the next Speaker of the House?",
    "outcomes": [
     {
@@ -3448,7 +3448,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 1791
+   "volume24h": 1802
   },
   {
    "title": "Next James Bond film: Actress cast as Moneypenny",
@@ -3467,15 +3467,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-14T13:50:56.679Z",
+  "generatedAt": "2026-12-14T14:50:51.950Z",
   "hours": [
-   {
-    "t": "2026-12-14T05:00:00-08:00",
-    "temp": 52,
-    "pop": 29,
-    "text": "Chance Light Rain",
-    "wind": "13 mph S"
-   },
    {
     "t": "2026-12-14T06:00:00-08:00",
     "temp": 52,
@@ -3594,22 +3587,18 @@
     "pop": 92,
     "text": "Light Rain",
     "wind": "17 mph SW"
+   },
+   {
+    "t": "2026-12-14T23:00:00-08:00",
+    "temp": 50,
+    "pop": 87,
+    "text": "Light Rain",
+    "wind": "16 mph SSW"
    }
   ],
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-14T05:00:00-08:00",
-    "end": "2026-12-14T06:00:00-08:00",
-    "isDay": false,
-    "temp": 46,
-    "pop": 29,
-    "wind": "13 mph S",
-    "short": "Chance Light Rain",
-    "detail": "A chance of rain. Cloudy. Low around 46, with temperatures rising to around 52 overnight. South wind around 13 mph, with gusts as high as 22 mph. Chance of precipitation is 30%."
-   },
-   {
-    "name": "Monday",
+    "name": "Today",
     "start": "2026-12-14T06:00:00-08:00",
     "end": "2026-12-14T18:00:00-08:00",
     "isDay": true,
@@ -3620,7 +3609,7 @@
     "detail": "A chance of rain. Cloudy, with a high near 54. South wind 10 to 14 mph, with gusts as high as 28 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
-    "name": "Monday Night",
+    "name": "Tonight",
     "start": "2026-12-14T18:00:00-08:00",
     "end": "2026-12-15T06:00:00-08:00",
     "isDay": false,
@@ -3639,7 +3628,7 @@
     "pop": 4,
     "wind": "3 to 7 mph S",
     "short": "Mostly Sunny",
-    "detail": "Mostly sunny, with a high near 50. South wind 3 to 7 mph."
+    "detail": "Mostly sunny. High near 50, with temperatures falling to around 48 in the afternoon. South wind 3 to 7 mph."
    },
    {
     "name": "Tuesday Night",
@@ -3661,7 +3650,7 @@
     "pop": 68,
     "wind": "5 mph SE",
     "short": "Light Rain Likely",
-    "detail": "Rain likely after 10am. Mostly cloudy, with a high near 48. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain likely after 10am. Mostly cloudy, with a high near 48. Southeast wind around 5 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Wednesday Night",
@@ -3672,7 +3661,7 @@
     "pop": 68,
     "wind": "7 mph SSE",
     "short": "Light Rain Likely",
-    "detail": "Rain likely before 4am. Mostly cloudy, with a low around 44."
+    "detail": "Rain likely before 4am. Mostly cloudy, with a low around 44. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Thursday",
@@ -3684,6 +3673,17 @@
     "wind": "7 to 13 mph S",
     "short": "Light Rain",
     "detail": "Rain after 10am. Mostly cloudy, with a high near 51."
+   },
+   {
+    "name": "Thursday Night",
+    "start": "2026-12-17T18:00:00-08:00",
+    "end": "2026-12-18T06:00:00-08:00",
+    "isDay": false,
+    "temp": 48,
+    "pop": 79,
+    "wind": "13 to 18 mph S",
+    "short": "Light Rain",
+    "detail": "Rain. Cloudy, with a low around 48."
    }
   ]
  }
