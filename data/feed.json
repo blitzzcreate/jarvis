@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T07:50:46.632Z",
+ "generatedAt": "2026-12-14T08:50:50.800Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+140",
-       "close": "+229"
+       "close": "+228"
       },
       "home": {
        "open": "-166",
-       "close": "-280"
+       "close": "-279"
       }
      }
     },
@@ -3242,15 +3242,11 @@
    "title": "CD Guadalajara vs. CF Cruz Azul - More Markets",
    "outcomes": [
     {
-     "label": "O/U 1.5",
-     "pct": 0
-    },
-    {
-     "label": "Both Teams to Score",
+     "label": "Team to Advance",
      "pct": 0
     }
    ],
-   "volume24h": 828896
+   "volume24h": 828799
   },
   {
    "title": "Fed Decision in January?",
@@ -3264,7 +3260,7 @@
      "pct": 22
     }
    ],
-   "volume24h": 818268
+   "volume24h": 818066
   },
   {
    "title": "Next French Presidential Election",
@@ -3275,24 +3271,24 @@
     },
     {
      "label": "David Lisnard",
-     "pct": 35
+     "pct": 36
     }
    ],
-   "volume24h": 794175
+   "volume24h": 764604
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 45,000",
-     "pct": 69
+     "pct": 75
     },
     {
      "label": "↓ 40,000",
-     "pct": 26
+     "pct": 30
     }
    ],
-   "volume24h": 564447
+   "volume24h": 570741
   },
   {
    "title": "What price will Bitcoin hit December 7-13?",
@@ -3306,7 +3302,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 481311
+   "volume24h": 471141
   },
   {
    "title": "EPL: 2027 Champion",
@@ -3320,7 +3316,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 461879
+   "volume24h": 461929
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3334,7 +3330,7 @@
      "pct": 48
     }
    ],
-   "volume24h": 442527
+   "volume24h": 454080
   },
   {
    "title": "Venezuela leader end of 2026?",
@@ -3348,7 +3344,7 @@
      "pct": 6
     }
    ],
-   "volume24h": 399038
+   "volume24h": 413396
   }
  ],
  "kalshi": [
@@ -3364,7 +3360,7 @@
      "pct": 15
     }
    ],
-   "volume24h": 24738
+   "volume24h": 24748
   },
   {
    "title": "When will Texas enact a state income tax?",
@@ -3392,21 +3388,21 @@
      "pct": 68
     }
    ],
-   "volume24h": 5892
+   "volume24h": 5934
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
    "outcomes": [
     {
      "label": "Margaret Qualley",
-     "pct": 34
+     "pct": 33
     },
     {
      "label": "Zendaya",
      "pct": 19
     }
    ],
-   "volume24h": 5837
+   "volume24h": 5719
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3467,15 +3463,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-14T07:50:48.239Z",
+  "generatedAt": "2026-12-14T08:50:52.217Z",
   "hours": [
-   {
-    "t": "2026-12-13T23:00:00-08:00",
-    "temp": 49,
-    "pop": 19,
-    "text": "Slight Chance Light Rain",
-    "wind": "9 mph S"
-   },
    {
     "t": "2026-12-14T00:00:00-08:00",
     "temp": 48,
@@ -3594,19 +3583,26 @@
     "pop": 23,
     "text": "Slight Chance Light Rain",
     "wind": "12 mph S"
+   },
+   {
+    "t": "2026-12-14T17:00:00-08:00",
+    "temp": 53,
+    "pop": 30,
+    "text": "Chance Light Rain",
+    "wind": "14 mph S"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-13T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-14T00:00:00-08:00",
     "end": "2026-12-14T06:00:00-08:00",
     "isDay": false,
     "temp": 46,
     "pop": 30,
-    "wind": "9 to 13 mph S",
+    "wind": "13 mph S",
     "short": "Chance Light Rain",
-    "detail": "A chance of rain. Cloudy. Low around 46, with temperatures rising to around 52 overnight. South wind 9 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 30%."
+    "detail": "A chance of rain. Cloudy. Low around 46, with temperatures rising to around 52 overnight. South wind around 13 mph, with gusts as high as 22 mph. Chance of precipitation is 30%."
    },
    {
     "name": "Monday",
