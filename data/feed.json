@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:50:50.214Z",
+ "generatedAt": "2026-12-14T15:50:57.211Z",
  "sports": [
   {
    "league": "NFL",
@@ -1366,7 +1366,7 @@
       "record": "7-5"
      },
      "line": "FLA -3",
-     "total": 46.5,
+     "total": 47.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -1374,7 +1374,7 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 46.5
+      "close": 47.5
      },
      "ml": {
       "away": {
@@ -1799,11 +1799,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+150"
+       "close": "+154"
       },
       "home": {
        "open": "-225",
-       "close": "-180"
+       "close": "-185"
       }
      }
     },
@@ -3243,14 +3243,14 @@
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 80
+     "pct": 81
     },
     {
      "label": "No change",
-     "pct": 20
+     "pct": 18
     }
    ],
-   "volume24h": 797816
+   "volume24h": 2106549
   },
   {
    "title": "Next French Presidential Election",
@@ -3264,7 +3264,7 @@
      "pct": 36
     }
    ],
-   "volume24h": 708132
+   "volume24h": 719646
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3278,49 +3278,49 @@
      "pct": 10
     }
    ],
-   "volume24h": 702178
+   "volume24h": 700447
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 45,000",
-     "pct": 76
+     "pct": 72
     },
     {
      "label": "↓ 40,000",
-     "pct": 29
+     "pct": 27
     }
    ],
-   "volume24h": 686619
+   "volume24h": 660178
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 56
+     "pct": 60
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 44
+     "pct": 41
     }
    ],
-   "volume24h": 636295
+   "volume24h": 645925
   },
   {
    "title": "Venezuela leader end of 2026?",
    "outcomes": [
     {
      "label": "Nicolás Maduro",
-     "pct": 92
+     "pct": 91
     },
     {
      "label": "Delcy Rodríguez",
      "pct": 7
     }
    ],
-   "volume24h": 457834
+   "volume24h": 469572
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -3334,21 +3334,21 @@
      "pct": 13
     }
    ],
-   "volume24h": 438895
+   "volume24h": 448574
   },
   {
-   "title": "EPL: 2027 Champion",
+   "title": "Bitcoin above ___ on December 14?",
    "outcomes": [
     {
-     "label": "Arsenal",
-     "pct": 75
+     "label": "38,000",
+     "pct": 100
     },
     {
-     "label": "Team A",
-     "pct": 50
+     "label": "40,000",
+     "pct": 100
     }
    ],
-   "volume24h": 421656
+   "volume24h": 435377
   }
  ],
  "kalshi": [
@@ -3406,7 +3406,7 @@
      "pct": 68
     }
    ],
-   "volume24h": 3436
+   "volume24h": 2767
   },
   {
    "title": "When will Aaron Glenn leave New York J?",
@@ -3448,7 +3448,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 1802
+   "volume24h": 1782
   },
   {
    "title": "Next James Bond film: Actress cast as Moneypenny",
@@ -3467,15 +3467,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-14T14:50:51.950Z",
+  "generatedAt": "2026-12-14T15:50:59.685Z",
   "hours": [
-   {
-    "t": "2026-12-14T06:00:00-08:00",
-    "temp": 52,
-    "pop": 29,
-    "text": "Chance Light Rain",
-    "wind": "13 mph S"
-   },
    {
     "t": "2026-12-14T07:00:00-08:00",
     "temp": 52,
@@ -3594,12 +3587,19 @@
     "pop": 87,
     "text": "Light Rain",
     "wind": "16 mph SSW"
+   },
+   {
+    "t": "2026-12-15T00:00:00-08:00",
+    "temp": 49,
+    "pop": 70,
+    "text": "Light Rain Likely",
+    "wind": "14 mph S"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-14T06:00:00-08:00",
+    "start": "2026-12-14T07:00:00-08:00",
     "end": "2026-12-14T18:00:00-08:00",
     "isDay": true,
     "temp": 54,
