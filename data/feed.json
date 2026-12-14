@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T11:50:54.720Z",
+ "generatedAt": "2026-12-14T12:50:50.001Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+140",
-       "close": "+229"
+       "close": "+226"
       },
       "home": {
        "open": "-166",
-       "close": "-279"
+       "close": "-276"
       }
      }
     },
@@ -1799,11 +1799,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+154"
+       "close": "+150"
       },
       "home": {
        "open": "-225",
-       "close": "-185"
+       "close": "-180"
       }
      }
     },
@@ -3239,20 +3239,6 @@
  ],
  "polymarket": [
   {
-   "title": "Next French Presidential Election",
-   "outcomes": [
-    {
-     "label": "Marine Le Pen",
-     "pct": 42
-    },
-    {
-     "label": "David Lisnard",
-     "pct": 36
-    }
-   ],
-   "volume24h": 734315
-  },
-  {
    "title": "Fed Decision in January?",
    "outcomes": [
     {
@@ -3264,7 +3250,21 @@
      "pct": 22
     }
    ],
-   "volume24h": 710802
+   "volume24h": 730354
+  },
+  {
+   "title": "Next French Presidential Election",
+   "outcomes": [
+    {
+     "label": "Marine Le Pen",
+     "pct": 42
+    },
+    {
+     "label": "David Lisnard",
+     "pct": 36
+    }
+   ],
+   "volume24h": 699018
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3278,7 +3278,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 675599
+   "volume24h": 677277
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3292,21 +3292,49 @@
      "pct": 29
     }
    ],
-   "volume24h": 618736
+   "volume24h": 619758
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 55
+     "pct": 58
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 45
+     "pct": 42
     }
    ],
-   "volume24h": 560500
+   "volume24h": 560009
+  },
+  {
+   "title": "Democratic Presidential Nominee 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 23
+    },
+    {
+     "label": "Gavin Newsom",
+     "pct": 13
+    }
+   ],
+   "volume24h": 452679
+  },
+  {
+   "title": "Venezuela leader end of 2026?",
+   "outcomes": [
+    {
+     "label": "Nicolás Maduro",
+     "pct": 91
+    },
+    {
+     "label": "Delcy Rodríguez",
+     "pct": 9
+    }
+   ],
+   "volume24h": 448454
   },
   {
    "title": "EPL: 2027 Champion",
@@ -3320,158 +3348,14 @@
      "pct": 50
     }
    ],
-   "volume24h": 447358
-  },
-  {
-   "title": "Venezuela leader end of 2026?",
-   "outcomes": [
-    {
-     "label": "Nicolás Maduro",
-     "pct": 92
-    },
-    {
-     "label": "Delcy Rodríguez",
-     "pct": 8
-    }
-   ],
-   "volume24h": 418714
-  },
-  {
-   "title": "Will the Iranian regime fall before 2027?",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 1
-    }
-   ],
-   "volume24h": 404510
+   "volume24h": 447107
   }
  ],
- "kalshi": [
-  {
-   "title": "Will the Onion Futures Act be repealed?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 25
-    },
-    {
-     "label": "Before 2029",
-     "pct": 15
-    }
-   ],
-   "volume24h": 24768
-  },
-  {
-   "title": "When will Texas enact a state income tax?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 14
-    },
-    {
-     "label": "Before 2029",
-     "pct": 7
-    }
-   ],
-   "volume24h": 7500
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 33
-    },
-    {
-     "label": "Zendaya",
-     "pct": 18
-    }
-   ],
-   "volume24h": 4229
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 68
-    }
-   ],
-   "volume24h": 3695
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 16
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 2321
-  },
-  {
-   "title": "When will Aaron Glenn leave New York J?",
-   "outcomes": [
-    {
-     "label": "Before Sep 1, 2027",
-     "pct": 66
-    },
-    {
-     "label": "Before Feb 1, 2027",
-     "pct": 64
-    }
-   ],
-   "volume24h": 2078
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 1792
-  },
-  {
-   "title": "Will the RSA-1024 challenge number be factored?",
-   "outcomes": [
-    {
-     "label": "Before 2029",
-     "pct": 87
-    },
-    {
-     "label": "Before 2028",
-     "pct": 38
-    }
-   ],
-   "volume24h": 1242
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-14T11:50:56.334Z",
+  "generatedAt": "2026-12-14T12:50:51.248Z",
   "hours": [
-   {
-    "t": "2026-12-14T03:00:00-08:00",
-    "temp": 51,
-    "pop": 14,
-    "text": "Cloudy",
-    "wind": "13 mph S"
-   },
    {
     "t": "2026-12-14T04:00:00-08:00",
     "temp": 52,
@@ -3590,6 +3474,13 @@
     "pop": 75,
     "text": "Light Rain",
     "wind": "16 mph S"
+   },
+   {
+    "t": "2026-12-14T21:00:00-08:00",
+    "temp": 53,
+    "pop": 96,
+    "text": "Light Rain",
+    "wind": "17 mph S"
    }
   ],
   "periods": [
