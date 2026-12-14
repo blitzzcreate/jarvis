@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T12:50:50.001Z",
+ "generatedAt": "2026-12-14T13:50:54.590Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+140",
-       "close": "+226"
+       "close": "+233"
       },
       "home": {
        "open": "-166",
-       "close": "-276"
+       "close": "-285"
       }
      }
     },
@@ -1366,7 +1366,7 @@
       "record": "7-5"
      },
      "line": "FLA -3",
-     "total": 47.5,
+     "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -1374,16 +1374,16 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 47.5
+      "close": 46.5
      },
      "ml": {
       "away": {
        "open": "-142",
-       "close": "-148"
+       "close": "-142"
       },
       "home": {
        "open": "+120",
-       "close": "+124"
+       "close": "+120"
       }
      }
     },
@@ -1427,11 +1427,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+170"
+       "close": "+164"
       },
       "home": {
        "open": "-185",
-       "close": "-205"
+       "close": "-198"
       }
      }
     },
@@ -3250,7 +3250,7 @@
      "pct": 22
     }
    ],
-   "volume24h": 730354
+   "volume24h": 748064
   },
   {
    "title": "Next French Presidential Election",
@@ -3264,7 +3264,7 @@
      "pct": 36
     }
    ],
-   "volume24h": 699018
+   "volume24h": 722643
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3278,63 +3278,49 @@
      "pct": 10
     }
    ],
-   "volume24h": 677277
+   "volume24h": 702723
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 45,000",
-     "pct": 74
+     "pct": 71
     },
     {
      "label": "↓ 40,000",
-     "pct": 29
+     "pct": 28
     }
    ],
-   "volume24h": 619758
+   "volume24h": 661420
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 58
+     "pct": 59
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 42
+     "pct": 40
     }
    ],
-   "volume24h": 560009
-  },
-  {
-   "title": "Democratic Presidential Nominee 2028",
-   "outcomes": [
-    {
-     "label": "Jon Ossoff",
-     "pct": 23
-    },
-    {
-     "label": "Gavin Newsom",
-     "pct": 13
-    }
-   ],
-   "volume24h": 452679
+   "volume24h": 608954
   },
   {
    "title": "Venezuela leader end of 2026?",
    "outcomes": [
     {
      "label": "Nicolás Maduro",
-     "pct": 91
+     "pct": 92
     },
     {
      "label": "Delcy Rodríguez",
-     "pct": 9
+     "pct": 8
     }
    ],
-   "volume24h": 448454
+   "volume24h": 454467
   },
   {
    "title": "EPL: 2027 Champion",
@@ -3348,21 +3334,141 @@
      "pct": 50
     }
    ],
-   "volume24h": 447107
+   "volume24h": 445411
+  },
+  {
+   "title": "Limoges: Jenny Lim vs Lucrezia Stefanini",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 100
+    },
+    {
+     "label": "Limoges: Jenny Lim vs Lucrezia Stefanini Set 2 Winner",
+     "pct": 100
+    }
+   ],
+   "volume24h": 441268
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "Will the Onion Futures Act be repealed?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 25
+    },
+    {
+     "label": "Before 2029",
+     "pct": 15
+    }
+   ],
+   "volume24h": 24768
+  },
+  {
+   "title": "When will Texas enact a state income tax?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 14
+    },
+    {
+     "label": "Before 2029",
+     "pct": 7
+    }
+   ],
+   "volume24h": 7500
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 34
+    },
+    {
+     "label": "Zendaya",
+     "pct": 18
+    }
+   ],
+   "volume24h": 3991
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 68
+    }
+   ],
+   "volume24h": 3698
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 16
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 2321
+  },
+  {
+   "title": "When will Aaron Glenn leave New York J?",
+   "outcomes": [
+    {
+     "label": "Before Sep 1, 2027",
+     "pct": 70
+    },
+    {
+     "label": "Before Feb 1, 2027",
+     "pct": 64
+    }
+   ],
+   "volume24h": 2094
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 1791
+  },
+  {
+   "title": "Next James Bond film: Actress cast as Moneypenny",
+   "outcomes": [
+    {
+     "label": "Naomie Harris",
+     "pct": 12
+    },
+    {
+     "label": "Jodie Turner-Smith",
+     "pct": 12
+    }
+   ],
+   "volume24h": 1167
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-14T12:50:51.248Z",
+  "generatedAt": "2026-12-14T13:50:56.679Z",
   "hours": [
-   {
-    "t": "2026-12-14T04:00:00-08:00",
-    "temp": 52,
-    "pop": 30,
-    "text": "Chance Light Rain",
-    "wind": "13 mph S"
-   },
    {
     "t": "2026-12-14T05:00:00-08:00",
     "temp": 52,
@@ -3481,19 +3587,26 @@
     "pop": 96,
     "text": "Light Rain",
     "wind": "17 mph S"
+   },
+   {
+    "t": "2026-12-14T22:00:00-08:00",
+    "temp": 52,
+    "pop": 92,
+    "text": "Light Rain",
+    "wind": "17 mph SW"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-13T22:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-14T05:00:00-08:00",
     "end": "2026-12-14T06:00:00-08:00",
     "isDay": false,
     "temp": 46,
-    "pop": 30,
-    "wind": "7 to 13 mph S",
+    "pop": 29,
+    "wind": "13 mph S",
     "short": "Chance Light Rain",
-    "detail": "A chance of rain. Cloudy. Low around 46, with temperatures rising to around 52 overnight. South wind 7 to 13 mph, with gusts as high as 22 mph. Chance of precipitation is 30%."
+    "detail": "A chance of rain. Cloudy. Low around 46, with temperatures rising to around 52 overnight. South wind around 13 mph, with gusts as high as 22 mph. Chance of precipitation is 30%."
    },
    {
     "name": "Monday",
