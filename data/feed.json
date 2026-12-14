@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T02:50:56.547Z",
+ "generatedAt": "2026-12-14T03:50:53.007Z",
  "sports": [
   {
    "league": "NFL",
@@ -8,7 +8,7 @@
      "id": "401873122",
      "date": "2026-12-14T01:20Z",
      "state": "in",
-     "detail": "2:00 - 2nd",
+     "detail": "1:25 - 3rd",
      "tv": "NBC",
      "away": {
       "id": "2",
@@ -17,7 +17,7 @@
       "short": "Bills",
       "loc": "Buffalo",
       "rank": null,
-      "score": "7",
+      "score": "27",
       "record": "10-2"
      },
      "home": {
@@ -27,7 +27,7 @@
       "short": "Packers",
       "loc": "Green Bay",
       "rank": null,
-      "score": "23",
+      "score": "30",
       "record": "7-5"
      },
      "line": "",
@@ -506,11 +506,11 @@
      "ml": {
       "away": {
        "open": "+140",
-       "close": "+231"
+       "close": "+237"
       },
       "home": {
        "open": "-166",
-       "close": "-282"
+       "close": "-290"
       }
      }
     }
@@ -688,7 +688,7 @@
      "id": "401910103",
      "date": "2026-12-14T02:00Z",
      "state": "in",
-     "detail": "6:29 - 2nd",
+     "detail": "26.7 - 3rd",
      "tv": "GCSEN, Pelicans.com",
      "away": {
       "id": "3",
@@ -697,7 +697,7 @@
       "short": "Pelicans",
       "loc": "New Orleans",
       "rank": null,
-      "score": "42",
+      "score": "90",
       "record": "7-18"
      },
      "home": {
@@ -707,7 +707,7 @@
       "short": "Kings",
       "loc": "Sacramento",
       "rank": null,
-      "score": "33",
+      "score": "78",
       "record": "3-20"
      },
      "line": "",
@@ -824,8 +824,8 @@
     {
      "id": "401892925",
      "date": "2026-12-14T01:00Z",
-     "state": "in",
-     "detail": "End of 2nd",
+     "state": "post",
+     "detail": "Final",
      "tv": "ESPN+, The Spot - MTN",
      "away": {
       "id": "20",
@@ -834,8 +834,8 @@
       "short": "Lightning",
       "loc": "Tampa Bay",
       "rank": null,
-      "score": "5",
-      "record": "17-10-4"
+      "score": "7",
+      "record": "18-10-4"
      },
      "home": {
       "id": "19",
@@ -845,7 +845,7 @@
       "loc": "St. Louis",
       "rank": null,
       "score": "2",
-      "record": "17-13-3"
+      "record": "17-14-3"
      },
      "line": "",
      "total": null,
@@ -934,7 +934,7 @@
       "record": "10-2"
      },
      "line": "BYU -1.5",
-     "total": 44.5,
+     "total": 43.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -942,7 +942,7 @@
      },
      "totalMove": {
       "open": 43.5,
-      "close": 44.5
+      "close": 43.5
      },
      "ml": {
       "away": {
@@ -2245,39 +2245,6 @@
    "league": "CBB",
    "games": [
     {
-     "id": "401921890",
-     "date": "2026-12-14T01:00Z",
-     "state": "in",
-     "detail": "6:53 - 2nd",
-     "tv": "BTN",
-     "away": {
-      "id": "26",
-      "abbr": "UCLA",
-      "name": "UCLA Bruins",
-      "short": "UCLA",
-      "loc": "UCLA",
-      "rank": 12,
-      "score": "80",
-      "record": "9-1"
-     },
-     "home": {
-      "id": "264",
-      "abbr": "WASH",
-      "name": "Washington Huskies",
-      "short": "Washington",
-      "loc": "Washington",
-      "rank": null,
-      "score": "57",
-      "record": "7-4"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401921705",
      "date": "2026-12-13T20:30Z",
      "state": "post",
@@ -2368,6 +2335,39 @@
       "rank": 11,
       "score": "92",
       "record": "11-1"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401921890",
+     "date": "2026-12-14T01:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "BTN",
+     "away": {
+      "id": "26",
+      "abbr": "UCLA",
+      "name": "UCLA Bruins",
+      "short": "UCLA",
+      "loc": "UCLA",
+      "rank": 12,
+      "score": "91",
+      "record": "10-1"
+     },
+     "home": {
+      "id": "264",
+      "abbr": "WASH",
+      "name": "Washington Huskies",
+      "short": "Washington",
+      "loc": "Washington",
+      "rank": null,
+      "score": "78",
+      "record": "7-5"
      },
      "line": "",
      "total": null,
@@ -3239,20 +3239,6 @@
  ],
  "polymarket": [
   {
-   "title": "Clippers vs. Spurs",
-   "outcomes": [
-    {
-     "label": "O/U 216.5",
-     "pct": 100
-    },
-    {
-     "label": "O/U 214.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 4426000
-  },
-  {
    "title": "Bills vs. Packers",
    "outcomes": [
     {
@@ -3264,35 +3250,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 2823641
+   "volume24h": 4026481
   },
   {
    "title": "Pelicans vs. Kings",
    "outcomes": [
     {
-     "label": "De'Andre Hunter: 3-Pointers Made O/U 0.5",
+     "label": "Zion Williamson: Points O/U 14.5",
      "pct": 100
     },
     {
-     "label": "1Q O/U 52.5",
+     "label": "Yves Missi: Rebounds O/U 5.5",
      "pct": 100
     }
    ],
-   "volume24h": 979608
-  },
-  {
-   "title": "Next French Presidential Election",
-   "outcomes": [
-    {
-     "label": "Marine Le Pen",
-     "pct": 42
-    },
-    {
-     "label": "David Lisnard",
-     "pct": 36
-    }
-   ],
-   "volume24h": 836154
+   "volume24h": 1353894
   },
   {
    "title": "Fed Decision in January?",
@@ -3306,35 +3278,49 @@
      "pct": 22
     }
    ],
-   "volume24h": 753378
+   "volume24h": 895485
+  },
+  {
+   "title": "Next French Presidential Election",
+   "outcomes": [
+    {
+     "label": "Marine Le Pen",
+     "pct": 42
+    },
+    {
+     "label": "David Lisnard",
+     "pct": 35
+    }
+   ],
+   "volume24h": 826917
+  },
+  {
+   "title": "Lightning vs. Blues",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 100
+    },
+    {
+     "label": "Spread -1.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 612976
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 45,000",
-     "pct": 66
+     "pct": 69
     },
     {
      "label": "↓ 40,000",
-     "pct": 25
+     "pct": 26
     }
    ],
-   "volume24h": 641294
-  },
-  {
-   "title": "Democratic Presidential Nominee 2028",
-   "outcomes": [
-    {
-     "label": "Jon Ossoff",
-     "pct": 23
-    },
-    {
-     "label": "Gavin Newsom",
-     "pct": 13
-    }
-   ],
-   "volume24h": 558828
+   "volume24h": 596313
   },
   {
    "title": "What price will Bitcoin hit December 7-13?",
@@ -3348,7 +3334,21 @@
      "pct": 1
     }
    ],
-   "volume24h": 544951
+   "volume24h": 549416
+  },
+  {
+   "title": "Valorant: Fnatic vs G2 Esports (BO5) - Red Bull Home Ground Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 1 Winner",
+     "pct": 100
+    },
+    {
+     "label": "Map 2 Winner",
+     "pct": 100
+    }
+   ],
+   "volume24h": 515864
   }
  ],
  "kalshi": [
@@ -3378,7 +3378,7 @@
      "pct": 68
     }
    ],
-   "volume24h": 11726
+   "volume24h": 11725
   },
   {
    "title": "When will Texas enact a state income tax?",
@@ -3392,7 +3392,7 @@
      "pct": 7
     }
    ],
-   "volume24h": 8339
+   "volume24h": 7990
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3406,7 +3406,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 5840
+   "volume24h": 5904
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
@@ -3420,7 +3420,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 4406
+   "volume24h": 4469
   },
   {
    "title": "2030 FIFA World Cup Champion",
@@ -3467,15 +3467,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-14T02:50:58.010Z",
+  "generatedAt": "2026-12-14T03:50:54.693Z",
   "hours": [
-   {
-    "t": "2026-12-13T18:00:00-08:00",
-    "temp": 48,
-    "pop": 54,
-    "text": "Chance Light Rain",
-    "wind": "3 mph SSE"
-   },
    {
     "t": "2026-12-13T19:00:00-08:00",
     "temp": 48,
@@ -3594,19 +3587,26 @@
     "pop": 29,
     "text": "Chance Light Rain",
     "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-14T12:00:00-08:00",
+    "temp": 52,
+    "pop": 15,
+    "text": "Slight Chance Light Rain",
+    "wind": "12 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-13T18:00:00-08:00",
+    "start": "2026-12-13T19:00:00-08:00",
     "end": "2026-12-14T06:00:00-08:00",
     "isDay": false,
     "temp": 46,
-    "pop": 54,
-    "wind": "3 to 14 mph S",
+    "pop": 45,
+    "wind": "5 to 14 mph S",
     "short": "Chance Light Rain",
-    "detail": "A chance of rain. Cloudy. Low around 46, with temperatures rising to around 52 overnight. South wind 3 to 14 mph, with gusts as high as 22 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "A chance of rain. Cloudy. Low around 46, with temperatures rising to around 52 overnight. South wind 5 to 14 mph, with gusts as high as 22 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Monday",
