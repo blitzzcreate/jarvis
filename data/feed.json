@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T20:50:51.673Z",
+ "generatedAt": "2026-12-14T21:50:48.464Z",
  "sports": [
   {
    "league": "NFL",
@@ -30,12 +30,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "JAX -6",
+     "line": "JAX -5.5",
      "total": 37.5,
      "book": "DraftKings",
      "spread": {
       "open": -3,
-      "close": -6
+      "close": -5.5
      },
      "totalMove": {
       "open": 44.5,
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+140",
-       "close": "+230"
+       "close": "+219"
       },
       "home": {
        "open": "-166",
-       "close": "-281"
+       "close": "-267"
       }
      }
     },
@@ -689,12 +689,12 @@
       "score": "0",
       "record": "17-8"
      },
-     "line": "BOS -7.5",
+     "line": "BOS -8.5",
      "total": 212.5,
      "book": "DraftKings",
      "spread": {
       "open": -11.5,
-      "close": -7.5
+      "close": -8.5
      },
      "totalMove": {
       "open": 213.5,
@@ -834,7 +834,7 @@
       "record": "17-9"
      },
      "line": "MEM -1.5",
-     "total": 224.5,
+     "total": 225.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -842,7 +842,7 @@
      },
      "totalMove": {
       "open": 224.5,
-      "close": 224.5
+      "close": 225.5
      },
      "ml": {
       "away": {
@@ -977,25 +977,25 @@
       "score": "0",
       "record": "7-19"
      },
-     "line": "MIN -4.5",
-     "total": 226.5,
+     "line": "MIN -5.5",
+     "total": 228.5,
      "book": "DraftKings",
      "spread": {
       "open": 6.5,
-      "close": 4.5
+      "close": 5.5
      },
      "totalMove": {
       "open": 222.5,
-      "close": 226.5
+      "close": 228.5
      },
      "ml": {
       "away": {
        "open": "-219",
-       "close": "-178"
+       "close": "-191"
       },
       "home": {
        "open": "+182",
-       "close": "+149"
+       "close": "+159"
       }
      }
     },
@@ -1026,7 +1026,7 @@
       "record": "18-6"
      },
      "line": "LAL -7.5",
-     "total": 226.5,
+     "total": 225.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
@@ -1034,7 +1034,7 @@
      },
      "totalMove": {
       "open": 228.5,
-      "close": 226.5
+      "close": 225.5
      },
      "ml": {
       "away": {
@@ -1055,8 +1055,8 @@
     {
      "id": "401892926",
      "date": "2026-12-14T19:00Z",
-     "state": "in",
-     "detail": "End of 2nd",
+     "state": "post",
+     "detail": "Final/OT",
      "tv": "ESPN+, NHL Net",
      "away": {
       "id": "2",
@@ -1065,8 +1065,8 @@
       "short": "Sabres",
       "loc": "Buffalo",
       "rank": null,
-      "score": "2",
-      "record": "14-13-5"
+      "score": "4",
+      "record": "15-13-5"
      },
      "home": {
       "id": "14",
@@ -1076,7 +1076,7 @@
       "loc": "Ottawa",
       "rank": null,
       "score": "3",
-      "record": "22-9-4"
+      "record": "22-9-5"
      },
      "line": "",
      "total": null,
@@ -1370,11 +1370,11 @@
      "ml": {
       "away": {
        "open": "-142",
-       "close": "+105"
+       "close": "-108"
       },
       "home": {
        "open": "+120",
-       "close": "-125"
+       "close": "-112"
       }
      }
     },
@@ -2304,12 +2304,12 @@
       "score": "0",
       "record": "7-5"
      },
-     "line": "APP -4.5",
+     "line": "APP -6",
      "total": 52.5,
      "book": "DraftKings",
      "spread": {
       "open": 4,
-      "close": 4.5
+      "close": 6
      },
      "totalMove": {
       "open": 53.5,
@@ -2318,11 +2318,11 @@
      "ml": {
       "away": {
        "open": "-185",
-       "close": "-192"
+       "close": "-225"
       },
       "home": {
        "open": "+160",
-       "close": "+160"
+       "close": "+185"
       }
      }
     },
@@ -2352,12 +2352,12 @@
       "score": "0",
       "record": "7-5"
      },
-     "line": "TXST -12.5",
+     "line": "TXST -13.5",
      "total": 55.5,
      "book": "DraftKings",
      "spread": {
       "open": -7.5,
-      "close": -12.5
+      "close": -13.5
      },
      "totalMove": {
       "open": 55.5,
@@ -2888,24 +2888,24 @@
       "score": "0",
       "record": "9-1"
      },
-     "line": "CIN -30.5",
-     "total": 147.5,
+     "line": "CIN -29.5",
+     "total": 146.5,
      "book": "DraftKings",
      "spread": {
       "open": -30.5,
-      "close": -30.5
+      "close": -29.5
      },
      "totalMove": {
       "open": 144.5,
-      "close": 147.5
+      "close": 146.5
      },
      "ml": {
       "away": {
        "open": "+5900",
-       "close": "+5900"
+       "close": "OFF"
       },
       "home": {
-       "open": "OFF",
+       "open": "-940",
        "close": "OFF"
       }
      }
@@ -3193,11 +3193,11 @@
      "ml": {
       "away": {
        "open": "-200",
-       "close": "-183"
+       "close": "-160"
       },
       "home": {
        "open": "+164",
-       "close": "+151"
+       "close": "+132"
       }
      }
     },
@@ -3350,32 +3350,32 @@
  ],
  "polymarket": [
   {
+   "title": "Hull City AFC vs. Tottenham Hotspur FC",
+   "outcomes": [
+    {
+     "label": "Hull City AFC",
+     "pct": 97
+    },
+    {
+     "label": "Draw (Hull City AFC vs. Tottenham Hotspur FC)",
+     "pct": 4
+    }
+   ],
+   "volume24h": 2437314
+  },
+  {
    "title": "Fed Decision in January?",
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 80
+     "pct": 79
     },
     {
      "label": "No change",
      "pct": 19
     }
    ],
-   "volume24h": 2156011
-  },
-  {
-   "title": "Hull City AFC vs. Tottenham Hotspur FC",
-   "outcomes": [
-    {
-     "label": "Hull City AFC",
-     "pct": 75
-    },
-    {
-     "label": "Draw (Hull City AFC vs. Tottenham Hotspur FC)",
-     "pct": 17
-    }
-   ],
-   "volume24h": 2012960
+   "volume24h": 2149252
   },
   {
    "title": "Hull City AFC vs. Tottenham Hotspur FC - More Markets",
@@ -3389,7 +3389,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 977344
+   "volume24h": 1550110
   },
   {
    "title": "Juventus FC vs. AC Monza - More Markets",
@@ -3399,25 +3399,53 @@
      "pct": 100
     },
     {
-     "label": "1st Half O/U 0.5",
+     "label": "O/U 1.5",
      "pct": 100
     }
    ],
-   "volume24h": 769163
+   "volume24h": 1147707
+  },
+  {
+   "title": "Steelers vs. Jaguars",
+   "outcomes": [
+    {
+     "label": "Jaguars O/U 10.5",
+     "pct": 91
+    },
+    {
+     "label": "O/U 24.5",
+     "pct": 87
+    }
+   ],
+   "volume24h": 1021953
+  },
+  {
+   "title": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
+   "outcomes": [
+    {
+     "label": "Draw (RCD Espanyol de Barcelona vs. RC Celta de Vigo)",
+     "pct": 74
+    },
+    {
+     "label": "RCD Espanyol de Barcelona",
+     "pct": 13
+    }
+   ],
+   "volume24h": 925967
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 45,000",
-     "pct": 79
+     "pct": 81
     },
     {
      "label": "↓ 40,000",
-     "pct": 29
+     "pct": 30
     }
    ],
-   "volume24h": 756119
+   "volume24h": 737150
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3428,52 +3456,130 @@
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 28
+     "pct": 29
     }
    ],
-   "volume24h": 704137
-  },
-  {
-   "title": "RCD Espanyol de Barcelona vs. RC Celta de Vigo",
-   "outcomes": [
-    {
-     "label": "RCD Espanyol de Barcelona",
-     "pct": 64
-    },
-    {
-     "label": "Draw (RCD Espanyol de Barcelona vs. RC Celta de Vigo)",
-     "pct": 25
-    }
-   ],
-   "volume24h": 696573
-  },
-  {
-   "title": "Presidential Election Winner 2028",
-   "outcomes": [
-    {
-     "label": "Jon Ossoff",
-     "pct": 17
-    },
-    {
-     "label": "Marco Rubio",
-     "pct": 10
-    }
-   ],
-   "volume24h": 688605
+   "volume24h": 708581
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "When will Texas enact a state income tax?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 14
+    },
+    {
+     "label": "Before 2029",
+     "pct": 6
+    }
+   ],
+   "volume24h": 16722
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 12031
+  },
+  {
+   "title": "Fed funds rate at end of 2029",
+   "outcomes": [
+    {
+     "label": "Above 1.00%",
+     "pct": 97
+    },
+    {
+     "label": "Above 1.50%",
+     "pct": 84
+    }
+   ],
+   "volume24h": 7984
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 33
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 3946
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 70
+    }
+   ],
+   "volume24h": 3888
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 16
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 2013
+  },
+  {
+   "title": "When will Aaron Glenn leave New York J?",
+   "outcomes": [
+    {
+     "label": "Before Feb 1, 2027",
+     "pct": 96
+    },
+    {
+     "label": "Before Sep 1, 2027",
+     "pct": 70
+    }
+   ],
+   "volume24h": 1309
+  },
+  {
+   "title": "Next James Bond film: Actress cast as Moneypenny",
+   "outcomes": [
+    {
+     "label": "Naomie Harris",
+     "pct": 12
+    },
+    {
+     "label": "Jodie Turner-Smith",
+     "pct": 12
+    }
+   ],
+   "volume24h": 1159
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-14T20:50:54.358Z",
+  "generatedAt": "2026-12-14T21:50:49.836Z",
   "hours": [
-   {
-    "t": "2026-12-14T12:00:00-08:00",
-    "temp": 52,
-    "pop": 29,
-    "text": "Chance Light Rain",
-    "wind": "12 mph S"
-   },
    {
     "t": "2026-12-14T13:00:00-08:00",
     "temp": 52,
@@ -3592,6 +3698,13 @@
     "pop": 15,
     "text": "Slight Chance Light Rain",
     "wind": "7 mph S"
+   },
+   {
+    "t": "2026-12-15T06:00:00-08:00",
+    "temp": 43,
+    "pop": 12,
+    "text": "Mostly Sunny",
+    "wind": "6 mph SSW"
    }
   ],
   "periods": [
