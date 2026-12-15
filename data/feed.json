@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T13:50:49.170Z",
+ "generatedAt": "2026-12-15T14:50:54.530Z",
  "sports": [
   {
    "league": "NFL",
@@ -1309,7 +1309,7 @@
       "record": "8-4"
      },
      "line": "WASH -6",
-     "total": 49.5,
+     "total": 50.5,
      "book": "DraftKings",
      "spread": {
       "open": -4.5,
@@ -1317,7 +1317,7 @@
      },
      "totalMove": {
       "open": 49.5,
-      "close": 49.5
+      "close": 50.5
      },
      "ml": {
       "away": {
@@ -2964,28 +2964,28 @@
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 78
+     "pct": 80
     },
     {
      "label": "No change",
-     "pct": 20
+     "pct": 19
     }
    ],
-   "volume24h": 2633889
+   "volume24h": 2192052
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 36
+     "pct": 43
     },
     {
-     "label": "↑ 55,000",
-     "pct": 16
+     "label": "↓ 35,000",
+     "pct": 15
     }
    ],
-   "volume24h": 1328050
+   "volume24h": 1310215
   },
   {
    "title": "Next French Presidential Election",
@@ -2999,21 +2999,21 @@
      "pct": 35
     }
    ],
-   "volume24h": 1130514
+   "volume24h": 1134351
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 47,500",
-     "pct": 80
+     "pct": 72
     },
     {
      "label": "↓ 42,500",
-     "pct": 58
+     "pct": 67
     }
    ],
-   "volume24h": 960194
+   "volume24h": 964421
   },
   {
    "title": "NBA: 2027 Champion",
@@ -3027,7 +3027,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 831115
+   "volume24h": 877955
   },
   {
    "title": "Bitcoin above ___ on December 15?",
@@ -3041,35 +3041,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 760443
+   "volume24h": 827779
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 83
+     "pct": 84
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 17
+     "pct": 16
     }
    ],
-   "volume24h": 727319
+   "volume24h": 716011
   },
   {
    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
    "outcomes": [
     {
      "label": "280-299",
-     "pct": 76
+     "pct": 80
     },
     {
      "label": "300-319",
-     "pct": 22
+     "pct": 19
     }
    ],
-   "volume24h": 589644
+   "volume24h": 601431
   }
  ],
  "kalshi": [
@@ -3113,7 +3113,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 14107
+   "volume24h": 13989
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3127,7 +3127,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 8582
+   "volume24h": 8514
   },
   {
    "title": "Next James Bond film: Actor cast as the villain",
@@ -3141,7 +3141,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 2257
+   "volume24h": 4703
   },
   {
    "title": "When will Yang–Mills and the Mass Gap be resolved?",
@@ -3169,7 +3169,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 1846
+   "volume24h": 2099
   },
   {
    "title": "Will the RSA-2048 challenge number be factored?",
@@ -3188,15 +3188,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-15T13:50:51.043Z",
+  "generatedAt": "2026-12-15T14:50:56.093Z",
   "hours": [
-   {
-    "t": "2026-12-15T05:00:00-08:00",
-    "temp": 44,
-    "pop": 20,
-    "text": "Slight Chance Light Rain",
-    "wind": "6 mph WSW"
-   },
    {
     "t": "2026-12-15T06:00:00-08:00",
     "temp": 44,
@@ -3315,22 +3308,18 @@
     "pop": 1,
     "text": "Cloudy",
     "wind": "5 mph ESE"
+   },
+   {
+    "t": "2026-12-15T23:00:00-08:00",
+    "temp": 43,
+    "pop": 1,
+    "text": "Mostly Cloudy",
+    "wind": "3 mph ESE"
    }
   ],
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-15T05:00:00-08:00",
-    "end": "2026-12-15T06:00:00-08:00",
-    "isDay": false,
-    "temp": 42,
-    "pop": 20,
-    "wind": "6 mph WSW",
-    "short": "Slight Chance Light Rain",
-    "detail": "A slight chance of rain. Mostly cloudy. Low around 42, with temperatures rising to around 44 overnight. West southwest wind around 6 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-15T06:00:00-08:00",
     "end": "2026-12-15T18:00:00-08:00",
     "isDay": true,
@@ -3341,7 +3330,7 @@
     "detail": "A slight chance of rain before 7am. Mostly sunny. High near 49, with temperatures falling to around 47 in the afternoon. South wind 3 to 7 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-15T18:00:00-08:00",
     "end": "2026-12-16T06:00:00-08:00",
     "isDay": false,
@@ -3360,7 +3349,7 @@
     "pop": 84,
     "wind": "5 mph SSE",
     "short": "Partly Sunny then Light Rain",
-    "detail": "Rain after 1pm. Partly sunny, with a high near 47. South southeast wind around 5 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain after 1pm. Partly sunny. High near 47, with temperatures falling to around 44 in the afternoon. South southeast wind around 5 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Wednesday Night",
@@ -3382,7 +3371,7 @@
     "pop": 81,
     "wind": "7 to 10 mph S",
     "short": "Light Rain",
-    "detail": "Rain after 10am. Cloudy, with a high near 50. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain after 10am. Cloudy, with a high near 50. South wind 7 to 10 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Thursday Night",
@@ -3393,7 +3382,7 @@
     "pop": 93,
     "wind": "10 to 17 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a low around 47."
+    "detail": "Rain. Cloudy, with a low around 47. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
    },
    {
     "name": "Friday",
@@ -3405,6 +3394,17 @@
     "wind": "13 to 16 mph SSW",
     "short": "Light Rain",
     "detail": "Rain. Mostly cloudy, with a high near 51."
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-18T18:00:00-08:00",
+    "end": "2026-12-19T06:00:00-08:00",
+    "isDay": false,
+    "temp": 44,
+    "pop": 77,
+    "wind": "12 to 15 mph S",
+    "short": "Light Rain",
+    "detail": "Rain. Mostly cloudy, with a low around 44."
    }
   ]
  }
