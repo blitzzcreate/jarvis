@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T08:50:43.518Z",
+ "generatedAt": "2026-12-15T09:50:46.287Z",
  "sports": [
   {
    "league": "NFL",
@@ -2964,42 +2964,56 @@
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 79
+     "pct": 77
     },
     {
      "label": "No change",
-     "pct": 19
+     "pct": 22
     }
    ],
-   "volume24h": 2093822
+   "volume24h": 2538246
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 47
+     "pct": 46
     },
     {
      "label": "↓ 35,000",
-     "pct": 19
+     "pct": 18
     }
    ],
-   "volume24h": 1287441
+   "volume24h": 1308181
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 74
+     "pct": 72
     },
     {
      "label": "↑ 47,500",
-     "pct": 67
+     "pct": 68
     }
    ],
-   "volume24h": 961935
+   "volume24h": 913215
+  },
+  {
+   "title": "Highest grossing movie in 2026?",
+   "outcomes": [
+    {
+     "label": "Spider-Man: Brand New Day",
+     "pct": 85
+    },
+    {
+     "label": "Avengers: Doomsday",
+     "pct": 13
+    }
+   ],
+   "volume24h": 859354
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3013,35 +3027,21 @@
      "pct": 10
     }
    ],
-   "volume24h": 841893
-  },
-  {
-   "title": "Highest grossing movie in 2026?",
-   "outcomes": [
-    {
-     "label": "Spider-Man: Brand New Day",
-     "pct": 83
-    },
-    {
-     "label": "Avengers: Doomsday",
-     "pct": 18
-    }
-   ],
-   "volume24h": 828753
+   "volume24h": 855684
   },
   {
    "title": "Next French Presidential Election",
    "outcomes": [
     {
      "label": "Marine Le Pen",
-     "pct": 42
+     "pct": 43
     },
     {
      "label": "David Lisnard",
      "pct": 36
     }
    ],
-   "volume24h": 756163
+   "volume24h": 814733
   },
   {
    "title": "Bitcoin above ___ on December 15?",
@@ -3052,24 +3052,24 @@
     },
     {
      "label": "38,000",
-     "pct": 99
+     "pct": 100
     }
    ],
-   "volume24h": 589806
+   "volume24h": 614292
   },
   {
    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
    "outcomes": [
     {
      "label": "280-299",
-     "pct": 61
+     "pct": 65
     },
     {
      "label": "300-319",
-     "pct": 35
+     "pct": 33
     }
    ],
-   "volume24h": 541008
+   "volume24h": 540674
   }
  ],
  "kalshi": [
@@ -3113,7 +3113,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 14079
+   "volume24h": 14103
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3127,7 +3127,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 7467
+   "volume24h": 8585
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
@@ -3188,15 +3188,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-15T08:50:45.282Z",
+  "generatedAt": "2026-12-15T09:50:47.892Z",
   "hours": [
-   {
-    "t": "2026-12-15T00:00:00-08:00",
-    "temp": 49,
-    "pop": 60,
-    "text": "Light Rain Likely",
-    "wind": "12 mph SW"
-   },
    {
     "t": "2026-12-15T01:00:00-08:00",
     "temp": 48,
@@ -3315,6 +3308,13 @@
     "pop": 1,
     "text": "Sunny",
     "wind": "3 mph SE"
+   },
+   {
+    "t": "2026-12-15T18:00:00-08:00",
+    "temp": 46,
+    "pop": 1,
+    "text": "Mostly Clear",
+    "wind": "5 mph SE"
    }
   ],
   "periods": [
