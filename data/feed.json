@@ -1,42 +1,9 @@
 {
- "generatedAt": "2026-12-15T04:50:42.953Z",
+ "generatedAt": "2026-12-15T05:50:50.716Z",
  "sports": [
   {
    "league": "NFL",
    "games": [
-    {
-     "id": "401873123",
-     "date": "2026-12-15T01:15Z",
-     "state": "post",
-     "detail": "Final",
-     "tv": "ESPN",
-     "away": {
-      "id": "23",
-      "abbr": "PIT",
-      "name": "Pittsburgh Steelers",
-      "short": "Steelers",
-      "loc": "Pittsburgh",
-      "rank": null,
-      "score": "9",
-      "record": "8-5"
-     },
-     "home": {
-      "id": "30",
-      "abbr": "JAX",
-      "name": "Jacksonville Jaguars",
-      "short": "Jaguars",
-      "loc": "Jacksonville",
-      "rank": null,
-      "score": "27",
-      "record": "9-4"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
     {
      "id": "401873109",
      "date": "2026-12-11T01:15Z",
@@ -498,6 +465,39 @@
      "spread": null,
      "totalMove": null,
      "ml": null
+    },
+    {
+     "id": "401873123",
+     "date": "2026-12-15T01:15Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN",
+     "away": {
+      "id": "23",
+      "abbr": "PIT",
+      "name": "Pittsburgh Steelers",
+      "short": "Steelers",
+      "loc": "Pittsburgh",
+      "rank": null,
+      "score": "9",
+      "record": "8-5"
+     },
+     "home": {
+      "id": "30",
+      "abbr": "JAX",
+      "name": "Jacksonville Jaguars",
+      "short": "Jaguars",
+      "loc": "Jacksonville",
+      "rank": null,
+      "score": "27",
+      "record": "9-4"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   },
@@ -837,8 +837,8 @@
     {
      "id": "401910114",
      "date": "2026-12-15T03:00Z",
-     "state": "in",
-     "detail": "End of 3rd",
+     "state": "post",
+     "detail": "Final",
      "tv": "NBA TV, Spectrum Sports Net",
      "away": {
       "id": "3",
@@ -847,8 +847,8 @@
       "short": "Pelicans",
       "loc": "New Orleans",
       "rank": null,
-      "score": "81",
-      "record": "8-18"
+      "score": "103",
+      "record": "8-19"
      },
      "home": {
       "id": "13",
@@ -857,8 +857,8 @@
       "short": "Lakers",
       "loc": "Los Angeles",
       "rank": null,
-      "score": "79",
-      "record": "18-6"
+      "score": "111",
+      "record": "19-6"
      },
      "line": "",
      "total": null,
@@ -1007,8 +1007,8 @@
     {
      "id": "401892930",
      "date": "2026-12-15T03:00Z",
-     "state": "in",
-     "detail": "End of 2nd",
+     "state": "post",
+     "detail": "Final",
      "tv": "ESPN+, NBC Sports BA",
      "away": {
       "id": "22",
@@ -1017,8 +1017,8 @@
       "short": "Canucks",
       "loc": "Vancouver",
       "rank": null,
-      "score": "1",
-      "record": "7-26-2"
+      "score": "2",
+      "record": "7-27-2"
      },
      "home": {
       "id": "18",
@@ -1027,8 +1027,8 @@
       "short": "Sharks",
       "loc": "San Jose",
       "rank": null,
-      "score": "3",
-      "record": "15-18-3"
+      "score": "5",
+      "record": "16-18-3"
      },
      "line": "",
      "total": null,
@@ -2428,72 +2428,6 @@
    "league": "CBB",
    "games": [
     {
-     "id": "401921737",
-     "date": "2026-12-15T03:00Z",
-     "state": "in",
-     "detail": "4:49 - 2nd",
-     "tv": "CBSSN",
-     "away": {
-      "id": "9",
-      "abbr": "ASU",
-      "name": "Arizona State Sun Devils",
-      "short": "Arizona St",
-      "loc": "Arizona State",
-      "rank": null,
-      "score": "68",
-      "record": "8-2"
-     },
-     "home": {
-      "id": "204",
-      "abbr": "ORST",
-      "name": "Oregon State Beavers",
-      "short": "Oregon St",
-      "loc": "Oregon State",
-      "rank": null,
-      "score": "73",
-      "record": "11-0"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401921730",
-     "date": "2026-12-15T03:00Z",
-     "state": "in",
-     "detail": "3:15 - 2nd",
-     "tv": "ACCNX",
-     "away": {
-      "id": "2458",
-      "abbr": "UNCO",
-      "name": "Northern Colorado Bears",
-      "short": "N Colorado",
-      "loc": "Northern Colorado",
-      "rank": null,
-      "score": "69",
-      "record": "6-5"
-     },
-     "home": {
-      "id": "24",
-      "abbr": "STAN",
-      "name": "Stanford Cardinal",
-      "short": "Stanford",
-      "loc": "Stanford",
-      "rank": null,
-      "score": "85",
-      "record": "7-4"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401922235",
      "date": "2026-12-14T16:00Z",
      "state": "post",
@@ -2954,6 +2888,72 @@
      "spread": null,
      "totalMove": null,
      "ml": null
+    },
+    {
+     "id": "401921737",
+     "date": "2026-12-15T03:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "CBSSN",
+     "away": {
+      "id": "9",
+      "abbr": "ASU",
+      "name": "Arizona State Sun Devils",
+      "short": "Arizona St",
+      "loc": "Arizona State",
+      "rank": null,
+      "score": "81",
+      "record": "8-3"
+     },
+     "home": {
+      "id": "204",
+      "abbr": "ORST",
+      "name": "Oregon State Beavers",
+      "short": "Oregon St",
+      "loc": "Oregon State",
+      "rank": null,
+      "score": "83",
+      "record": "12-0"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401921730",
+     "date": "2026-12-15T03:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ACCNX",
+     "away": {
+      "id": "2458",
+      "abbr": "UNCO",
+      "name": "Northern Colorado Bears",
+      "short": "N Colorado",
+      "loc": "Northern Colorado",
+      "rank": null,
+      "score": "80",
+      "record": "6-6"
+     },
+     "home": {
+      "id": "24",
+      "abbr": "STAN",
+      "name": "Stanford Cardinal",
+      "short": "Stanford",
+      "loc": "Stanford",
+      "rank": null,
+      "score": "92",
+      "record": "8-4"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   }
@@ -2971,21 +2971,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 1970517
-  },
-  {
-   "title": "Pelicans vs. Lakers",
-   "outcomes": [
-    {
-     "label": "Jalen Green: Points O/U 9.5",
-     "pct": 100
-    },
-    {
-     "label": "Quentin Grimes: Rebounds O/U 3.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 1693938
+   "volume24h": 2049510
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -2996,10 +2982,24 @@
     },
     {
      "label": "↓ 40,000",
-     "pct": 45
+     "pct": 48
     }
    ],
-   "volume24h": 1029600
+   "volume24h": 1000734
+  },
+  {
+   "title": "Nonthaburi 4: Yaroslav Demin vs Naoya Honda",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 77
+    },
+    {
+     "label": "Nonthaburi 4: Yaroslav Demin vs Naoya Honda Game Spread +/-2.5",
+     "pct": 0
+    }
+   ],
+   "volume24h": 874709
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3013,49 +3013,35 @@
      "pct": 10
     }
    ],
-   "volume24h": 830089
-  },
-  {
-   "title": "What price will Bitcoin hit on December 14?",
-   "outcomes": [
-    {
-     "label": "↓ 44,000",
-     "pct": 2
-    },
-    {
-     "label": "↑ 55,000",
-     "pct": 0
-    }
-   ],
-   "volume24h": 711916
-  },
-  {
-   "title": "Highest grossing movie in 2026?",
-   "outcomes": [
-    {
-     "label": "Spider-Man: Brand New Day",
-     "pct": 67
-    },
-    {
-     "label": "Avengers: Doomsday",
-     "pct": 33
-    }
-   ],
-   "volume24h": 690322
+   "volume24h": 835717
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 73
+     "pct": 76
     },
     {
      "label": "↑ 47,500",
-     "pct": 65
+     "pct": 64
     }
    ],
-   "volume24h": 661860
+   "volume24h": 709766
+  },
+  {
+   "title": "Highest grossing movie in 2026?",
+   "outcomes": [
+    {
+     "label": "Spider-Man: Brand New Day",
+     "pct": 68
+    },
+    {
+     "label": "Avengers: Doomsday",
+     "pct": 31
+    }
+   ],
+   "volume24h": 655942
   },
   {
    "title": "Next French Presidential Election",
@@ -3069,7 +3055,21 @@
      "pct": 36
     }
    ],
-   "volume24h": 643607
+   "volume24h": 652200
+  },
+  {
+   "title": "Elon Musk # tweets December 8 - December 15, 2026?",
+   "outcomes": [
+    {
+     "label": "300-319",
+     "pct": 50
+    },
+    {
+     "label": "280-299",
+     "pct": 40
+    }
+   ],
+   "volume24h": 468110
   }
  ],
  "kalshi": [
@@ -3127,7 +3127,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 4605
+   "volume24h": 4601
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
@@ -3138,10 +3138,24 @@
     },
     {
      "label": "Zendaya",
-     "pct": 18
+     "pct": 19
     }
    ],
-   "volume24h": 3848
+   "volume24h": 2625
+  },
+  {
+   "title": "Next James Bond film: Actor cast as the villain",
+   "outcomes": [
+    {
+     "label": "Cillian Murphy",
+     "pct": 23
+    },
+    {
+     "label": "Florence Pugh",
+     "pct": 19
+    }
+   ],
+   "volume24h": 2224
   },
   {
    "title": "When will Yang–Mills and the Mass Gap be resolved?",
@@ -3156,20 +3170,6 @@
     }
    ],
    "volume24h": 2223
-  },
-  {
-   "title": "Next James Bond film: Actor cast as the villain",
-   "outcomes": [
-    {
-     "label": "Cillian Murphy",
-     "pct": 23
-    },
-    {
-     "label": "Florence Pugh",
-     "pct": 19
-    }
-   ],
-   "volume24h": 2203
   },
   {
    "title": "Will the US issue a Level 4 travel advisory for Taiwan?",
@@ -3188,15 +3188,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-15T04:50:44.446Z",
+  "generatedAt": "2026-12-15T05:50:52.161Z",
   "hours": [
-   {
-    "t": "2026-12-14T20:00:00-08:00",
-    "temp": 53,
-    "pop": 75,
-    "text": "Light Rain",
-    "wind": "16 mph S"
-   },
    {
     "t": "2026-12-14T21:00:00-08:00",
     "temp": 53,
@@ -3315,12 +3308,19 @@
     "pop": 0,
     "text": "Sunny",
     "wind": "5 mph S"
+   },
+   {
+    "t": "2026-12-15T14:00:00-08:00",
+    "temp": 48,
+    "pop": 1,
+    "text": "Sunny",
+    "wind": "3 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-14T20:00:00-08:00",
+    "start": "2026-12-14T21:00:00-08:00",
     "end": "2026-12-15T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
