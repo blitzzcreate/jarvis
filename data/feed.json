@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:50:45.304Z",
+ "generatedAt": "2026-12-15T11:50:49.725Z",
  "sports": [
   {
    "league": "NFL",
@@ -2964,28 +2964,28 @@
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 77
+     "pct": 78
     },
     {
      "label": "No change",
-     "pct": 22
+     "pct": 21
     }
    ],
-   "volume24h": 2538660
+   "volume24h": 2541714
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 42
+     "pct": 40
     },
     {
      "label": "↓ 35,000",
-     "pct": 16
+     "pct": 14
     }
    ],
-   "volume24h": 1350489
+   "volume24h": 1369729
   },
   {
    "title": "Next French Presidential Election",
@@ -2999,7 +2999,7 @@
      "pct": 35
     }
    ],
-   "volume24h": 1174051
+   "volume24h": 1142808
   },
   {
    "title": "What price will Bitcoin hit in December?",
@@ -3010,38 +3010,24 @@
     },
     {
      "label": "↓ 42,500",
-     "pct": 65
+     "pct": 64
     }
    ],
-   "volume24h": 932944
-  },
-  {
-   "title": "Presidential Election Winner 2028",
-   "outcomes": [
-    {
-     "label": "Jon Ossoff",
-     "pct": 16
-    },
-    {
-     "label": "Marco Rubio",
-     "pct": 10
-    }
-   ],
-   "volume24h": 886565
+   "volume24h": 943580
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 84
+     "pct": 83
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 16
+     "pct": 18
     }
    ],
-   "volume24h": 816187
+   "volume24h": 770211
   },
   {
    "title": "Bitcoin above ___ on December 15?",
@@ -3055,21 +3041,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 658010
+   "volume24h": 692855
   },
   {
    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
    "outcomes": [
     {
      "label": "280-299",
-     "pct": 65
+     "pct": 70
     },
     {
      "label": "300-319",
-     "pct": 33
+     "pct": 28
     }
    ],
-   "volume24h": 546609
+   "volume24h": 561912
+  },
+  {
+   "title": "Which AI companies default before 2028?",
+   "outcomes": [
+    {
+     "label": "Nscale",
+     "pct": 34
+    },
+    {
+     "label": "CoreWeave",
+     "pct": 28
+    }
+   ],
+   "volume24h": 479034
   }
  ],
  "kalshi": [
@@ -3152,10 +3152,10 @@
     },
     {
      "label": "Florence Pugh",
-     "pct": 19
+     "pct": 18
     }
    ],
-   "volume24h": 2224
+   "volume24h": 2272
   },
   {
    "title": "When will Yang–Mills and the Mass Gap be resolved?",
@@ -3183,20 +3183,13 @@
      "pct": 35
     }
    ],
-   "volume24h": 1530
+   "volume24h": 1567
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-15T10:50:46.636Z",
+  "generatedAt": "2026-12-15T11:50:51.207Z",
   "hours": [
-   {
-    "t": "2026-12-15T02:00:00-08:00",
-    "temp": 47,
-    "pop": 25,
-    "text": "Chance Light Rain",
-    "wind": "7 mph SW"
-   },
    {
     "t": "2026-12-15T03:00:00-08:00",
     "temp": 46,
@@ -3311,6 +3304,13 @@
    },
    {
     "t": "2026-12-15T19:00:00-08:00",
+    "temp": 44,
+    "pop": 1,
+    "text": "Mostly Cloudy",
+    "wind": "5 mph SE"
+   },
+   {
+    "t": "2026-12-15T20:00:00-08:00",
     "temp": 44,
     "pop": 1,
     "text": "Mostly Cloudy",
