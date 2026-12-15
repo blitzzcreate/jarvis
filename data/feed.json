@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T19:50:45.958Z",
+ "generatedAt": "2026-12-15T20:50:45.352Z",
  "sports": [
   {
    "league": "NFL",
@@ -578,16 +578,16 @@
       "score": "0",
       "record": "15-10"
      },
-     "line": "DEN -2.5",
-     "total": 235.5,
+     "line": "DEN -1.5",
+     "total": 234.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
-      "close": 2.5
+      "close": 1.5
      },
      "totalMove": {
       "open": 230.5,
-      "close": 235.5
+      "close": 234.5
      },
      "ml": {
       "away": {
@@ -1111,7 +1111,7 @@
       "score": "0",
       "record": "20-9-2"
      },
-     "line": "DAL -120",
+     "line": "DAL -125",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -1125,11 +1125,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "+100"
+       "close": "+105"
       },
       "home": {
        "open": "-135",
-       "close": "-120"
+       "close": "-125"
       }
      }
     }
@@ -1968,12 +1968,12 @@
       "score": "0",
       "record": "7-5"
      },
-     "line": "TLSA -4",
+     "line": "TLSA -3.5",
      "total": 55.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
-      "close": -4
+      "close": -3.5
      },
      "totalMove": {
       "open": 53.5,
@@ -2113,7 +2113,7 @@
       "record": "8-4"
      },
      "line": "CONN -2.5",
-     "total": 65.5,
+     "total": 66.5,
      "book": "DraftKings",
      "spread": {
       "open": 3,
@@ -2121,16 +2121,16 @@
      },
      "totalMove": {
       "open": 65.5,
-      "close": 65.5
+      "close": 66.5
      },
      "ml": {
       "away": {
        "open": "-155",
-       "close": "-130"
+       "close": "-125"
       },
       "home": {
        "open": "+130",
-       "close": "+110"
+       "close": "+105"
       }
      }
     },
@@ -2497,7 +2497,7 @@
       "record": "11-2"
      },
      "line": "LIB -3",
-     "total": 41.5,
+     "total": 43.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2505,7 +2505,7 @@
      },
      "totalMove": {
       "open": 41.5,
-      "close": 41.5
+      "close": 43.5
      },
      "ml": {
       "away": {
@@ -2693,12 +2693,12 @@
       "score": "0",
       "record": "8-2"
      },
-     "line": "TTU -34.5",
+     "line": "TTU -35.5",
      "total": 136.5,
      "book": "DraftKings",
      "spread": {
       "open": -34.5,
-      "close": -34.5
+      "close": -35.5
      },
      "totalMove": {
       "open": 140.5,
@@ -3235,11 +3235,11 @@
      "ml": {
       "away": {
        "open": "+4500",
-       "close": "+3500"
+       "close": "+2400"
       },
       "home": {
        "open": "-10000",
-       "close": "-10000"
+       "close": "-6600"
       }
      }
     },
@@ -3413,12 +3413,12 @@
       "score": "0",
       "record": "7-4"
      },
-     "line": "CARK -12.5",
+     "line": "CARK -11.5",
      "total": 143.5,
      "book": "DraftKings",
      "spread": {
       "open": -13.5,
-      "close": -12.5
+      "close": -11.5
      },
      "totalMove": {
       "open": 145.5,
@@ -3462,7 +3462,7 @@
       "record": "7-4"
      },
      "line": "MSST -31.5",
-     "total": 148.5,
+     "total": 147.5,
      "book": "DraftKings",
      "spread": {
       "open": -32.5,
@@ -3470,7 +3470,7 @@
      },
      "totalMove": {
       "open": 147.5,
-      "close": 148.5
+      "close": 147.5
      },
      "ml": {
       "away": {
@@ -3606,7 +3606,7 @@
       "record": "8-3"
      },
      "line": "TLSA -22.5",
-     "total": 146.5,
+     "total": 145.5,
      "book": "DraftKings",
      "spread": {
       "open": -24.5,
@@ -3614,16 +3614,16 @@
      },
      "totalMove": {
       "open": 146.5,
-      "close": 146.5
+      "close": 145.5
      },
      "ml": {
       "away": {
        "open": "+2600",
-       "close": "+2600"
+       "close": "+2300"
       },
       "home": {
        "open": "-7000",
-       "close": "-7000"
+       "close": "-5800"
       }
      }
     },
@@ -3797,12 +3797,12 @@
       "score": "0",
       "record": "7-4"
      },
-     "line": "SLU -40.5",
+     "line": "SLU -39.5",
      "total": 158.5,
      "book": "DraftKings",
      "spread": {
       "open": -39.5,
-      "close": -40.5
+      "close": -39.5
      },
      "totalMove": {
       "open": 158.5,
@@ -3979,21 +3979,21 @@
      "pct": 19
     }
    ],
-   "volume24h": 1556010
+   "volume24h": 1549370
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 37
+     "pct": 39
     },
     {
      "label": "↑ 55,000",
      "pct": 14
     }
    ],
-   "volume24h": 1123062
+   "volume24h": 1112148
   },
   {
    "title": "Next French Presidential Election",
@@ -4007,7 +4007,7 @@
      "pct": 33
     }
    ],
-   "volume24h": 1090325
+   "volume24h": 1061757
   },
   {
    "title": "NBA: 2027 Champion",
@@ -4021,7 +4021,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 901019
+   "volume24h": 899432
   },
   {
    "title": "What price will Bitcoin hit in December?",
@@ -4035,49 +4035,49 @@
      "pct": 62
     }
    ],
-   "volume24h": 840662
+   "volume24h": 842380
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 90
+     "pct": 89
     },
     {
      "label": "Avengers: Doomsday",
+     "pct": 12
+    }
+   ],
+   "volume24h": 764192
+  },
+  {
+   "title": "What price will Bitcoin hit on December 15?",
+   "outcomes": [
+    {
+     "label": "↑ 47,000",
      "pct": 10
-    }
-   ],
-   "volume24h": 755542
-  },
-  {
-   "title": "Counter-Strike: VELQOR vs XMETA (BO3) - ESL Challenger League Europe Finals Playoffs",
-   "outcomes": [
-    {
-     "label": "Map 2 Winner",
-     "pct": 100
     },
     {
-     "label": "O/U 2.5 Games",
-     "pct": 100
+     "label": "↓ 43,000",
+     "pct": 7
     }
    ],
-   "volume24h": 657838
+   "volume24h": 574944
   },
   {
-   "title": "Zamora CF vs. Real Betis Balompié - More Markets",
+   "title": "Manchester City FC vs. Bradford City AFC - More Markets",
    "outcomes": [
-    {
-     "label": "Real Betis Balompié (-1.5)",
-     "pct": 100
-    },
     {
      "label": "O/U 0.5",
      "pct": 100
+    },
+    {
+     "label": "O/U 1.5",
+     "pct": 100
     }
    ],
-   "volume24h": 545457
+   "volume24h": 554114
   }
  ],
  "kalshi": [
@@ -4107,7 +4107,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 16314
+   "volume24h": 16194
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -4121,7 +4121,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 7630
+   "volume24h": 8030
   },
   {
    "title": "When will Texas enact a state income tax?",
@@ -4156,14 +4156,14 @@
    "outcomes": [
     {
      "label": "Margaret Qualley",
-     "pct": 33
+     "pct": 34
     },
     {
      "label": "Zendaya",
      "pct": 18
     }
    ],
-   "volume24h": 3429
+   "volume24h": 3649
   },
   {
    "title": "When will Yang–Mills and the Mass Gap be resolved?",
@@ -4196,15 +4196,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-15T19:50:47.926Z",
+  "generatedAt": "2026-12-15T20:50:47.273Z",
   "hours": [
-   {
-    "t": "2026-12-15T11:00:00-08:00",
-    "temp": 45,
-    "pop": 1,
-    "text": "Sunny",
-    "wind": "6 mph SW"
-   },
    {
     "t": "2026-12-15T12:00:00-08:00",
     "temp": 47,
@@ -4323,19 +4316,26 @@
     "pop": 0,
     "text": "Mostly Cloudy",
     "wind": "3 mph NE"
+   },
+   {
+    "t": "2026-12-16T05:00:00-08:00",
+    "temp": 38,
+    "pop": 0,
+    "text": "Mostly Cloudy",
+    "wind": "3 mph NE"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-15T11:00:00-08:00",
+    "start": "2026-12-15T09:00:00-08:00",
     "end": "2026-12-15T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
-    "pop": 1,
-    "wind": "6 mph SSW",
+    "pop": 2,
+    "wind": "3 to 7 mph SSW",
     "short": "Sunny",
-    "detail": "Sunny. High near 49, with temperatures falling to around 47 in the afternoon. South southwest wind around 6 mph."
+    "detail": "Sunny. High near 49, with temperatures falling to around 47 in the afternoon. South southwest wind 3 to 7 mph. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Tonight",
