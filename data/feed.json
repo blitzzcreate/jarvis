@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T11:50:49.725Z",
+ "generatedAt": "2026-12-15T12:50:47.817Z",
  "sports": [
   {
    "league": "NFL",
@@ -1274,11 +1274,11 @@
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+215"
+       "close": "+225"
       },
       "home": {
        "open": "-245",
-       "close": "-265"
+       "close": "-278"
       }
      }
     },
@@ -1452,12 +1452,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "AUB -7.5",
+     "line": "AUB -7",
      "total": 49.5,
      "book": "DraftKings",
      "spread": {
       "open": -7,
-      "close": -7.5
+      "close": -7
      },
      "totalMove": {
       "open": 49.5,
@@ -1872,12 +1872,12 @@
       "score": "0",
       "record": "7-5"
      },
-     "line": "TLSA -4",
+     "line": "TLSA -3.5",
      "total": 53.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
-      "close": -4
+      "close": -3.5
      },
      "totalMove": {
       "open": 53.5,
@@ -1886,11 +1886,11 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+164"
+       "close": "+160"
       },
       "home": {
        "open": "-250",
-       "close": "-198"
+       "close": "-192"
       }
      }
     },
@@ -2971,21 +2971,21 @@
      "pct": 21
     }
    ],
-   "volume24h": 2541714
+   "volume24h": 2552091
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 40
+     "pct": 36
     },
     {
-     "label": "↓ 35,000",
-     "pct": 14
+     "label": "↑ 55,000",
+     "pct": 17
     }
    ],
-   "volume24h": 1369729
+   "volume24h": 1351649
   },
   {
    "title": "Next French Presidential Election",
@@ -2999,21 +2999,21 @@
      "pct": 35
     }
    ],
-   "volume24h": 1142808
+   "volume24h": 1148984
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 47,500",
-     "pct": 75
+     "pct": 79
     },
     {
      "label": "↓ 42,500",
-     "pct": 64
+     "pct": 58
     }
    ],
-   "volume24h": 943580
+   "volume24h": 960712
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3027,7 +3027,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 770211
+   "volume24h": 769324
   },
   {
    "title": "Bitcoin above ___ on December 15?",
@@ -3041,35 +3041,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 692855
+   "volume24h": 742655
   },
   {
    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
    "outcomes": [
     {
      "label": "280-299",
-     "pct": 70
+     "pct": 67
     },
     {
      "label": "300-319",
-     "pct": 28
+     "pct": 31
     }
    ],
-   "volume24h": 561912
+   "volume24h": 571366
   },
   {
-   "title": "Which AI companies default before 2028?",
+   "title": "What price will Bitcoin hit December 14-20?",
    "outcomes": [
     {
-     "label": "Nscale",
-     "pct": 34
+     "label": "↑ 48,000",
+     "pct": 55
     },
     {
-     "label": "CoreWeave",
-     "pct": 28
+     "label": "↓ 42,000",
+     "pct": 32
     }
    ],
-   "volume24h": 479034
+   "volume24h": 475920
   }
  ],
  "kalshi": [
@@ -3127,21 +3127,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 8585
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 33
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 2557
+   "volume24h": 8582
   },
   {
    "title": "Next James Bond film: Actor cast as the villain",
@@ -3172,6 +3158,20 @@
    "volume24h": 2223
   },
   {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 33
+    },
+    {
+     "label": "Zendaya",
+     "pct": 18
+    }
+   ],
+   "volume24h": 1869
+  },
+  {
    "title": "Will the US issue a Level 4 travel advisory for Taiwan?",
    "outcomes": [
     {
@@ -3188,15 +3188,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-15T11:50:51.207Z",
+  "generatedAt": "2026-12-15T12:50:49.557Z",
   "hours": [
-   {
-    "t": "2026-12-15T03:00:00-08:00",
-    "temp": 46,
-    "pop": 23,
-    "text": "Slight Chance Light Rain",
-    "wind": "7 mph SW"
-   },
    {
     "t": "2026-12-15T04:00:00-08:00",
     "temp": 44,
@@ -3315,19 +3308,26 @@
     "pop": 1,
     "text": "Mostly Cloudy",
     "wind": "5 mph SE"
+   },
+   {
+    "t": "2026-12-15T21:00:00-08:00",
+    "temp": 44,
+    "pop": 1,
+    "text": "Mostly Cloudy",
+    "wind": "5 mph SE"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-14T22:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-15T04:00:00-08:00",
     "end": "2026-12-15T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
-    "pop": 98,
-    "wind": "6 to 18 mph SW",
-    "short": "Rain",
-    "detail": "Rain. Mostly cloudy. Low around 42, with temperatures rising to around 44 overnight. Southwest wind 6 to 18 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "pop": 20,
+    "wind": "7 mph WSW",
+    "short": "Slight Chance Light Rain",
+    "detail": "A slight chance of rain. Mostly cloudy. Low around 42, with temperatures rising to around 44 overnight. West southwest wind around 7 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Tuesday",
