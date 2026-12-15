@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:50:53.301Z",
+ "generatedAt": "2026-12-15T07:50:51.899Z",
  "sports": [
   {
    "league": "NFL",
@@ -2971,21 +2971,35 @@
      "pct": 19
     }
    ],
-   "volume24h": 2051995
+   "volume24h": 2073160
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 57
+     "pct": 50
     },
     {
      "label": "↓ 35,000",
-     "pct": 23
+     "pct": 20
     }
    ],
-   "volume24h": 1152515
+   "volume24h": 1221777
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↓ 42,500",
+     "pct": 78
+    },
+    {
+     "label": "↑ 47,500",
+     "pct": 64
+    }
+   ],
+   "volume24h": 903160
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -2999,35 +3013,21 @@
      "pct": 10
     }
    ],
-   "volume24h": 834644
+   "volume24h": 836573
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 82
+     "pct": 83
     },
     {
      "label": "Avengers: Doomsday",
      "pct": 17
     }
    ],
-   "volume24h": 787235
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 42,500",
-     "pct": 85
-    },
-    {
-     "label": "↓ 40,000",
-     "pct": 58
-    }
-   ],
-   "volume24h": 779169
+   "volume24h": 826966
   },
   {
    "title": "Next French Presidential Election",
@@ -3041,7 +3041,7 @@
      "pct": 36
     }
    ],
-   "volume24h": 677443
+   "volume24h": 699067
   },
   {
    "title": "Bitcoin above ___ on December 15?",
@@ -3055,21 +3055,21 @@
      "pct": 99
     }
    ],
-   "volume24h": 521827
+   "volume24h": 576926
   },
   {
    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
    "outcomes": [
     {
-     "label": "300-319",
-     "pct": 60
+     "label": "280-299",
+     "pct": 47
     },
     {
-     "label": "280-299",
-     "pct": 30
+     "label": "300-319",
+     "pct": 47
     }
    ],
-   "volume24h": 516675
+   "volume24h": 546025
   }
  ],
  "kalshi": [
@@ -3127,28 +3127,28 @@
      "pct": 70
     }
    ],
-   "volume24h": 4601
+   "volume24h": 5509
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
    "outcomes": [
     {
      "label": "Margaret Qualley",
-     "pct": 32
+     "pct": 33
     },
     {
      "label": "Zendaya",
      "pct": 19
     }
    ],
-   "volume24h": 2698
+   "volume24h": 2565
   },
   {
    "title": "Next James Bond film: Actor cast as the villain",
    "outcomes": [
     {
      "label": "Cillian Murphy",
-     "pct": 23
+     "pct": 24
     },
     {
      "label": "Florence Pugh",
@@ -3188,15 +3188,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-15T06:50:54.953Z",
+  "generatedAt": "2026-12-15T07:50:53.255Z",
   "hours": [
-   {
-    "t": "2026-12-14T22:00:00-08:00",
-    "temp": 53,
-    "pop": 98,
-    "text": "Rain",
-    "wind": "18 mph S"
-   },
    {
     "t": "2026-12-14T23:00:00-08:00",
     "temp": 50,
@@ -3312,6 +3305,13 @@
    {
     "t": "2026-12-15T15:00:00-08:00",
     "temp": 49,
+    "pop": 1,
+    "text": "Sunny",
+    "wind": "3 mph SSE"
+   },
+   {
+    "t": "2026-12-15T16:00:00-08:00",
+    "temp": 47,
     "pop": 1,
     "text": "Sunny",
     "wind": "3 mph SSE"
