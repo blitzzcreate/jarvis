@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T17:50:53.148Z",
+ "generatedAt": "2026-12-15T18:50:45.624Z",
  "sports": [
   {
    "league": "NFL",
@@ -530,25 +530,25 @@
       "score": "0",
       "record": "10-15"
      },
-     "line": "SA -4.5",
-     "total": 223.5,
+     "line": "SA -5.5",
+     "total": 224.5,
      "book": "DraftKings",
      "spread": {
       "open": 4.5,
-      "close": 4.5
+      "close": 5.5
      },
      "totalMove": {
       "open": 227.5,
-      "close": 223.5
+      "close": 224.5
      },
      "ml": {
       "away": {
        "open": "-194",
-       "close": "-194"
+       "close": "-210"
       },
       "home": {
        "open": "+162",
-       "close": "+162"
+       "close": "+175"
       }
      }
     },
@@ -775,7 +775,7 @@
       "score": "0",
       "record": "13-18-2"
      },
-     "line": "TB -130",
+     "line": "TB -142",
      "total": 5.5,
      "book": "DraftKings",
      "spread": {
@@ -789,11 +789,11 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "-130"
+       "close": "-142"
       },
       "home": {
        "open": "+114",
-       "close": "+110"
+       "close": "+120"
       }
      }
     },
@@ -1969,7 +1969,7 @@
       "record": "7-5"
      },
      "line": "TLSA -4",
-     "total": 53.5,
+     "total": 55.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
@@ -1977,7 +1977,7 @@
      },
      "totalMove": {
       "open": 53.5,
-      "close": 53.5
+      "close": 55.5
      },
      "ml": {
       "away": {
@@ -2550,7 +2550,7 @@
       "record": "8-2"
      },
      "line": "DUKE -31.5",
-     "total": 149.5,
+     "total": 150.5,
      "book": "DraftKings",
      "spread": {
       "open": -36.5,
@@ -2558,7 +2558,7 @@
      },
      "totalMove": {
       "open": 150.5,
-      "close": 149.5
+      "close": 150.5
      },
      "ml": {
       "away": {
@@ -2764,76 +2764,10 @@
      }
     },
     {
-     "id": "401919854",
-     "date": "2026-12-15T16:00Z",
-     "state": "in",
-     "detail": "End of 2nd",
-     "tv": "NESN, NEC Front Row",
-     "away": {
-      "id": "2517",
-      "abbr": "RGIS",
-      "name": "Regis College Pride",
-      "short": "Regis College",
-      "loc": "Regis College",
-      "rank": null,
-      "score": "46",
-      "record": ""
-     },
-     "home": {
-      "id": "284",
-      "abbr": "STO",
-      "name": "Stonehill Skyhawks",
-      "short": "Stonehill",
-      "loc": "Stonehill",
-      "rank": null,
-      "score": "100",
-      "record": "5-6"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401929361",
-     "date": "2026-12-15T17:00Z",
-     "state": "in",
-     "detail": "Halftime",
-     "tv": "ESPN+",
-     "away": {
-      "id": "2326",
-      "abbr": "LETU",
-      "name": "LeTourneau Yellow Jackets",
-      "short": "LeTourneau",
-      "loc": "LeTourneau",
-      "rank": null,
-      "score": "27",
-      "record": ""
-     },
-     "home": {
-      "id": "250",
-      "abbr": "UTA",
-      "name": "UT Arlington Mavericks",
-      "short": "UT Arlington",
-      "loc": "UT Arlington",
-      "rank": null,
-      "score": "45",
-      "record": "6-5"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401928349",
      "date": "2026-12-15T17:00Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "3:55 - 2nd",
      "tv": "ESPN+",
      "away": {
       "id": "2019",
@@ -2842,7 +2776,7 @@
       "short": "Allen",
       "loc": "Allen",
       "rank": null,
-      "score": "35",
+      "score": "54",
       "record": ""
      },
      "home": {
@@ -2852,41 +2786,8 @@
       "short": "Presbyterian",
       "loc": "Presbyterian",
       "rank": null,
-      "score": "45",
+      "score": "93",
       "record": "4-7"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401926119",
-     "date": "2026-12-15T17:00Z",
-     "state": "in",
-     "detail": "Halftime",
-     "tv": "ESPN+",
-     "away": {
-      "id": "2081",
-      "abbr": "BRYN",
-      "name": "Bryan Lions",
-      "short": "Bryan",
-      "loc": "Bryan",
-      "rank": null,
-      "score": "12",
-      "record": ""
-     },
-     "home": {
-      "id": "2535",
-      "abbr": "SAM",
-      "name": "Samford Bulldogs",
-      "short": "Samford",
-      "loc": "Samford",
-      "rank": null,
-      "score": "41",
-      "record": "6-4"
      },
      "line": "",
      "total": null,
@@ -2922,7 +2823,7 @@
       "record": "1-10"
      },
      "line": "SIE -7.5",
-     "total": 169.5,
+     "total": 170.5,
      "book": "DraftKings",
      "spread": {
       "open": 6.5,
@@ -2930,16 +2831,16 @@
      },
      "totalMove": {
       "open": 166.5,
-      "close": 169.5
+      "close": 170.5
      },
      "ml": {
       "away": {
        "open": "-264",
-       "close": "-293"
+       "close": "-307"
       },
       "home": {
        "open": "+215",
-       "close": "+237"
+       "close": "+247"
       }
      }
     },
@@ -3209,12 +3110,12 @@
       "score": "0",
       "record": "8-3"
      },
-     "line": "DUQ -7.5",
+     "line": "DUQ -8.5",
      "total": 135.5,
      "book": "DraftKings",
      "spread": {
       "open": -7.5,
-      "close": -7.5
+      "close": -8.5
      },
      "totalMove": {
       "open": 134.5,
@@ -3223,11 +3124,11 @@
      "ml": {
       "away": {
        "open": "+284",
-       "close": "+284"
+       "close": "+293"
       },
       "home": {
        "open": "-357",
-       "close": "-357"
+       "close": "-369"
       }
      }
     },
@@ -3257,12 +3158,12 @@
       "score": "0",
       "record": "10-1"
      },
-     "line": "HALL -20.5",
+     "line": "HALL -21.5",
      "total": 134.5,
      "book": "DraftKings",
      "spread": {
       "open": -22.5,
-      "close": -20.5
+      "close": -21.5
      },
      "totalMove": {
       "open": 134.5,
@@ -3367,11 +3268,11 @@
      "ml": {
       "away": {
        "open": "+4500",
-       "close": "+2600"
+       "close": "+2400"
       },
       "home": {
        "open": "-10000",
-       "close": "-6900"
+       "close": "-6000"
       }
      }
     },
@@ -3415,11 +3316,11 @@
      "ml": {
       "away": {
        "open": "-115",
-       "close": "+101"
+       "close": "+106"
       },
       "home": {
        "open": "-105",
-       "close": "-122"
+       "close": "-128"
       }
      }
     },
@@ -3593,12 +3494,12 @@
       "score": "0",
       "record": "7-4"
      },
-     "line": "MSST -32.5",
+     "line": "MSST -31.5",
      "total": 147.5,
      "book": "DraftKings",
      "spread": {
       "open": -32.5,
-      "close": -32.5
+      "close": -31.5
      },
      "totalMove": {
       "open": 147.5,
@@ -3642,7 +3543,7 @@
       "record": "4-7"
      },
      "line": "LR -4.5",
-     "total": 152.5,
+     "total": 151.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
@@ -3650,16 +3551,16 @@
      },
      "totalMove": {
       "open": 150.5,
-      "close": 152.5
+      "close": 151.5
      },
      "ml": {
       "away": {
        "open": "+160",
-       "close": "+164"
+       "close": "+171"
       },
       "home": {
        "open": "-194",
-       "close": "-200"
+       "close": "-209"
       }
      }
     },
@@ -3703,11 +3604,11 @@
      "ml": {
       "away": {
        "open": "-168",
-       "close": "-172"
+       "close": "-178"
       },
       "home": {
        "open": "+139",
-       "close": "+142"
+       "close": "+147"
       }
      }
     },
@@ -3833,12 +3734,12 @@
       "score": "0",
       "record": "8-7"
      },
-     "line": "STMN -6.5",
+     "line": "STMN -5.5",
      "total": 156.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
-      "close": -6.5
+      "close": -5.5
      },
      "totalMove": {
       "open": 155.5,
@@ -3847,11 +3748,11 @@
      "ml": {
       "away": {
        "open": "+203",
-       "close": "+220"
+       "close": "+207"
       },
       "home": {
        "open": "-250",
-       "close": "-272"
+       "close": "-254"
       }
      }
     },
@@ -3902,6 +3803,150 @@
        "close": "OFF"
       }
      }
+    },
+    {
+     "id": "401911258",
+     "date": "2026-12-16T01:00Z",
+     "state": "pre",
+     "detail": "12/15 - 8:00 PM EST",
+     "tv": "ESPN+",
+     "away": {
+      "id": "50",
+      "abbr": "FAMU",
+      "name": "Florida A&M Rattlers",
+      "short": "Florida A&M",
+      "loc": "Florida A&M",
+      "rank": null,
+      "score": "0",
+      "record": "0-11"
+     },
+     "home": {
+      "id": "139",
+      "abbr": "SLU",
+      "name": "Saint Louis Billikens",
+      "short": "Saint Louis",
+      "loc": "Saint Louis",
+      "rank": null,
+      "score": "0",
+      "record": "7-4"
+     },
+     "line": "SLU -40.5",
+     "total": 158.5,
+     "book": "DraftKings",
+     "spread": {
+      "open": -39.5,
+      "close": -40.5
+     },
+     "totalMove": {
+      "open": 158.5,
+      "close": 158.5
+     },
+     "ml": {
+      "away": {
+       "open": "OFF",
+       "close": "OFF"
+      },
+      "home": {
+       "open": "OFF",
+       "close": "OFF"
+      }
+     }
+    },
+    {
+     "id": "401909499",
+     "date": "2026-12-16T01:00Z",
+     "state": "pre",
+     "detail": "12/15 - 8:00 PM EST",
+     "tv": "ESPN+",
+     "away": {
+      "id": "116",
+      "abbr": "MSM",
+      "name": "Mount St. Mary's Mountaineers",
+      "short": "Mount St Marys",
+      "loc": "Mount St. Mary's",
+      "rank": null,
+      "score": "0",
+      "record": "3-7"
+     },
+     "home": {
+      "id": "156",
+      "abbr": "CREI",
+      "name": "Creighton Bluejays",
+      "short": "Creighton",
+      "loc": "Creighton",
+      "rank": null,
+      "score": "0",
+      "record": "8-3"
+     },
+     "line": "CREI -31.5",
+     "total": 151.5,
+     "book": "DraftKings",
+     "spread": {
+      "open": -34.5,
+      "close": -31.5
+     },
+     "totalMove": {
+      "open": 151.5,
+      "close": 151.5
+     },
+     "ml": {
+      "away": {
+       "open": "OFF",
+       "close": "OFF"
+      },
+      "home": {
+       "open": "OFF",
+       "close": "OFF"
+      }
+     }
+    },
+    {
+     "id": "401928798",
+     "date": "2026-12-16T01:45Z",
+     "state": "pre",
+     "detail": "12/15 - 8:45 PM EST",
+     "tv": "Summit League Network, Midco Sports Plus",
+     "away": {
+      "id": "2534",
+      "abbr": "SHSU",
+      "name": "Sam Houston Bearkats",
+      "short": "Sam Houston",
+      "loc": "Sam Houston",
+      "rank": null,
+      "score": "0",
+      "record": "5-6"
+     },
+     "home": {
+      "id": "2437",
+      "abbr": "OMA",
+      "name": "Omaha Mavericks",
+      "short": "Omaha",
+      "loc": "Omaha",
+      "rank": null,
+      "score": "0",
+      "record": "6-6"
+     },
+     "line": "SHSU -6.5",
+     "total": 149.5,
+     "book": "DraftKings",
+     "spread": {
+      "open": 3.5,
+      "close": 6.5
+     },
+     "totalMove": {
+      "open": 149.5,
+      "close": 149.5
+     },
+     "ml": {
+      "away": {
+       "open": "-191",
+       "close": "-265"
+      },
+      "home": {
+       "open": "+157",
+       "close": "+215"
+      }
+     }
     }
    ]
   }
@@ -3912,28 +3957,28 @@
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 79
+     "pct": 80
     },
     {
      "label": "No change",
-     "pct": 20
+     "pct": 19
     }
    ],
-   "volume24h": 1393399
+   "volume24h": 1429444
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 43
+     "pct": 40
     },
     {
      "label": "↓ 35,000",
-     "pct": 15
+     "pct": 14
     }
    ],
-   "volume24h": 1208900
+   "volume24h": 1108522
   },
   {
    "title": "Next French Presidential Election",
@@ -3947,21 +3992,7 @@
      "pct": 34
     }
    ],
-   "volume24h": 1132781
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 47,500",
-     "pct": 70
-    },
-    {
-     "label": "↓ 42,500",
-     "pct": 67
-    }
-   ],
-   "volume24h": 911314
+   "volume24h": 1077791
   },
   {
    "title": "NBA: 2027 Champion",
@@ -3975,21 +4006,35 @@
      "pct": 10
     }
    ],
-   "volume24h": 891138
+   "volume24h": 896964
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 47,500",
+     "pct": 72
+    },
+    {
+     "label": "↓ 42,500",
+     "pct": 65
+    }
+   ],
+   "volume24h": 821666
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 87
+     "pct": 89
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 14
+     "pct": 11
     }
    ],
-   "volume24h": 650550
+   "volume24h": 715376
   },
   {
    "title": "Counter-Strike: VELQOR vs XMETA (BO3) - ESL Challenger League Europe Finals Playoffs",
@@ -4003,7 +4048,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 644820
+   "volume24h": 657165
   },
   {
    "title": "Elon Musk # tweets December 8 - December 15, 2026?",
@@ -4017,7 +4062,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 615533
+   "volume24h": 605195
   }
  ],
  "kalshi": [
@@ -4047,7 +4092,7 @@
      "pct": 6
     }
    ],
-   "volume24h": 17894
+   "volume24h": 21441
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -4061,7 +4106,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 14825
+   "volume24h": 16314
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -4089,21 +4134,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 4597
-  },
-  {
-   "title": "When will Yang–Mills and the Mass Gap be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2031",
-     "pct": 76
-    },
-    {
-     "label": "Before 2029",
-     "pct": 65
-    }
-   ],
-   "volume24h": 2223
+   "volume24h": 4590
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
@@ -4117,34 +4148,41 @@
      "pct": 18
     }
    ],
-   "volume24h": 2020
+   "volume24h": 3429
   },
   {
-   "title": "Gadi Eisenkot out as Prime Minister of Israel?",
+   "title": "When will Yang–Mills and the Mass Gap be resolved?",
    "outcomes": [
     {
-     "label": "Before Jan 1, 2029",
-     "pct": 80
+     "label": "Before 2031",
+     "pct": 76
     },
     {
-     "label": "Before Jan 1, 2030",
-     "pct": 40
+     "label": "Before 2029",
+     "pct": 65
     }
    ],
-   "volume24h": 1030
+   "volume24h": 2218
+  },
+  {
+   "title": "When will Kalen DeBoer leave Alabama?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2028",
+     "pct": 38
+    },
+    {
+     "label": "Before Jan 15, 2027",
+     "pct": 4
+    }
+   ],
+   "volume24h": 1645
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-15T17:50:54.815Z",
+  "generatedAt": "2026-12-15T18:50:47.092Z",
   "hours": [
-   {
-    "t": "2026-12-15T09:00:00-08:00",
-    "temp": 42,
-    "pop": 1,
-    "text": "Sunny",
-    "wind": "6 mph SW"
-   },
    {
     "t": "2026-12-15T10:00:00-08:00",
     "temp": 44,
@@ -4263,6 +4301,13 @@
     "pop": 0,
     "text": "Mostly Cloudy",
     "wind": "3 mph E"
+   },
+   {
+    "t": "2026-12-16T03:00:00-08:00",
+    "temp": 40,
+    "pop": 0,
+    "text": "Cloudy",
+    "wind": "2 mph E"
    }
   ],
   "periods": [
