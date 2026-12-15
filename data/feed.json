@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:50:45.352Z",
+ "generatedAt": "2026-12-15T21:50:50.285Z",
  "sports": [
   {
    "league": "NFL",
@@ -578,12 +578,12 @@
       "score": "0",
       "record": "15-10"
      },
-     "line": "DEN -1.5",
+     "line": "DEN -2.5",
      "total": 234.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
-      "close": 1.5
+      "close": 2.5
      },
      "totalMove": {
       "open": 230.5,
@@ -679,7 +679,7 @@
       "score": "0",
       "record": "15-13-5"
      },
-     "line": "BUF -155",
+     "line": "BUF -148",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -693,11 +693,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+130"
+       "close": "+124"
       },
       "home": {
        "open": "-155",
-       "close": "-155"
+       "close": "-148"
       }
      }
     },
@@ -727,7 +727,7 @@
       "score": "0",
       "record": "25-8-0"
      },
-     "line": "NJ -238",
+     "line": "NJ -250",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -741,11 +741,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+195"
+       "close": "+205"
       },
       "home": {
        "open": "-205",
-       "close": "-238"
+       "close": "-250"
       }
      }
     },
@@ -871,7 +871,7 @@
       "score": "0",
       "record": "10-17-5"
      },
-     "line": "DET -112",
+     "line": "DET -108",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -885,11 +885,11 @@
      "ml": {
       "away": {
        "open": "-122",
-       "close": "-108"
+       "close": "-112"
       },
       "home": {
        "open": "+102",
-       "close": "-112"
+       "close": "-108"
       }
      }
     },
@@ -1111,7 +1111,7 @@
       "score": "0",
       "record": "20-9-2"
      },
-     "line": "DAL -125",
+     "line": "DAL -130",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -1125,11 +1125,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "+105"
+       "close": "+110"
       },
       "home": {
        "open": "-135",
-       "close": "-125"
+       "close": "-130"
       }
      }
     }
@@ -1356,12 +1356,12 @@
       "score": "0",
       "record": "11-2"
      },
-     "line": "MIA -9.5",
+     "line": "MIA -8.5",
      "total": 61.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
-      "close": -9.5
+      "close": -8.5
      },
      "totalMove": {
       "open": 64.5,
@@ -1596,12 +1596,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "UK -3",
+     "line": "UK -2.5",
      "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": -3,
-      "close": -3
+      "close": -2.5
      },
      "totalMove": {
       "open": 46.5,
@@ -2113,7 +2113,7 @@
       "record": "8-4"
      },
      "line": "CONN -2.5",
-     "total": 66.5,
+     "total": 67.5,
      "book": "DraftKings",
      "spread": {
       "open": 3,
@@ -2121,7 +2121,7 @@
      },
      "totalMove": {
       "open": 65.5,
-      "close": 66.5
+      "close": 67.5
      },
      "ml": {
       "away": {
@@ -2837,12 +2837,12 @@
       "score": "0",
       "record": "4-7"
      },
-     "line": "MORE -1.5",
+     "line": "UNA -1.5",
      "total": 150.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
-      "close": -1.5
+      "close": 1.5
      },
      "totalMove": {
       "open": 150.5,
@@ -2851,11 +2851,11 @@
      "ml": {
       "away": {
        "open": "-126",
-       "close": "-104"
+       "close": "-116"
       },
       "home": {
        "open": "+104",
-       "close": "-116"
+       "close": "-104"
       }
      }
     },
@@ -3030,7 +3030,7 @@
       "record": "9-2"
      },
      "line": "CLT -13.5",
-     "total": 135.5,
+     "total": 134.5,
      "book": "DraftKings",
      "spread": {
       "open": -13.5,
@@ -3038,16 +3038,16 @@
      },
      "totalMove": {
       "open": 133.5,
-      "close": 135.5
+      "close": 134.5
      },
      "ml": {
       "away": {
        "open": "+730",
-       "close": "+700"
+       "close": "+690"
       },
       "home": {
        "open": "-1040",
-       "close": "-1000"
+       "close": "-980"
       }
      }
     },
@@ -3174,7 +3174,7 @@
       "record": "12-0"
      },
      "line": "HPU -30.5",
-     "total": 144.5,
+     "total": 143.5,
      "book": "DraftKings",
      "spread": {
       "open": -31.5,
@@ -3182,7 +3182,7 @@
      },
      "totalMove": {
       "open": 145.5,
-      "close": 144.5
+      "close": 143.5
      },
      "ml": {
       "away": {
@@ -3270,7 +3270,7 @@
       "record": "9-2"
      },
      "line": "NCSU -1.5",
-     "total": 149.5,
+     "total": 150.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -3278,16 +3278,16 @@
      },
      "totalMove": {
       "open": 151.5,
-      "close": 149.5
+      "close": 150.5
      },
      "ml": {
       "away": {
        "open": "-115",
-       "close": "+106"
+       "close": "+110"
       },
       "home": {
        "open": "-105",
-       "close": "-128"
+       "close": "-133"
       }
      }
     },
@@ -3907,11 +3907,11 @@
      "ml": {
       "away": {
        "open": "-191",
-       "close": "-265"
+       "close": "-279"
       },
       "home": {
        "open": "+157",
-       "close": "+215"
+       "close": "+225"
       }
      }
     },
@@ -3972,28 +3972,14 @@
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 80
+     "pct": 79
     },
     {
      "label": "No change",
-     "pct": 19
+     "pct": 20
     }
    ],
-   "volume24h": 1549370
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 40,000",
-     "pct": 39
-    },
-    {
-     "label": "↑ 55,000",
-     "pct": 14
-    }
-   ],
-   "volume24h": 1112148
+   "volume24h": 1683131
   },
   {
    "title": "Next French Presidential Election",
@@ -4004,10 +3990,38 @@
     },
     {
      "label": "David Lisnard",
-     "pct": 33
+     "pct": 32
     }
    ],
-   "volume24h": 1061757
+   "volume24h": 1151785
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 40
+    },
+    {
+     "label": "↓ 35,000",
+     "pct": 14
+    }
+   ],
+   "volume24h": 1102761
+  },
+  {
+   "title": "Real Zaragoza vs. FC Barcelona - More Markets",
+   "outcomes": [
+    {
+     "label": "O/U 0.5",
+     "pct": 100
+    },
+    {
+     "label": "O/U 1.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 932870
   },
   {
    "title": "NBA: 2027 Champion",
@@ -4021,21 +4035,21 @@
      "pct": 10
     }
    ],
-   "volume24h": 899432
+   "volume24h": 899363
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 47,500",
-     "pct": 75
+     "pct": 71
     },
     {
      "label": "↓ 42,500",
-     "pct": 62
+     "pct": 65
     }
    ],
-   "volume24h": 842380
+   "volume24h": 821313
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -4049,162 +4063,28 @@
      "pct": 12
     }
    ],
-   "volume24h": 764192
-  },
-  {
-   "title": "What price will Bitcoin hit on December 15?",
-   "outcomes": [
-    {
-     "label": "↑ 47,000",
-     "pct": 10
-    },
-    {
-     "label": "↓ 43,000",
-     "pct": 7
-    }
-   ],
-   "volume24h": 574944
+   "volume24h": 763147
   },
   {
    "title": "Manchester City FC vs. Bradford City AFC - More Markets",
    "outcomes": [
     {
-     "label": "O/U 0.5",
+     "label": "Manchester City FC (-1.5)",
      "pct": 100
     },
     {
-     "label": "O/U 1.5",
+     "label": "Manchester City FC (-2.5)",
      "pct": 100
     }
    ],
-   "volume24h": 554114
+   "volume24h": 759043
   }
  ],
- "kalshi": [
-  {
-   "title": "Fed funds rate at end of 2029",
-   "outcomes": [
-    {
-     "label": "Above 1.00%",
-     "pct": 97
-    },
-    {
-     "label": "Above 2.25%",
-     "pct": 95
-    }
-   ],
-   "volume24h": 87496
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 16194
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 70
-    }
-   ],
-   "volume24h": 8030
-  },
-  {
-   "title": "When will Texas enact a state income tax?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 14
-    },
-    {
-     "label": "Before 2029",
-     "pct": 6
-    }
-   ],
-   "volume24h": 4775
-  },
-  {
-   "title": "Next James Bond film: Actor cast as the villain",
-   "outcomes": [
-    {
-     "label": "Cillian Murphy",
-     "pct": 24
-    },
-    {
-     "label": "Florence Pugh",
-     "pct": 18
-    }
-   ],
-   "volume24h": 4582
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 34
-    },
-    {
-     "label": "Zendaya",
-     "pct": 18
-    }
-   ],
-   "volume24h": 3649
-  },
-  {
-   "title": "When will Yang–Mills and the Mass Gap be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2031",
-     "pct": 76
-    },
-    {
-     "label": "Before 2029",
-     "pct": 65
-    }
-   ],
-   "volume24h": 2218
-  },
-  {
-   "title": "When will Kalen DeBoer leave Alabama?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2028",
-     "pct": 38
-    },
-    {
-     "label": "Before Jan 15, 2027",
-     "pct": 4
-    }
-   ],
-   "volume24h": 1645
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-15T20:50:47.273Z",
+  "generatedAt": "2026-12-15T21:50:54.200Z",
   "hours": [
-   {
-    "t": "2026-12-15T12:00:00-08:00",
-    "temp": 47,
-    "pop": 1,
-    "text": "Sunny",
-    "wind": "6 mph SSW"
-   },
    {
     "t": "2026-12-15T13:00:00-08:00",
     "temp": 48,
@@ -4323,19 +4203,26 @@
     "pop": 0,
     "text": "Mostly Cloudy",
     "wind": "3 mph NE"
+   },
+   {
+    "t": "2026-12-16T06:00:00-08:00",
+    "temp": 38,
+    "pop": 0,
+    "text": "Mostly Cloudy",
+    "wind": "3 mph SSE"
    }
   ],
   "periods": [
    {
-    "name": "Today",
-    "start": "2026-12-15T09:00:00-08:00",
+    "name": "This Afternoon",
+    "start": "2026-12-15T13:00:00-08:00",
     "end": "2026-12-15T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
-    "pop": 2,
-    "wind": "3 to 7 mph SSW",
+    "pop": 1,
+    "wind": "5 mph S",
     "short": "Sunny",
-    "detail": "Sunny. High near 49, with temperatures falling to around 47 in the afternoon. South southwest wind 3 to 7 mph. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Sunny. High near 49, with temperatures falling to around 47 in the afternoon. South wind around 5 mph."
    },
    {
     "name": "Tonight",
@@ -4409,8 +4296,8 @@
     "end": "2026-12-19T06:00:00-08:00",
     "isDay": false,
     "temp": 44,
-    "pop": 77,
-    "wind": "13 to 16 mph SSW",
+    "pop": 75,
+    "wind": "14 to 17 mph SSW",
     "short": "Light Rain",
     "detail": "Rain. Mostly cloudy, with a low around 44."
    }
