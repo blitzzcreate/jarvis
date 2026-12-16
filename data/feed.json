@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T07:50:57.467Z",
+ "generatedAt": "2026-12-16T08:50:56.604Z",
  "sports": [
   {
    "league": "NFL",
@@ -48,7 +48,7 @@
       },
       "home": {
        "open": "-142",
-       "close": "+472"
+       "close": "+470"
       }
      }
     },
@@ -96,7 +96,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+478"
+       "close": "+479"
       }
      }
     },
@@ -607,7 +607,7 @@
       "record": "5-8"
      },
      "line": "DEN -6.5",
-     "total": 44.5,
+     "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 4.5,
@@ -615,7 +615,7 @@
      },
      "totalMove": {
       "open": 41.5,
-      "close": 44.5
+      "close": 45.5
      },
      "ml": {
       "away": {
@@ -3600,14 +3600,14 @@
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 78
+     "pct": 76
     },
     {
      "label": "No change",
      "pct": 22
     }
    ],
-   "volume24h": 1678630
+   "volume24h": 1693275
   },
   {
    "title": "Next French Presidential Election",
@@ -3621,21 +3621,21 @@
      "pct": 36
     }
    ],
-   "volume24h": 1574829
+   "volume24h": 1561798
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 48
+     "pct": 47
     },
     {
      "label": "↓ 35,000",
      "pct": 17
     }
    ],
-   "volume24h": 1002425
+   "volume24h": 927630
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3646,10 +3646,24 @@
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 5
+     "pct": 4
     }
    ],
-   "volume24h": 820193
+   "volume24h": 877562
+  },
+  {
+   "title": "Which company has best AI model end of 2026?",
+   "outcomes": [
+    {
+     "label": "OpenAI",
+     "pct": 68
+    },
+    {
+     "label": "Google",
+     "pct": 14
+    }
+   ],
+   "volume24h": 639215
   },
   {
    "title": "NBA: 2027 Champion",
@@ -3663,21 +3677,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 638875
-  },
-  {
-   "title": "Which company has best AI model end of 2026?",
-   "outcomes": [
-    {
-     "label": "OpenAI",
-     "pct": 63
-    },
-    {
-     "label": "Anthropic",
-     "pct": 16
-    }
-   ],
-   "volume24h": 618026
+   "volume24h": 638162
   },
   {
    "title": "What price will Bitcoin hit in December?",
@@ -3691,7 +3691,7 @@
      "pct": 63
     }
    ],
-   "volume24h": 536447
+   "volume24h": 481822
   },
   {
    "title": "Nonthaburi 4: Jie Cui vs Kasidit Samrej",
@@ -3701,7 +3701,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 464377
+   "volume24h": 464314
   }
  ],
  "kalshi": [
@@ -3717,7 +3717,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 23372
+   "volume24h": 21427
   },
   {
    "title": "When will Texas enact a state income tax?",
@@ -3759,7 +3759,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 3133
+   "volume24h": 3157
   },
   {
    "title": "Next James Bond film: Actor cast as the villain",
@@ -3820,15 +3820,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-16T07:50:59.393Z",
+  "generatedAt": "2026-12-16T08:50:59.382Z",
   "hours": [
-   {
-    "t": "2026-12-15T23:00:00-08:00",
-    "temp": 43,
-    "pop": 0,
-    "text": "Mostly Cloudy",
-    "wind": "5 mph ESE"
-   },
    {
     "t": "2026-12-16T00:00:00-08:00",
     "temp": 42,
@@ -3947,19 +3940,26 @@
     "pop": 46,
     "text": "Chance Light Rain",
     "wind": "9 mph S"
+   },
+   {
+    "t": "2026-12-16T17:00:00-08:00",
+    "temp": 46,
+    "pop": 36,
+    "text": "Chance Light Rain",
+    "wind": "9 mph S"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-15T22:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-16T00:00:00-08:00",
     "end": "2026-12-16T06:00:00-08:00",
     "isDay": false,
     "temp": 39,
     "pop": 2,
-    "wind": "6 mph E",
+    "wind": "5 mph E",
     "short": "Cloudy",
-    "detail": "Cloudy. Low around 39, with temperatures rising to around 41 overnight. East wind around 6 mph."
+    "detail": "Cloudy. Low around 39, with temperatures rising to around 41 overnight. East wind around 5 mph."
    },
    {
     "name": "Wednesday",
