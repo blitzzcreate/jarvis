@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T06:50:50.613Z",
+ "generatedAt": "2026-12-16T07:50:57.467Z",
  "sports": [
   {
    "league": "NFL",
@@ -48,7 +48,7 @@
       },
       "home": {
        "open": "-142",
-       "close": "+470"
+       "close": "+472"
       }
      }
     },
@@ -96,7 +96,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+479"
+       "close": "+478"
       }
      }
     },
@@ -813,8 +813,8 @@
     {
      "id": "401910116",
      "date": "2026-12-16T04:00Z",
-     "state": "in",
-     "detail": "1:29 - 4th",
+     "state": "post",
+     "detail": "Final",
      "tv": "NBC",
      "away": {
       "id": "7",
@@ -823,8 +823,8 @@
       "short": "Nuggets",
       "loc": "Denver",
       "rank": null,
-      "score": "118",
-      "record": "13-10"
+      "score": "120",
+      "record": "14-10"
      },
      "home": {
       "id": "22",
@@ -833,8 +833,8 @@
       "short": "Trail Blazers",
       "loc": "Portland",
       "rank": null,
-      "score": "105",
-      "record": "15-10"
+      "score": "111",
+      "record": "15-11"
      },
      "line": "",
      "total": null,
@@ -3596,20 +3596,6 @@
  ],
  "polymarket": [
   {
-   "title": "Nuggets vs. Trail Blazers",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 100
-    },
-    {
-     "label": "Spread -2.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 4582177
-  },
-  {
    "title": "Fed Decision in January?",
    "outcomes": [
     {
@@ -3621,7 +3607,7 @@
      "pct": 22
     }
    ],
-   "volume24h": 1699835
+   "volume24h": 1678630
   },
   {
    "title": "Next French Presidential Election",
@@ -3635,21 +3621,7 @@
      "pct": 36
     }
    ],
-   "volume24h": 1581856
-  },
-  {
-   "title": "Nonthaburi 4: Thijs Boogaard vs Luca Castelnuovo",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 0
-    },
-    {
-     "label": "Nonthaburi 4: Thijs Boogaard vs Luca Castelnuovo Game Spread +/-1.5",
-     "pct": 0
-    }
-   ],
-   "volume24h": 1137306
+   "volume24h": 1574829
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3660,24 +3632,10 @@
     },
     {
      "label": "↓ 35,000",
-     "pct": 18
+     "pct": 17
     }
    ],
-   "volume24h": 969664
-  },
-  {
-   "title": "North Texas vs. Buffalo",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 100
-    },
-    {
-     "label": "Spread -8.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 849654
+   "volume24h": 1002425
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3691,7 +3649,35 @@
      "pct": 5
     }
    ],
-   "volume24h": 842411
+   "volume24h": 820193
+  },
+  {
+   "title": "NBA: 2027 Champion",
+   "outcomes": [
+    {
+     "label": "San Antonio Spurs",
+     "pct": 26
+    },
+    {
+     "label": "Boston Celtics",
+     "pct": 10
+    }
+   ],
+   "volume24h": 638875
+  },
+  {
+   "title": "Which company has best AI model end of 2026?",
+   "outcomes": [
+    {
+     "label": "OpenAI",
+     "pct": 63
+    },
+    {
+     "label": "Anthropic",
+     "pct": 16
+    }
+   ],
+   "volume24h": 618026
   },
   {
    "title": "What price will Bitcoin hit in December?",
@@ -3702,10 +3688,20 @@
     },
     {
      "label": "↑ 47,500",
-     "pct": 62
+     "pct": 63
     }
    ],
-   "volume24h": 644551
+   "volume24h": 536447
+  },
+  {
+   "title": "Nonthaburi 4: Jie Cui vs Kasidit Samrej",
+   "outcomes": [
+    {
+     "label": "Nonthaburi 4: Jie Cui vs Kasidit Samrej Game Spread +/-1.5",
+     "pct": 0
+    }
+   ],
+   "volume24h": 464377
   }
  ],
  "kalshi": [
@@ -3721,7 +3717,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 23936
+   "volume24h": 23372
   },
   {
    "title": "When will Texas enact a state income tax?",
@@ -3749,7 +3745,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 3950
+   "volume24h": 3926
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3763,7 +3759,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 3128
+   "volume24h": 3133
   },
   {
    "title": "Next James Bond film: Actor cast as the villain",
@@ -3777,7 +3773,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 2696
+   "volume24h": 2695
   },
   {
    "title": "Next pandemic",
@@ -3791,7 +3787,21 @@
      "pct": 21
     }
    ],
-   "volume24h": 2020
+   "volume24h": 2018
+  },
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 83
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    }
+   ],
+   "volume24h": 1659
   },
   {
    "title": "Will a polynomial-time classical factoring algorithm be found?",
@@ -3806,33 +3816,12 @@
     }
    ],
    "volume24h": 1562
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 83
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 1523
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-16T06:50:52.982Z",
+  "generatedAt": "2026-12-16T07:50:59.393Z",
   "hours": [
-   {
-    "t": "2026-12-15T22:00:00-08:00",
-    "temp": 44,
-    "pop": 0,
-    "text": "Mostly Cloudy",
-    "wind": "6 mph ESE"
-   },
    {
     "t": "2026-12-15T23:00:00-08:00",
     "temp": 43,
@@ -3951,6 +3940,13 @@
     "pop": 63,
     "text": "Light Rain Likely",
     "wind": "8 mph S"
+   },
+   {
+    "t": "2026-12-16T16:00:00-08:00",
+    "temp": 46,
+    "pop": 46,
+    "text": "Chance Light Rain",
+    "wind": "9 mph S"
    }
   ],
   "periods": [
