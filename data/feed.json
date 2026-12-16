@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T10:50:50.017Z",
+ "generatedAt": "2026-12-16T11:50:50.149Z",
  "sports": [
   {
    "league": "NFL",
@@ -672,7 +672,7 @@
       },
       "home": {
        "open": "-238",
-       "close": "-199"
+       "close": "-200"
       }
      }
     },
@@ -3607,7 +3607,7 @@
      "pct": 22
     }
    ],
-   "volume24h": 1243732
+   "volume24h": 1226817
   },
   {
    "title": "Next French Presidential Election",
@@ -3618,52 +3618,66 @@
     },
     {
      "label": "David Lisnard",
-     "pct": 36
+     "pct": 35
     }
    ],
-   "volume24h": 1148285
+   "volume24h": 1161662
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 94
+     "pct": 95
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 6
+     "pct": 5
     }
    ],
-   "volume24h": 843128
+   "volume24h": 862704
+  },
+  {
+   "title": "Limoges: Tina Smith vs Vendula Valdmannova",
+   "outcomes": [
+    {
+     "label": "Limoges: Tina Smith vs Vendula Valdmannova Match O/U 23.5",
+     "pct": 100
+    },
+    {
+     "label": "Limoges: Tina Smith vs Vendula Valdmannova Set Handicap +/-1.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 827849
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 56
+     "pct": 53
     },
     {
      "label": "↓ 35,000",
-     "pct": 22
+     "pct": 21
     }
    ],
-   "volume24h": 826038
+   "volume24h": 809706
   },
   {
    "title": "Which company has best AI model end of 2026?",
    "outcomes": [
     {
      "label": "OpenAI",
-     "pct": 69
+     "pct": 68
     },
     {
      "label": "Google",
-     "pct": 12
+     "pct": 13
     }
    ],
-   "volume24h": 676244
+   "volume24h": 695933
   },
   {
    "title": "NBA: 2027 Champion",
@@ -3677,31 +3691,21 @@
      "pct": 10
     }
    ],
-   "volume24h": 608777
+   "volume24h": 618705
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 86
+     "pct": 82
     },
     {
-     "label": "↓ 40,000",
-     "pct": 57
+     "label": "↑ 47,500",
+     "pct": 59
     }
    ],
-   "volume24h": 522096
-  },
-  {
-   "title": "Nonthaburi 4: Jie Cui vs Kasidit Samrej",
-   "outcomes": [
-    {
-     "label": "Nonthaburi 4: Jie Cui vs Kasidit Samrej Game Spread +/-1.5",
-     "pct": 0
-    }
-   ],
-   "volume24h": 464041
+   "volume24h": 506328
   }
  ],
  "kalshi": [
@@ -3717,7 +3721,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 22114
+   "volume24h": 22133
   },
   {
    "title": "When will Texas enact a state income tax?",
@@ -3787,7 +3791,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 2696
+   "volume24h": 2648
   },
   {
    "title": "Next pandemic",
@@ -3820,15 +3824,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-16T10:50:54.751Z",
+  "generatedAt": "2026-12-16T11:50:51.417Z",
   "hours": [
-   {
-    "t": "2026-12-16T02:00:00-08:00",
-    "temp": 41,
-    "pop": 0,
-    "text": "Cloudy",
-    "wind": "3 mph E"
-   },
    {
     "t": "2026-12-16T03:00:00-08:00",
     "temp": 40,
@@ -3945,6 +3942,13 @@
     "t": "2026-12-16T19:00:00-08:00",
     "temp": 46,
     "pop": 30,
+    "text": "Chance Light Rain",
+    "wind": "10 mph S"
+   },
+   {
+    "t": "2026-12-16T20:00:00-08:00",
+    "temp": 47,
+    "pop": 25,
     "text": "Chance Light Rain",
     "wind": "10 mph S"
    }
