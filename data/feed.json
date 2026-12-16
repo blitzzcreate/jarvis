@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T14:50:45.239Z",
+ "generatedAt": "2026-12-16T15:50:49.842Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,7 +44,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "-592"
+       "close": "-591"
       },
       "home": {
        "open": "-142",
@@ -92,11 +92,11 @@
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-660"
+       "close": "-670"
       },
       "home": {
        "open": "-115",
-       "close": "+480"
+       "close": "+484"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+134"
+       "close": "+128"
       },
       "home": {
        "open": "-185",
-       "close": "-158"
+       "close": "-152"
       }
      }
     },
@@ -188,7 +188,7 @@
      "ml": {
       "away": {
        "open": "+425",
-       "close": "+600"
+       "close": "+610"
       },
       "home": {
        "open": "-575",
@@ -223,7 +223,7 @@
       "record": "2-11"
      },
      "line": "TEN -1.5",
-     "total": 48.5,
+     "total": 47.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -231,7 +231,7 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 48.5
+      "close": 47.5
      },
      "ml": {
       "away": {
@@ -319,7 +319,7 @@
       "record": "8-5"
      },
      "line": "PIT -2.5",
-     "total": 38.5,
+     "total": 39.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -327,7 +327,7 @@
      },
      "totalMove": {
       "open": 45.5,
-      "close": 38.5
+      "close": 39.5
      },
      "ml": {
       "away": {
@@ -336,7 +336,7 @@
       },
       "home": {
        "open": "+114",
-       "close": "-137"
+       "close": "-138"
       }
      }
     },
@@ -510,12 +510,12 @@
       "score": "0",
       "record": "5-8"
      },
-     "line": "HOU -3.5",
+     "line": "HOU -3",
      "total": 42.5,
      "book": "DraftKings",
      "spread": {
       "open": -3,
-      "close": -3.5
+      "close": -3
      },
      "totalMove": {
       "open": 43.5,
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+147"
+       "close": "+144"
       },
       "home": {
        "open": "-155",
-       "close": "-175"
+       "close": "-172"
       }
      }
     },
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "-226"
+       "close": "-231"
       },
       "home": {
        "open": "+100",
-       "close": "+188"
+       "close": "+192"
       }
      }
     },
@@ -606,12 +606,12 @@
       "score": "0",
       "record": "5-8"
      },
-     "line": "DEN -6.5",
+     "line": "DEN -7",
      "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 4.5,
-      "close": 6.5
+      "close": 7
      },
      "totalMove": {
       "open": 41.5,
@@ -620,11 +620,11 @@
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-280"
+       "close": "-321"
       },
       "home": {
        "open": "+180",
-       "close": "+230"
+       "close": "+260"
       }
      }
     },
@@ -668,11 +668,11 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+159"
+       "close": "+154"
       },
       "home": {
        "open": "-238",
-       "close": "-189"
+       "close": "-183"
       }
      }
     },
@@ -716,11 +716,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "+179"
+       "close": "+168"
       },
       "home": {
        "open": "+105",
-       "close": "-215"
+       "close": "-200"
       }
      }
     },
@@ -751,7 +751,7 @@
       "record": "9-4"
      },
      "line": "KC -10.5",
-     "total": 38.5,
+     "total": 37.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -759,16 +759,16 @@
      },
      "totalMove": {
       "open": 45.5,
-      "close": 38.5
+      "close": 37.5
      },
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+460"
+       "close": "+433"
       },
       "home": {
        "open": "-142",
-       "close": "-630"
+       "close": "-578"
       }
      }
     }
@@ -1256,11 +1256,11 @@
      "ml": {
       "away": {
        "open": "+310",
-       "close": "+410"
+       "close": "+425"
       },
       "home": {
        "open": "-395",
-       "close": "-550"
+       "close": "-575"
       }
      }
     },
@@ -1352,11 +1352,11 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+180"
+       "close": "+170"
       },
       "home": {
        "open": "-250",
-       "close": "-218"
+       "close": "-205"
       }
      }
     },
@@ -2060,11 +2060,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+154"
+       "close": "+160"
       },
       "home": {
        "open": "-225",
-       "close": "-185"
+       "close": "-192"
       }
      }
     },
@@ -2479,7 +2479,7 @@
       "record": "11-2"
      },
      "line": "LIB -3",
-     "total": 43.5,
+     "total": 44.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2487,7 +2487,7 @@
      },
      "totalMove": {
       "open": 41.5,
-      "close": 43.5
+      "close": 44.5
      },
      "ml": {
       "away": {
@@ -3596,18 +3596,18 @@
  ],
  "polymarket": [
   {
-   "title": "Next French Presidential Election",
+   "title": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot",
    "outcomes": [
     {
-     "label": "Marine Le Pen",
-     "pct": 43
+     "label": "Yes",
+     "pct": 100
     },
     {
-     "label": "David Lisnard",
-     "pct": 36
+     "label": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot Total Sets: O/U 2.5",
+     "pct": 100
     }
    ],
-   "volume24h": 1196699
+   "volume24h": 1667446
   },
   {
    "title": "Fed Decision in January?",
@@ -3621,63 +3621,63 @@
      "pct": 21
     }
    ],
-   "volume24h": 1031991
+   "volume24h": 1238040
   },
   {
-   "title": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot",
+   "title": "Next French Presidential Election",
    "outcomes": [
     {
-     "label": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot Set 2 Winner",
-     "pct": 100
+     "label": "Marine Le Pen",
+     "pct": 43
     },
     {
-     "label": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot Total Sets: O/U 2.5",
-     "pct": 100
+     "label": "David Lisnard",
+     "pct": 36
     }
    ],
-   "volume24h": 921918
-  },
-  {
-   "title": "Highest grossing movie in 2026?",
-   "outcomes": [
-    {
-     "label": "Spider-Man: Brand New Day",
-     "pct": 95
-    },
-    {
-     "label": "Avengers: Doomsday",
-     "pct": 5
-    }
-   ],
-   "volume24h": 920267
+   "volume24h": 1206084
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 58
+     "pct": 65
     },
     {
      "label": "↓ 35,000",
-     "pct": 22
+     "pct": 24
     }
    ],
-   "volume24h": 907180
+   "volume24h": 962219
+  },
+  {
+   "title": "Highest grossing movie in 2026?",
+   "outcomes": [
+    {
+     "label": "Spider-Man: Brand New Day",
+     "pct": 96
+    },
+    {
+     "label": "Avengers: Doomsday",
+     "pct": 4
+    }
+   ],
+   "volume24h": 882372
   },
   {
    "title": "Which company has best AI model end of 2026?",
    "outcomes": [
     {
      "label": "OpenAI",
-     "pct": 67
+     "pct": 66
     },
     {
      "label": "Anthropic",
-     "pct": 17
+     "pct": 16
     }
    ],
-   "volume24h": 737486
+   "volume24h": 749918
   },
   {
    "title": "Bitcoin above ___ on December 16?",
@@ -3688,24 +3688,24 @@
     },
     {
      "label": "42,000",
-     "pct": 93
+     "pct": 91
     }
    ],
-   "volume24h": 508053
+   "volume24h": 581367
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 89
+     "pct": 95
     },
     {
      "label": "↓ 40,000",
-     "pct": 59
+     "pct": 65
     }
    ],
-   "volume24h": 494168
+   "volume24h": 552915
   }
  ],
  "kalshi": [
@@ -3721,7 +3721,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 22143
+   "volume24h": 22052
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3749,7 +3749,7 @@
      "pct": 6
     }
    ],
-   "volume24h": 4719
+   "volume24h": 4718
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
@@ -3763,7 +3763,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 4335
+   "volume24h": 4607
   },
   {
    "title": "Will a polynomial-time classical factoring algorithm be found?",
@@ -3824,15 +3824,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-16T14:50:49.683Z",
+  "generatedAt": "2026-12-16T15:50:51.361Z",
   "hours": [
-   {
-    "t": "2026-12-16T06:00:00-08:00",
-    "temp": 41,
-    "pop": 4,
-    "text": "Cloudy",
-    "wind": "3 mph E"
-   },
    {
     "t": "2026-12-16T07:00:00-08:00",
     "temp": 41,
@@ -3951,12 +3944,19 @@
     "pop": 12,
     "text": "Mostly Cloudy",
     "wind": "9 mph S"
+   },
+   {
+    "t": "2026-12-17T00:00:00-08:00",
+    "temp": 46,
+    "pop": 10,
+    "text": "Mostly Cloudy",
+    "wind": "9 mph S"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-16T06:00:00-08:00",
+    "start": "2026-12-16T07:00:00-08:00",
     "end": "2026-12-16T18:00:00-08:00",
     "isDay": true,
     "temp": 47,
