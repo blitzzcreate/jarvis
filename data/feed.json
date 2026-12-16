@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T08:50:56.604Z",
+ "generatedAt": "2026-12-16T09:50:46.993Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "-640"
+       "close": "-650"
       },
       "home": {
        "open": "-142",
-       "close": "+470"
+       "close": "+473"
       }
      }
     },
@@ -332,7 +332,7 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "+114"
+       "close": "+115"
       },
       "home": {
        "open": "+114",
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+196"
+       "close": "+197"
       },
       "home": {
        "open": "-185",
-       "close": "-237"
+       "close": "-238"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+152"
+       "close": "+154"
       },
       "home": {
        "open": "-155",
-       "close": "-181"
+       "close": "-183"
       }
      }
     },
@@ -2060,11 +2060,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+145"
+       "close": "+150"
       },
       "home": {
        "open": "-225",
-       "close": "-175"
+       "close": "-180"
       }
      }
     },
@@ -2444,11 +2444,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+110"
+       "close": "+114"
       },
       "home": {
        "open": "-120",
-       "close": "-130"
+       "close": "-135"
       }
      }
     },
@@ -3596,20 +3596,6 @@
  ],
  "polymarket": [
   {
-   "title": "Fed Decision in January?",
-   "outcomes": [
-    {
-     "label": "25 bps increase",
-     "pct": 76
-    },
-    {
-     "label": "No change",
-     "pct": 22
-    }
-   ],
-   "volume24h": 1693275
-  },
-  {
    "title": "Next French Presidential Election",
    "outcomes": [
     {
@@ -3621,49 +3607,63 @@
      "pct": 36
     }
    ],
-   "volume24h": 1561798
+   "volume24h": 1498708
+  },
+  {
+   "title": "Fed Decision in January?",
+   "outcomes": [
+    {
+     "label": "25 bps increase",
+     "pct": 77
+    },
+    {
+     "label": "No change",
+     "pct": 22
+    }
+   ],
+   "volume24h": 1248038
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 47
+     "pct": 54
     },
     {
      "label": "↓ 35,000",
-     "pct": 17
+     "pct": 21
     }
    ],
-   "volume24h": 927630
+   "volume24h": 906649
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 95
+     "pct": 94
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 4
+     "pct": 5
     }
    ],
-   "volume24h": 877562
+   "volume24h": 839446
   },
   {
    "title": "Which company has best AI model end of 2026?",
    "outcomes": [
     {
      "label": "OpenAI",
-     "pct": 68
+     "pct": 66
     },
     {
      "label": "Google",
      "pct": 14
     }
    ],
-   "volume24h": 639215
+   "volume24h": 655105
   },
   {
    "title": "NBA: 2027 Champion",
@@ -3677,21 +3677,21 @@
      "pct": 10
     }
    ],
-   "volume24h": 638162
+   "volume24h": 606817
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 77
+     "pct": 84
     },
     {
      "label": "↑ 47,500",
-     "pct": 63
+     "pct": 56
     }
    ],
-   "volume24h": 481822
+   "volume24h": 518012
   },
   {
    "title": "Nonthaburi 4: Jie Cui vs Kasidit Samrej",
@@ -3701,7 +3701,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 464314
+   "volume24h": 464208
   }
  ],
  "kalshi": [
@@ -3717,7 +3717,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 21427
+   "volume24h": 20310
   },
   {
    "title": "When will Texas enact a state income tax?",
@@ -3745,7 +3745,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 3926
+   "volume24h": 3959
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3759,7 +3759,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 3157
+   "volume24h": 3133
   },
   {
    "title": "Next James Bond film: Actor cast as the villain",
@@ -3790,20 +3790,6 @@
    "volume24h": 2018
   },
   {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 83
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 1659
-  },
-  {
    "title": "Will a polynomial-time classical factoring algorithm be found?",
    "outcomes": [
     {
@@ -3815,20 +3801,27 @@
      "pct": 47
     }
    ],
-   "volume24h": 1562
+   "volume24h": 1558
+  },
+  {
+   "title": "When will Kalen DeBoer leave Alabama?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2028",
+     "pct": 38
+    },
+    {
+     "label": "Before Jan 15, 2027",
+     "pct": 4
+    }
+   ],
+   "volume24h": 1462
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-16T08:50:59.382Z",
+  "generatedAt": "2026-12-16T09:50:49.009Z",
   "hours": [
-   {
-    "t": "2026-12-16T00:00:00-08:00",
-    "temp": 42,
-    "pop": 0,
-    "text": "Cloudy",
-    "wind": "5 mph E"
-   },
    {
     "t": "2026-12-16T01:00:00-08:00",
     "temp": 42,
@@ -3947,6 +3940,13 @@
     "pop": 36,
     "text": "Chance Light Rain",
     "wind": "9 mph S"
+   },
+   {
+    "t": "2026-12-16T18:00:00-08:00",
+    "temp": 46,
+    "pop": 30,
+    "text": "Chance Light Rain",
+    "wind": "10 mph S"
    }
   ],
   "periods": [
