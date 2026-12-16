@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T20:50:56.062Z",
+ "generatedAt": "2026-12-16T21:50:53.642Z",
  "sports": [
   {
    "league": "NFL",
@@ -192,7 +192,7 @@
       },
       "home": {
        "open": "-575",
-       "close": "-880"
+       "close": "-890"
       }
      }
     },
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-109"
+       "close": "-110"
       },
       "home": {
        "open": "+105",
-       "close": "-108"
+       "close": "-107"
       }
      }
     },
@@ -284,11 +284,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+128"
+       "close": "+127"
       },
       "home": {
        "open": "-225",
-       "close": "-152"
+       "close": "-150"
       }
      }
     },
@@ -332,7 +332,7 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "+116"
+       "close": "+117"
       },
       "home": {
        "open": "+114",
@@ -384,7 +384,7 @@
       },
       "home": {
        "open": "-205",
-       "close": "-351"
+       "close": "-350"
       }
      }
     },
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+201"
+       "close": "+202"
       },
       "home": {
        "open": "-185",
-       "close": "-243"
+       "close": "-244"
       }
      }
     },
@@ -476,11 +476,11 @@
      "ml": {
       "away": {
        "open": "-142",
-       "close": "-198"
+       "close": "-193"
       },
       "home": {
        "open": "+120",
-       "close": "+166"
+       "close": "+161"
       }
      }
     },
@@ -654,12 +654,12 @@
       "score": "0",
       "record": "7-6"
      },
-     "line": "LAR -3.5",
+     "line": "LAR -3",
      "total": 51.5,
      "book": "DraftKings",
      "spread": {
       "open": -5.5,
-      "close": -3.5
+      "close": -3
      },
      "totalMove": {
       "open": 52.5,
@@ -716,11 +716,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "+179"
+       "close": "+178"
       },
       "home": {
        "open": "+105",
-       "close": "-215"
+       "close": "-213"
       }
      }
     },
@@ -764,11 +764,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+461"
+       "close": "+460"
       },
       "home": {
        "open": "-142",
-       "close": "-630"
+       "close": "-620"
       }
      }
     }
@@ -900,7 +900,7 @@
       "record": "15-10"
      },
      "line": "DET -5.5",
-     "total": 215.5,
+     "total": 214.5,
      "book": "DraftKings",
      "spread": {
       "open": -5.5,
@@ -908,7 +908,7 @@
      },
      "totalMove": {
       "open": 216.5,
-      "close": 215.5
+      "close": 214.5
      },
      "ml": {
       "away": {
@@ -947,25 +947,25 @@
       "score": "0",
       "record": "10-15"
      },
-     "line": "IND -4.5",
-     "total": 228.5,
+     "line": "IND -5.5",
+     "total": 226.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -4.5
+      "close": -5.5
      },
      "totalMove": {
       "open": 233.5,
-      "close": 228.5
+      "close": 226.5
      },
      "ml": {
       "away": {
        "open": "-103",
-       "close": "+149"
+       "close": "+178"
       },
       "home": {
        "open": "-114",
-       "close": "-178"
+       "close": "-214"
       }
      }
     },
@@ -1091,12 +1091,12 @@
       "score": "0",
       "record": "10-15"
      },
-     "line": "TOR -3.5",
+     "line": "TOR -4.5",
      "total": 217.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
-      "close": -3.5
+      "close": -4.5
      },
      "totalMove": {
       "open": 219.5,
@@ -1105,11 +1105,11 @@
      "ml": {
       "away": {
        "open": "-123",
-       "close": "+135"
+       "close": "+145"
       },
       "home": {
        "open": "+104",
-       "close": "-160"
+       "close": "-173"
       }
      }
     },
@@ -1139,12 +1139,12 @@
       "score": "0",
       "record": "10-15"
      },
-     "line": "CHI -1.5",
+     "line": "UTAH -1.5",
      "total": 236.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -1.5
+      "close": 1.5
      },
      "totalMove": {
       "open": 236.5,
@@ -1188,7 +1188,7 @@
       "record": "18-9"
      },
      "line": "MIA -1.5",
-     "total": 227.5,
+     "total": 228.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -1196,7 +1196,7 @@
      },
      "totalMove": {
       "open": 230.5,
-      "close": 227.5
+      "close": 228.5
      },
      "ml": {
       "away": {
@@ -1283,16 +1283,16 @@
       "score": "0",
       "record": "13-12"
      },
-     "line": "OKC -13.5",
-     "total": 225.5,
+     "line": "OKC -14.5",
+     "total": 224.5,
      "book": "DraftKings",
      "spread": {
       "open": -14.5,
-      "close": -13.5
+      "close": -14.5
      },
      "totalMove": {
       "open": 225.5,
-      "close": 225.5
+      "close": 224.5
      },
      "ml": {
       "away": {
@@ -1380,7 +1380,7 @@
       "record": "20-7"
      },
      "line": "MIN -3.5",
-     "total": 224.5,
+     "total": 223.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -1388,7 +1388,7 @@
      },
      "totalMove": {
       "open": 223.5,
-      "close": 224.5
+      "close": 223.5
      },
      "ml": {
       "away": {
@@ -1691,11 +1691,11 @@
      "ml": {
       "away": {
        "open": "-142",
-       "close": "-108"
+       "close": "-118"
       },
       "home": {
        "open": "+120",
-       "close": "-112"
+       "close": "-102"
       }
      }
     },
@@ -2433,12 +2433,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "FRES -3.5",
+     "line": "FRES -3",
      "total": 56.5,
      "book": "DraftKings",
      "spread": {
       "open": -6,
-      "close": -3.5
+      "close": -3
      },
      "totalMove": {
       "open": 55.5,
@@ -2447,11 +2447,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+136"
+       "close": "+130"
       },
       "home": {
        "open": "-225",
-       "close": "-162"
+       "close": "-155"
       }
      }
     },
@@ -2482,7 +2482,7 @@
       "record": "8-4"
      },
      "line": "CONN -2.5",
-     "total": 67.5,
+     "total": 68.5,
      "book": "DraftKings",
      "spread": {
       "open": 3,
@@ -2490,7 +2490,7 @@
      },
      "totalMove": {
       "open": 65.5,
-      "close": 67.5
+      "close": 68.5
      },
      "ml": {
       "away": {
@@ -3111,7 +3111,7 @@
       "record": "8-3"
      },
      "line": "TENN -31.5",
-     "total": 142.5,
+     "total": 143.5,
      "book": "DraftKings",
      "spread": {
       "open": -30.5,
@@ -3119,7 +3119,7 @@
      },
      "totalMove": {
       "open": 143.5,
-      "close": 142.5
+      "close": 143.5
      },
      "ml": {
       "away": {
@@ -3220,11 +3220,11 @@
      "ml": {
       "away": {
        "open": "+458",
-       "close": "+445"
+       "close": "+463"
       },
       "home": {
        "open": "-610",
-       "close": "-586"
+       "close": "-610"
       }
      }
     },
@@ -3446,12 +3446,12 @@
       "score": "0",
       "record": "5-5"
      },
-     "line": "AKR -3.5",
+     "line": "AKR -4.5",
      "total": 143.5,
      "book": "DraftKings",
      "spread": {
       "open": 3.5,
-      "close": 3.5
+      "close": 4.5
      },
      "totalMove": {
       "open": 141.5,
@@ -3590,12 +3590,12 @@
       "score": "0",
       "record": "4-8"
      },
-     "line": "UWF -5.5",
+     "line": "UWF -4.5",
      "total": 138.5,
      "book": "DraftKings",
      "spread": {
       "open": -5.5,
-      "close": -5.5
+      "close": -4.5
      },
      "totalMove": {
       "open": 141.5,
@@ -3639,7 +3639,7 @@
       "record": "8-3"
      },
      "line": "WRST -17.5",
-     "total": 150.5,
+     "total": 151.5,
      "book": "DraftKings",
      "spread": {
       "open": -16.5,
@@ -3647,7 +3647,7 @@
      },
      "totalMove": {
       "open": 147.5,
-      "close": 150.5
+      "close": 151.5
      },
      "ml": {
       "away": {
@@ -3700,11 +3700,11 @@
      "ml": {
       "away": {
        "open": "+324",
-       "close": "+354"
+       "close": "+342"
       },
       "home": {
        "open": "-412",
-       "close": "-453"
+       "close": "-437"
       }
      }
     },
@@ -3927,7 +3927,7 @@
       "record": "7-4"
      },
      "line": "JMU -7.5",
-     "total": 147.5,
+     "total": 149.5,
      "book": "DraftKings",
      "spread": {
       "open": -9.5,
@@ -3935,16 +3935,16 @@
      },
      "totalMove": {
       "open": 147.5,
-      "close": 147.5
+      "close": 149.5
      },
      "ml": {
       "away": {
        "open": "+351",
-       "close": "+259"
+       "close": "+273"
       },
       "home": {
        "open": "-449",
-       "close": "-324"
+       "close": "-342"
       }
      }
     },
@@ -3975,7 +3975,7 @@
       "record": "5-8"
      },
      "line": "GASO -2.5",
-     "total": 154.5,
+     "total": 155.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -3983,16 +3983,16 @@
      },
      "totalMove": {
       "open": 153.5,
-      "close": 154.5
+      "close": 155.5
      },
      "ml": {
       "away": {
        "open": "+121",
-       "close": "+120"
+       "close": "+114"
       },
       "home": {
        "open": "-146",
-       "close": "-145"
+       "close": "-137"
       }
      }
     },
@@ -4311,7 +4311,7 @@
       "record": "8-3"
      },
      "line": "ALA -8.5",
-     "total": 178.5,
+     "total": 176.5,
      "book": "DraftKings",
      "spread": {
       "open": 7.5,
@@ -4319,7 +4319,7 @@
      },
      "totalMove": {
       "open": 175.5,
-      "close": 178.5
+      "close": 176.5
      },
      "ml": {
       "away": {
@@ -4359,7 +4359,7 @@
       "record": "6-5"
      },
      "line": "BTLR -22.5",
-     "total": 152.5,
+     "total": 153.5,
      "book": "DraftKings",
      "spread": {
       "open": -24.5,
@@ -4367,7 +4367,7 @@
      },
      "totalMove": {
       "open": 152.5,
-      "close": 152.5
+      "close": 153.5
      },
      "ml": {
       "away": {
@@ -4437,56 +4437,98 @@
    "outcomes": [
     {
      "label": "Liverpool FC",
-     "pct": 91
+     "pct": 99
     },
     {
      "label": "Draw (Liverpool FC vs. AFC Bournemouth)",
-     "pct": 8
+     "pct": 1
     }
    ],
-   "volume24h": 1693432
+   "volume24h": 2090913
+  },
+  {
+   "title": "Liverpool FC vs. AFC Bournemouth - More Markets",
+   "outcomes": [
+    {
+     "label": "O/U 0.5",
+     "pct": 100
+    },
+    {
+     "label": "O/U 1.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 1704504
   },
   {
    "title": "Next French Presidential Election",
    "outcomes": [
     {
      "label": "Marine Le Pen",
-     "pct": 43
+     "pct": 44
     },
     {
      "label": "David Lisnard",
      "pct": 35
     }
    ],
-   "volume24h": 1456841
+   "volume24h": 1524295
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 97
+     "pct": 96
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 2
+     "pct": 3
     }
    ],
-   "volume24h": 1205649
+   "volume24h": 1227059
+  },
+  {
+   "title": "Clippers vs. Hornets",
+   "outcomes": [
+    {
+     "label": "O/U 185.5",
+     "pct": 94
+    },
+    {
+     "label": "1Q O/U 39.5",
+     "pct": 94
+    }
+   ],
+   "volume24h": 1147177
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 52
+     "pct": 51
     },
     {
      "label": "↓ 35,000",
-     "pct": 19
+     "pct": 18
     }
    ],
-   "volume24h": 1130059
+   "volume24h": 1116796
+  },
+  {
+   "title": "Crystal Palace FC vs. Sunderland AFC - More Markets",
+   "outcomes": [
+    {
+     "label": "O/U 0.5",
+     "pct": 100
+    },
+    {
+     "label": "1st Half O/U 0.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 906455
   },
   {
    "title": "Fed Decision in January?",
@@ -4500,49 +4542,7 @@
      "pct": 21
     }
    ],
-   "volume24h": 1043712
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 45,000",
-     "pct": 86
-    },
-    {
-     "label": "↓ 42,500",
-     "pct": 82
-    }
-   ],
-   "volume24h": 640607
-  },
-  {
-   "title": "Spurs vs. Raptors",
-   "outcomes": [
-    {
-     "label": "O/U 191.5",
-     "pct": 95
-    },
-    {
-     "label": "1Q O/U 44.5",
-     "pct": 94
-    }
-   ],
-   "volume24h": 604470
-  },
-  {
-   "title": "Warriors vs. Pacers",
-   "outcomes": [
-    {
-     "label": "1Q O/U 44.5",
-     "pct": 93
-    },
-    {
-     "label": "O/U 206.5",
-     "pct": 92
-    }
-   ],
-   "volume24h": 596160
+   "volume24h": 884447
   }
  ],
  "kalshi": [
@@ -4558,21 +4558,21 @@
      "pct": 70
     }
    ],
-   "volume24h": 25046
+   "volume24h": 33346
   },
   {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "title": "Next pandemic",
    "outcomes": [
     {
-     "label": "Margaret Qualley",
-     "pct": 34
+     "label": "Before 2029",
+     "pct": 21
     },
     {
-     "label": "Zendaya",
-     "pct": 18
+     "label": "Before 2030",
+     "pct": 21
     }
    ],
-   "volume24h": 3526
+   "volume24h": 3754
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -4586,7 +4586,35 @@
      "pct": 1
     }
    ],
-   "volume24h": 3098
+   "volume24h": 3724
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 34
+    },
+    {
+     "label": "Zendaya",
+     "pct": 18
+    }
+   ],
+   "volume24h": 3455
+  },
+  {
+   "title": "When will Yang–Mills and the Mass Gap be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2031",
+     "pct": 76
+    },
+    {
+     "label": "Before 2029",
+     "pct": 65
+    }
+   ],
+   "volume24h": 2932
   },
   {
    "title": "Will a polynomial-time classical factoring algorithm be found?",
@@ -4614,7 +4642,7 @@
      "pct": 67
     }
    ],
-   "volume24h": 2792
+   "volume24h": 2795
   },
   {
    "title": "When will any company achieve AGI?",
@@ -4628,48 +4656,13 @@
      "pct": 80
     }
    ],
-   "volume24h": 2524
-  },
-  {
-   "title": "Next pandemic",
-   "outcomes": [
-    {
-     "label": "Before 2029",
-     "pct": 23
-    },
-    {
-     "label": "Before 2030",
-     "pct": 21
-    }
-   ],
-   "volume24h": 2002
-  },
-  {
-   "title": "When will Yang–Mills and the Mass Gap be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2031",
-     "pct": 76
-    },
-    {
-     "label": "Before 2029",
-     "pct": 65
-    }
-   ],
-   "volume24h": 1526
+   "volume24h": 2407
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-16T20:51:09.939Z",
+  "generatedAt": "2026-12-16T21:50:56.629Z",
   "hours": [
-   {
-    "t": "2026-12-16T12:00:00-08:00",
-    "temp": 45,
-    "pop": 97,
-    "text": "Light Rain",
-    "wind": "5 mph SSE"
-   },
    {
     "t": "2026-12-16T13:00:00-08:00",
     "temp": 44,
@@ -4788,16 +4781,23 @@
     "pop": 8,
     "text": "Mostly Cloudy",
     "wind": "7 mph S"
+   },
+   {
+    "t": "2026-12-17T06:00:00-08:00",
+    "temp": 47,
+    "pop": 8,
+    "text": "Mostly Cloudy",
+    "wind": "7 mph S"
    }
   ],
   "periods": [
    {
     "name": "This Afternoon",
-    "start": "2026-12-16T12:00:00-08:00",
+    "start": "2026-12-16T13:00:00-08:00",
     "end": "2026-12-16T18:00:00-08:00",
     "isDay": true,
     "temp": 47,
-    "pop": 97,
+    "pop": 95,
     "wind": "7 mph SSE",
     "short": "Light Rain",
     "detail": "Rain. Mostly cloudy. High near 47, with temperatures falling to around 45 in the afternoon. South southeast wind around 7 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
