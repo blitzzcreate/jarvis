@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T13:50:50.133Z",
+ "generatedAt": "2026-12-16T14:50:45.239Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "-650"
+       "close": "-592"
       },
       "home": {
        "open": "-142",
-       "close": "+472"
+       "close": "+441"
       }
      }
     },
@@ -188,11 +188,11 @@
      "ml": {
       "away": {
        "open": "+425",
-       "close": "+620"
+       "close": "+600"
       },
       "home": {
        "open": "-575",
-       "close": "-930"
+       "close": "-890"
       }
      }
     },
@@ -223,7 +223,7 @@
       "record": "2-11"
      },
      "line": "TEN -1.5",
-     "total": 47.5,
+     "total": 48.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -231,7 +231,7 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 47.5
+      "close": 48.5
      },
      "ml": {
       "away": {
@@ -380,11 +380,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+248"
+       "close": "+245"
       },
       "home": {
        "open": "-205",
-       "close": "-305"
+       "close": "-301"
       }
      }
     },
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+197"
+       "close": "+204"
       },
       "home": {
        "open": "-185",
-       "close": "-237"
+       "close": "-247"
       }
      }
     },
@@ -607,7 +607,7 @@
       "record": "5-8"
      },
      "line": "DEN -6.5",
-     "total": 44.5,
+     "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 4.5,
@@ -615,7 +615,7 @@
      },
      "totalMove": {
       "open": 41.5,
-      "close": 44.5
+      "close": 45.5
      },
      "ml": {
       "away": {
@@ -668,11 +668,11 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+165"
+       "close": "+159"
       },
       "home": {
        "open": "-238",
-       "close": "-197"
+       "close": "-189"
       }
      }
     },
@@ -764,11 +764,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+446"
+       "close": "+460"
       },
       "home": {
        "open": "-142",
-       "close": "-599"
+       "close": "-630"
       }
      }
     }
@@ -1352,11 +1352,11 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+185"
+       "close": "+180"
       },
       "home": {
        "open": "-250",
-       "close": "-225"
+       "close": "-218"
       }
      }
     },
@@ -1400,11 +1400,11 @@
      "ml": {
       "away": {
        "open": "+950",
-       "close": "+750"
+       "close": "+700"
       },
       "home": {
        "open": "-1650",
-       "close": "-1200"
+       "close": "-1100"
       }
      }
     },
@@ -1448,11 +1448,11 @@
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+275"
+       "close": "+260"
       },
       "home": {
        "open": "-245",
-       "close": "-345"
+       "close": "-325"
       }
      }
     },
@@ -3607,21 +3607,35 @@
      "pct": 36
     }
    ],
-   "volume24h": 1205182
+   "volume24h": 1196699
   },
   {
    "title": "Fed Decision in January?",
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 77
+     "pct": 78
     },
     {
      "label": "No change",
      "pct": 21
     }
    ],
-   "volume24h": 1186625
+   "volume24h": 1031991
+  },
+  {
+   "title": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot",
+   "outcomes": [
+    {
+     "label": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot Set 2 Winner",
+     "pct": 100
+    },
+    {
+     "label": "Limoges: Sara Sorribes Tormo vs Elsa Jacquemot Total Sets: O/U 2.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 921918
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3635,77 +3649,63 @@
      "pct": 5
     }
    ],
-   "volume24h": 930453
+   "volume24h": 920267
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 54
+     "pct": 58
     },
     {
      "label": "↓ 35,000",
-     "pct": 20
+     "pct": 22
     }
    ],
-   "volume24h": 883792
+   "volume24h": 907180
   },
   {
    "title": "Which company has best AI model end of 2026?",
    "outcomes": [
     {
      "label": "OpenAI",
-     "pct": 68
+     "pct": 67
     },
     {
-     "label": "Google",
-     "pct": 13
+     "label": "Anthropic",
+     "pct": 17
     }
    ],
-   "volume24h": 724070
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 42,500",
-     "pct": 83
-    },
-    {
-     "label": "↑ 47,500",
-     "pct": 56
-    }
-   ],
-   "volume24h": 490455
+   "volume24h": 737486
   },
   {
    "title": "Bitcoin above ___ on December 16?",
    "outcomes": [
     {
      "label": "40,000",
-     "pct": 99
+     "pct": 100
     },
     {
      "label": "42,000",
-     "pct": 94
+     "pct": 93
     }
    ],
-   "volume24h": 442030
+   "volume24h": 508053
   },
   {
-   "title": "Elon Musk # tweets December 14 - December 16, 2026?",
+   "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "65-89",
-     "pct": 86
+     "label": "↓ 42,500",
+     "pct": 89
     },
     {
-     "label": "90-114",
-     "pct": 15
+     "label": "↓ 40,000",
+     "pct": 59
     }
    ],
-   "volume24h": 431587
+   "volume24h": 494168
   }
  ],
  "kalshi": [
@@ -3721,7 +3721,21 @@
      "pct": 70
     }
    ],
-   "volume24h": 22133
+   "volume24h": 22143
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 5388
   },
   {
    "title": "When will Texas enact a state income tax?",
@@ -3742,28 +3756,14 @@
    "outcomes": [
     {
      "label": "Margaret Qualley",
-     "pct": 34
+     "pct": 33
     },
     {
      "label": "Zendaya",
-     "pct": 18
+     "pct": 19
     }
    ],
-   "volume24h": 4259
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 3129
+   "volume24h": 4335
   },
   {
    "title": "Will a polynomial-time classical factoring algorithm be found?",
@@ -3780,20 +3780,6 @@
    "volume24h": 2777
   },
   {
-   "title": "Next James Bond film: Actor cast as the villain",
-   "outcomes": [
-    {
-     "label": "Cillian Murphy",
-     "pct": 26
-    },
-    {
-     "label": "Florence Pugh",
-     "pct": 18
-    }
-   ],
-   "volume24h": 2648
-  },
-  {
    "title": "Next pandemic",
    "outcomes": [
     {
@@ -3805,7 +3791,7 @@
      "pct": 21
     }
    ],
-   "volume24h": 2018
+   "volume24h": 2002
   },
   {
    "title": "When will Yang–Mills and the Mass Gap be resolved?",
@@ -3820,19 +3806,26 @@
     }
    ],
    "volume24h": 1526
+  },
+  {
+   "title": "When will Kalen DeBoer leave Alabama?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2028",
+     "pct": 38
+    },
+    {
+     "label": "Before Jan 15, 2027",
+     "pct": 4
+    }
+   ],
+   "volume24h": 1462
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-16T13:50:54.353Z",
+  "generatedAt": "2026-12-16T14:50:49.683Z",
   "hours": [
-   {
-    "t": "2026-12-16T05:00:00-08:00",
-    "temp": 41,
-    "pop": 2,
-    "text": "Cloudy",
-    "wind": "3 mph E"
-   },
    {
     "t": "2026-12-16T06:00:00-08:00",
     "temp": 41,
@@ -3951,22 +3944,18 @@
     "pop": 18,
     "text": "Slight Chance Light Rain",
     "wind": "9 mph S"
+   },
+   {
+    "t": "2026-12-16T23:00:00-08:00",
+    "temp": 46,
+    "pop": 12,
+    "text": "Mostly Cloudy",
+    "wind": "9 mph S"
    }
   ],
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-16T05:00:00-08:00",
-    "end": "2026-12-16T06:00:00-08:00",
-    "isDay": false,
-    "temp": 39,
-    "pop": 2,
-    "wind": "3 mph E",
-    "short": "Cloudy",
-    "detail": "Cloudy. Low around 39, with temperatures rising to around 41 overnight. East wind around 3 mph."
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-16T06:00:00-08:00",
     "end": "2026-12-16T18:00:00-08:00",
     "isDay": true,
@@ -3977,7 +3966,7 @@
     "detail": "Rain after 10am. Cloudy, with a high near 47. South wind 3 to 9 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-16T18:00:00-08:00",
     "end": "2026-12-17T06:00:00-08:00",
     "isDay": false,
@@ -4018,7 +4007,7 @@
     "pop": 90,
     "wind": "13 to 16 mph SSW",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a high near 51. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain. Mostly cloudy, with a high near 51. South southwest wind 13 to 16 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Friday Night",
@@ -4029,7 +4018,7 @@
     "pop": 90,
     "wind": "10 to 16 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a low around 43."
+    "detail": "Rain. Cloudy, with a low around 43. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Saturday",
@@ -4041,6 +4030,17 @@
     "wind": "7 to 10 mph SSW",
     "short": "Light Rain",
     "detail": "Rain. Cloudy, with a high near 46."
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-19T18:00:00-08:00",
+    "end": "2026-12-20T06:00:00-08:00",
+    "isDay": false,
+    "temp": 38,
+    "pop": 69,
+    "wind": "7 mph S",
+    "short": "Light Rain Likely",
+    "detail": "Rain likely. Cloudy, with a low around 38."
    }
   ]
  }
