@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T16:50:47.952Z",
+ "generatedAt": "2026-12-16T17:50:51.421Z",
  "sports": [
   {
    "league": "NFL",
@@ -92,11 +92,11 @@
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-660"
+       "close": "-650"
       },
       "home": {
        "open": "-115",
-       "close": "+484"
+       "close": "+473"
       }
      }
     },
@@ -380,11 +380,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+245"
+       "close": "+259"
       },
       "home": {
        "open": "-205",
-       "close": "-301"
+       "close": "-320"
       }
      }
     },
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+204"
+       "close": "+202"
       },
       "home": {
        "open": "-185",
-       "close": "-247"
+       "close": "-244"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+143"
+       "close": "+145"
       },
       "home": {
        "open": "-155",
-       "close": "-170"
+       "close": "-172"
       }
      }
     },
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "-218"
+       "close": "-222"
       },
       "home": {
        "open": "+100",
-       "close": "+182"
+       "close": "+185"
       }
      }
     },
@@ -716,11 +716,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "+168"
+       "close": "+172"
       },
       "home": {
        "open": "+105",
-       "close": "-200"
+       "close": "-206"
       }
      }
     },
@@ -852,7 +852,7 @@
       "record": "7-17"
      },
      "line": "CHA -3.5",
-     "total": 212.5,
+     "total": 211.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -860,7 +860,7 @@
      },
      "totalMove": {
       "open": 212.5,
-      "close": 212.5
+      "close": 211.5
      },
      "ml": {
       "away": {
@@ -947,25 +947,25 @@
       "score": "0",
       "record": "10-15"
      },
-     "line": "IND -3.5",
-     "total": 229.5,
+     "line": "IND -4.5",
+     "total": 228.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -3.5
+      "close": -4.5
      },
      "totalMove": {
       "open": 233.5,
-      "close": 229.5
+      "close": 228.5
      },
      "ml": {
       "away": {
        "open": "-103",
-       "close": "+136"
+       "close": "+149"
       },
       "home": {
        "open": "-114",
-       "close": "-162"
+       "close": "-178"
       }
      }
     },
@@ -996,7 +996,7 @@
       "record": "13-11"
      },
      "line": "ORL -4.5",
-     "total": 217.5,
+     "total": 219.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
@@ -1004,7 +1004,7 @@
      },
      "totalMove": {
       "open": 217.5,
-      "close": 217.5
+      "close": 219.5
      },
      "ml": {
       "away": {
@@ -1043,25 +1043,25 @@
       "score": "0",
       "record": "9-16"
      },
-     "line": "DAL -3.5",
-     "total": 224.5,
+     "line": "DAL -4.5",
+     "total": 225.5,
      "book": "DraftKings",
      "spread": {
       "open": 3.5,
-      "close": 3.5
+      "close": 4.5
      },
      "totalMove": {
       "open": 225.5,
-      "close": 224.5
+      "close": 225.5
      },
      "ml": {
       "away": {
        "open": "-152",
-       "close": "-165"
+       "close": "-184"
       },
       "home": {
        "open": "+128",
-       "close": "+139"
+       "close": "+154"
       }
      }
     },
@@ -1092,7 +1092,7 @@
       "record": "10-15"
      },
      "line": "TOR -1.5",
-     "total": 217.5,
+     "total": 218.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -1100,16 +1100,16 @@
      },
      "totalMove": {
       "open": 219.5,
-      "close": 217.5
+      "close": 218.5
      },
      "ml": {
       "away": {
        "open": "-123",
-       "close": "-104"
+       "close": "+102"
       },
       "home": {
        "open": "+104",
-       "close": "-114"
+       "close": "-121"
       }
      }
     },
@@ -1140,7 +1140,7 @@
       "record": "10-15"
      },
      "line": "CHI -1.5",
-     "total": 235.5,
+     "total": 236.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -1148,7 +1148,7 @@
      },
      "totalMove": {
       "open": 236.5,
-      "close": 235.5
+      "close": 236.5
      },
      "ml": {
       "away": {
@@ -1236,7 +1236,7 @@
       "record": "8-19"
      },
      "line": "NY -6.5",
-     "total": 223.5,
+     "total": 224.5,
      "book": "DraftKings",
      "spread": {
       "open": 6.5,
@@ -1244,7 +1244,7 @@
      },
      "totalMove": {
       "open": 220.5,
-      "close": 223.5
+      "close": 224.5
      },
      "ml": {
       "away": {
@@ -1393,11 +1393,11 @@
      "ml": {
       "away": {
        "open": "+108",
-       "close": "+130"
+       "close": "+135"
       },
       "home": {
        "open": "-127",
-       "close": "-155"
+       "close": "-160"
       }
      }
     }
@@ -1629,12 +1629,12 @@
       "score": "0",
       "record": "9-3"
      },
-     "line": "ALA -14",
+     "line": "ALA -15.5",
      "total": 54.5,
      "book": "DraftKings",
      "spread": {
       "open": -11.5,
-      "close": -14
+      "close": -15.5
      },
      "totalMove": {
       "open": 54.5,
@@ -1643,11 +1643,11 @@
      "ml": {
       "away": {
        "open": "+310",
-       "close": "+425"
+       "close": "+440"
       },
       "home": {
        "open": "-395",
-       "close": "-575"
+       "close": "-600"
       }
      }
     },
@@ -2434,7 +2434,7 @@
       "record": "6-6"
      },
      "line": "FRES -3.5",
-     "total": 54.5,
+     "total": 56.5,
      "book": "DraftKings",
      "spread": {
       "open": -6,
@@ -2442,16 +2442,16 @@
      },
      "totalMove": {
       "open": 55.5,
-      "close": 54.5
+      "close": 56.5
      },
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+130"
+       "close": "+136"
       },
       "home": {
        "open": "-225",
-       "close": "-155"
+       "close": "-162"
       }
      }
     },
@@ -3015,7 +3015,7 @@
       "record": "9-3"
      },
      "line": "MIA -46.5",
-     "total": 160.5,
+     "total": 159.5,
      "book": "DraftKings",
      "spread": {
       "open": -46.5,
@@ -3023,7 +3023,7 @@
      },
      "totalMove": {
       "open": 162.5,
-      "close": 160.5
+      "close": 159.5
      },
      "ml": {
       "away": {
@@ -3076,11 +3076,11 @@
      "ml": {
       "away": {
        "open": "+4600",
-       "close": "OFF"
+       "close": "+2800"
       },
       "home": {
        "open": "-10000",
-       "close": "OFF"
+       "close": "-8100"
       }
      }
     },
@@ -3181,6 +3181,105 @@
      }
     },
     {
+     "id": "401928400",
+     "date": "2026-12-16T17:00Z",
+     "state": "in",
+     "detail": "2:29 - 1st",
+     "tv": "SWAC TV",
+     "away": {
+      "id": "3120",
+      "abbr": "ECCL",
+      "name": "Ecclesia Royals",
+      "short": "Ecclesia",
+      "loc": "Ecclesia",
+      "rank": null,
+      "score": "30",
+      "record": ""
+     },
+     "home": {
+      "id": "2029",
+      "abbr": "UAPB",
+      "name": "Arkansas-Pine Bluff Golden Lions",
+      "short": "AR-Pine Bluff",
+      "loc": "Arkansas-Pine Bluff",
+      "rank": null,
+      "score": "59",
+      "record": "0-12"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401926786",
+     "date": "2026-12-16T17:00Z",
+     "state": "in",
+     "detail": "Halftime",
+     "tv": "ESPN+",
+     "away": {
+      "id": "2890",
+      "abbr": "RHDT",
+      "name": "Reinhardt Eagles",
+      "short": "Reinhardt",
+      "loc": "Reinhardt",
+      "rank": null,
+      "score": "18",
+      "record": ""
+     },
+     "home": {
+      "id": "55",
+      "abbr": "JXST",
+      "name": "Jacksonville State Gamecocks",
+      "short": "Jax State",
+      "loc": "Jacksonville State",
+      "rank": null,
+      "score": "39",
+      "record": "6-6"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401921101",
+     "date": "2026-12-16T17:00Z",
+     "state": "in",
+     "detail": "0:05 - 1st",
+     "tv": "ESPN+",
+     "away": {
+      "id": "128256",
+      "abbr": "CBS",
+      "name": "College of Biblical Studies Ambassadors",
+      "short": "Biblical Stud",
+      "loc": "College of Biblical Studies",
+      "rank": null,
+      "score": "23",
+      "record": ""
+     },
+     "home": {
+      "id": "242",
+      "abbr": "RICE",
+      "name": "Rice Owls",
+      "short": "Rice",
+      "loc": "Rice",
+      "rank": null,
+      "score": "32",
+      "record": "8-3"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
      "id": "401924708",
      "date": "2026-12-16T23:00Z",
      "state": "pre",
@@ -3254,12 +3353,12 @@
       "score": "0",
       "record": "8-3"
      },
-     "line": "UGA -29.5",
+     "line": "UGA -28.5",
      "total": 161.5,
      "book": "DraftKings",
      "spread": {
       "open": -31.5,
-      "close": -29.5
+      "close": -28.5
      },
      "totalMove": {
       "open": 159.5,
@@ -3268,7 +3367,7 @@
      "ml": {
       "away": {
        "open": "+4200",
-       "close": "+4200"
+       "close": "+3900"
       },
       "home": {
        "open": "-10000",
@@ -3398,25 +3497,25 @@
       "score": "0",
       "record": "7-4"
      },
-     "line": "PSU -8.5",
-     "total": 148.5,
+     "line": "PSU -9.5",
+     "total": 147.5,
      "book": "DraftKings",
      "spread": {
       "open": -7.5,
-      "close": -8.5
+      "close": -9.5
      },
      "totalMove": {
       "open": 146.5,
-      "close": 148.5
+      "close": 147.5
      },
      "ml": {
       "away": {
        "open": "+275",
-       "close": "+319"
+       "close": "+347"
       },
       "home": {
        "open": "-344",
-       "close": "-405"
+       "close": "-444"
       }
      }
     },
@@ -3495,7 +3594,7 @@
       "record": "8-3"
      },
      "line": "GTWN -21.5",
-     "total": 162.5,
+     "total": 161.5,
      "book": "DraftKings",
      "spread": {
       "open": -21.5,
@@ -3503,7 +3602,7 @@
      },
      "totalMove": {
       "open": 160.5,
-      "close": 162.5
+      "close": 161.5
      },
      "ml": {
       "away": {
@@ -3926,12 +4025,12 @@
       "score": "0",
       "record": "7-4"
      },
-     "line": "JMU -7.5",
+     "line": "JMU -6.5",
      "total": 147.5,
      "book": "DraftKings",
      "spread": {
       "open": -9.5,
-      "close": -7.5
+      "close": -6.5
      },
      "totalMove": {
       "open": 147.5,
@@ -4214,16 +4313,16 @@
       "score": "0",
       "record": "8-2"
      },
-     "line": "SYR -32.5",
-     "total": 142.5,
+     "line": "SYR -33.5",
+     "total": 143.5,
      "book": "DraftKings",
      "spread": {
       "open": -32.5,
-      "close": -32.5
+      "close": -33.5
      },
      "totalMove": {
       "open": 143.5,
-      "close": 142.5
+      "close": 143.5
      },
      "ml": {
       "away": {
@@ -4283,169 +4382,11 @@
        "close": "-5800"
       }
      }
-    },
-    {
-     "id": "401906766",
-     "date": "2026-12-17T00:00Z",
-     "state": "pre",
-     "detail": "12/16 - 7:00 PM EST",
-     "tv": "ESPN2",
-     "away": {
-      "id": "333",
-      "abbr": "ALA",
-      "name": "Alabama Crimson Tide",
-      "short": "Alabama",
-      "loc": "Alabama",
-      "rank": null,
-      "score": "0",
-      "record": "7-4"
-     },
-     "home": {
-      "id": "58",
-      "abbr": "USF",
-      "name": "South Florida Bulls",
-      "short": "South Florida",
-      "loc": "South Florida",
-      "rank": null,
-      "score": "0",
-      "record": "8-3"
-     },
-     "line": "ALA -7.5",
-     "total": 176.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 7.5,
-      "close": 7.5
-     },
-     "totalMove": {
-      "open": 175.5,
-      "close": 176.5
-     },
-     "ml": {
-      "away": {
-       "open": "-338",
-       "close": "-339"
-      },
-      "home": {
-       "open": "+270",
-       "close": "+271"
-      }
-     }
-    },
-    {
-     "id": "401902285",
-     "date": "2026-12-17T00:00Z",
-     "state": "pre",
-     "detail": "12/16 - 7:00 PM EST",
-     "tv": "ESPN+",
-     "away": {
-      "id": "2908",
-      "abbr": "UPST",
-      "name": "South Carolina Upstate Spartans",
-      "short": "SC Upstate",
-      "loc": "South Carolina Upstate",
-      "rank": null,
-      "score": "0",
-      "record": "5-8"
-     },
-     "home": {
-      "id": "2086",
-      "abbr": "BTLR",
-      "name": "Butler Bulldogs",
-      "short": "Butler",
-      "loc": "Butler",
-      "rank": null,
-      "score": "0",
-      "record": "6-5"
-     },
-     "line": "BTLR -23.5",
-     "total": 152.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -24.5,
-      "close": -23.5
-     },
-     "totalMove": {
-      "open": 152.5,
-      "close": 152.5
-     },
-     "ml": {
-      "away": {
-       "open": "+2500",
-       "close": "+2300"
-      },
-      "home": {
-       "open": "-6800",
-       "close": "-5500"
-      }
-     }
-    },
-    {
-     "id": "401920981",
-     "date": "2026-12-17T00:30Z",
-     "state": "pre",
-     "detail": "12/16 - 7:30 PM EST",
-     "tv": "ESPN+",
-     "away": {
-      "id": "2569",
-      "abbr": "SCST",
-      "name": "South Carolina State Bulldogs",
-      "short": "SC State",
-      "loc": "South Carolina State",
-      "rank": null,
-      "score": "0",
-      "record": "4-7"
-     },
-     "home": {
-      "id": "236",
-      "abbr": "UTC",
-      "name": "Chattanooga Mocs",
-      "short": "Chattanooga",
-      "loc": "Chattanooga",
-      "rank": null,
-      "score": "0",
-      "record": "7-4"
-     },
-     "line": "UTC -12.5",
-     "total": 144.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -13.5,
-      "close": -12.5
-     },
-     "totalMove": {
-      "open": 145.5,
-      "close": 144.5
-     },
-     "ml": {
-      "away": {
-       "open": "+670",
-       "close": "+630"
-      },
-      "home": {
-       "open": "-940",
-       "close": "-880"
-      }
-     }
     }
    ]
   }
  ],
  "polymarket": [
-  {
-   "title": "Fed Decision in January?",
-   "outcomes": [
-    {
-     "label": "25 bps increase",
-     "pct": 78
-    },
-    {
-     "label": "No change",
-     "pct": 21
-    }
-   ],
-   "volume24h": 1394411
-  },
   {
    "title": "Next French Presidential Election",
    "outcomes": [
@@ -4458,35 +4399,49 @@
      "pct": 36
     }
    ],
-   "volume24h": 1232654
+   "volume24h": 1341556
+  },
+  {
+   "title": "Fed Decision in January?",
+   "outcomes": [
+    {
+     "label": "25 bps increase",
+     "pct": 78
+    },
+    {
+     "label": "No change",
+     "pct": 21
+    }
+   ],
+   "volume24h": 1225100
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 67
+     "pct": 64
     },
     {
      "label": "↓ 35,000",
      "pct": 25
     }
    ],
-   "volume24h": 1061787
+   "volume24h": 1058592
   },
   {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 96
+     "pct": 97
     },
     {
      "label": "Avengers: Doomsday",
      "pct": 3
     }
    ],
-   "volume24h": 958001
+   "volume24h": 949428
   },
   {
    "title": "Which company has best AI model end of 2026?",
@@ -4497,52 +4452,52 @@
     },
     {
      "label": "Anthropic",
-     "pct": 17
+     "pct": 19
     }
    ],
-   "volume24h": 763917
+   "volume24h": 803088
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 97
+     "pct": 92
     },
     {
-     "label": "↓ 40,000",
-     "pct": 67
+     "label": "↑ 45,000",
+     "pct": 77
     }
    ],
-   "volume24h": 660024
+   "volume24h": 670603
+  },
+  {
+   "title": "La Paz 2: Andrey Chepelev vs Bruno Fernandez",
+   "outcomes": [
+    {
+     "label": "La Paz 2: Andrey Chepelev vs Bruno Fernandez Set Handicap +/-1.5",
+     "pct": 100
+    },
+    {
+     "label": "Yes",
+     "pct": 0
+    }
+   ],
+   "volume24h": 642155
   },
   {
    "title": "Bitcoin above ___ on December 16?",
    "outcomes": [
     {
-     "label": "40,000",
-     "pct": 100
+     "label": "56,000",
+     "pct": 0
     },
     {
-     "label": "42,000",
-     "pct": 99
-    }
-   ],
-   "volume24h": 609673
-  },
-  {
-   "title": "Elon Musk # tweets December 14 - December 16, 2026?",
-   "outcomes": [
-    {
-     "label": "90-114",
-     "pct": 100
-    },
-    {
-     "label": "65-89",
+     "label": "58,000",
      "pct": 0
     }
    ],
-   "volume24h": 574839
+   "volume24h": 606935
   }
  ],
  "kalshi": [
@@ -4558,7 +4513,7 @@
      "pct": 70
     }
    ],
-   "volume24h": 22150
+   "volume24h": 22166
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -4572,21 +4527,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 5514
-  },
-  {
-   "title": "When will Texas enact a state income tax?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 14
-    },
-    {
-     "label": "Before 2029",
-     "pct": 6
-    }
-   ],
-   "volume24h": 4718
+   "volume24h": 4598
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
@@ -4600,7 +4541,21 @@
      "pct": 19
     }
    ],
-   "volume24h": 4613
+   "volume24h": 4418
+  },
+  {
+   "title": "When will Texas enact a state income tax?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 14
+    },
+    {
+     "label": "Before 2029",
+     "pct": 6
+    }
+   ],
+   "volume24h": 3547
   },
   {
    "title": "Will a polynomial-time classical factoring algorithm be found?",
@@ -4631,6 +4586,20 @@
    "volume24h": 2002
   },
   {
+   "title": "When will Kalen DeBoer leave Alabama?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2028",
+     "pct": 34
+    },
+    {
+     "label": "Before Jan 15, 2027",
+     "pct": 4
+    }
+   ],
+   "volume24h": 1527
+  },
+  {
    "title": "When will Yang–Mills and the Mass Gap be resolved?",
    "outcomes": [
     {
@@ -4643,33 +4612,12 @@
     }
    ],
    "volume24h": 1526
-  },
-  {
-   "title": "When will Kalen DeBoer leave Alabama?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2028",
-     "pct": 38
-    },
-    {
-     "label": "Before Jan 15, 2027",
-     "pct": 4
-    }
-   ],
-   "volume24h": 1470
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-16T16:50:49.441Z",
+  "generatedAt": "2026-12-16T17:50:54.765Z",
   "hours": [
-   {
-    "t": "2026-12-16T08:00:00-08:00",
-    "temp": 41,
-    "pop": 6,
-    "text": "Cloudy",
-    "wind": "3 mph S"
-   },
    {
     "t": "2026-12-16T09:00:00-08:00",
     "temp": 41,
@@ -4788,19 +4736,26 @@
     "pop": 8,
     "text": "Mostly Cloudy",
     "wind": "8 mph S"
+   },
+   {
+    "t": "2026-12-17T02:00:00-08:00",
+    "temp": 45,
+    "pop": 7,
+    "text": "Mostly Cloudy",
+    "wind": "8 mph S"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-16T07:00:00-08:00",
+    "start": "2026-12-16T09:00:00-08:00",
     "end": "2026-12-16T18:00:00-08:00",
     "isDay": true,
     "temp": 47,
     "pop": 96,
-    "wind": "3 to 9 mph S",
+    "wind": "5 to 9 mph S",
     "short": "Light Rain",
-    "detail": "Rain after 10am. Cloudy, with a high near 47. South wind 3 to 9 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain after 10am. Mostly cloudy, with a high near 47. South wind 5 to 9 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Tonight",
