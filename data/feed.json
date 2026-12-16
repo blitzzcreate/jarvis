@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T05:50:45.632Z",
+ "generatedAt": "2026-12-16T06:50:50.613Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "-650"
+       "close": "-640"
       },
       "home": {
        "open": "-142",
-       "close": "+472"
+       "close": "+470"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+130"
+       "close": "+134"
       },
       "home": {
        "open": "-185",
-       "close": "-154"
+       "close": "-158"
       }
      }
     },
@@ -223,7 +223,7 @@
       "record": "2-11"
      },
      "line": "TEN -1.5",
-     "total": 48.5,
+     "total": 47.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -231,7 +231,7 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 48.5
+      "close": 47.5
      },
      "ml": {
       "away": {
@@ -332,11 +332,11 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "+116"
+       "close": "+114"
       },
       "home": {
        "open": "+114",
-       "close": "-137"
+       "close": "-135"
       }
      }
     },
@@ -814,7 +814,7 @@
      "id": "401910116",
      "date": "2026-12-16T04:00Z",
      "state": "in",
-     "detail": "5:02 - 3rd",
+     "detail": "1:29 - 4th",
      "tv": "NBC",
      "away": {
       "id": "7",
@@ -823,7 +823,7 @@
       "short": "Nuggets",
       "loc": "Denver",
       "rank": null,
-      "score": "79",
+      "score": "118",
       "record": "13-10"
      },
      "home": {
@@ -833,7 +833,7 @@
       "short": "Trail Blazers",
       "loc": "Portland",
       "rank": null,
-      "score": "60",
+      "score": "105",
       "record": "15-10"
      },
      "line": "",
@@ -1674,12 +1674,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "UK -2.5",
+     "line": "UK -3",
      "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": -3,
-      "close": -2.5
+      "close": -3
      },
      "totalMove": {
       "open": 46.5,
@@ -3599,15 +3599,15 @@
    "title": "Nuggets vs. Trail Blazers",
    "outcomes": [
     {
-     "label": "Jamal Murray: Points O/U 9.5",
+     "label": "Yes",
      "pct": 100
     },
     {
-     "label": "Nikola Jokić: Points O/U 14.5",
+     "label": "Spread -2.5",
      "pct": 100
     }
    ],
-   "volume24h": 3713027
+   "volume24h": 4582177
   },
   {
    "title": "Fed Decision in January?",
@@ -3618,10 +3618,10 @@
     },
     {
      "label": "No change",
-     "pct": 21
+     "pct": 22
     }
    ],
-   "volume24h": 1684395
+   "volume24h": 1699835
   },
   {
    "title": "Next French Presidential Election",
@@ -3635,35 +3635,35 @@
      "pct": 36
     }
    ],
-   "volume24h": 1594900
+   "volume24h": 1581856
+  },
+  {
+   "title": "Nonthaburi 4: Thijs Boogaard vs Luca Castelnuovo",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 0
+    },
+    {
+     "label": "Nonthaburi 4: Thijs Boogaard vs Luca Castelnuovo Game Spread +/-1.5",
+     "pct": 0
+    }
+   ],
+   "volume24h": 1137306
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 43
+     "pct": 48
     },
     {
      "label": "↓ 35,000",
-     "pct": 16
+     "pct": 18
     }
    ],
-   "volume24h": 1137236
-  },
-  {
-   "title": "Highest grossing movie in 2026?",
-   "outcomes": [
-    {
-     "label": "Spider-Man: Brand New Day",
-     "pct": 96
-    },
-    {
-     "label": "Avengers: Doomsday",
-     "pct": 5
-    }
-   ],
-   "volume24h": 948870
+   "volume24h": 969664
   },
   {
    "title": "North Texas vs. Buffalo",
@@ -3677,35 +3677,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 834049
+   "volume24h": 849654
+  },
+  {
+   "title": "Highest grossing movie in 2026?",
+   "outcomes": [
+    {
+     "label": "Spider-Man: Brand New Day",
+     "pct": 95
+    },
+    {
+     "label": "Avengers: Doomsday",
+     "pct": 5
+    }
+   ],
+   "volume24h": 842411
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 71
+     "pct": 77
     },
     {
      "label": "↑ 47,500",
-     "pct": 68
+     "pct": 62
     }
    ],
-   "volume24h": 708299
-  },
-  {
-   "title": "NBA: 2027 Champion",
-   "outcomes": [
-    {
-     "label": "San Antonio Spurs",
-     "pct": 26
-    },
-    {
-     "label": "Boston Celtics",
-     "pct": 10
-    }
-   ],
-   "volume24h": 638917
+   "volume24h": 644551
   }
  ],
  "kalshi": [
@@ -3749,7 +3749,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 4065
+   "volume24h": 3950
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3763,21 +3763,21 @@
      "pct": 1
     }
    ],
-   "volume24h": 3316
+   "volume24h": 3128
   },
   {
    "title": "Next James Bond film: Actor cast as the villain",
    "outcomes": [
     {
      "label": "Cillian Murphy",
-     "pct": 27
+     "pct": 26
     },
     {
      "label": "Florence Pugh",
      "pct": 18
     }
    ],
-   "volume24h": 2666
+   "volume24h": 2696
   },
   {
    "title": "Next pandemic",
@@ -3794,6 +3794,20 @@
    "volume24h": 2020
   },
   {
+   "title": "Will a polynomial-time classical factoring algorithm be found?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2035",
+     "pct": 56
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 47
+    }
+   ],
+   "volume24h": 1562
+  },
+  {
    "title": "When will any company achieve AGI?",
    "outcomes": [
     {
@@ -3806,53 +3820,32 @@
     }
    ],
    "volume24h": 1523
-  },
-  {
-   "title": "When will Kalen DeBoer leave Alabama?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2028",
-     "pct": 38
-    },
-    {
-     "label": "Before Jan 15, 2027",
-     "pct": 4
-    }
-   ],
-   "volume24h": 1478
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-16T05:50:48.327Z",
+  "generatedAt": "2026-12-16T06:50:52.982Z",
   "hours": [
    {
-    "t": "2026-12-15T21:00:00-08:00",
+    "t": "2026-12-15T22:00:00-08:00",
     "temp": 44,
-    "pop": 1,
+    "pop": 0,
     "text": "Mostly Cloudy",
     "wind": "6 mph ESE"
    },
    {
-    "t": "2026-12-15T22:00:00-08:00",
-    "temp": 44,
-    "pop": 1,
-    "text": "Cloudy",
-    "wind": "5 mph ESE"
-   },
-   {
     "t": "2026-12-15T23:00:00-08:00",
     "temp": 43,
-    "pop": 1,
+    "pop": 0,
     "text": "Mostly Cloudy",
-    "wind": "5 mph E"
+    "wind": "5 mph ESE"
    },
    {
     "t": "2026-12-16T00:00:00-08:00",
     "temp": 42,
-    "pop": 1,
+    "pop": 0,
     "text": "Cloudy",
-    "wind": "3 mph E"
+    "wind": "5 mph E"
    },
    {
     "t": "2026-12-16T01:00:00-08:00",
@@ -3863,107 +3856,114 @@
    },
    {
     "t": "2026-12-16T02:00:00-08:00",
-    "temp": 40,
+    "temp": 41,
     "pop": 0,
-    "text": "Mostly Cloudy",
+    "text": "Cloudy",
     "wind": "3 mph E"
    },
    {
     "t": "2026-12-16T03:00:00-08:00",
     "temp": 40,
-    "pop": 0,
+    "pop": 1,
     "text": "Cloudy",
-    "wind": "2 mph E"
+    "wind": "3 mph ENE"
    },
    {
     "t": "2026-12-16T04:00:00-08:00",
-    "temp": 39,
-    "pop": 0,
-    "text": "Mostly Cloudy",
-    "wind": "3 mph NE"
+    "temp": 41,
+    "pop": 1,
+    "text": "Cloudy",
+    "wind": "3 mph ENE"
    },
    {
     "t": "2026-12-16T05:00:00-08:00",
-    "temp": 38,
-    "pop": 0,
-    "text": "Mostly Cloudy",
-    "wind": "3 mph NE"
+    "temp": 41,
+    "pop": 2,
+    "text": "Cloudy",
+    "wind": "3 mph E"
    },
    {
     "t": "2026-12-16T06:00:00-08:00",
-    "temp": 38,
-    "pop": 0,
-    "text": "Mostly Cloudy",
-    "wind": "3 mph SSE"
+    "temp": 41,
+    "pop": 4,
+    "text": "Cloudy",
+    "wind": "3 mph E"
    },
    {
     "t": "2026-12-16T07:00:00-08:00",
-    "temp": 38,
-    "pop": 0,
-    "text": "Partly Sunny",
-    "wind": "3 mph SSW"
+    "temp": 41,
+    "pop": 7,
+    "text": "Cloudy",
+    "wind": "3 mph SSE"
    },
    {
     "t": "2026-12-16T08:00:00-08:00",
-    "temp": 38,
-    "pop": 0,
-    "text": "Partly Sunny",
+    "temp": 41,
+    "pop": 6,
+    "text": "Cloudy",
     "wind": "3 mph S"
    },
    {
     "t": "2026-12-16T09:00:00-08:00",
-    "temp": 38,
-    "pop": 0,
-    "text": "Partly Sunny",
+    "temp": 41,
+    "pop": 12,
+    "text": "Cloudy",
     "wind": "5 mph S"
    },
    {
     "t": "2026-12-16T10:00:00-08:00",
-    "temp": 40,
-    "pop": 0,
-    "text": "Slight Chance Light Rain",
-    "wind": "5 mph SSE"
+    "temp": 42,
+    "pop": 44,
+    "text": "Chance Light Rain",
+    "wind": "5 mph WSW"
    },
    {
     "t": "2026-12-16T11:00:00-08:00",
-    "temp": 42,
-    "pop": 0,
-    "text": "Chance Light Rain",
-    "wind": "6 mph SSW"
-   },
-   {
-    "t": "2026-12-16T12:00:00-08:00",
-    "temp": 44,
-    "pop": 2,
+    "temp": 43,
+    "pop": 63,
     "text": "Light Rain Likely",
     "wind": "6 mph S"
    },
    {
+    "t": "2026-12-16T12:00:00-08:00",
+    "temp": 43,
+    "pop": 93,
+    "text": "Light Rain",
+    "wind": "6 mph S"
+   },
+   {
     "t": "2026-12-16T13:00:00-08:00",
-    "temp": 45,
-    "pop": 19,
-    "text": "Light Rain Likely",
+    "temp": 43,
+    "pop": 96,
+    "text": "Light Rain",
     "wind": "7 mph S"
    },
    {
     "t": "2026-12-16T14:00:00-08:00",
+    "temp": 44,
+    "pop": 78,
+    "text": "Light Rain",
+    "wind": "8 mph S"
+   },
+   {
+    "t": "2026-12-16T15:00:00-08:00",
     "temp": 45,
-    "pop": 40,
+    "pop": 63,
     "text": "Light Rain Likely",
-    "wind": "7 mph SSE"
+    "wind": "8 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-15T21:00:00-08:00",
+    "start": "2026-12-15T22:00:00-08:00",
     "end": "2026-12-16T06:00:00-08:00",
     "isDay": false,
-    "temp": 38,
-    "pop": 1,
-    "wind": "2 to 6 mph E",
-    "short": "Mostly Cloudy",
-    "detail": "Mostly cloudy, with a low around 38. East wind 2 to 6 mph."
+    "temp": 39,
+    "pop": 2,
+    "wind": "6 mph E",
+    "short": "Cloudy",
+    "detail": "Cloudy. Low around 39, with temperatures rising to around 41 overnight. East wind around 6 mph."
    },
    {
     "name": "Wednesday",
@@ -3971,10 +3971,10 @@
     "end": "2026-12-16T18:00:00-08:00",
     "isDay": true,
     "temp": 47,
-    "pop": 84,
-    "wind": "3 to 8 mph S",
+    "pop": 96,
+    "wind": "3 to 9 mph S",
     "short": "Light Rain",
-    "detail": "Rain after 10am. Partly sunny. High near 47, with temperatures falling to around 44 in the afternoon. South wind 3 to 8 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain after 10am. Cloudy, with a high near 47. South wind 3 to 9 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Wednesday Night",
@@ -3982,10 +3982,10 @@
     "end": "2026-12-17T06:00:00-08:00",
     "isDay": false,
     "temp": 44,
-    "pop": 84,
-    "wind": "9 mph S",
-    "short": "Light Rain Likely then Mostly Cloudy",
-    "detail": "Rain likely before 10pm. Mostly cloudy. Low around 44, with temperatures rising to around 46 overnight. South wind around 9 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+    "pop": 30,
+    "wind": "10 mph S",
+    "short": "Chance Light Rain then Mostly Cloudy",
+    "detail": "A chance of rain before 11pm. Mostly cloudy. Low around 44, with temperatures rising to around 46 overnight. South wind around 10 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Thursday",
@@ -3993,21 +3993,21 @@
     "end": "2026-12-17T18:00:00-08:00",
     "isDay": true,
     "temp": 50,
-    "pop": 81,
-    "wind": "7 to 12 mph SSE",
-    "short": "Light Rain",
-    "detail": "Rain after 10am. Cloudy, with a high near 50. South southeast wind 7 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "pop": 71,
+    "wind": "7 to 14 mph SSE",
+    "short": "Light Rain Likely",
+    "detail": "Rain likely after 10am. Mostly cloudy, with a high near 50. South southeast wind 7 to 14 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Thursday Night",
     "start": "2026-12-17T18:00:00-08:00",
     "end": "2026-12-18T06:00:00-08:00",
     "isDay": false,
-    "temp": 47,
-    "pop": 93,
-    "wind": "12 to 17 mph S",
+    "temp": 48,
+    "pop": 100,
+    "wind": "14 to 17 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a low around 47. South wind 12 to 17 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New rainfall amounts between a quarter and half of an inch possible."
+    "detail": "Rain. Cloudy, with a low around 48. South wind 14 to 17 mph, with gusts as high as 30 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Friday",
@@ -4015,32 +4015,32 @@
     "end": "2026-12-18T18:00:00-08:00",
     "isDay": true,
     "temp": 51,
-    "pop": 77,
-    "wind": "16 mph SSW",
+    "pop": 90,
+    "wind": "13 to 16 mph SSW",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a high near 51. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Mostly cloudy, with a high near 51. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Friday Night",
     "start": "2026-12-18T18:00:00-08:00",
     "end": "2026-12-19T06:00:00-08:00",
     "isDay": false,
-    "temp": 44,
-    "pop": 75,
-    "wind": "14 to 17 mph SSW",
+    "temp": 43,
+    "pop": 90,
+    "wind": "10 to 16 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a low around 44."
+    "detail": "Rain. Cloudy, with a low around 43."
    },
    {
     "name": "Saturday",
     "start": "2026-12-19T06:00:00-08:00",
     "end": "2026-12-19T18:00:00-08:00",
     "isDay": true,
-    "temp": 47,
-    "pop": 62,
-    "wind": "7 to 14 mph SSW",
-    "short": "Light Rain Likely",
-    "detail": "Rain likely. Mostly cloudy, with a high near 47."
+    "temp": 46,
+    "pop": 76,
+    "wind": "7 to 10 mph SSW",
+    "short": "Light Rain",
+    "detail": "Rain. Cloudy, with a high near 46."
    }
   ]
  }
