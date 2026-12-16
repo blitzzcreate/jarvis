@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:50:51.011Z",
+ "generatedAt": "2026-12-16T13:50:50.133Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "-640"
+       "close": "-650"
       },
       "home": {
        "open": "-142",
-       "close": "+470"
+       "close": "+472"
       }
      }
     },
@@ -192,7 +192,7 @@
       },
       "home": {
        "open": "-575",
-       "close": "-920"
+       "close": "-930"
       }
      }
     },
@@ -288,7 +288,7 @@
       },
       "home": {
        "open": "-225",
-       "close": "-151"
+       "close": "-150"
       }
      }
     },
@@ -332,11 +332,11 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "+115"
+       "close": "+116"
       },
       "home": {
        "open": "+114",
-       "close": "-136"
+       "close": "-137"
       }
      }
     },
@@ -432,7 +432,7 @@
       },
       "home": {
        "open": "-185",
-       "close": "-238"
+       "close": "-237"
       }
      }
     },
@@ -480,7 +480,7 @@
       },
       "home": {
        "open": "+120",
-       "close": "+165"
+       "close": "+166"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+154"
+       "close": "+147"
       },
       "home": {
        "open": "-155",
-       "close": "-184"
+       "close": "-175"
       }
      }
     },
@@ -620,7 +620,7 @@
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-281"
+       "close": "-280"
       },
       "home": {
        "open": "+180",
@@ -668,11 +668,11 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+167"
+       "close": "+165"
       },
       "home": {
        "open": "-238",
-       "close": "-199"
+       "close": "-197"
       }
      }
     },
@@ -764,11 +764,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+448"
+       "close": "+446"
       },
       "home": {
        "open": "-142",
-       "close": "-610"
+       "close": "-599"
       }
      }
     }
@@ -2060,11 +2060,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+150"
+       "close": "+154"
       },
       "home": {
        "open": "-225",
-       "close": "-180"
+       "close": "-185"
       }
      }
     },
@@ -3607,7 +3607,7 @@
      "pct": 36
     }
    ],
-   "volume24h": 1230140
+   "volume24h": 1205182
   },
   {
    "title": "Fed Decision in January?",
@@ -3618,10 +3618,10 @@
     },
     {
      "label": "No change",
-     "pct": 22
+     "pct": 21
     }
    ],
-   "volume24h": 1206281
+   "volume24h": 1186625
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3632,80 +3632,80 @@
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 4
+     "pct": 5
     }
    ],
-   "volume24h": 922862
+   "volume24h": 930453
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 49
+     "pct": 54
     },
     {
      "label": "↓ 35,000",
-     "pct": 19
+     "pct": 20
     }
    ],
-   "volume24h": 899585
+   "volume24h": 883792
   },
   {
    "title": "Which company has best AI model end of 2026?",
    "outcomes": [
     {
      "label": "OpenAI",
-     "pct": 65
+     "pct": 68
     },
     {
      "label": "Google",
      "pct": 13
     }
    ],
-   "volume24h": 710501
-  },
-  {
-   "title": "NBA: 2027 Champion",
-   "outcomes": [
-    {
-     "label": "San Antonio Spurs",
-     "pct": 26
-    },
-    {
-     "label": "Boston Celtics",
-     "pct": 10
-    }
-   ],
-   "volume24h": 617822
+   "volume24h": 724070
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 78
+     "pct": 83
     },
     {
      "label": "↑ 47,500",
-     "pct": 61
+     "pct": 56
     }
    ],
-   "volume24h": 486556
+   "volume24h": 490455
   },
   {
    "title": "Bitcoin above ___ on December 16?",
    "outcomes": [
     {
      "label": "40,000",
-     "pct": 100
+     "pct": 99
     },
     {
      "label": "42,000",
-     "pct": 96
+     "pct": 94
     }
    ],
-   "volume24h": 441396
+   "volume24h": 442030
+  },
+  {
+   "title": "Elon Musk # tweets December 14 - December 16, 2026?",
+   "outcomes": [
+    {
+     "label": "65-89",
+     "pct": 86
+    },
+    {
+     "label": "90-114",
+     "pct": 15
+    }
+   ],
+   "volume24h": 431587
   }
  ],
  "kalshi": [
@@ -3749,7 +3749,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 4206
+   "volume24h": 4259
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3824,15 +3824,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-16T12:50:52.421Z",
+  "generatedAt": "2026-12-16T13:50:54.353Z",
   "hours": [
-   {
-    "t": "2026-12-16T04:00:00-08:00",
-    "temp": 41,
-    "pop": 1,
-    "text": "Cloudy",
-    "wind": "3 mph ENE"
-   },
    {
     "t": "2026-12-16T05:00:00-08:00",
     "temp": 41,
@@ -3951,19 +3944,26 @@
     "pop": 21,
     "text": "Slight Chance Light Rain",
     "wind": "10 mph S"
+   },
+   {
+    "t": "2026-12-16T22:00:00-08:00",
+    "temp": 47,
+    "pop": 18,
+    "text": "Slight Chance Light Rain",
+    "wind": "9 mph S"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-16T03:00:00-08:00",
+    "start": "2026-12-16T05:00:00-08:00",
     "end": "2026-12-16T06:00:00-08:00",
     "isDay": false,
     "temp": 39,
     "pop": 2,
-    "wind": "3 mph ENE",
+    "wind": "3 mph E",
     "short": "Cloudy",
-    "detail": "Cloudy. Low around 39, with temperatures rising to around 41 overnight. East northeast wind around 3 mph."
+    "detail": "Cloudy. Low around 39, with temperatures rising to around 41 overnight. East wind around 3 mph."
    },
    {
     "name": "Wednesday",
