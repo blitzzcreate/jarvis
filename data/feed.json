@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T21:50:54.588Z",
+ "generatedAt": "2026-12-17T22:50:54.511Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "-577"
+       "close": "-575"
       },
       "home": {
        "open": "-142",
-       "close": "+432"
+       "close": "+431"
       }
      }
     },
@@ -380,7 +380,7 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+266"
+       "close": "+265"
       },
       "home": {
        "open": "-205",
@@ -511,7 +511,7 @@
       "record": "5-8"
      },
      "line": "HOU -3",
-     "total": 42.5,
+     "total": 41.5,
      "book": "DraftKings",
      "spread": {
       "open": -3,
@@ -519,7 +519,7 @@
      },
      "totalMove": {
       "open": 43.5,
-      "close": 42.5
+      "close": 41.5
      },
      "ml": {
       "away": {
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "-236"
+       "close": "-237"
       },
       "home": {
        "open": "+100",
-       "close": "+195"
+       "close": "+196"
       }
      }
     },
@@ -624,7 +624,7 @@
       },
       "home": {
        "open": "+180",
-       "close": "+252"
+       "close": "+251"
       }
      }
     },
@@ -817,11 +817,11 @@
      "ml": {
       "away": {
        "open": "-112",
-       "close": "-129"
+       "close": "-124"
       },
       "home": {
        "open": "-106",
-       "close": "+109"
+       "close": "+105"
       }
      }
     },
@@ -851,25 +851,25 @@
       "score": "0",
       "record": "18-9"
      },
-     "line": "PHI -8.5",
-     "total": 224.5,
+     "line": "PHI -7.5",
+     "total": 223.5,
      "book": "DraftKings",
      "spread": {
       "open": -5.5,
-      "close": -8.5
+      "close": -7.5
      },
      "totalMove": {
       "open": 224.5,
-      "close": 224.5
+      "close": 223.5
      },
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+260"
+       "close": "+266"
       },
       "home": {
        "open": "-223",
-       "close": "-323"
+       "close": "-331"
       }
      }
     },
@@ -1547,11 +1547,11 @@
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+275"
+       "close": "+270"
       },
       "home": {
        "open": "-245",
-       "close": "-345"
+       "close": "-340"
       }
      }
     },
@@ -1822,7 +1822,7 @@
       "record": "7-5"
      },
      "line": "FLA -2.5",
-     "total": 46.5,
+     "total": 47.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -1830,7 +1830,7 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 46.5
+      "close": 47.5
      },
      "ml": {
       "away": {
@@ -2146,7 +2146,7 @@
       "record": "8-4"
      },
      "line": "CONN -1.5",
-     "total": 68.5,
+     "total": 69.5,
      "book": "DraftKings",
      "spread": {
       "open": 3,
@@ -2154,7 +2154,7 @@
      },
      "totalMove": {
       "open": 65.5,
-      "close": 68.5
+      "close": 69.5
      },
      "ml": {
       "away": {
@@ -2242,7 +2242,7 @@
       "record": "7-5"
      },
      "line": "TXST -13.5",
-     "total": 56.5,
+     "total": 55.5,
      "book": "DraftKings",
      "spread": {
       "open": -7.5,
@@ -2250,7 +2250,7 @@
      },
      "totalMove": {
       "open": 55.5,
-      "close": 56.5
+      "close": 55.5
      },
      "ml": {
       "away": {
@@ -2303,11 +2303,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "-148"
+       "close": "-155"
       },
       "home": {
        "open": "-125",
-       "close": "+124"
+       "close": "+130"
       }
      }
     },
@@ -2674,7 +2674,7 @@
       "record": "7-5"
      },
      "line": "NU -1.5",
-     "total": 42.5,
+     "total": 43.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -2682,7 +2682,7 @@
      },
      "totalMove": {
       "open": 42.5,
-      "close": 42.5
+      "close": 43.5
      },
      "ml": {
       "away": {
@@ -2760,7 +2760,7 @@
       "record": "11-1"
      },
      "line": "MUR -8.5",
-     "total": 153.5,
+     "total": 152.5,
      "book": "DraftKings",
      "spread": {
       "open": -9.5,
@@ -2768,7 +2768,7 @@
      },
      "totalMove": {
       "open": 149.5,
-      "close": 153.5
+      "close": 152.5
      },
      "ml": {
       "away": {
@@ -2855,16 +2855,16 @@
       "score": "0",
       "record": "10-1"
      },
-     "line": "TA&M -43.5",
-     "total": 165.5,
+     "line": "TA&M -44.5",
+     "total": 164.5,
      "book": "DraftKings",
      "spread": {
       "open": -41.5,
-      "close": -43.5
+      "close": -44.5
      },
      "totalMove": {
       "open": 161.5,
-      "close": 165.5
+      "close": 164.5
      },
      "ml": {
       "away": {
@@ -3224,16 +3224,16 @@
       "score": "0",
       "record": "7-3"
      },
-     "line": "HCU -9.5",
-     "total": 143.5,
+     "line": "HCU -8.5",
+     "total": 142.5,
      "book": "DraftKings",
      "spread": {
       "open": -8.5,
-      "close": -9.5
+      "close": -8.5
      },
      "totalMove": {
       "open": 143.5,
-      "close": 143.5
+      "close": 142.5
      },
      "ml": {
       "away": {
@@ -3387,7 +3387,7 @@
       "record": "7-4"
      },
      "line": "UCD -5.5",
-     "total": 146.5,
+     "total": 147.5,
      "book": "DraftKings",
      "spread": {
       "open": -5.5,
@@ -3395,7 +3395,7 @@
      },
      "totalMove": {
       "open": 146.5,
-      "close": 146.5
+      "close": 147.5
      },
      "ml": {
       "away": {
@@ -3434,16 +3434,16 @@
       "score": "0",
       "record": "7-4"
      },
-     "line": "OU -25.5",
-     "total": 142.5,
+     "line": "OU -24.5",
+     "total": 141.5,
      "book": "DraftKings",
      "spread": {
       "open": -28.5,
-      "close": -25.5
+      "close": -24.5
      },
      "totalMove": {
       "open": 142.5,
-      "close": 142.5
+      "close": 141.5
      },
      "ml": {
       "away": {
@@ -3483,7 +3483,7 @@
       "record": "12-0"
      },
      "line": "ORST -22.5",
-     "total": 158.5,
+     "total": 157.5,
      "book": "DraftKings",
      "spread": {
       "open": -23.5,
@@ -3491,7 +3491,7 @@
      },
      "totalMove": {
       "open": 156.5,
-      "close": 158.5
+      "close": 157.5
      },
      "ml": {
       "away": {
@@ -3509,20 +3509,6 @@
  ],
  "polymarket": [
   {
-   "title": "Real Ávila CF vs. Real Madrid CF - More Markets",
-   "outcomes": [
-    {
-     "label": "Real Madrid CF (-1.5)",
-     "pct": 100
-    },
-    {
-     "label": "O/U 0.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 1903793
-  },
-  {
    "title": "49ers vs. Chargers",
    "outcomes": [
     {
@@ -3534,7 +3520,7 @@
      "pct": 98
     }
    ],
-   "volume24h": 1444873
+   "volume24h": 1459002
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3548,7 +3534,7 @@
      "pct": 32
     }
    ],
-   "volume24h": 1411717
+   "volume24h": 1361907
   },
   {
    "title": "Fed Decision in January?",
@@ -3562,7 +3548,7 @@
      "pct": 17
     }
    ],
-   "volume24h": 1337696
+   "volume24h": 1336516
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3576,7 +3562,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 916965
+   "volume24h": 906774
   },
   {
    "title": "Mavericks vs. 76ers",
@@ -3590,52 +3576,52 @@
      "pct": 95
     }
    ],
-   "volume24h": 796227
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 45,000",
-     "pct": 88
-    },
-    {
-     "label": "↑ 47,500",
-     "pct": 78
-    }
-   ],
-   "volume24h": 775726
+   "volume24h": 893020
   },
   {
    "title": "Trail Blazers vs. Pacers",
    "outcomes": [
     {
      "label": "O/U 197.5",
-     "pct": 96
+     "pct": 97
     },
     {
      "label": "O/U 199.5",
-     "pct": 95
+     "pct": 96
     }
    ],
-   "volume24h": 727673
+   "volume24h": 801120
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↓ 45,000",
+     "pct": 90
+    },
+    {
+     "label": "↑ 47,500",
+     "pct": 76
+    }
+   ],
+   "volume24h": 797342
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 35
+    },
+    {
+     "label": "↑ 55,000",
+     "pct": 14
+    }
+   ],
+   "volume24h": 740779
   }
  ],
  "kalshi": [
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 19516
-  },
   {
    "title": "Who will be the next Speaker of the House?",
    "outcomes": [
@@ -3651,18 +3637,18 @@
    "volume24h": 10541
   },
   {
-   "title": "2030 FIFA World Cup Champion",
+   "title": "When will P vs NP be resolved?",
    "outcomes": [
     {
-     "label": "Spain",
-     "pct": 18
+     "label": "Before 2040",
+     "pct": 73
     },
     {
-     "label": "France",
-     "pct": 13
+     "label": "Before 2035",
+     "pct": 71
     }
    ],
-   "volume24h": 6123
+   "volume24h": 10406
   },
   {
    "title": "North Dakota St. to Reach the CFP before the 2030 season",
@@ -3700,7 +3686,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 2127
+   "volume24h": 2068
   },
   {
    "title": "The Last of Us S3: Release date",
@@ -3715,6 +3701,20 @@
     }
    ],
    "volume24h": 1729
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 18
+    },
+    {
+     "label": "France",
+     "pct": 13
+    }
+   ],
+   "volume24h": 1543
   },
   {
    "title": "Will the RSA-1024 challenge number be factored?",
@@ -3733,15 +3733,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-17T21:50:56.387Z",
+  "generatedAt": "2026-12-17T22:50:56.103Z",
   "hours": [
-   {
-    "t": "2026-12-17T13:00:00-08:00",
-    "temp": 49,
-    "pop": 44,
-    "text": "Chance Light Rain",
-    "wind": "8 mph S"
-   },
    {
     "t": "2026-12-17T14:00:00-08:00",
     "temp": 49,
@@ -3860,19 +3853,26 @@
     "pop": 58,
     "text": "Light Rain Likely",
     "wind": "15 mph SSW"
+   },
+   {
+    "t": "2026-12-18T07:00:00-08:00",
+    "temp": 49,
+    "pop": 42,
+    "text": "Chance Light Rain",
+    "wind": "14 mph SSW"
    }
   ],
   "periods": [
    {
-    "name": "Today",
-    "start": "2026-12-17T10:00:00-08:00",
+    "name": "This Afternoon",
+    "start": "2026-12-17T14:00:00-08:00",
     "end": "2026-12-17T18:00:00-08:00",
     "isDay": true,
     "temp": 51,
     "pop": 72,
-    "wind": "8 to 15 mph S",
+    "wind": "9 to 15 mph S",
     "short": "Light Rain Likely",
-    "detail": "Rain likely. Mostly cloudy, with a high near 51. South wind 8 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain likely. Mostly cloudy, with a high near 51. South wind 9 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Tonight",
