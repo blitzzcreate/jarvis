@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T07:50:59.751Z",
+ "generatedAt": "2026-12-17T08:50:55.120Z",
  "sports": [
   {
    "league": "NFL",
@@ -48,7 +48,7 @@
       },
       "home": {
        "open": "-142",
-       "close": "+463"
+       "close": "+464"
       }
      }
     },
@@ -79,7 +79,7 @@
       "record": "4-9"
      },
      "line": "SEA -11.5",
-     "total": 39.5,
+     "total": 38.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -87,16 +87,16 @@
      },
      "totalMove": {
       "open": 43.5,
-      "close": 39.5
+      "close": 38.5
      },
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-640"
+       "close": "-650"
       },
       "home": {
        "open": "-115",
-       "close": "+470"
+       "close": "+474"
       }
      }
     },
@@ -528,7 +528,7 @@
       },
       "home": {
        "open": "-155",
-       "close": "-151"
+       "close": "-152"
       }
      }
     },
@@ -558,12 +558,12 @@
       "score": "0",
       "record": "4-9"
      },
-     "line": "NYJ -4.5",
+     "line": "NYJ -5.5",
      "total": 43.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
-      "close": 4.5
+      "close": 5.5
      },
      "totalMove": {
       "open": 41.5,
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "-226"
+       "close": "-231"
       },
       "home": {
        "open": "+100",
-       "close": "+188"
+       "close": "+192"
       }
      }
     },
@@ -620,7 +620,7 @@
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-323"
+       "close": "-322"
       },
       "home": {
        "open": "+180",
@@ -3728,32 +3728,46 @@
  ],
  "polymarket": [
   {
+   "title": "Republican Presidential Nominee 2028",
+   "outcomes": [
+    {
+     "label": "Robert F. Kennedy Jr.",
+     "pct": 49
+    },
+    {
+     "label": "J.D. Vance",
+     "pct": 32
+    }
+   ],
+   "volume24h": 1445254
+  },
+  {
    "title": "Highest grossing movie in 2026?",
    "outcomes": [
     {
      "label": "Spider-Man: Brand New Day",
-     "pct": 98
+     "pct": 99
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 2
+     "pct": 1
     }
    ],
-   "volume24h": 1377612
+   "volume24h": 1329970
   },
   {
    "title": "Next French Presidential Election",
    "outcomes": [
     {
      "label": "Marine Le Pen",
-     "pct": 45
+     "pct": 46
     },
     {
      "label": "David Lisnard",
      "pct": 35
     }
    ],
-   "volume24h": 1082762
+   "volume24h": 1093179
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3767,7 +3781,21 @@
      "pct": 12
     }
    ],
-   "volume24h": 855170
+   "volume24h": 874101
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 47,500",
+     "pct": 69
+    },
+    {
+     "label": "↓ 42,500",
+     "pct": 63
+    }
+   ],
+   "volume24h": 808493
   },
   {
    "title": "Fed Decision in January?",
@@ -3781,21 +3809,7 @@
      "pct": 20
     }
    ],
-   "volume24h": 823617
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 47,500",
-     "pct": 69
-    },
-    {
-     "label": "↓ 42,500",
-     "pct": 62
-    }
-   ],
-   "volume24h": 779573
+   "volume24h": 788222
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -3809,7 +3823,7 @@
      "pct": 13
     }
    ],
-   "volume24h": 684361
+   "volume24h": 671107
   },
   {
    "title": "Venezuela leader end of 2026?",
@@ -3823,144 +3837,14 @@
      "pct": 16
     }
    ],
-   "volume24h": 623356
-  },
-  {
-   "title": "Will the US confirm that aliens exist by...?",
-   "outcomes": [
-    {
-     "label": "December 31, 2027",
-     "pct": 10
-    },
-    {
-     "label": "September 30, 2027",
-     "pct": 8
-    }
-   ],
-   "volume24h": 568619
+   "volume24h": 591454
   }
  ],
- "kalshi": [
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 16557
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Jim Jordan",
-     "pct": 1
-    }
-   ],
-   "volume24h": 12966
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 16
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 5622
-  },
-  {
-   "title": "North Dakota St. to Reach the CFP before the 2030 season",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 39
-    }
-   ],
-   "volume24h": 4475
-  },
-  {
-   "title": "Golfers to win a PGA Tour Major before 2030 ",
-   "outcomes": [
-    {
-     "label": "Bud Cauley",
-     "pct": 60
-    },
-    {
-     "label": "Andrew Novak",
-     "pct": 60
-    }
-   ],
-   "volume24h": 3569
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 34
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 3289
-  },
-  {
-   "title": "When will Yang–Mills and the Mass Gap be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2031",
-     "pct": 76
-    },
-    {
-     "label": "Before 2029",
-     "pct": 65
-    }
-   ],
-   "volume24h": 2932
-  },
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 68
-    },
-    {
-     "label": "Before 2030",
-     "pct": 67
-    }
-   ],
-   "volume24h": 2886
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-17T07:51:01.355Z",
+  "generatedAt": "2026-12-17T08:50:56.314Z",
   "hours": [
-   {
-    "t": "2026-12-16T23:00:00-08:00",
-    "temp": 46,
-    "pop": 8,
-    "text": "Mostly Cloudy",
-    "wind": "8 mph S"
-   },
    {
     "t": "2026-12-17T00:00:00-08:00",
     "temp": 46,
@@ -4079,12 +3963,19 @@
     "pop": 47,
     "text": "Chance Light Rain",
     "wind": "12 mph S"
+   },
+   {
+    "t": "2026-12-17T17:00:00-08:00",
+    "temp": 50,
+    "pop": 41,
+    "text": "Chance Light Rain",
+    "wind": "13 mph S"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-16T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-17T00:00:00-08:00",
     "end": "2026-12-17T06:00:00-08:00",
     "isDay": false,
     "temp": 45,
