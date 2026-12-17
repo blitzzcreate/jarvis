@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:50:48.289Z",
+ "generatedAt": "2026-12-17T12:50:48.975Z",
  "sports": [
   {
    "league": "NFL",
@@ -48,7 +48,7 @@
       },
       "home": {
        "open": "-142",
-       "close": "+452"
+       "close": "+451"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+129"
+       "close": "+131"
       },
       "home": {
        "open": "-185",
-       "close": "-153"
+       "close": "-154"
       }
      }
     },
@@ -188,11 +188,11 @@
      "ml": {
       "away": {
        "open": "+425",
-       "close": "+596"
+       "close": "+593"
       },
       "home": {
        "open": "-575",
-       "close": "-870"
+       "close": "-860"
       }
      }
     },
@@ -284,11 +284,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+127"
+       "close": "+126"
       },
       "home": {
        "open": "-225",
-       "close": "-150"
+       "close": "-149"
       }
      }
     },
@@ -476,7 +476,7 @@
      "ml": {
       "away": {
        "open": "-142",
-       "close": "-193"
+       "close": "-194"
       },
       "home": {
        "open": "+120",
@@ -716,11 +716,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "+182"
+       "close": "+185"
       },
       "home": {
        "open": "+105",
-       "close": "-219"
+       "close": "-222"
       }
      }
     },
@@ -3739,7 +3739,7 @@
      "pct": 32
     }
    ],
-   "volume24h": 1437872
+   "volume24h": 1437242
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3753,7 +3753,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 1333554
+   "volume24h": 1300102
   },
   {
    "title": "Next French Presidential Election",
@@ -3767,7 +3767,7 @@
      "pct": 35
     }
    ],
-   "volume24h": 1097194
+   "volume24h": 1022389
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3781,7 +3781,21 @@
      "pct": 13
     }
    ],
-   "volume24h": 882721
+   "volume24h": 874784
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 47,500",
+     "pct": 75
+    },
+    {
+     "label": "↓ 42,500",
+     "pct": 58
+    }
+   ],
+   "volume24h": 832079
   },
   {
    "title": "Fed Decision in January?",
@@ -3795,21 +3809,7 @@
      "pct": 20
     }
    ],
-   "volume24h": 789096
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 47,500",
-     "pct": 76
-    },
-    {
-     "label": "↓ 42,500",
-     "pct": 57
-    }
-   ],
-   "volume24h": 786252
+   "volume24h": 822013
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -3823,21 +3823,21 @@
      "pct": 13
     }
    ],
-   "volume24h": 651280
+   "volume24h": 693310
   },
   {
-   "title": "Venezuela leader end of 2026?",
+   "title": "Will the US confirm that aliens exist by...?",
    "outcomes": [
     {
-     "label": "Nicolás Maduro",
-     "pct": 84
+     "label": "December 31, 2027",
+     "pct": 10
     },
     {
-     "label": "Delcy Rodríguez",
-     "pct": 15
+     "label": "September 30, 2027",
+     "pct": 8
     }
    ],
-   "volume24h": 583952
+   "volume24h": 580835
   }
  ],
  "kalshi": [
@@ -3853,7 +3853,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 14678
+   "volume24h": 20281
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3919,7 +3919,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 3311
+   "volume24h": 2968
   },
   {
    "title": "Will the Collatz conjecture be resolved?",
@@ -3936,31 +3936,24 @@
    "volume24h": 2883
   },
   {
-   "title": "When will Yang–Mills and the Mass Gap be resolved?",
+   "title": "When will any company achieve AGI?",
    "outcomes": [
     {
-     "label": "Before 2031",
-     "pct": 76
+     "label": "Before Jan 1, 2031",
+     "pct": 83
     },
     {
-     "label": "Before 2029",
-     "pct": 65
+     "label": "Before Jan 1, 2030",
+     "pct": 80
     }
    ],
-   "volume24h": 2621
+   "volume24h": 1923
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-17T11:50:49.872Z",
+  "generatedAt": "2026-12-17T12:50:51.159Z",
   "hours": [
-   {
-    "t": "2026-12-17T03:00:00-08:00",
-    "temp": 47,
-    "pop": 12,
-    "text": "Partly Cloudy",
-    "wind": "7 mph S"
-   },
    {
     "t": "2026-12-17T04:00:00-08:00",
     "temp": 47,
@@ -4079,16 +4072,23 @@
     "pop": 71,
     "text": "Light Rain Likely",
     "wind": "17 mph S"
+   },
+   {
+    "t": "2026-12-17T21:00:00-08:00",
+    "temp": 50,
+    "pop": 75,
+    "text": "Light Rain",
+    "wind": "17 mph S"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-17T03:00:00-08:00",
+    "start": "2026-12-17T04:00:00-08:00",
     "end": "2026-12-17T06:00:00-08:00",
     "isDay": false,
     "temp": 45,
-    "pop": 12,
+    "pop": 6,
     "wind": "7 mph S",
     "short": "Mostly Cloudy",
     "detail": "Mostly cloudy, with a low around 45. South wind around 7 mph."
