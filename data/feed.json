@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:50:48.975Z",
+ "generatedAt": "2026-12-17T13:50:54.614Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "-610"
+       "close": "-620"
       },
       "home": {
        "open": "-142",
-       "close": "+451"
+       "close": "+459"
       }
      }
     },
@@ -96,7 +96,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+475"
+       "close": "+474"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+131"
+       "close": "+135"
       },
       "home": {
        "open": "-185",
-       "close": "-154"
+       "close": "-160"
       }
      }
     },
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+202"
+       "close": "+210"
       },
       "home": {
        "open": "-185",
-       "close": "-244"
+       "close": "-254"
       }
      }
     },
@@ -620,11 +620,11 @@
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-323"
+       "close": "-309"
       },
       "home": {
        "open": "+180",
-       "close": "+261"
+       "close": "+251"
       }
      }
     },
@@ -668,7 +668,7 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+159"
+       "close": "+158"
       },
       "home": {
        "open": "-238",
@@ -720,7 +720,7 @@
       },
       "home": {
        "open": "+105",
-       "close": "-222"
+       "close": "-223"
       }
      }
     },
@@ -3739,7 +3739,7 @@
      "pct": 32
     }
    ],
-   "volume24h": 1437242
+   "volume24h": 1469844
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3753,7 +3753,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 1300102
+   "volume24h": 1301352
   },
   {
    "title": "Next French Presidential Election",
@@ -3767,49 +3767,49 @@
      "pct": 35
     }
    ],
-   "volume24h": 1022389
+   "volume24h": 1020543
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 32
+     "pct": 33
     },
     {
      "label": "↑ 55,000",
      "pct": 13
     }
    ],
-   "volume24h": 874784
+   "volume24h": 879856
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 47,500",
-     "pct": 75
+     "pct": 73
     },
     {
      "label": "↓ 42,500",
-     "pct": 58
+     "pct": 61
     }
    ],
-   "volume24h": 832079
+   "volume24h": 852793
   },
   {
    "title": "Fed Decision in January?",
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 79
+     "pct": 80
     },
     {
      "label": "No change",
-     "pct": 20
+     "pct": 19
     }
    ],
-   "volume24h": 822013
+   "volume24h": 846621
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -3823,7 +3823,7 @@
      "pct": 13
     }
    ],
-   "volume24h": 693310
+   "volume24h": 704420
   },
   {
    "title": "Will the US confirm that aliens exist by...?",
@@ -3837,7 +3837,7 @@
      "pct": 8
     }
    ],
-   "volume24h": 580835
+   "volume24h": 580752
   }
  ],
  "kalshi": [
@@ -3853,7 +3853,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 20281
+   "volume24h": 20293
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3912,14 +3912,14 @@
    "outcomes": [
     {
      "label": "Margaret Qualley",
-     "pct": 34
+     "pct": 32
     },
     {
      "label": "Zendaya",
      "pct": 19
     }
    ],
-   "volume24h": 2968
+   "volume24h": 2916
   },
   {
    "title": "Will the Collatz conjecture be resolved?",
@@ -3947,20 +3947,13 @@
      "pct": 80
     }
    ],
-   "volume24h": 1923
+   "volume24h": 1928
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-17T12:50:51.159Z",
+  "generatedAt": "2026-12-17T13:50:56.868Z",
   "hours": [
-   {
-    "t": "2026-12-17T04:00:00-08:00",
-    "temp": 47,
-    "pop": 5,
-    "text": "Mostly Cloudy",
-    "wind": "7 mph S"
-   },
    {
     "t": "2026-12-17T05:00:00-08:00",
     "temp": 46,
@@ -4079,12 +4072,19 @@
     "pop": 75,
     "text": "Light Rain",
     "wind": "17 mph S"
+   },
+   {
+    "t": "2026-12-17T22:00:00-08:00",
+    "temp": 51,
+    "pop": 95,
+    "text": "Light Rain",
+    "wind": "16 mph S"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-17T04:00:00-08:00",
+    "start": "2026-12-17T05:00:00-08:00",
     "end": "2026-12-17T06:00:00-08:00",
     "isDay": false,
     "temp": 45,
