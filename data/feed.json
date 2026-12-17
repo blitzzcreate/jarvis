@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T04:50:55.675Z",
+ "generatedAt": "2026-12-17T05:50:49.901Z",
  "sports": [
   {
    "league": "NFL",
@@ -188,7 +188,7 @@
      "ml": {
       "away": {
        "open": "+425",
-       "close": "+596"
+       "close": "+595"
       },
       "home": {
        "open": "-575",
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+202"
+       "close": "+201"
       },
       "home": {
        "open": "-185",
-       "close": "-244"
+       "close": "-243"
       }
      }
     },
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "-214"
+       "close": "-226"
       },
       "home": {
        "open": "+100",
-       "close": "+179"
+       "close": "+188"
       }
      }
     },
@@ -620,7 +620,7 @@
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-323"
+       "close": "-322"
       },
       "home": {
        "open": "+180",
@@ -764,7 +764,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+458"
+       "close": "+459"
       },
       "home": {
        "open": "-142",
@@ -1176,8 +1176,8 @@
     {
      "id": "401910129",
      "date": "2026-12-17T02:47Z",
-     "state": "in",
-     "detail": "6:09 - 4th",
+     "state": "post",
+     "detail": "Final",
      "tv": "ESPN, Spectrum Sports Net",
      "away": {
       "id": "13",
@@ -1186,8 +1186,8 @@
       "short": "Lakers",
       "loc": "Los Angeles",
       "rank": null,
-      "score": "110",
-      "record": "19-6"
+      "score": "121",
+      "record": "20-6"
      },
      "home": {
       "id": "16",
@@ -1196,8 +1196,8 @@
       "short": "Timberwolves",
       "loc": "Minnesota",
       "rank": null,
-      "score": "105",
-      "record": "20-7"
+      "score": "118",
+      "record": "20-8"
      },
      "line": "",
      "total": null,
@@ -1313,8 +1313,8 @@
     {
      "id": "401892945",
      "date": "2026-12-17T03:00Z",
-     "state": "in",
-     "detail": "End of 2nd",
+     "state": "post",
+     "detail": "Final/SO",
      "tv": "TNT, truTV",
      "away": {
       "id": "18",
@@ -1323,8 +1323,8 @@
       "short": "Sharks",
       "loc": "San Jose",
       "rank": null,
-      "score": "2",
-      "record": "16-18-3"
+      "score": "4",
+      "record": "17-18-3"
      },
      "home": {
       "id": "37",
@@ -1334,7 +1334,7 @@
       "loc": "Vegas",
       "rank": null,
       "score": "3",
-      "record": "19-8-7"
+      "record": "19-8-8"
      },
      "line": "",
      "total": null,
@@ -2866,39 +2866,6 @@
      "ml": null
     },
     {
-     "id": "401926075",
-     "date": "2026-12-17T03:30Z",
-     "state": "in",
-     "detail": "15:51 - 2nd",
-     "tv": "BTN",
-     "away": {
-      "id": "2582",
-      "abbr": "SOU",
-      "name": "Southern Jaguars",
-      "short": "Southern",
-      "loc": "Southern",
-      "rank": null,
-      "score": "52",
-      "record": "2-8"
-     },
-     "home": {
-      "id": "2483",
-      "abbr": "ORE",
-      "name": "Oregon Ducks",
-      "short": "Oregon",
-      "loc": "Oregon",
-      "rank": null,
-      "score": "56",
-      "record": "6-5"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401928400",
      "date": "2026-12-16T17:00Z",
      "state": "post",
@@ -3722,25 +3689,44 @@
      "spread": null,
      "totalMove": null,
      "ml": null
+    },
+    {
+     "id": "401911267",
+     "date": "2026-12-17T00:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN+",
+     "away": {
+      "id": "399",
+      "abbr": "UALB",
+      "name": "UAlbany Great Danes",
+      "short": "UAlbany",
+      "loc": "UAlbany",
+      "rank": null,
+      "score": "60",
+      "record": "4-10"
+     },
+     "home": {
+      "id": "179",
+      "abbr": "SBU",
+      "name": "St. Bonaventure Bonnies",
+      "short": "St Bonaventure",
+      "loc": "St. Bonaventure",
+      "rank": null,
+      "score": "77",
+      "record": "9-3"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   }
  ],
  "polymarket": [
-  {
-   "title": "Lakers vs. Timberwolves",
-   "outcomes": [
-    {
-     "label": "O/U 223.5",
-     "pct": 100
-    },
-    {
-     "label": "O/U 221.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 4987200
-  },
   {
    "title": "Warriors vs. Pacers",
    "outcomes": [
@@ -3749,7 +3735,7 @@
      "pct": 35
     }
    ],
-   "volume24h": 2898085
+   "volume24h": 2896303
   },
   {
    "title": "Highest grossing movie in 2026?",
@@ -3760,24 +3746,10 @@
     },
     {
      "label": "Avengers: Doomsday",
-     "pct": 2
+     "pct": 1
     }
    ],
-   "volume24h": 1203081
-  },
-  {
-   "title": "Next French Presidential Election",
-   "outcomes": [
-    {
-     "label": "Marine Le Pen",
-     "pct": 45
-    },
-    {
-     "label": "David Lisnard",
-     "pct": 35
-    }
-   ],
-   "volume24h": 1196414
+   "volume24h": 1452502
   },
   {
    "title": "South Alabama vs. Fresno State",
@@ -3791,21 +3763,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 1143360
+   "volume24h": 1143794
+  },
+  {
+   "title": "Next French Presidential Election",
+   "outcomes": [
+    {
+     "label": "Marine Le Pen",
+     "pct": 45
+    },
+    {
+     "label": "David Lisnard",
+     "pct": 35
+    }
+   ],
+   "volume24h": 1121153
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 39
+     "pct": 38
     },
     {
      "label": "↓ 35,000",
-     "pct": 12
+     "pct": 13
     }
    ],
-   "volume24h": 915937
+   "volume24h": 924857
   },
   {
    "title": "Fed Decision in January?",
@@ -3816,38 +3802,154 @@
     },
     {
      "label": "No change",
-     "pct": 21
+     "pct": 20
     }
    ],
-   "volume24h": 820693
+   "volume24h": 827789
   },
   {
-   "title": "What price will Bitcoin hit on December 16?",
+   "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "↑ 53,000",
-     "pct": 0
+     "label": "↑ 47,500",
+     "pct": 66
     },
     {
-     "label": "↑ 52,000",
-     "pct": 0
+     "label": "↓ 42,500",
+     "pct": 65
     }
    ],
-   "volume24h": 758562
+   "volume24h": 785834
+  },
+  {
+   "title": "Sharks vs. Golden Knights",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 100
+    },
+    {
+     "label": "Yes",
+     "pct": 100
+    }
+   ],
+   "volume24h": 643167
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 16900
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Jim Jordan",
+     "pct": 1
+    }
+   ],
+   "volume24h": 12780
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 16
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 5622
+  },
+  {
+   "title": "North Dakota St. to Reach the CFP before the 2030 season",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 39
+    }
+   ],
+   "volume24h": 4475
+  },
+  {
+   "title": "Will a polynomial-time classical factoring algorithm be found?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2035",
+     "pct": 56
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 47
+    }
+   ],
+   "volume24h": 3776
+  },
+  {
+   "title": "Golfers to win a PGA Tour Major before 2030 ",
+   "outcomes": [
+    {
+     "label": "Bud Cauley",
+     "pct": 60
+    },
+    {
+     "label": "Andrew Novak",
+     "pct": 60
+    }
+   ],
+   "volume24h": 3569
+  },
+  {
+   "title": "Will the Collatz conjecture be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 68
+    },
+    {
+     "label": "Before 2030",
+     "pct": 67
+    }
+   ],
+   "volume24h": 3204
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 32
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 3186
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-17T04:50:57.127Z",
+  "generatedAt": "2026-12-17T05:50:51.414Z",
   "hours": [
-   {
-    "t": "2026-12-16T20:00:00-08:00",
-    "temp": 46,
-    "pop": 38,
-    "text": "Chance Light Rain",
-    "wind": "10 mph S"
-   },
    {
     "t": "2026-12-16T21:00:00-08:00",
     "temp": 46,
@@ -3966,16 +4068,23 @@
     "pop": 45,
     "text": "Chance Light Rain",
     "wind": "8 mph SSE"
+   },
+   {
+    "t": "2026-12-17T14:00:00-08:00",
+    "temp": 49,
+    "pop": 50,
+    "text": "Chance Light Rain",
+    "wind": "6 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-16T20:00:00-08:00",
+    "start": "2026-12-16T18:00:00-08:00",
     "end": "2026-12-17T06:00:00-08:00",
     "isDay": false,
     "temp": 45,
-    "pop": 38,
+    "pop": 43,
     "wind": "7 to 10 mph S",
     "short": "Chance Light Rain then Mostly Cloudy",
     "detail": "A chance of rain before midnight. Mostly cloudy. Low around 45, with temperatures rising to around 47 overnight. South wind 7 to 10 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
