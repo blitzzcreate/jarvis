@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T06:50:50.236Z",
+ "generatedAt": "2026-12-18T07:50:54.706Z",
  "sports": [
   {
    "league": "NFL",
@@ -81,7 +81,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+474"
+       "close": "+473"
       }
      }
     },
@@ -173,11 +173,11 @@
      "ml": {
       "away": {
        "open": "+425",
-       "close": "+599"
+       "close": "+600"
       },
       "home": {
        "open": "-575",
-       "close": "-870"
+       "close": "-880"
       }
      }
     },
@@ -273,7 +273,7 @@
       },
       "home": {
        "open": "-225",
-       "close": "-151"
+       "close": "-152"
       }
      }
     },
@@ -365,11 +365,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+265"
+       "close": "+266"
       },
       "home": {
        "open": "-205",
-       "close": "-328"
+       "close": "-329"
       }
      }
     },
@@ -749,11 +749,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+445"
+       "close": "+447"
       },
       "home": {
        "open": "-142",
-       "close": "-598"
+       "close": "-600"
       }
      }
     }
@@ -3130,7 +3130,7 @@
      "pct": 17
     }
    ],
-   "volume24h": 1316951
+   "volume24h": 1314050
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3144,7 +3144,7 @@
      "pct": 32
     }
    ],
-   "volume24h": 1262899
+   "volume24h": 1255648
   },
   {
    "title": "What price will Bitcoin hit in December?",
@@ -3158,49 +3158,35 @@
      "pct": 63
     }
    ],
-   "volume24h": 725446
+   "volume24h": 721705
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 41
+     "pct": 40
     },
     {
      "label": "↓ 35,000",
-     "pct": 13
+     "pct": 12
     }
    ],
-   "volume24h": 669971
-  },
-  {
-   "title": "Democratic Presidential Nominee 2028",
-   "outcomes": [
-    {
-     "label": "Jon Ossoff",
-     "pct": 23
-    },
-    {
-     "label": "Gavin Newsom",
-     "pct": 13
-    }
-   ],
-   "volume24h": 596108
+   "volume24h": 687543
   },
   {
    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
    "outcomes": [
     {
      "label": "320-339",
-     "pct": 61
+     "pct": 60
     },
     {
      "label": "300-319",
-     "pct": 26
+     "pct": 32
     }
    ],
-   "volume24h": 529506
+   "volume24h": 542352
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3214,21 +3200,35 @@
      "pct": 11
     }
    ],
-   "volume24h": 511133
+   "volume24h": 496383
   },
   {
    "title": "Which company has best AI model end of 2026?",
    "outcomes": [
     {
      "label": "OpenAI",
-     "pct": 68
+     "pct": 67
     },
     {
      "label": "Anthropic",
      "pct": 21
     }
    ],
-   "volume24h": 450115
+   "volume24h": 433176
+  },
+  {
+   "title": "Bitcoin above ___ on December 18?",
+   "outcomes": [
+    {
+     "label": "36,000",
+     "pct": 100
+    },
+    {
+     "label": "38,000",
+     "pct": 100
+    }
+   ],
+   "volume24h": 424551
   }
  ],
  "kalshi": [
@@ -3286,7 +3286,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 1491
+   "volume24h": 1432
   },
   {
    "title": "Which party will win the next UK general election?",
@@ -3343,15 +3343,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-18T06:50:51.681Z",
+  "generatedAt": "2026-12-18T07:50:56.183Z",
   "hours": [
-   {
-    "t": "2026-12-17T22:00:00-08:00",
-    "temp": 51,
-    "pop": 79,
-    "text": "Light Rain",
-    "wind": "15 mph S"
-   },
    {
     "t": "2026-12-17T23:00:00-08:00",
     "temp": 51,
@@ -3470,12 +3463,19 @@
     "pop": 56,
     "text": "Light Rain Likely",
     "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-18T16:00:00-08:00",
+    "temp": 49,
+    "pop": 68,
+    "text": "Light Rain Likely",
+    "wind": "13 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-17T22:00:00-08:00",
+    "start": "2026-12-17T23:00:00-08:00",
     "end": "2026-12-18T06:00:00-08:00",
     "isDay": false,
     "temp": 48,
