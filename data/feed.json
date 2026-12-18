@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:50:54.706Z",
+ "generatedAt": "2026-12-18T08:50:51.871Z",
  "sports": [
   {
    "league": "NFL",
@@ -81,7 +81,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+473"
+       "close": "+474"
       }
      }
     },
@@ -365,11 +365,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+266"
+       "close": "+265"
       },
       "home": {
        "open": "-205",
-       "close": "-329"
+       "close": "-328"
       }
      }
     },
@@ -413,11 +413,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+206"
+       "close": "+207"
       },
       "home": {
        "open": "-185",
-       "close": "-250"
+       "close": "-251"
       }
      }
     },
@@ -509,11 +509,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+144"
+       "close": "+141"
       },
       "home": {
        "open": "-155",
-       "close": "-171"
+       "close": "-167"
       }
      }
     },
@@ -557,11 +557,11 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "-236"
+       "close": "-233"
       },
       "home": {
        "open": "+100",
-       "close": "+196"
+       "close": "+193"
       }
      }
     },
@@ -605,11 +605,11 @@
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-303"
+       "close": "-305"
       },
       "home": {
        "open": "+180",
-       "close": "+247"
+       "close": "+248"
       }
      }
     },
@@ -653,11 +653,11 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+174"
+       "close": "+176"
       },
       "home": {
        "open": "-238",
-       "close": "-208"
+       "close": "-211"
       }
      }
     },
@@ -701,11 +701,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "+172"
+       "close": "+171"
       },
       "home": {
        "open": "+105",
-       "close": "-206"
+       "close": "-205"
       }
      }
     },
@@ -749,11 +749,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+447"
+       "close": "+445"
       },
       "home": {
        "open": "-142",
-       "close": "-600"
+       "close": "-597"
       }
      }
     }
@@ -1210,7 +1210,7 @@
       "record": "10-2"
      },
      "line": "IU -1.5",
-     "total": 43.5,
+     "total": 44.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -1218,7 +1218,7 @@
      },
      "totalMove": {
       "open": 43.5,
-      "close": 43.5
+      "close": 44.5
      },
      "ml": {
       "away": {
@@ -1305,12 +1305,12 @@
       "score": "0",
       "record": "10-3"
      },
-     "line": "TEX -18.5",
+     "line": "TEX -17.5",
      "total": 51.5,
      "book": "DraftKings",
      "spread": {
       "open": -21,
-      "close": -18.5
+      "close": -17.5
      },
      "totalMove": {
       "open": 50.5,
@@ -3123,70 +3123,56 @@
    "outcomes": [
     {
      "label": "25 bps increase",
-     "pct": 83
+     "pct": 82
     },
     {
      "label": "No change",
      "pct": 17
     }
    ],
-   "volume24h": 1314050
-  },
-  {
-   "title": "Republican Presidential Nominee 2028",
-   "outcomes": [
-    {
-     "label": "Robert F. Kennedy Jr.",
-     "pct": 49
-    },
-    {
-     "label": "J.D. Vance",
-     "pct": 32
-    }
-   ],
-   "volume24h": 1255648
+   "volume24h": 1383185
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 68
+     "pct": 70
     },
     {
      "label": "↑ 47,500",
-     "pct": 63
+     "pct": 60
     }
    ],
-   "volume24h": 721705
+   "volume24h": 711280
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 40
+     "pct": 41
     },
     {
      "label": "↓ 35,000",
      "pct": 12
     }
    ],
-   "volume24h": 687543
+   "volume24h": 701765
   },
   {
    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
    "outcomes": [
     {
      "label": "320-339",
-     "pct": 60
+     "pct": 53
     },
     {
      "label": "300-319",
-     "pct": 32
+     "pct": 42
     }
    ],
-   "volume24h": 542352
+   "volume24h": 551655
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3200,21 +3186,7 @@
      "pct": 11
     }
    ],
-   "volume24h": 496383
-  },
-  {
-   "title": "Which company has best AI model end of 2026?",
-   "outcomes": [
-    {
-     "label": "OpenAI",
-     "pct": 67
-    },
-    {
-     "label": "Anthropic",
-     "pct": 21
-    }
-   ],
-   "volume24h": 433176
+   "volume24h": 497952
   },
   {
    "title": "Bitcoin above ___ on December 18?",
@@ -3228,7 +3200,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 424551
+   "volume24h": 440415
+  },
+  {
+   "title": "Democratic Presidential Nominee 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 23
+    },
+    {
+     "label": "Gavin Newsom",
+     "pct": 13
+    }
+   ],
+   "volume24h": 422593
+  },
+  {
+   "title": "What price will Bitcoin hit December 14-20?",
+   "outcomes": [
+    {
+     "label": "↓ 44,000",
+     "pct": 76
+    },
+    {
+     "label": "↓ 42,000",
+     "pct": 28
+    }
+   ],
+   "volume24h": 388712
   }
  ],
  "kalshi": [
@@ -3275,6 +3275,20 @@
    "volume24h": 1752
   },
   {
+   "title": "Will the RSA-2048 challenge number be factored?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 70
+    },
+    {
+     "label": "Before 2032",
+     "pct": 61
+    }
+   ],
+   "volume24h": 1716
+  },
+  {
    "title": "Next James Bond film: Actress cast as a Bond girl",
    "outcomes": [
     {
@@ -3286,7 +3300,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 1432
+   "volume24h": 1526
   },
   {
    "title": "Which party will win the next UK general election?",
@@ -3325,33 +3339,12 @@
     }
    ],
    "volume24h": 1068
-  },
-  {
-   "title": "When will Young Thug and Gunna make a song together?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 54
-    },
-    {
-     "label": "Before 2029",
-     "pct": 49
-    }
-   ],
-   "volume24h": 1014
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-18T07:50:56.183Z",
+  "generatedAt": "2026-12-18T08:50:53.351Z",
   "hours": [
-   {
-    "t": "2026-12-17T23:00:00-08:00",
-    "temp": 51,
-    "pop": 90,
-    "text": "Light Rain",
-    "wind": "15 mph S"
-   },
    {
     "t": "2026-12-18T00:00:00-08:00",
     "temp": 51,
@@ -3470,16 +3463,23 @@
     "pop": 68,
     "text": "Light Rain Likely",
     "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-18T17:00:00-08:00",
+    "temp": 49,
+    "pop": 54,
+    "text": "Chance Light Rain",
+    "wind": "14 mph S"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-17T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-18T00:00:00-08:00",
     "end": "2026-12-18T06:00:00-08:00",
     "isDay": false,
     "temp": 48,
-    "pop": 90,
+    "pop": 85,
     "wind": "16 mph SSW",
     "short": "Light Rain",
     "detail": "Rain. Cloudy. Low around 48, with temperatures rising to around 50 overnight. South southwest wind around 16 mph, with gusts as high as 26 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
