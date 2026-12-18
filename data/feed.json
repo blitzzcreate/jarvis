@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T16:50:54.115Z",
+ "generatedAt": "2026-12-18T17:50:47.129Z",
  "sports": [
   {
    "league": "NFL",
@@ -81,7 +81,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+514"
+       "close": "+515"
       }
      }
     },
@@ -221,7 +221,7 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-117"
+       "close": "-116"
       },
       "home": {
        "open": "+105",
@@ -317,11 +317,11 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "+116"
+       "close": "+115"
       },
       "home": {
        "open": "+114",
-       "close": "-137"
+       "close": "-136"
       }
      }
     },
@@ -365,11 +365,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+246"
+       "close": "+245"
       },
       "home": {
        "open": "-205",
-       "close": "-302"
+       "close": "-301"
       }
      }
     },
@@ -413,7 +413,7 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+208"
+       "close": "+207"
       },
       "home": {
        "open": "-185",
@@ -461,7 +461,7 @@
      "ml": {
       "away": {
        "open": "-142",
-       "close": "-189"
+       "close": "-188"
       },
       "home": {
        "open": "+120",
@@ -509,11 +509,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+168"
+       "close": "+167"
       },
       "home": {
        "open": "-155",
-       "close": "-201"
+       "close": "-200"
       }
      }
     },
@@ -657,7 +657,7 @@
       },
       "home": {
        "open": "-238",
-       "close": "-211"
+       "close": "-212"
       }
      }
     },
@@ -701,11 +701,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "+171"
+       "close": "+174"
       },
       "home": {
        "open": "+105",
-       "close": "-204"
+       "close": "-208"
       }
      }
     },
@@ -749,11 +749,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+447"
+       "close": "+446"
       },
       "home": {
        "open": "-142",
-       "close": "-600"
+       "close": "-599"
       }
      }
     }
@@ -788,25 +788,25 @@
       "score": "0",
       "record": "8-17"
      },
-     "line": "OKC -4.5",
-     "total": 211.5,
+     "line": "OKC -3.5",
+     "total": 212.5,
      "book": "DraftKings",
      "spread": {
       "open": 3.5,
-      "close": 4.5
+      "close": 3.5
      },
      "totalMove": {
       "open": 213.5,
-      "close": 211.5
+      "close": 212.5
      },
      "ml": {
       "away": {
        "open": "-151",
-       "close": "-172"
+       "close": "-166"
       },
       "home": {
        "open": "+127",
-       "close": "+145"
+       "close": "+139"
       }
      }
     },
@@ -836,12 +836,12 @@
       "score": "0",
       "record": "9-18"
      },
-     "line": "NY -6.5",
+     "line": "NY -7.5",
      "total": 219.5,
      "book": "DraftKings",
      "spread": {
       "open": 7.5,
-      "close": 6.5
+      "close": 7.5
      },
      "totalMove": {
       "open": 219.5,
@@ -850,11 +850,11 @@
      "ml": {
       "away": {
        "open": "-268",
-       "close": "-248"
+       "close": "-257"
       },
       "home": {
        "open": "+219",
-       "close": "+204"
+       "close": "+211"
       }
      }
     },
@@ -884,25 +884,25 @@
       "score": "0",
       "record": "10-16"
      },
-     "line": "TOR -1.5",
-     "total": 223.5,
+     "line": "GS -2.5",
+     "total": 224.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -1.5
+      "close": 2.5
      },
      "totalMove": {
       "open": 222.5,
-      "close": 223.5
+      "close": 224.5
      },
      "ml": {
       "away": {
        "open": "-102",
-       "close": "-105"
+       "close": "-134"
       },
       "home": {
        "open": "-116",
-       "close": "-112"
+       "close": "+114"
       }
      }
     },
@@ -1138,11 +1138,11 @@
      "ml": {
       "away": {
        "open": "-158",
-       "close": "-195"
+       "close": "-213"
       },
       "home": {
        "open": "+133",
-       "close": "+163"
+       "close": "+177"
       }
      }
     },
@@ -1220,12 +1220,12 @@
       "score": "0",
       "record": "20-8"
      },
-     "line": "MIN -2.5",
+     "line": "MIN -3.5",
      "total": 224.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -2.5
+      "close": -3.5
      },
      "totalMove": {
       "open": 224.5,
@@ -1234,11 +1234,11 @@
      "ml": {
       "away": {
        "open": "-107",
-       "close": "+123"
+       "close": "+134"
       },
       "home": {
        "open": "-111",
-       "close": "-146"
+       "close": "-159"
       }
      }
     },
@@ -1269,7 +1269,7 @@
       "record": "8-20"
      },
      "line": "NO -8.5",
-     "total": 231.5,
+     "total": 230.5,
      "book": "DraftKings",
      "spread": {
       "open": -8.5,
@@ -1277,7 +1277,7 @@
      },
      "totalMove": {
       "open": 232.5,
-      "close": 231.5
+      "close": 230.5
      },
      "ml": {
       "away": {
@@ -1316,12 +1316,12 @@
       "score": "0",
       "record": "23-5"
      },
-     "line": "SA -12.5",
+     "line": "SA -13.5",
      "total": 223.5,
      "book": "DraftKings",
      "spread": {
       "open": -13.5,
-      "close": -12.5
+      "close": -13.5
      },
      "totalMove": {
       "open": 225.5,
@@ -1758,12 +1758,12 @@
       "score": "0",
       "record": "9-3"
      },
-     "line": "ALA -15.5",
+     "line": "ALA -14",
      "total": 55.5,
      "book": "DraftKings",
      "spread": {
       "open": -11.5,
-      "close": -15.5
+      "close": -14
      },
      "totalMove": {
       "open": 54.5,
@@ -1772,11 +1772,11 @@
      "ml": {
       "away": {
        "open": "+310",
-       "close": "+470"
+       "close": "+425"
       },
       "home": {
        "open": "-395",
-       "close": "-650"
+       "close": "-575"
       }
      }
     },
@@ -2540,7 +2540,7 @@
      "id": "401874405",
      "date": "2026-12-18T16:00Z",
      "state": "in",
-     "detail": "End of 1st",
+     "detail": "Halftime",
      "tv": "ESPN",
      "away": {
       "id": "41",
@@ -2549,7 +2549,7 @@
       "short": "UConn",
       "loc": "UConn",
       "rank": null,
-      "score": "14",
+      "score": "28",
       "record": "7-5"
      },
      "home": {
@@ -3128,12 +3128,12 @@
       "score": "0",
       "record": "11-0"
      },
-     "line": "VAN -39.5",
+     "line": "VAN -38.5",
      "total": 150.5,
      "book": "DraftKings",
      "spread": {
       "open": -38.5,
-      "close": -39.5
+      "close": -38.5
      },
      "totalMove": {
       "open": 148.5,
@@ -3176,12 +3176,12 @@
       "score": "0",
       "record": "12-0"
      },
-     "line": "IU -9.5",
+     "line": "IU -8.5",
      "total": 149.5,
      "book": "DraftKings",
      "spread": {
       "open": -9.5,
-      "close": -9.5
+      "close": -8.5
      },
      "totalMove": {
       "open": 147.5,
@@ -3238,11 +3238,11 @@
      "ml": {
       "away": {
        "open": "+472",
-       "close": "+491"
+       "close": "+508"
       },
       "home": {
        "open": "-630",
-       "close": "-660"
+       "close": "-680"
       }
      }
     },
@@ -3286,39 +3286,39 @@
      "ml": {
       "away": {
        "open": "+327",
-       "close": "+277"
+       "close": "+268"
       },
       "home": {
        "open": "-415",
-       "close": "-347"
+       "close": "-335"
       }
      }
     },
     {
-     "id": "401920755",
-     "date": "2026-12-18T16:00Z",
+     "id": "401928401",
+     "date": "2026-12-18T17:00Z",
      "state": "in",
-     "detail": "Halftime",
-     "tv": "ESPN+",
+     "detail": "3:29 - 1st",
+     "tv": "SWAC TV",
      "away": {
-      "id": "130195",
-      "abbr": "PSSH",
-      "name": "Penn State Shenango Nittany Lions",
-      "short": "PSU Shenango",
-      "loc": "Penn State Shenango",
+      "id": "3134",
+      "abbr": "CHCC",
+      "name": "Champion Christian Tigers",
+      "short": "Champ Chrstn",
+      "loc": "Champion Christian",
       "rank": null,
-      "score": "24",
+      "score": "21",
       "record": ""
      },
      "home": {
-      "id": "2754",
-      "abbr": "YSU",
-      "name": "Youngstown State Penguins",
-      "short": "Youngstown St",
-      "loc": "Youngstown State",
+      "id": "2029",
+      "abbr": "UAPB",
+      "name": "Arkansas-Pine Bluff Golden Lions",
+      "short": "AR-Pine Bluff",
+      "loc": "Arkansas-Pine Bluff",
       "rank": null,
-      "score": "56",
-      "record": "6-6"
+      "score": "40",
+      "record": "1-12"
      },
      "line": "",
      "total": null,
@@ -3330,8 +3330,8 @@
     {
      "id": "401925825",
      "date": "2026-12-18T17:00Z",
-     "state": "pre",
-     "detail": "12/18 - 12:00 PM EST",
+     "state": "in",
+     "detail": "Halftime",
      "tv": "ESPN+",
      "away": {
       "id": "2429",
@@ -3340,7 +3340,7 @@
       "short": "Charlotte",
       "loc": "Charlotte",
       "rank": null,
-      "score": "0",
+      "score": "21",
       "record": "10-2"
      },
      "home": {
@@ -3350,30 +3350,15 @@
       "short": "UIC",
       "loc": "UIC",
       "rank": null,
-      "score": "0",
+      "score": "33",
       "record": "9-3"
      },
-     "line": "UIC -1.5",
-     "total": 137.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -1.5,
-      "close": -1.5
-     },
-     "totalMove": {
-      "open": 141.5,
-      "close": 137.5
-     },
-     "ml": {
-      "away": {
-       "open": "+105",
-       "close": "+104"
-      },
-      "home": {
-       "open": "-127",
-       "close": "-126"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401911235",
@@ -3401,25 +3386,25 @@
       "score": "0",
       "record": "7-4"
      },
-     "line": "LUC -2.5",
-     "total": 150.5,
+     "line": "LUC -1.5",
+     "total": 149.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
-      "close": -2.5
+      "close": -1.5
      },
      "totalMove": {
       "open": 149.5,
-      "close": 150.5
+      "close": 149.5
      },
      "ml": {
       "away": {
        "open": "+115",
-       "close": "+119"
+       "close": "+114"
       },
       "home": {
        "open": "-138",
-       "close": "-143"
+       "close": "-138"
       }
      }
     },
@@ -3463,11 +3448,11 @@
      "ml": {
       "away": {
        "open": "+207",
-       "close": "+173"
+       "close": "+179"
       },
       "home": {
        "open": "-255",
-       "close": "-211"
+       "close": "-219"
       }
      }
     },
@@ -3593,12 +3578,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "SDST -2.5",
+     "line": "SDST -3.5",
      "total": 151.5,
      "book": "DraftKings",
      "spread": {
       "open": 3.5,
-      "close": 2.5
+      "close": 3.5
      },
      "totalMove": {
       "open": 150.5,
@@ -3895,11 +3880,11 @@
      "ml": {
       "away": {
        "open": "-107",
-       "close": "-121"
+       "close": "-128"
       },
       "home": {
        "open": "-112",
-       "close": "+100"
+       "close": "+106"
       }
      }
     },
@@ -3929,12 +3914,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "RICH -5.5",
+     "line": "RICH -6.5",
      "total": 163.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
-      "close": -5.5
+      "close": -6.5
      },
      "totalMove": {
       "open": 162.5,
@@ -4231,11 +4216,11 @@
      "ml": {
       "away": {
        "open": "-150",
-       "close": "-150"
+       "close": "-137"
       },
       "home": {
        "open": "+124",
-       "close": "+124"
+       "close": "+114"
       }
      }
     },
@@ -4519,11 +4504,11 @@
      "ml": {
       "away": {
        "open": "-184",
-       "close": "-191"
+       "close": "-198"
       },
       "home": {
        "open": "+152",
-       "close": "+157"
+       "close": "+162"
       }
      }
     }
@@ -4531,6 +4516,20 @@
   }
  ],
  "polymarket": [
+  {
+   "title": "UConn vs. Florida Atlantic",
+   "outcomes": [
+    {
+     "label": "1Q Moneyline",
+     "pct": 100
+    },
+    {
+     "label": "Yes",
+     "pct": 99
+    }
+   ],
+   "volume24h": 1154304
+  },
   {
    "title": "Fed Decision in January?",
    "outcomes": [
@@ -4543,35 +4542,35 @@
      "pct": 16
     }
    ],
-   "volume24h": 1142273
+   "volume24h": 988142
   },
   {
-   "title": "UConn vs. Florida Atlantic",
+   "title": "Frosinone Calcio vs. SS Lazio - More Markets",
    "outcomes": [
     {
-     "label": "1Q Moneyline",
-     "pct": 100
+     "label": "O/U 0.5",
+     "pct": 97
     },
     {
-     "label": "1H Moneyline",
-     "pct": 94
+     "label": "2nd Half O/U 0.5",
+     "pct": 88
     }
    ],
-   "volume24h": 1032156
+   "volume24h": 970926
   },
   {
-   "title": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
+   "title": "Frosinone Calcio vs. SS Lazio",
    "outcomes": [
     {
-     "label": "Match Winner",
-     "pct": 100
+     "label": "SS Lazio",
+     "pct": 41
     },
     {
-     "label": "O/U 3.5 Games",
-     "pct": 100
+     "label": "Frosinone Calcio",
+     "pct": 35
     }
    ],
-   "volume24h": 1018054
+   "volume24h": 737153
   },
   {
    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
@@ -4585,63 +4584,49 @@
      "pct": 0
     }
    ],
-   "volume24h": 734487
-  },
-  {
-   "title": "Bitcoin above ___ on December 18?",
-   "outcomes": [
-    {
-     "label": "36,000",
-     "pct": 100
-    },
-    {
-     "label": "38,000",
-     "pct": 100
-    }
-   ],
-   "volume24h": 696771
+   "volume24h": 719931
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
+     "label": "↓ 45,000",
+     "pct": 90
+    },
+    {
      "label": "↑ 47,500",
-     "pct": 75
-    },
-    {
-     "label": "↓ 42,500",
-     "pct": 57
+     "pct": 74
     }
    ],
-   "volume24h": 682191
-  },
-  {
-   "title": "Al Taawoun Saudi Club vs. Al Faisaly Saudi Club",
-   "outcomes": [
-    {
-     "label": "Al Taawoun Saudi Club",
-     "pct": 100
-    },
-    {
-     "label": "Draw (Al Taawoun Saudi Club vs. Al Faisaly Saudi Club)",
-     "pct": 0
-    }
-   ],
-   "volume24h": 594613
+   "volume24h": 646603
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 31
+     "pct": 30
     },
     {
      "label": "↑ 55,000",
-     "pct": 12
+     "pct": 11
     }
    ],
-   "volume24h": 582682
+   "volume24h": 559710
+  },
+  {
+   "title": "Presidential Election Winner 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 14
+    },
+    {
+     "label": "Marco Rubio",
+     "pct": 9
+    }
+   ],
+   "volume24h": 497164
   }
  ],
  "kalshi": [
@@ -4660,6 +4645,20 @@
    "volume24h": 37370
   },
   {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 83
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    }
+   ],
+   "volume24h": 7373
+  },
+  {
    "title": "When will P vs NP be resolved?",
    "outcomes": [
     {
@@ -4671,7 +4670,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 3579
+   "volume24h": 3234
   },
   {
    "title": "Will the RSA-2048 challenge number be factored?",
@@ -4696,24 +4695,10 @@
     },
     {
      "label": "Zendaya",
-     "pct": 19
+     "pct": 18
     }
    ],
-   "volume24h": 1488
-  },
-  {
-   "title": "Which party will win the next UK general election?",
-   "outcomes": [
-    {
-     "label": "Labour party",
-     "pct": 38
-    },
-    {
-     "label": "Reform party",
-     "pct": 25
-    }
-   ],
-   "volume24h": 1120
+   "volume24h": 1446
   },
   {
    "title": "When will Young Thug and Gunna make a song together?",
@@ -4744,31 +4729,24 @@
    "volume24h": 992
   },
   {
-   "title": "US real GDP growth in 2030?",
+   "title": "When will Bill Belichick leave North Carolina?",
    "outcomes": [
     {
-     "label": "6.1% or Above",
-     "pct": 49
+     "label": "Before Jan 1, 2028",
+     "pct": 69
     },
     {
-     "label": "2.6% to 3.0%",
-     "pct": 14
+     "label": "Before Feb 1, 2027",
+     "pct": 43
     }
    ],
-   "volume24h": 622
+   "volume24h": 805
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-18T16:50:55.724Z",
+  "generatedAt": "2026-12-18T17:50:48.533Z",
   "hours": [
-   {
-    "t": "2026-12-18T08:00:00-08:00",
-    "temp": 49,
-    "pop": 22,
-    "text": "Slight Chance Light Rain",
-    "wind": "12 mph SW"
-   },
    {
     "t": "2026-12-18T09:00:00-08:00",
     "temp": 48,
@@ -4887,12 +4865,19 @@
     "pop": 41,
     "text": "Chance Light Rain",
     "wind": "7 mph SSW"
+   },
+   {
+    "t": "2026-12-19T02:00:00-08:00",
+    "temp": 46,
+    "pop": 38,
+    "text": "Chance Light Rain",
+    "wind": "7 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-18T08:00:00-08:00",
+    "start": "2026-12-18T06:00:00-08:00",
     "end": "2026-12-18T18:00:00-08:00",
     "isDay": true,
     "temp": 50,
