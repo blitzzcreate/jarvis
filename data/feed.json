@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T09:50:56.282Z",
+ "generatedAt": "2026-12-18T10:50:53.014Z",
  "sports": [
   {
    "league": "NFL",
@@ -269,11 +269,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+130"
+       "close": "+128"
       },
       "home": {
        "open": "-225",
-       "close": "-154"
+       "close": "-151"
       }
      }
     },
@@ -417,7 +417,7 @@
       },
       "home": {
        "open": "-185",
-       "close": "-250"
+       "close": "-251"
       }
      }
     },
@@ -561,7 +561,7 @@
       },
       "home": {
        "open": "+100",
-       "close": "+193"
+       "close": "+194"
       }
      }
     },
@@ -605,11 +605,11 @@
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-305"
+       "close": "-304"
       },
       "home": {
        "open": "+180",
-       "close": "+248"
+       "close": "+247"
       }
      }
     },
@@ -653,11 +653,11 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+176"
+       "close": "+177"
       },
       "home": {
        "open": "-238",
-       "close": "-211"
+       "close": "-212"
       }
      }
     },
@@ -3130,49 +3130,49 @@
      "pct": 17
     }
    ],
-   "volume24h": 1383987
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 40,000",
-     "pct": 42
-    },
-    {
-     "label": "↓ 35,000",
-     "pct": 13
-    }
-   ],
-   "volume24h": 704696
+   "volume24h": 1418477
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 72
+     "pct": 71
     },
     {
      "label": "↑ 47,500",
-     "pct": 59
+     "pct": 60
     }
    ],
-   "volume24h": 704403
+   "volume24h": 685228
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 43
+    },
+    {
+     "label": "↓ 35,000",
+     "pct": 13
+    }
+   ],
+   "volume24h": 666381
   },
   {
    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
    "outcomes": [
     {
-     "label": "320-339",
-     "pct": 48
+     "label": "300-319",
+     "pct": 55
     },
     {
-     "label": "300-319",
-     "pct": 46
+     "label": "320-339",
+     "pct": 40
     }
    ],
-   "volume24h": 541858
+   "volume24h": 534006
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3186,21 +3186,7 @@
      "pct": 11
     }
    ],
-   "volume24h": 518467
-  },
-  {
-   "title": "Democratic Presidential Nominee 2028",
-   "outcomes": [
-    {
-     "label": "Jon Ossoff",
-     "pct": 23
-    },
-    {
-     "label": "Gavin Newsom",
-     "pct": 13
-    }
-   ],
-   "volume24h": 449186
+   "volume24h": 520733
   },
   {
    "title": "Bitcoin above ___ on December 18?",
@@ -3214,144 +3200,42 @@
      "pct": 100
     }
    ],
-   "volume24h": 440316
+   "volume24h": 470735
   },
   {
-   "title": "Nonthaburi 4: Ognjen Milic vs Jie Cui",
+   "title": "Democratic Presidential Nominee 2028",
    "outcomes": [
     {
-     "label": "Nonthaburi 4: Ognjen Milic vs Jie Cui Set 1 Winner",
-     "pct": 100
+     "label": "Jon Ossoff",
+     "pct": 23
     },
     {
-     "label": "Yes",
-     "pct": 84
+     "label": "Gavin Newsom",
+     "pct": 13
     }
    ],
-   "volume24h": 430785
-  }
- ],
- "kalshi": [
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 38061
+   "volume24h": 449183
   },
   {
-   "title": "When will P vs NP be resolved?",
+   "title": "Which company has best AI model end of 2026?",
    "outcomes": [
     {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 9098
-  },
-  {
-   "title": "The Last of Us S3: Release date",
-   "outcomes": [
-    {
-     "label": "Before Jan 2028",
-     "pct": 81
-    },
-    {
-     "label": "Before Jul 2027",
-     "pct": 16
-    }
-   ],
-   "volume24h": 1752
-  },
-  {
-   "title": "Will the RSA-2048 challenge number be factored?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 70
-    },
-    {
-     "label": "Before 2032",
-     "pct": 61
-    }
-   ],
-   "volume24h": 1716
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 33
-    },
-    {
-     "label": "Zendaya",
-     "pct": 18
-    }
-   ],
-   "volume24h": 1526
-  },
-  {
-   "title": "Which party will win the next UK general election?",
-   "outcomes": [
-    {
-     "label": "Labour party",
-     "pct": 38
-    },
-    {
-     "label": "Reform party",
-     "pct": 25
-    }
-   ],
-   "volume24h": 1120
-  },
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
+     "label": "OpenAI",
      "pct": 68
     },
     {
-     "label": "Before 2030",
-     "pct": 67
+     "label": "Anthropic",
+     "pct": 21
     }
    ],
-   "volume24h": 1088
-  },
-  {
-   "title": "Will Nick Fuentes become President of the United States before 2045?",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 17
-    }
-   ],
-   "volume24h": 1068
+   "volume24h": 388383
   }
  ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-18T09:50:57.888Z",
+  "generatedAt": "2026-12-18T10:50:54.412Z",
   "hours": [
-   {
-    "t": "2026-12-18T01:00:00-08:00",
-    "temp": 52,
-    "pop": 59,
-    "text": "Light Rain Likely",
-    "wind": "15 mph SSW"
-   },
    {
     "t": "2026-12-18T02:00:00-08:00",
     "temp": 51,
@@ -3470,6 +3354,13 @@
     "pop": 82,
     "text": "Light Rain",
     "wind": "14 mph S"
+   },
+   {
+    "t": "2026-12-18T19:00:00-08:00",
+    "temp": 48,
+    "pop": 52,
+    "text": "Chance Light Rain",
+    "wind": "13 mph S"
    }
   ],
   "periods": [
