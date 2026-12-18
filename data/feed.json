@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T14:50:56.984Z",
+ "generatedAt": "2026-12-18T15:50:47.859Z",
  "sports": [
   {
    "league": "NFL",
@@ -81,7 +81,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+518"
+       "close": "+513"
       }
      }
     },
@@ -496,7 +496,7 @@
       "record": "5-8"
      },
      "line": "HOU -3.5",
-     "total": 41.5,
+     "total": 40.5,
      "book": "DraftKings",
      "spread": {
       "open": -3,
@@ -504,16 +504,16 @@
      },
      "totalMove": {
       "open": 43.5,
-      "close": 41.5
+      "close": 40.5
      },
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+146"
+       "close": "+160"
       },
       "home": {
        "open": "-155",
-       "close": "-174"
+       "close": "-191"
       }
      }
     },
@@ -653,11 +653,11 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+176"
+       "close": "+177"
       },
       "home": {
        "open": "-238",
-       "close": "-211"
+       "close": "-212"
       }
      }
     },
@@ -1511,11 +1511,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+145"
+       "close": "+140"
       },
       "home": {
        "open": "-185",
-       "close": "-175"
+       "close": "-166"
       }
      }
     },
@@ -1966,7 +1966,7 @@
       "record": "8-4"
      },
      "line": "CONN -1.5",
-     "total": 68.5,
+     "total": 69.5,
      "book": "DraftKings",
      "spread": {
       "open": 3,
@@ -1974,7 +1974,7 @@
      },
      "totalMove": {
       "open": 65.5,
-      "close": 68.5
+      "close": 69.5
      },
      "ml": {
       "away": {
@@ -2205,12 +2205,12 @@
       "score": "0",
       "record": "10-3"
      },
-     "line": "UL -2.5",
+     "line": "UL -3",
      "total": 49.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": 2.5
+      "close": 3
      },
      "totalMove": {
       "open": 51.5,
@@ -2219,11 +2219,11 @@
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-148"
+       "close": "-155"
       },
       "home": {
        "open": "-115",
-       "close": "+124"
+       "close": "+130"
       }
      }
     },
@@ -3119,6 +3119,20 @@
  ],
  "polymarket": [
   {
+   "title": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
+   "outcomes": [
+    {
+     "label": "O/U 3.5 Games",
+     "pct": 100
+    },
+    {
+     "label": "O/U 4.5 Games",
+     "pct": 100
+    }
+   ],
+   "volume24h": 892027
+  },
+  {
    "title": "Fed Decision in January?",
    "outcomes": [
     {
@@ -3130,63 +3144,21 @@
      "pct": 16
     }
    ],
-   "volume24h": 1278961
-  },
-  {
-   "title": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
-   "outcomes": [
-    {
-     "label": "O/U 3.5 Games",
-     "pct": 100
-    },
-    {
-     "label": "O/U 4.5 Games",
-     "pct": 94
-    }
-   ],
-   "volume24h": 759291
+   "volume24h": 820221
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 47,500",
-     "pct": 68
+     "pct": 67
     },
     {
      "label": "↓ 42,500",
-     "pct": 62
+     "pct": 64
     }
    ],
-   "volume24h": 665466
-  },
-  {
-   "title": "Counter-Strike: Luminosity vs HOTU (BO3) - DraculaN Playoffs",
-   "outcomes": [
-    {
-     "label": "Map Handicap: HOTU (-1.5) vs Luminosity (+1.5)",
-     "pct": 100
-    },
-    {
-     "label": "Map 2 Winner",
-     "pct": 0
-    }
-   ],
-   "volume24h": 613612
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 40,000",
-     "pct": 36
-    },
-    {
-     "label": "↓ 35,000",
-     "pct": 11
-    }
-   ],
-   "volume24h": 568842
+   "volume24h": 646346
   },
   {
    "title": "Bitcoin above ___ on December 18?",
@@ -3200,35 +3172,63 @@
      "pct": 100
     }
    ],
-   "volume24h": 559848
+   "volume24h": 627862
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 36
+    },
+    {
+     "label": "↓ 35,000",
+     "pct": 11
+    }
+   ],
+   "volume24h": 564144
   },
   {
    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
    "outcomes": [
     {
      "label": "300-319",
-     "pct": 61
+     "pct": 82
     },
     {
      "label": "320-339",
-     "pct": 38
+     "pct": 19
     }
    ],
-   "volume24h": 538334
+   "volume24h": 558677
   },
   {
    "title": "Presidential Election Winner 2028",
    "outcomes": [
     {
      "label": "Jon Ossoff",
-     "pct": 15
+     "pct": 14
     },
     {
      "label": "Marco Rubio",
      "pct": 9
     }
    ],
-   "volume24h": 485062
+   "volume24h": 495284
+  },
+  {
+   "title": "Counter-Strike: Lazer Cats vs BIG Academy (BO3) - Roman Imperium Cup Playoffs",
+   "outcomes": [
+    {
+     "label": "Map Handicap: BIG.A (-1.5) vs Lazer Cats (+1.5)",
+     "pct": 56
+    },
+    {
+     "label": "Map 2 Winner",
+     "pct": 43
+    }
+   ],
+   "volume24h": 487349
   }
  ],
  "kalshi": [
@@ -3244,7 +3244,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 37661
+   "volume24h": 37966
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3258,7 +3258,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 3483
+   "volume24h": 3579
   },
   {
    "title": "Will the RSA-2048 challenge number be factored?",
@@ -3286,7 +3286,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 1632
+   "volume24h": 1186
   },
   {
    "title": "Which party will win the next UK general election?",
@@ -3347,15 +3347,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-18T14:50:58.706Z",
+  "generatedAt": "2026-12-18T15:50:49.117Z",
   "hours": [
-   {
-    "t": "2026-12-18T06:00:00-08:00",
-    "temp": 49,
-    "pop": 27,
-    "text": "Chance Light Rain",
-    "wind": "13 mph SSW"
-   },
    {
     "t": "2026-12-18T07:00:00-08:00",
     "temp": 49,
@@ -3474,12 +3467,19 @@
     "pop": 57,
     "text": "Light Rain Likely",
     "wind": "8 mph W"
+   },
+   {
+    "t": "2026-12-19T00:00:00-08:00",
+    "temp": 46,
+    "pop": 55,
+    "text": "Light Rain Likely",
+    "wind": "8 mph W"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-18T06:00:00-08:00",
+    "start": "2026-12-18T07:00:00-08:00",
     "end": "2026-12-18T18:00:00-08:00",
     "isDay": true,
     "temp": 50,
