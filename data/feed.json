@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T19:50:47.412Z",
+ "generatedAt": "2026-12-18T20:50:47.428Z",
  "sports": [
   {
    "league": "NFL",
@@ -77,11 +77,11 @@
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-710"
+       "close": "-700"
       },
       "home": {
        "open": "-115",
-       "close": "+508"
+       "close": "+505"
       }
      }
     },
@@ -125,11 +125,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+135"
+       "close": "+139"
       },
       "home": {
        "open": "-185",
-       "close": "-160"
+       "close": "-165"
       }
      }
     },
@@ -173,11 +173,11 @@
      "ml": {
       "away": {
        "open": "+425",
-       "close": "+597"
+       "close": "+600"
       },
       "home": {
        "open": "-575",
-       "close": "-870"
+       "close": "-880"
       }
      }
     },
@@ -221,7 +221,7 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-116"
+       "close": "-117"
       },
       "home": {
        "open": "+105",
@@ -365,11 +365,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+245"
+       "close": "+244"
       },
       "home": {
        "open": "-205",
-       "close": "-302"
+       "close": "-300"
       }
      }
     },
@@ -461,11 +461,11 @@
      "ml": {
       "away": {
        "open": "-142",
-       "close": "-188"
+       "close": "-190"
       },
       "home": {
        "open": "+120",
-       "close": "+158"
+       "close": "+159"
       }
      }
     },
@@ -557,11 +557,11 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "-246"
+       "close": "-243"
       },
       "home": {
        "open": "+100",
-       "close": "+203"
+       "close": "+201"
       }
      }
     },
@@ -609,7 +609,7 @@
       },
       "home": {
        "open": "+180",
-       "close": "+249"
+       "close": "+248"
       }
      }
     },
@@ -767,7 +767,7 @@
      "date": "2026-12-19T00:00Z",
      "state": "pre",
      "detail": "12/18 - 7:00 PM EST",
-     "tv": "KSBI, Thunder App",
+     "tv": "NBA League Pass, KSBI",
      "away": {
       "id": "25",
       "abbr": "OKC",
@@ -815,7 +815,7 @@
      "date": "2026-12-19T00:00Z",
      "state": "pre",
      "detail": "12/18 - 7:00 PM EST",
-     "tv": "MNMT",
+     "tv": "NBA League Pass, MNMT",
      "away": {
       "id": "18",
       "abbr": "NY",
@@ -911,7 +911,7 @@
      "date": "2026-12-19T00:30Z",
      "state": "pre",
      "detail": "12/18 - 7:30 PM EST",
-     "tv": "KJZZ-TV, Jazz+",
+     "tv": "NBA League Pass, KJZZ-TV",
      "away": {
       "id": "26",
       "abbr": "UTAH",
@@ -959,7 +959,7 @@
      "date": "2026-12-19T00:30Z",
      "state": "pre",
      "detail": "12/18 - 7:30 PM EST",
-     "tv": "DAZN (YES)",
+     "tv": "NBA League Pass, DAZN (YES)",
      "away": {
       "id": "19",
       "abbr": "ORL",
@@ -1007,7 +1007,7 @@
      "date": "2026-12-19T00:30Z",
      "state": "pre",
      "detail": "12/18 - 7:30 PM EST",
-     "tv": "",
+     "tv": "NBA League Pass",
      "away": {
       "id": "5",
       "abbr": "CLE",
@@ -1055,7 +1055,7 @@
      "date": "2026-12-19T01:00Z",
      "state": "pre",
      "detail": "12/18 - 8:00 PM EST",
-     "tv": "ClipperVision",
+     "tv": "NBA League Pass, ClipperVision",
      "away": {
       "id": "12",
       "abbr": "LAC",
@@ -1077,7 +1077,7 @@
       "record": "17-9"
      },
      "line": "MIA -10.5",
-     "total": 230.5,
+     "total": 229.5,
      "book": "DraftKings",
      "spread": {
       "open": -11.5,
@@ -1085,7 +1085,7 @@
      },
      "totalMove": {
       "open": 228.5,
-      "close": 230.5
+      "close": 229.5
      },
      "ml": {
       "away": {
@@ -1103,7 +1103,7 @@
      "date": "2026-12-19T01:00Z",
      "state": "pre",
      "detail": "12/18 - 8:00 PM EST",
-     "tv": "DAZN MEM",
+     "tv": "NBA League Pass, DAZN MEM",
      "away": {
       "id": "10",
       "abbr": "HOU",
@@ -1151,7 +1151,7 @@
      "date": "2026-12-19T01:00Z",
      "state": "pre",
      "detail": "12/18 - 8:00 PM EST",
-     "tv": "Suns Live, Arizona's Family 3TV",
+     "tv": "NBA League Pass, Suns Live",
      "away": {
       "id": "21",
       "abbr": "PHX",
@@ -1172,12 +1172,12 @@
       "score": "0",
       "record": "5-23"
      },
-     "line": "PHX -7.5",
+     "line": "PHX -6.5",
      "total": 226.5,
      "book": "DraftKings",
      "spread": {
       "open": 6.5,
-      "close": 7.5
+      "close": 6.5
      },
      "totalMove": {
       "open": 227.5,
@@ -1199,7 +1199,7 @@
      "date": "2026-12-19T01:00Z",
      "state": "pre",
      "detail": "12/18 - 8:00 PM EST",
-     "tv": "Spectrum Sports Net, Spectrum Sports Net +",
+     "tv": "NBA League Pass, Spectrum Sports Net",
      "away": {
       "id": "13",
       "abbr": "LAL",
@@ -1220,25 +1220,25 @@
       "score": "0",
       "record": "20-8"
      },
-     "line": "MIN -3.5",
-     "total": 224.5,
+     "line": "MIN -1.5",
+     "total": 226.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -3.5
+      "close": -1.5
      },
      "totalMove": {
       "open": 224.5,
-      "close": 224.5
+      "close": 226.5
      },
      "ml": {
       "away": {
        "open": "-107",
-       "close": "+130"
+       "close": "-108"
       },
       "home": {
        "open": "-111",
-       "close": "-154"
+       "close": "-109"
       }
      }
     },
@@ -1247,7 +1247,7 @@
      "date": "2026-12-19T01:00Z",
      "state": "pre",
      "detail": "12/18 - 8:00 PM EST",
-     "tv": "GCSEN, Pelicans.com",
+     "tv": "NBA League Pass, GCSEN",
      "away": {
       "id": "23",
       "abbr": "SAC",
@@ -1295,7 +1295,7 @@
      "date": "2026-12-19T01:00Z",
      "state": "pre",
      "detail": "12/18 - 8:00 PM EST",
-     "tv": "DAZN SAS",
+     "tv": "NBA League Pass, DAZN SAS",
      "away": {
       "id": "4",
       "abbr": "CHI",
@@ -1330,11 +1330,11 @@
      "ml": {
       "away": {
        "open": "+492",
-       "close": "+443"
+       "close": "+428"
       },
       "home": {
        "open": "-680",
-       "close": "-597"
+       "close": "-573"
       }
      }
     }
@@ -1347,7 +1347,7 @@
      "id": "401891810",
      "date": "2026-12-18T18:00Z",
      "state": "in",
-     "detail": "2:31 - 2nd",
+     "detail": "2:45 - 3rd",
      "tv": "ESPN+, NHL Net",
      "away": {
       "id": "4",
@@ -1356,7 +1356,7 @@
       "short": "Blackhawks",
       "loc": "Chicago",
       "rank": null,
-      "score": "1",
+      "score": "3",
       "record": "12-20-2"
      },
      "home": {
@@ -1366,7 +1366,7 @@
       "short": "Senators",
       "loc": "Ottawa",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "22-9-5"
      },
      "line": "",
@@ -1402,7 +1402,7 @@
       "score": "0",
       "record": "18-15-2"
      },
-     "line": "NSH -115",
+     "line": "NSH -118",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -1416,11 +1416,11 @@
      "ml": {
       "away": {
        "open": "-112",
-       "close": "-115"
+       "close": "-118"
       },
       "home": {
        "open": "-108",
-       "close": "-105"
+       "close": "-102"
       }
      }
     },
@@ -1721,7 +1721,7 @@
      "id": "401874406",
      "date": "2026-12-18T19:30Z",
      "state": "in",
-     "detail": "5:31 - 1st",
+     "detail": "2:00 - 2nd",
      "tv": "ESPN",
      "away": {
       "id": "2132",
@@ -1740,7 +1740,7 @@
       "short": "Alabama",
       "loc": "Alabama",
       "rank": 13,
-      "score": "0",
+      "score": "13",
       "record": "9-3"
      },
      "line": "",
@@ -1920,25 +1920,25 @@
       "score": "0",
       "record": "11-2"
      },
-     "line": "MIA -7",
-     "total": 64.5,
+     "line": "MIA -7.5",
+     "total": 63.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
-      "close": -7
+      "close": -7.5
      },
      "totalMove": {
       "open": 64.5,
-      "close": 64.5
+      "close": 63.5
      },
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+225"
+       "close": "+245"
       },
       "home": {
        "open": "-245",
-       "close": "-278"
+       "close": "-305"
       }
      }
     },
@@ -2594,11 +2594,11 @@
      "ml": {
       "away": {
        "open": "+245",
-       "close": "+360"
+       "close": "+380"
       },
       "home": {
        "open": "-305",
-       "close": "-470"
+       "close": "-500"
       }
      }
     },
@@ -3012,12 +3012,12 @@
       "score": "0",
       "record": "7-5"
      },
-     "line": "NU -1.5",
+     "line": "NU -2.5",
      "total": 43.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -1.5
+      "close": -2.5
      },
      "totalMove": {
       "open": 42.5,
@@ -3026,11 +3026,11 @@
      "ml": {
       "away": {
        "open": "-110",
-       "close": "+105"
+       "close": "+114"
       },
       "home": {
        "open": "-110",
-       "close": "-125"
+       "close": "-135"
       }
      }
     },
@@ -3283,7 +3283,7 @@
      "id": "401911386",
      "date": "2026-12-18T19:00Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "1:05 - 2nd",
      "tv": "ESPN+",
      "away": {
       "id": "2496",
@@ -3292,7 +3292,7 @@
       "short": "Piedmont",
       "loc": "Piedmont",
       "rank": null,
-      "score": "36",
+      "score": "65",
       "record": ""
      },
      "home": {
@@ -3302,7 +3302,7 @@
       "short": "Charleston So",
       "loc": "Charleston Southern",
       "rank": null,
-      "score": "44",
+      "score": "100",
       "record": "6-7"
      },
      "line": "",
@@ -3316,7 +3316,7 @@
      "id": "401911235",
      "date": "2026-12-18T19:00Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "4:15 - 2nd",
      "tv": "CBSSN",
      "away": {
       "id": "2226",
@@ -3325,7 +3325,7 @@
       "short": "FAU",
       "loc": "Florida Atlantic",
       "rank": null,
-      "score": "28",
+      "score": "46",
       "record": "7-4"
      },
      "home": {
@@ -3335,7 +3335,7 @@
       "short": "Loyola Chicago",
       "loc": "Loyola Chicago",
       "rank": null,
-      "score": "25",
+      "score": "59",
       "record": "7-4"
      },
      "line": "",
@@ -3467,12 +3467,12 @@
       "score": "0",
       "record": "5-6"
      },
-     "line": "NIA -3.5",
+     "line": "NIA -2.5",
      "total": 140.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
-      "close": -3.5
+      "close": -2.5
      },
      "totalMove": {
       "open": 139.5,
@@ -3707,12 +3707,12 @@
       "score": "0",
       "record": "2-8"
      },
-     "line": "SPU -5.5",
+     "line": "SPU -4.5",
      "total": 133.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
-      "close": -5.5
+      "close": -4.5
      },
      "totalMove": {
       "open": 131.5,
@@ -3995,12 +3995,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "TULN -13.5",
+     "line": "TULN -12.5",
      "total": 146.5,
      "book": "DraftKings",
      "spread": {
       "open": -14.5,
-      "close": -13.5
+      "close": -12.5
      },
      "totalMove": {
       "open": 145.5,
@@ -4009,11 +4009,11 @@
      "ml": {
       "away": {
        "open": "+970",
-       "close": "+730"
+       "close": "+690"
       },
       "home": {
        "open": "-1500",
-       "close": "-1060"
+       "close": "-980"
       }
      }
     },
@@ -4476,7 +4476,7 @@
       "record": "9-4"
      },
      "line": "SMC -21.5",
-     "total": 144.5,
+     "total": 143.5,
      "book": "DraftKings",
      "spread": {
       "open": -22.5,
@@ -4484,16 +4484,16 @@
      },
      "totalMove": {
       "open": 144.5,
-      "close": 144.5
+      "close": 143.5
      },
      "ml": {
       "away": {
        "open": "+2200",
-       "close": "+2000"
+       "close": "+1960"
       },
       "home": {
        "open": "-5300",
-       "close": "-4300"
+       "close": "-4200"
       }
      }
     }
@@ -4502,18 +4502,32 @@
  ],
  "polymarket": [
   {
+   "title": "US Lecce vs. FC Internazionale Milano - More Markets",
+   "outcomes": [
+    {
+     "label": "FC Internazionale Milano 1st Half (-1.5)",
+     "pct": 100
+    },
+    {
+     "label": "FC Internazionale Milano 1st Half (-2.5)",
+     "pct": 100
+    }
+   ],
+   "volume24h": 1920387
+  },
+  {
    "title": "Cincinnati vs. Alabama",
    "outcomes": [
     {
-     "label": "O/U 34.5",
-     "pct": 88
+     "label": "Spread -1.5",
+     "pct": 94
     },
     {
-     "label": "O/U 36.5",
-     "pct": 84
+     "label": "Spread -3.5",
+     "pct": 89
     }
    ],
-   "volume24h": 1354318
+   "volume24h": 1459657
   },
   {
    "title": "UConn vs. Florida Atlantic",
@@ -4527,7 +4541,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1335570
+   "volume24h": 1339045
   },
   {
    "title": "Fed Decision in January?",
@@ -4541,49 +4555,21 @@
      "pct": 16
     }
    ],
-   "volume24h": 999404
+   "volume24h": 1058845
   },
   {
    "title": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe Finals Playoffs",
    "outcomes": [
     {
-     "label": "Map Handicap: FNC (-1.5) vs magic (+1.5)",
-     "pct": 67
+     "label": "Map 2 Winner",
+     "pct": 100
     },
     {
      "label": "O/U 3.5 Games",
-     "pct": 60
+     "pct": 100
     }
    ],
-   "volume24h": 799177
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 40,000",
-     "pct": 31
-    },
-    {
-     "label": "↑ 55,000",
-     "pct": 10
-    }
-   ],
-   "volume24h": 729827
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 45,000",
-     "pct": 92
-    },
-    {
-     "label": "↑ 47,500",
-     "pct": 72
-    }
-   ],
-   "volume24h": 614032
+   "volume24h": 929572
   },
   {
    "title": "Dota 2: CyberHero vs HULIGANI (BO3) - EPL Masters Group A",
@@ -4594,10 +4580,10 @@
     },
     {
      "label": "Match Winner",
-     "pct": 57
+     "pct": 0
     }
    ],
-   "volume24h": 550166
+   "volume24h": 799296
   },
   {
    "title": "FC Bayern München vs. SV Werder Bremen - More Markets",
@@ -4611,7 +4597,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 544162
+   "volume24h": 770625
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 31
+    },
+    {
+     "label": "↑ 55,000",
+     "pct": 10
+    }
+   ],
+   "volume24h": 740375
   }
  ],
  "kalshi": [
@@ -4683,7 +4683,7 @@
      "pct": 48
     }
    ],
-   "volume24h": 1338
+   "volume24h": 1196
   },
   {
    "title": "When will Young Thug and Gunna make a song together?",
@@ -4711,7 +4711,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 824
+   "volume24h": 820
   },
   {
    "title": "US real GDP growth in 2030?",
@@ -4730,15 +4730,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-18T19:50:49.356Z",
+  "generatedAt": "2026-12-18T20:50:49.005Z",
   "hours": [
-   {
-    "t": "2026-12-18T11:00:00-08:00",
-    "temp": 49,
-    "pop": 46,
-    "text": "Chance Light Rain",
-    "wind": "12 mph SSW"
-   },
    {
     "t": "2026-12-18T12:00:00-08:00",
     "temp": 50,
@@ -4855,6 +4848,13 @@
     "t": "2026-12-19T04:00:00-08:00",
     "temp": 45,
     "pop": 46,
+    "text": "Chance Light Rain",
+    "wind": "6 mph S"
+   },
+   {
+    "t": "2026-12-19T05:00:00-08:00",
+    "temp": 45,
+    "pop": 44,
     "text": "Chance Light Rain",
     "wind": "6 mph S"
    }
