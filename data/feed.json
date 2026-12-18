@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T11:50:53.371Z",
+ "generatedAt": "2026-12-18T12:50:55.502Z",
  "sports": [
   {
    "league": "NFL",
@@ -81,7 +81,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+474"
+       "close": "+473"
       }
      }
     },
@@ -653,11 +653,11 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+177"
+       "close": "+176"
       },
       "home": {
        "open": "-238",
-       "close": "-212"
+       "close": "-211"
       }
      }
     },
@@ -749,11 +749,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+446"
+       "close": "+445"
       },
       "home": {
        "open": "-142",
-       "close": "-599"
+       "close": "-598"
       }
      }
     }
@@ -3127,10 +3127,10 @@
     },
     {
      "label": "No change",
-     "pct": 18
+     "pct": 17
     }
    ],
-   "volume24h": 1415335
+   "volume24h": 1375625
   },
   {
    "title": "What price will Bitcoin hit in December?",
@@ -3144,21 +3144,21 @@
      "pct": 59
     }
    ],
-   "volume24h": 690621
+   "volume24h": 649313
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 43
+     "pct": 42
     },
     {
      "label": "↓ 35,000",
      "pct": 13
     }
    ],
-   "volume24h": 655708
+   "volume24h": 567384
   },
   {
    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
@@ -3169,24 +3169,10 @@
     },
     {
      "label": "320-339",
-     "pct": 42
+     "pct": 44
     }
    ],
-   "volume24h": 523459
-  },
-  {
-   "title": "Counter-Strike: Acend vs NAVI Junior (BO3) - European Pro League Playoffs",
-   "outcomes": [
-    {
-     "label": "Map Handicap: NAVI.J (-1.5) vs Acend (+1.5)",
-     "pct": 100
-    },
-    {
-     "label": "Map 2 Winner",
-     "pct": 0
-    }
-   ],
-   "volume24h": 514077
+   "volume24h": 517281
   },
   {
    "title": "Bitcoin above ___ on December 18?",
@@ -3200,21 +3186,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 482071
+   "volume24h": 494240
   },
   {
-   "title": "Democratic Presidential Nominee 2028",
+   "title": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
    "outcomes": [
     {
-     "label": "Jon Ossoff",
-     "pct": 23
+     "label": "Map 2 Winner",
+     "pct": 100
     },
     {
-     "label": "Gavin Newsom",
-     "pct": 13
+     "label": "O/U 3.5 Games",
+     "pct": 77
     }
    ],
-   "volume24h": 449032
+   "volume24h": 493038
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3228,7 +3214,21 @@
      "pct": 11
     }
    ],
-   "volume24h": 433962
+   "volume24h": 442796
+  },
+  {
+   "title": "Guanzate: Svyatoslav Gulin vs Buvaysar Gadamauri",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 100
+    },
+    {
+     "label": "Guanzate: Svyatoslav Gulin vs Buvaysar Gadamauri Set 2 Winner",
+     "pct": 100
+    }
+   ],
+   "volume24h": 440839
   }
  ],
  "kalshi": [
@@ -3258,7 +3258,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 9098
+   "volume24h": 3495
   },
   {
    "title": "Will the RSA-2048 challenge number be factored?",
@@ -3314,7 +3314,7 @@
      "pct": 67
     }
    ],
-   "volume24h": 1088
+   "volume24h": 1089
   },
   {
    "title": "Will Nick Fuentes become President of the United States before 2045?",
@@ -3343,15 +3343,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-18T11:50:54.902Z",
+  "generatedAt": "2026-12-18T12:50:57.351Z",
   "hours": [
-   {
-    "t": "2026-12-18T03:00:00-08:00",
-    "temp": 50,
-    "pop": 31,
-    "text": "Chance Light Rain",
-    "wind": "15 mph SSW"
-   },
    {
     "t": "2026-12-18T04:00:00-08:00",
     "temp": 50,
@@ -3470,19 +3463,26 @@
     "pop": 59,
     "text": "Light Rain Likely",
     "wind": "13 mph SSW"
+   },
+   {
+    "t": "2026-12-18T21:00:00-08:00",
+    "temp": 48,
+    "pop": 70,
+    "text": "Light Rain Likely",
+    "wind": "10 mph SSW"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-18T03:00:00-08:00",
+    "start": "2026-12-18T04:00:00-08:00",
     "end": "2026-12-18T06:00:00-08:00",
     "isDay": false,
     "temp": 48,
     "pop": 35,
-    "wind": "15 mph SSW",
+    "wind": "14 mph SSW",
     "short": "Chance Light Rain",
-    "detail": "A chance of rain. Cloudy. Low around 48, with temperatures rising to around 50 overnight. South southwest wind around 15 mph, with gusts as high as 23 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "A chance of rain. Cloudy. Low around 48, with temperatures rising to around 50 overnight. South southwest wind around 14 mph, with gusts as high as 22 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Friday",
