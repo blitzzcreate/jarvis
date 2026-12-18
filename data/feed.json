@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T04:50:45.348Z",
+ "generatedAt": "2026-12-18T05:50:56.515Z",
  "sports": [
   {
    "league": "NFL",
@@ -81,7 +81,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+473"
+       "close": "+474"
       }
      }
     },
@@ -173,11 +173,11 @@
      "ml": {
       "away": {
        "open": "+425",
-       "close": "+593"
+       "close": "+600"
       },
       "home": {
        "open": "-575",
-       "close": "-860"
+       "close": "-880"
       }
      }
     },
@@ -413,7 +413,7 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+205"
+       "close": "+206"
       },
       "home": {
        "open": "-185",
@@ -749,11 +749,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+444"
+       "close": "+445"
       },
       "home": {
        "open": "-142",
-       "close": "-597"
+       "close": "-598"
       }
      }
     }
@@ -1354,7 +1354,7 @@
       "record": "11-2"
      },
      "line": "MIA -7",
-     "total": 63.5,
+     "total": 64.5,
      "book": "DraftKings",
      "spread": {
       "open": -6.5,
@@ -1362,7 +1362,7 @@
      },
      "totalMove": {
       "open": 64.5,
-      "close": 63.5
+      "close": 64.5
      },
      "ml": {
       "away": {
@@ -3119,34 +3119,6 @@
  ],
  "polymarket": [
   {
-   "title": "49ers vs. Chargers",
-   "outcomes": [
-    {
-     "label": "Exact Margin: 49ers by 7-12",
-     "pct": 100
-    },
-    {
-     "label": "Spread -9.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 8691740
-  },
-  {
-   "title": "Hawks vs. Nuggets",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 100
-    },
-    {
-     "label": "O/U 235.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 4216426
-  },
-  {
    "title": "Fed Decision in January?",
    "outcomes": [
     {
@@ -3158,7 +3130,7 @@
      "pct": 17
     }
    ],
-   "volume24h": 1320873
+   "volume24h": 1318298
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3172,63 +3144,91 @@
      "pct": 32
     }
    ],
-   "volume24h": 1285451
-  },
-  {
-   "title": "What price will Bitcoin hit on December 17?",
-   "outcomes": [
-    {
-     "label": "↑ 53,000",
-     "pct": 0
-    },
-    {
-     "label": "↑ 52,000",
-     "pct": 0
-    }
-   ],
-   "volume24h": 893340
+   "volume24h": 1259532
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 70
+     "pct": 69
     },
     {
      "label": "↑ 47,500",
-     "pct": 61
+     "pct": 63
     }
    ],
-   "volume24h": 764225
+   "volume24h": 719833
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 42
+     "pct": 41
     },
     {
      "label": "↓ 35,000",
      "pct": 13
     }
    ],
-   "volume24h": 671829
+   "volume24h": 665606
   },
   {
-   "title": "Highest grossing movie in 2026?",
+   "title": "Democratic Presidential Nominee 2028",
    "outcomes": [
     {
-     "label": "Spider-Man: Brand New Day",
-     "pct": 99
+     "label": "Jon Ossoff",
+     "pct": 23
     },
     {
-     "label": "Avengers: Doomsday",
-     "pct": 1
+     "label": "Gavin Newsom",
+     "pct": 13
     }
    ],
-   "volume24h": 669437
+   "volume24h": 561597
+  },
+  {
+   "title": "Elon Musk # tweets December 11 - December 18, 2026?",
+   "outcomes": [
+    {
+     "label": "320-339",
+     "pct": 52
+    },
+    {
+     "label": "300-319",
+     "pct": 36
+    }
+   ],
+   "volume24h": 513878
+  },
+  {
+   "title": "Presidential Election Winner 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 14
+    },
+    {
+     "label": "Marco Rubio",
+     "pct": 11
+    }
+   ],
+   "volume24h": 502448
+  },
+  {
+   "title": "Which company has best AI model end of 2026?",
+   "outcomes": [
+    {
+     "label": "OpenAI",
+     "pct": 68
+    },
+    {
+     "label": "Anthropic",
+     "pct": 21
+    }
+   ],
+   "volume24h": 443439
   }
  ],
  "kalshi": [
@@ -3258,7 +3258,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 9092
+   "volume24h": 9098
   },
   {
    "title": "The Last of Us S3: Release date",
@@ -3289,20 +3289,6 @@
    "volume24h": 1548
   },
   {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 68
-    },
-    {
-     "label": "Before 2030",
-     "pct": 67
-    }
-   ],
-   "volume24h": 1500
-  },
-  {
    "title": "Which party will win the next UK general election?",
    "outcomes": [
     {
@@ -3315,6 +3301,20 @@
     }
    ],
    "volume24h": 1120
+  },
+  {
+   "title": "Will the Collatz conjecture be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 68
+    },
+    {
+     "label": "Before 2030",
+     "pct": 67
+    }
+   ],
+   "volume24h": 1088
   },
   {
    "title": "Will Nick Fuentes become President of the United States before 2045?",
@@ -3343,15 +3343,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-18T04:50:46.970Z",
+  "generatedAt": "2026-12-18T05:50:57.801Z",
   "hours": [
-   {
-    "t": "2026-12-17T20:00:00-08:00",
-    "temp": 51,
-    "pop": 84,
-    "text": "Light Rain",
-    "wind": "17 mph S"
-   },
    {
     "t": "2026-12-17T21:00:00-08:00",
     "temp": 51,
@@ -3470,19 +3463,26 @@
     "pop": 62,
     "text": "Light Rain Likely",
     "wind": "14 mph SSW"
+   },
+   {
+    "t": "2026-12-18T14:00:00-08:00",
+    "temp": 49,
+    "pop": 65,
+    "text": "Light Rain Likely",
+    "wind": "15 mph SSW"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-17T20:00:00-08:00",
+    "start": "2026-12-17T21:00:00-08:00",
     "end": "2026-12-18T06:00:00-08:00",
     "isDay": false,
     "temp": 48,
     "pop": 87,
-    "wind": "18 mph S",
+    "wind": "18 mph SSW",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy. Low around 48, with temperatures rising to around 50 overnight. South wind around 18 mph, with gusts as high as 28 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain. Cloudy. Low around 48, with temperatures rising to around 50 overnight. South southwest wind around 18 mph, with gusts as high as 28 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Friday",
