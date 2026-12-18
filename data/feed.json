@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:50:55.502Z",
+ "generatedAt": "2026-12-18T13:50:58.526Z",
  "sports": [
   {
    "league": "NFL",
@@ -77,11 +77,11 @@
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-650"
+       "close": "-720"
       },
       "home": {
        "open": "-115",
-       "close": "+473"
+       "close": "+518"
       }
      }
     },
@@ -365,11 +365,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+265"
+       "close": "+246"
       },
       "home": {
        "open": "-205",
-       "close": "-328"
+       "close": "-302"
       }
      }
     },
@@ -413,7 +413,7 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+207"
+       "close": "+208"
       },
       "home": {
        "open": "-185",
@@ -495,12 +495,12 @@
       "score": "0",
       "record": "5-8"
      },
-     "line": "HOU -3",
+     "line": "HOU -3.5",
      "total": 41.5,
      "book": "DraftKings",
      "spread": {
       "open": -3,
-      "close": -3
+      "close": -3.5
      },
      "totalMove": {
       "open": 43.5,
@@ -509,11 +509,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+141"
+       "close": "+146"
       },
       "home": {
        "open": "-155",
-       "close": "-168"
+       "close": "-174"
       }
      }
     },
@@ -561,7 +561,7 @@
       },
       "home": {
        "open": "+100",
-       "close": "+194"
+       "close": "+193"
       }
      }
     },
@@ -2123,11 +2123,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "-155"
+       "close": "-148"
       },
       "home": {
        "open": "-125",
-       "close": "+130"
+       "close": "+124"
       }
      }
     },
@@ -3130,49 +3130,63 @@
      "pct": 17
     }
    ],
-   "volume24h": 1375625
+   "volume24h": 1317452
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 72
+     "pct": 79
     },
     {
      "label": "↑ 47,500",
-     "pct": 59
+     "pct": 53
     }
    ],
-   "volume24h": 649313
+   "volume24h": 648511
+  },
+  {
+   "title": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
+   "outcomes": [
+    {
+     "label": "O/U 3.5 Games",
+     "pct": 100
+    },
+    {
+     "label": "Match Winner",
+     "pct": 63
+    }
+   ],
+   "volume24h": 606914
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 42
+     "pct": 49
     },
     {
      "label": "↓ 35,000",
-     "pct": 13
+     "pct": 15
     }
    ],
-   "volume24h": 567384
+   "volume24h": 571552
   },
   {
-   "title": "Elon Musk # tweets December 11 - December 18, 2026?",
+   "title": "Limoges: Joanna Garland vs Jessika Ponchet",
    "outcomes": [
     {
-     "label": "300-319",
-     "pct": 52
+     "label": "Yes",
+     "pct": 100
     },
     {
-     "label": "320-339",
-     "pct": 44
+     "label": "Limoges: Joanna Garland vs Jessika Ponchet Set 2 Winner",
+     "pct": 100
     }
    ],
-   "volume24h": 517281
+   "volume24h": 532264
   },
   {
    "title": "Bitcoin above ___ on December 18?",
@@ -3186,49 +3200,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 494240
+   "volume24h": 528366
   },
   {
-   "title": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
+   "title": "Counter-Strike: Luminosity vs HOTU (BO3) - DraculaN Playoffs",
    "outcomes": [
+    {
+     "label": "Map Handicap: HOTU (-1.5) vs Luminosity (+1.5)",
+     "pct": 75
+    },
     {
      "label": "Map 2 Winner",
-     "pct": 100
-    },
-    {
-     "label": "O/U 3.5 Games",
-     "pct": 77
+     "pct": 27
     }
    ],
-   "volume24h": 493038
+   "volume24h": 519429
   },
   {
-   "title": "Presidential Election Winner 2028",
+   "title": "Elon Musk # tweets December 11 - December 18, 2026?",
    "outcomes": [
     {
-     "label": "Jon Ossoff",
-     "pct": 15
+     "label": "300-319",
+     "pct": 51
     },
     {
-     "label": "Marco Rubio",
-     "pct": 11
+     "label": "320-339",
+     "pct": 47
     }
    ],
-   "volume24h": 442796
-  },
-  {
-   "title": "Guanzate: Svyatoslav Gulin vs Buvaysar Gadamauri",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 100
-    },
-    {
-     "label": "Guanzate: Svyatoslav Gulin vs Buvaysar Gadamauri Set 2 Winner",
-     "pct": 100
-    }
-   ],
-   "volume24h": 440839
+   "volume24h": 518745
   }
  ],
  "kalshi": [
@@ -3258,7 +3258,21 @@
      "pct": 71
     }
    ],
-   "volume24h": 3495
+   "volume24h": 3483
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 34
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 1812
   },
   {
    "title": "Will the RSA-2048 challenge number be factored?",
@@ -3273,20 +3287,6 @@
     }
    ],
    "volume24h": 1716
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 33
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 1596
   },
   {
    "title": "Which party will win the next UK general election?",
@@ -3343,15 +3343,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-18T12:50:57.351Z",
+  "generatedAt": "2026-12-18T13:51:00.096Z",
   "hours": [
-   {
-    "t": "2026-12-18T04:00:00-08:00",
-    "temp": 50,
-    "pop": 35,
-    "text": "Chance Light Rain",
-    "wind": "14 mph SSW"
-   },
    {
     "t": "2026-12-18T05:00:00-08:00",
     "temp": 50,
@@ -3470,19 +3463,26 @@
     "pop": 70,
     "text": "Light Rain Likely",
     "wind": "10 mph SSW"
+   },
+   {
+    "t": "2026-12-18T22:00:00-08:00",
+    "temp": 47,
+    "pop": 58,
+    "text": "Light Rain Likely",
+    "wind": "9 mph W"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-18T04:00:00-08:00",
+    "start": "2026-12-18T01:00:00-08:00",
     "end": "2026-12-18T06:00:00-08:00",
     "isDay": false,
     "temp": 48,
-    "pop": 35,
-    "wind": "14 mph SSW",
-    "short": "Chance Light Rain",
-    "detail": "A chance of rain. Cloudy. Low around 48, with temperatures rising to around 50 overnight. South southwest wind around 14 mph, with gusts as high as 22 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
+    "pop": 59,
+    "wind": "15 mph SSW",
+    "short": "Light Rain Likely",
+    "detail": "Rain likely. Cloudy. Low around 48, with temperatures rising to around 50 overnight. South southwest wind around 15 mph, with gusts as high as 25 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Friday",
