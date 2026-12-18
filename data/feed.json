@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T05:50:56.515Z",
+ "generatedAt": "2026-12-18T06:50:50.236Z",
  "sports": [
   {
    "league": "NFL",
@@ -173,11 +173,11 @@
      "ml": {
       "away": {
        "open": "+425",
-       "close": "+600"
+       "close": "+599"
       },
       "home": {
        "open": "-575",
-       "close": "-880"
+       "close": "-870"
       }
      }
     },
@@ -417,7 +417,7 @@
       },
       "home": {
        "open": "-185",
-       "close": "-249"
+       "close": "-250"
       }
      }
     },
@@ -3130,7 +3130,7 @@
      "pct": 17
     }
    ],
-   "volume24h": 1318298
+   "volume24h": 1316951
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3144,21 +3144,21 @@
      "pct": 32
     }
    ],
-   "volume24h": 1259532
+   "volume24h": 1262899
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 42,500",
-     "pct": 69
+     "pct": 68
     },
     {
      "label": "↑ 47,500",
      "pct": 63
     }
    ],
-   "volume24h": 719833
+   "volume24h": 725446
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3172,7 +3172,7 @@
      "pct": 13
     }
    ],
-   "volume24h": 665606
+   "volume24h": 669971
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -3186,21 +3186,21 @@
      "pct": 13
     }
    ],
-   "volume24h": 561597
+   "volume24h": 596108
   },
   {
    "title": "Elon Musk # tweets December 11 - December 18, 2026?",
    "outcomes": [
     {
      "label": "320-339",
-     "pct": 52
+     "pct": 61
     },
     {
      "label": "300-319",
-     "pct": 36
+     "pct": 26
     }
    ],
-   "volume24h": 513878
+   "volume24h": 529506
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3214,7 +3214,7 @@
      "pct": 11
     }
    ],
-   "volume24h": 502448
+   "volume24h": 511133
   },
   {
    "title": "Which company has best AI model end of 2026?",
@@ -3228,7 +3228,7 @@
      "pct": 21
     }
    ],
-   "volume24h": 443439
+   "volume24h": 450115
   }
  ],
  "kalshi": [
@@ -3244,7 +3244,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 38252
+   "volume24h": 38061
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3286,7 +3286,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 1548
+   "volume24h": 1491
   },
   {
    "title": "Which party will win the next UK general election?",
@@ -3343,168 +3343,168 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-18T05:50:57.801Z",
+  "generatedAt": "2026-12-18T06:50:51.681Z",
   "hours": [
-   {
-    "t": "2026-12-17T21:00:00-08:00",
-    "temp": 51,
-    "pop": 79,
-    "text": "Light Rain",
-    "wind": "18 mph S"
-   },
    {
     "t": "2026-12-17T22:00:00-08:00",
     "temp": 51,
-    "pop": 87,
+    "pop": 79,
     "text": "Light Rain",
-    "wind": "17 mph S"
+    "wind": "15 mph S"
    },
    {
     "t": "2026-12-17T23:00:00-08:00",
     "temp": 51,
-    "pop": 81,
+    "pop": 90,
     "text": "Light Rain",
-    "wind": "17 mph SSW"
+    "wind": "15 mph S"
    },
    {
     "t": "2026-12-18T00:00:00-08:00",
     "temp": 51,
-    "pop": 87,
+    "pop": 85,
     "text": "Light Rain",
-    "wind": "17 mph SSW"
+    "wind": "16 mph SSW"
    },
    {
     "t": "2026-12-18T01:00:00-08:00",
     "temp": 52,
-    "pop": 50,
-    "text": "Chance Light Rain",
-    "wind": "17 mph SSW"
+    "pop": 59,
+    "text": "Light Rain Likely",
+    "wind": "15 mph SSW"
    },
    {
     "t": "2026-12-18T02:00:00-08:00",
-    "temp": 52,
-    "pop": 40,
+    "temp": 51,
+    "pop": 30,
     "text": "Chance Light Rain",
-    "wind": "17 mph SSW"
+    "wind": "15 mph SSW"
    },
    {
     "t": "2026-12-18T03:00:00-08:00",
     "temp": 50,
-    "pop": 40,
+    "pop": 31,
     "text": "Chance Light Rain",
-    "wind": "17 mph SSW"
+    "wind": "15 mph SSW"
    },
    {
     "t": "2026-12-18T04:00:00-08:00",
     "temp": 50,
-    "pop": 41,
+    "pop": 35,
     "text": "Chance Light Rain",
-    "wind": "16 mph SSW"
+    "wind": "14 mph SSW"
    },
    {
     "t": "2026-12-18T05:00:00-08:00",
     "temp": 50,
-    "pop": 45,
+    "pop": 33,
     "text": "Chance Light Rain",
-    "wind": "16 mph SSW"
+    "wind": "14 mph SSW"
    },
    {
     "t": "2026-12-18T06:00:00-08:00",
     "temp": 49,
-    "pop": 58,
-    "text": "Light Rain Likely",
-    "wind": "15 mph SSW"
+    "pop": 27,
+    "text": "Chance Light Rain",
+    "wind": "13 mph SSW"
    },
    {
     "t": "2026-12-18T07:00:00-08:00",
     "temp": 49,
-    "pop": 42,
-    "text": "Chance Light Rain",
-    "wind": "14 mph SSW"
+    "pop": 22,
+    "text": "Slight Chance Light Rain",
+    "wind": "12 mph SW"
    },
    {
     "t": "2026-12-18T08:00:00-08:00",
     "temp": 49,
-    "pop": 32,
-    "text": "Chance Light Rain",
-    "wind": "14 mph SSW"
+    "pop": 22,
+    "text": "Slight Chance Light Rain",
+    "wind": "12 mph SW"
    },
    {
     "t": "2026-12-18T09:00:00-08:00",
     "temp": 48,
-    "pop": 27,
+    "pop": 26,
     "text": "Chance Light Rain",
-    "wind": "14 mph SSW"
+    "wind": "12 mph SSW"
    },
    {
     "t": "2026-12-18T10:00:00-08:00",
     "temp": 48,
-    "pop": 35,
+    "pop": 32,
     "text": "Chance Light Rain",
-    "wind": "15 mph SSW"
+    "wind": "12 mph SSW"
    },
    {
     "t": "2026-12-18T11:00:00-08:00",
     "temp": 49,
-    "pop": 43,
+    "pop": 46,
     "text": "Chance Light Rain",
-    "wind": "15 mph SSW"
+    "wind": "12 mph SSW"
    },
    {
     "t": "2026-12-18T12:00:00-08:00",
     "temp": 50,
-    "pop": 49,
+    "pop": 51,
     "text": "Chance Light Rain",
-    "wind": "14 mph SSW"
+    "wind": "12 mph SSW"
    },
    {
     "t": "2026-12-18T13:00:00-08:00",
     "temp": 49,
-    "pop": 62,
-    "text": "Light Rain Likely",
-    "wind": "14 mph SSW"
+    "pop": 51,
+    "text": "Chance Light Rain",
+    "wind": "12 mph S"
    },
    {
     "t": "2026-12-18T14:00:00-08:00",
     "temp": 49,
-    "pop": 65,
+    "pop": 53,
+    "text": "Chance Light Rain",
+    "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-18T15:00:00-08:00",
+    "temp": 49,
+    "pop": 56,
     "text": "Light Rain Likely",
-    "wind": "15 mph SSW"
+    "wind": "13 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-17T21:00:00-08:00",
+    "start": "2026-12-17T22:00:00-08:00",
     "end": "2026-12-18T06:00:00-08:00",
     "isDay": false,
     "temp": 48,
-    "pop": 87,
-    "wind": "18 mph SSW",
+    "pop": 90,
+    "wind": "16 mph SSW",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy. Low around 48, with temperatures rising to around 50 overnight. South southwest wind around 18 mph, with gusts as high as 28 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain. Cloudy. Low around 48, with temperatures rising to around 50 overnight. South southwest wind around 16 mph, with gusts as high as 26 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Friday",
     "start": "2026-12-18T06:00:00-08:00",
     "end": "2026-12-18T18:00:00-08:00",
     "isDay": true,
-    "temp": 51,
-    "pop": 67,
-    "wind": "15 mph SSW",
+    "temp": 50,
+    "pop": 68,
+    "wind": "14 mph SSW",
     "short": "Light Rain Likely",
-    "detail": "Rain likely. Cloudy. High near 51, with temperatures falling to around 48 in the afternoon. South southwest wind around 15 mph, with gusts as high as 24 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain likely. Mostly cloudy, with a high near 50. South southwest wind around 14 mph, with gusts as high as 23 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Friday Night",
     "start": "2026-12-18T18:00:00-08:00",
     "end": "2026-12-19T06:00:00-08:00",
     "isDay": false,
-    "temp": 42,
-    "pop": 85,
-    "wind": "8 to 15 mph S",
+    "temp": 43,
+    "pop": 82,
+    "wind": "6 to 14 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy. Low around 42, with temperatures rising to around 44 overnight. South wind 8 to 15 mph, with gusts as high as 23 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Cloudy. Low around 43, with temperatures rising to around 45 overnight. South wind 6 to 14 mph, with gusts as high as 22 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Saturday",
@@ -3512,10 +3512,10 @@
     "end": "2026-12-19T18:00:00-08:00",
     "isDay": true,
     "temp": 45,
-    "pop": 88,
-    "wind": "5 to 8 mph SSE",
-    "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a high near 45. South southeast wind 5 to 8 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "pop": 65,
+    "wind": "6 mph S",
+    "short": "Light Rain Likely",
+    "detail": "Rain likely. Cloudy, with a high near 45. South wind around 6 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Saturday Night",
@@ -3523,10 +3523,10 @@
     "end": "2026-12-20T06:00:00-08:00",
     "isDay": false,
     "temp": 39,
-    "pop": 64,
-    "wind": "5 mph ESE",
+    "pop": 67,
+    "wind": "3 mph ESE",
     "short": "Light Rain Likely",
-    "detail": "Rain likely. Mostly cloudy, with a low around 39. East southeast wind around 5 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain likely. Cloudy, with a low around 39. East southeast wind around 3 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible."
    },
    {
     "name": "Sunday",
@@ -3534,10 +3534,10 @@
     "end": "2026-12-20T18:00:00-08:00",
     "isDay": true,
     "temp": 42,
-    "pop": 83,
-    "wind": "5 to 8 mph N",
-    "short": "Rain And Snow",
-    "detail": "Rain likely before 10am, then rain and snow. Cloudy, with a high near 42. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible."
+    "pop": 78,
+    "wind": "3 to 7 mph NNE",
+    "short": "Light Rain Likely then Rain And Snow Likely",
+    "detail": "Rain likely before 1pm, then rain and snow likely between 1pm and 4pm, then rain and snow. Cloudy, with a high near 42. Chance of precipitation is 80%. New rainfall amounts between a half and three quarters of an inch possible."
    },
    {
     "name": "Sunday Night",
@@ -3545,10 +3545,10 @@
     "end": "2026-12-21T06:00:00-08:00",
     "isDay": false,
     "temp": 36,
-    "pop": 75,
-    "wind": "6 mph SW",
+    "pop": 78,
+    "wind": "7 mph SW",
     "short": "Rain And Snow",
-    "detail": "Rain and snow. Mostly cloudy, with a low around 36."
+    "detail": "Rain and snow before 1am, then a chance of rain and snow. Mostly cloudy, with a low around 36."
    },
    {
     "name": "Monday",
@@ -3556,10 +3556,10 @@
     "end": "2026-12-21T18:00:00-08:00",
     "isDay": true,
     "temp": 41,
-    "pop": 28,
-    "wind": "0 to 5 mph SSW",
-    "short": "Chance Light Snow",
-    "detail": "A chance of snow before 1pm, then a slight chance of rain between 1pm and 4pm. Partly sunny, with a high near 41."
+    "pop": 31,
+    "wind": "0 to 6 mph SW",
+    "short": "Chance Rain And Snow",
+    "detail": "A chance of rain and snow before 4pm. Partly sunny, with a high near 41."
    }
   ]
  }
