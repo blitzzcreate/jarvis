@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:50:51.433Z",
+ "generatedAt": "2026-12-19T13:50:54.485Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-720"
+       "close": "-740"
       },
       "home": {
        "open": "-115",
-       "close": "+516"
+       "close": "+526"
       }
      }
     },
@@ -78,12 +78,12 @@
       "score": "0",
       "record": "11-2"
      },
-     "line": "BUF -3",
+     "line": "BUF -3.5",
      "total": 55.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
-      "close": -3
+      "close": -3.5
      },
      "totalMove": {
       "open": 51.5,
@@ -92,11 +92,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+145"
+       "close": "+152"
       },
       "home": {
        "open": "-185",
-       "close": "-173"
+       "close": "-181"
       }
      }
     },
@@ -365,11 +365,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+245"
+       "close": "+246"
       },
       "home": {
        "open": "-205",
-       "close": "-301"
+       "close": "-302"
       }
      }
     },
@@ -3797,6 +3797,20 @@
  ],
  "polymarket": [
   {
+   "title": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
+   "outcomes": [
+    {
+     "label": "Map Handicap: HOTU (-1.5) vs B8 (+1.5)",
+     "pct": 51
+    },
+    {
+     "label": "Map 2 Winner",
+     "pct": 49
+    }
+   ],
+   "volume24h": 1275480
+  },
+  {
    "title": "Fed Decision in January?",
    "outcomes": [
     {
@@ -3808,7 +3822,21 @@
      "pct": 16
     }
    ],
-   "volume24h": 1286935
+   "volume24h": 1234770
+  },
+  {
+   "title": "Brentford FC vs. Newcastle United FC - More Markets",
+   "outcomes": [
+    {
+     "label": "O/U 0.5",
+     "pct": 100
+    },
+    {
+     "label": "O/U 1.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 1128252
   },
   {
    "title": "Which characters will appear in Avengers: Doomsday?",
@@ -3822,7 +3850,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1103829
+   "volume24h": 1085539
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3836,21 +3864,21 @@
      "pct": 19
     }
    ],
-   "volume24h": 1015914
+   "volume24h": 1016626
   },
   {
-   "title": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
+   "title": "Brentford FC vs. Newcastle United FC",
    "outcomes": [
     {
-     "label": "O/U 2.5 Games",
-     "pct": 49
+     "label": "Newcastle United FC",
+     "pct": 100
     },
     {
-     "label": "Map 2 Winner",
-     "pct": 48
+     "label": "Draw (Brentford FC vs. Newcastle United FC)",
+     "pct": 1
     }
    ],
-   "volume24h": 856548
+   "volume24h": 886085
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3864,21 +3892,7 @@
      "pct": 9
     }
    ],
-   "volume24h": 746776
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 47,500",
-     "pct": 95
-    },
-    {
-     "label": "↓ 45,000",
-     "pct": 68
-    }
-   ],
-   "volume24h": 679891
+   "volume24h": 740074
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3892,21 +3906,7 @@
      "pct": 33
     }
    ],
-   "volume24h": 588853
-  },
-  {
-   "title": "Bitcoin above ___ on December 19?",
-   "outcomes": [
-    {
-     "label": "38,000",
-     "pct": 100
-    },
-    {
-     "label": "40,000",
-     "pct": 100
-    }
-   ],
-   "volume24h": 557788
+   "volume24h": 689738
   }
  ],
  "kalshi": [
@@ -3922,7 +3922,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 26931
+   "volume24h": 26942
   },
   {
    "title": "When will any company achieve AGI?",
@@ -3978,7 +3978,21 @@
      "pct": 19
     }
    ],
-   "volume24h": 2564
+   "volume24h": 2346
+  },
+  {
+   "title": "Which country will be the next to send humans to the Moon?",
+   "outcomes": [
+    {
+     "label": "United States",
+     "pct": 56
+    },
+    {
+     "label": "China",
+     "pct": 35
+    }
+   ],
+   "volume24h": 1725
   },
   {
    "title": "Next James Bond film: Artist performing the James Bond Theme",
@@ -3993,20 +4007,6 @@
     }
    ],
    "volume24h": 1352
-  },
-  {
-   "title": "Which country will be the next to send humans to the Moon?",
-   "outcomes": [
-    {
-     "label": "United States",
-     "pct": 56
-    },
-    {
-     "label": "China",
-     "pct": 35
-    }
-   ],
-   "volume24h": 1275
   },
   {
    "title": "When will Bill Belichick leave North Carolina?",
@@ -4025,15 +4025,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-19T12:50:52.792Z",
+  "generatedAt": "2026-12-19T13:50:56.002Z",
   "hours": [
-   {
-    "t": "2026-12-19T04:00:00-08:00",
-    "temp": 44,
-    "pop": 75,
-    "text": "Light Rain",
-    "wind": "6 mph SE"
-   },
    {
     "t": "2026-12-19T05:00:00-08:00",
     "temp": 44,
@@ -4152,19 +4145,26 @@
     "pop": 36,
     "text": "Chance Light Rain",
     "wind": "2 mph NE"
+   },
+   {
+    "t": "2026-12-19T22:00:00-08:00",
+    "temp": 42,
+    "pop": 29,
+    "text": "Chance Light Rain",
+    "wind": "2 mph NE"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-19T03:00:00-08:00",
+    "start": "2026-12-19T05:00:00-08:00",
     "end": "2026-12-19T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
     "pop": 75,
-    "wind": "6 mph ESE",
+    "wind": "3 mph SSE",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy. Low around 42, with temperatures rising to around 44 overnight. East southeast wind around 6 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain. Mostly cloudy. Low around 42, with temperatures rising to around 44 overnight. South southeast wind around 3 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Saturday",
