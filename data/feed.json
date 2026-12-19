@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T10:50:50.894Z",
+ "generatedAt": "2026-12-19T11:50:45.315Z",
  "sports": [
   {
    "league": "NFL",
@@ -48,7 +48,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+516"
+       "close": "+515"
       }
      }
     },
@@ -96,7 +96,7 @@
       },
       "home": {
        "open": "-185",
-       "close": "-173"
+       "close": "-172"
       }
      }
     },
@@ -365,11 +365,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+245"
+       "close": "+246"
       },
       "home": {
        "open": "-205",
-       "close": "-301"
+       "close": "-302"
       }
      }
     },
@@ -509,11 +509,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+172"
+       "close": "+171"
       },
       "home": {
        "open": "-155",
-       "close": "-206"
+       "close": "-205"
       }
      }
     },
@@ -605,7 +605,7 @@
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-307"
+       "close": "-306"
       },
       "home": {
        "open": "+180",
@@ -705,7 +705,7 @@
       },
       "home": {
        "open": "+105",
-       "close": "-205"
+       "close": "-206"
       }
      }
     },
@@ -3804,7 +3804,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 4360540
+   "volume24h": 4358824
   },
   {
    "title": "Knicks vs. Wizards",
@@ -3818,7 +3818,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 3003501
+   "volume24h": 3001110
   },
   {
    "title": "Magic vs. Nets",
@@ -3828,7 +3828,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 1578868
+   "volume24h": 1575577
   },
   {
    "title": "Jazz vs. Celtics",
@@ -3842,7 +3842,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1344522
+   "volume24h": 1338656
   },
   {
    "title": "Fed Decision in January?",
@@ -3856,7 +3856,7 @@
      "pct": 16
     }
    ],
-   "volume24h": 1281073
+   "volume24h": 1289633
   },
   {
    "title": "Which characters will appear in Avengers: Doomsday?",
@@ -3870,7 +3870,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1122191
+   "volume24h": 1123966
   },
   {
    "title": "Suns vs. Bucks",
@@ -3880,21 +3880,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 1103470
+   "volume24h": 1102241
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 21
+     "pct": 20
     },
     {
      "label": "↑ 55,000",
-     "pct": 18
+     "pct": 19
     }
    ],
-   "volume24h": 940163
+   "volume24h": 946315
   }
  ],
  "kalshi": [
@@ -3913,6 +3913,20 @@
    "volume24h": 26199
   },
   {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 83
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    }
+   ],
+   "volume24h": 7241
+  },
+  {
    "title": "When will P vs NP be resolved?",
    "outcomes": [
     {
@@ -3925,20 +3939,6 @@
     }
    ],
    "volume24h": 7238
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 83
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 7202
   },
   {
    "title": "Who will be named as Xi Jinping's successor?",
@@ -3966,7 +3966,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 2582
+   "volume24h": 2564
   },
   {
    "title": "Next James Bond film: Artist performing the James Bond Theme",
@@ -4013,15 +4013,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-19T10:50:53.066Z",
+  "generatedAt": "2026-12-19T11:50:47.975Z",
   "hours": [
-   {
-    "t": "2026-12-19T02:00:00-08:00",
-    "temp": 45,
-    "pop": 45,
-    "text": "Chance Light Rain",
-    "wind": "6 mph NE"
-   },
    {
     "t": "2026-12-19T03:00:00-08:00",
     "temp": 45,
@@ -4140,19 +4133,26 @@
     "pop": 13,
     "text": "Cloudy",
     "wind": "3 mph E"
+   },
+   {
+    "t": "2026-12-19T20:00:00-08:00",
+    "temp": 43,
+    "pop": 18,
+    "text": "Slight Chance Light Rain",
+    "wind": "2 mph ENE"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-19T02:00:00-08:00",
+    "start": "2026-12-19T03:00:00-08:00",
     "end": "2026-12-19T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
     "pop": 75,
     "wind": "6 mph ESE",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy. Low around 42, with temperatures rising to around 44 overnight. East southeast wind around 6 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain. Cloudy. Low around 42, with temperatures rising to around 44 overnight. East southeast wind around 6 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Saturday",
