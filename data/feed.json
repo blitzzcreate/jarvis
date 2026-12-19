@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T07:50:54.851Z",
+ "generatedAt": "2026-12-19T08:50:48.540Z",
  "sports": [
   {
    "league": "NFL",
@@ -48,7 +48,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+515"
+       "close": "+517"
       }
      }
     },
@@ -365,11 +365,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+246"
+       "close": "+245"
       },
       "home": {
        "open": "-205",
-       "close": "-302"
+       "close": "-301"
       }
      }
     },
@@ -749,11 +749,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+439"
+       "close": "+442"
       },
       "home": {
        "open": "-142",
-       "close": "-587"
+       "close": "-593"
       }
      }
     }
@@ -3804,7 +3804,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 4364793
+   "volume24h": 4361459
   },
   {
    "title": "Knicks vs. Wizards",
@@ -3818,7 +3818,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 3006096
+   "volume24h": 3005059
   },
   {
    "title": "Cincinnati vs. Alabama",
@@ -3828,7 +3828,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 2228035
+   "volume24h": 2225230
   },
   {
    "title": "Magic vs. Nets",
@@ -3838,21 +3838,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 1580315
-  },
-  {
-   "title": "Fed Decision in January?",
-   "outcomes": [
-    {
-     "label": "25 bps increase",
-     "pct": 83
-    },
-    {
-     "label": "No change",
-     "pct": 16
-    }
-   ],
-   "volume24h": 1380216
+   "volume24h": 1579861
   },
   {
    "title": "Jazz vs. Celtics",
@@ -3866,7 +3852,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 1351719
+   "volume24h": 1347976
+  },
+  {
+   "title": "Fed Decision in January?",
+   "outcomes": [
+    {
+     "label": "25 bps increase",
+     "pct": 83
+    },
+    {
+     "label": "No change",
+     "pct": 16
+    }
+   ],
+   "volume24h": 1318431
   },
   {
    "title": "UConn vs. Florida Atlantic",
@@ -3876,7 +3876,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 1312889
+   "volume24h": 1268156
   },
   {
    "title": "Which characters will appear in Avengers: Doomsday?",
@@ -3890,7 +3890,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1114633
+   "volume24h": 1119017
   }
  ],
  "kalshi": [
@@ -3909,20 +3909,6 @@
    "volume24h": 26024
   },
   {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 83
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 7581
-  },
-  {
    "title": "When will P vs NP be resolved?",
    "outcomes": [
     {
@@ -3935,6 +3921,20 @@
     }
    ],
    "volume24h": 7238
+  },
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 83
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    }
+   ],
+   "volume24h": 7206
   },
   {
    "title": "Who will be named as Xi Jinping's successor?",
@@ -3962,7 +3962,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 2831
+   "volume24h": 2738
   },
   {
    "title": "Next James Bond film: Artist performing the James Bond Theme",
@@ -3993,31 +3993,24 @@
    "volume24h": 1275
   },
   {
-   "title": "Will the RSA-2048 challenge number be factored?",
+   "title": "When will Bill Belichick leave North Carolina?",
    "outcomes": [
     {
-     "label": "Before 2035",
-     "pct": 70
+     "label": "Before Jan 1, 2028",
+     "pct": 69
     },
     {
-     "label": "Before 2032",
-     "pct": 61
+     "label": "Before Feb 1, 2027",
+     "pct": 36
     }
    ],
-   "volume24h": 1198
+   "volume24h": 1061
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-19T07:50:56.354Z",
+  "generatedAt": "2026-12-19T08:50:50.025Z",
   "hours": [
-   {
-    "t": "2026-12-18T23:00:00-08:00",
-    "temp": 46,
-    "pop": 43,
-    "text": "Chance Light Rain",
-    "wind": "6 mph SSE"
-   },
    {
     "t": "2026-12-19T00:00:00-08:00",
     "temp": 46,
@@ -4136,12 +4129,19 @@
     "pop": 25,
     "text": "Chance Light Rain",
     "wind": "3 mph E"
+   },
+   {
+    "t": "2026-12-19T17:00:00-08:00",
+    "temp": 44,
+    "pop": 17,
+    "text": "Slight Chance Light Rain",
+    "wind": "3 mph E"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-18T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-19T00:00:00-08:00",
     "end": "2026-12-19T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
