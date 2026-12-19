@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T06:50:51.771Z",
+ "generatedAt": "2026-12-19T07:50:54.851Z",
  "sports": [
   {
    "league": "NFL",
@@ -48,7 +48,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+516"
+       "close": "+515"
       }
      }
     },
@@ -365,7 +365,7 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+245"
+       "close": "+246"
       },
       "home": {
        "open": "-205",
@@ -2000,11 +2000,11 @@
      "ml": {
       "away": {
        "open": "+575",
-       "close": "+575"
+       "close": "+600"
       },
       "home": {
        "open": "-850",
-       "close": "-850"
+       "close": "-900"
       }
      }
     },
@@ -3804,7 +3804,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 4365423
+   "volume24h": 4364793
   },
   {
    "title": "Knicks vs. Wizards",
@@ -3818,7 +3818,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 3007009
+   "volume24h": 3006096
   },
   {
    "title": "Cincinnati vs. Alabama",
@@ -3828,7 +3828,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 2230664
+   "volume24h": 2228035
   },
   {
    "title": "Magic vs. Nets",
@@ -3838,7 +3838,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 1581045
+   "volume24h": 1580315
   },
   {
    "title": "Fed Decision in January?",
@@ -3852,7 +3852,7 @@
      "pct": 16
     }
    ],
-   "volume24h": 1368680
+   "volume24h": 1380216
   },
   {
    "title": "Jazz vs. Celtics",
@@ -3866,7 +3866,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1352086
+   "volume24h": 1351719
   },
   {
    "title": "UConn vs. Florida Atlantic",
@@ -3876,17 +3876,21 @@
      "pct": 50
     }
    ],
-   "volume24h": 1317419
+   "volume24h": 1312889
   },
   {
-   "title": "Bulls vs. Spurs",
+   "title": "Which characters will appear in Avengers: Doomsday?",
    "outcomes": [
     {
-     "label": "Nicolas Claxton: Rebounds O/U 3.5",
-     "pct": 90
+     "label": "Robert Downey Jr. as Iron Man",
+     "pct": 100
+    },
+    {
+     "label": "Mark Ruffalo as Hulk",
+     "pct": 100
     }
    ],
-   "volume24h": 1128595
+   "volume24h": 1114633
   }
  ],
  "kalshi": [
@@ -3916,7 +3920,7 @@
      "pct": 80
     }
    ],
-   "volume24h": 7634
+   "volume24h": 7581
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3961,20 +3965,6 @@
    "volume24h": 2831
   },
   {
-   "title": "Will the RSA-2048 challenge number be factored?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 70
-    },
-    {
-     "label": "Before 2032",
-     "pct": 61
-    }
-   ],
-   "volume24h": 1765
-  },
-  {
    "title": "Next James Bond film: Artist performing the James Bond Theme",
    "outcomes": [
     {
@@ -4001,19 +3991,26 @@
     }
    ],
    "volume24h": 1275
+  },
+  {
+   "title": "Will the RSA-2048 challenge number be factored?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 70
+    },
+    {
+     "label": "Before 2032",
+     "pct": 61
+    }
+   ],
+   "volume24h": 1198
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-19T06:50:53.292Z",
+  "generatedAt": "2026-12-19T07:50:56.354Z",
   "hours": [
-   {
-    "t": "2026-12-18T22:00:00-08:00",
-    "temp": 47,
-    "pop": 45,
-    "text": "Chance Light Rain",
-    "wind": "7 mph SE"
-   },
    {
     "t": "2026-12-18T23:00:00-08:00",
     "temp": 46,
@@ -4132,19 +4129,26 @@
     "pop": 35,
     "text": "Chance Light Rain",
     "wind": "3 mph ENE"
+   },
+   {
+    "t": "2026-12-19T16:00:00-08:00",
+    "temp": 45,
+    "pop": 25,
+    "text": "Chance Light Rain",
+    "wind": "3 mph E"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-18T22:00:00-08:00",
+    "start": "2026-12-18T23:00:00-08:00",
     "end": "2026-12-19T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
     "pop": 75,
-    "wind": "3 to 7 mph SE",
+    "wind": "6 mph SE",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy. Low around 42, with temperatures rising to around 44 overnight. Southeast wind 3 to 7 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain. Cloudy. Low around 42, with temperatures rising to around 44 overnight. Southeast wind around 6 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Saturday",
