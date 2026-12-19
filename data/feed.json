@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T13:50:54.485Z",
+ "generatedAt": "2026-12-19T14:50:54.904Z",
  "sports": [
   {
    "league": "NFL",
@@ -48,7 +48,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+526"
+       "close": "+528"
       }
      }
     },
@@ -78,25 +78,25 @@
       "score": "0",
       "record": "11-2"
      },
-     "line": "BUF -3.5",
-     "total": 55.5,
+     "line": "BUF -3",
+     "total": 56.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
-      "close": -3.5
+      "close": -3
      },
      "totalMove": {
       "open": 51.5,
-      "close": 55.5
+      "close": 56.5
      },
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+152"
+       "close": "+144"
       },
       "home": {
        "open": "-185",
-       "close": "-181"
+       "close": "-171"
       }
      }
     },
@@ -365,7 +365,7 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+246"
+       "close": "+245"
       },
       "home": {
        "open": "-205",
@@ -509,11 +509,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+171"
+       "close": "+170"
       },
       "home": {
        "open": "-155",
-       "close": "-205"
+       "close": "-203"
       }
      }
     },
@@ -749,7 +749,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+443"
+       "close": "+442"
       },
       "home": {
        "open": "-142",
@@ -1458,12 +1458,12 @@
       "score": "0",
       "record": "10-2"
      },
-     "line": "TENN -4",
+     "line": "TENN -3.5",
      "total": 36.5,
      "book": "DraftKings",
      "spread": {
       "open": -6,
-      "close": -4
+      "close": -3.5
      },
      "totalMove": {
       "open": 37.5,
@@ -2631,12 +2631,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "WYO -1.5",
+     "line": "WYO -2.5",
      "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
-      "close": 1.5
+      "close": 2.5
      },
      "totalMove": {
       "open": 45.5,
@@ -2645,11 +2645,11 @@
      "ml": {
       "away": {
        "open": "-148",
-       "close": "-125"
+       "close": "-130"
       },
       "home": {
        "open": "+124",
-       "close": "+105"
+       "close": "+110"
       }
      }
     },
@@ -2741,11 +2741,11 @@
      "ml": {
       "away": {
        "open": "-110",
-       "close": "+114"
+       "close": "+120"
       },
       "home": {
        "open": "-110",
-       "close": "-135"
+       "close": "-142"
       }
      }
     },
@@ -3797,46 +3797,46 @@
  ],
  "polymarket": [
   {
-   "title": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
-   "outcomes": [
-    {
-     "label": "Map Handicap: HOTU (-1.5) vs B8 (+1.5)",
-     "pct": 51
-    },
-    {
-     "label": "Map 2 Winner",
-     "pct": 49
-    }
-   ],
-   "volume24h": 1275480
-  },
-  {
-   "title": "Fed Decision in January?",
-   "outcomes": [
-    {
-     "label": "25 bps increase",
-     "pct": 83
-    },
-    {
-     "label": "No change",
-     "pct": 16
-    }
-   ],
-   "volume24h": 1234770
-  },
-  {
    "title": "Brentford FC vs. Newcastle United FC - More Markets",
    "outcomes": [
     {
-     "label": "O/U 0.5",
+     "label": "Newcastle United FC (-1.5)",
      "pct": 100
     },
     {
-     "label": "O/U 1.5",
+     "label": "Newcastle United FC (-2.5)",
      "pct": 100
     }
    ],
-   "volume24h": 1128252
+   "volume24h": 2163241
+  },
+  {
+   "title": "Counter-Strike: B8 vs HOTU (BO3) - DraculaN Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 2 Winner",
+     "pct": 100
+    },
+    {
+     "label": "O/U 2.5 Games",
+     "pct": 100
+    }
+   ],
+   "volume24h": 1950166
+  },
+  {
+   "title": "Brentford FC vs. Newcastle United FC",
+   "outcomes": [
+    {
+     "label": "Newcastle United FC",
+     "pct": 100
+    },
+    {
+     "label": "Brentford FC",
+     "pct": 0
+    }
+   ],
+   "volume24h": 1078534
   },
   {
    "title": "Which characters will appear in Avengers: Doomsday?",
@@ -3850,7 +3850,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1085539
+   "volume24h": 1063563
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3864,21 +3864,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 1016626
-  },
-  {
-   "title": "Brentford FC vs. Newcastle United FC",
-   "outcomes": [
-    {
-     "label": "Newcastle United FC",
-     "pct": 100
-    },
-    {
-     "label": "Draw (Brentford FC vs. Newcastle United FC)",
-     "pct": 1
-    }
-   ],
-   "volume24h": 886085
+   "volume24h": 1012820
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3892,21 +3878,35 @@
      "pct": 9
     }
    ],
-   "volume24h": 740074
+   "volume24h": 989904
   },
   {
-   "title": "Republican Presidential Nominee 2028",
+   "title": "Fed Decision in January?",
    "outcomes": [
     {
-     "label": "Robert F. Kennedy Jr.",
-     "pct": 49
+     "label": "25 bps increase",
+     "pct": 83
     },
     {
-     "label": "J.D. Vance",
-     "pct": 33
+     "label": "No change",
+     "pct": 16
     }
    ],
-   "volume24h": 689738
+   "volume24h": 964289
+  },
+  {
+   "title": "Sevilla FC vs. Real Racing Club - More Markets",
+   "outcomes": [
+    {
+     "label": "O/U 0.5",
+     "pct": 100
+    },
+    {
+     "label": "O/U 1.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 754680
   }
  ],
  "kalshi": [
@@ -3936,7 +3936,7 @@
      "pct": 80
     }
    ],
-   "volume24h": 7241
+   "volume24h": 7252
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3950,7 +3950,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 7239
+   "volume24h": 7242
   },
   {
    "title": "Who will be named as Xi Jinping's successor?",
@@ -3975,10 +3975,10 @@
     },
     {
      "label": "Zendaya",
-     "pct": 19
+     "pct": 18
     }
    ],
-   "volume24h": 2346
+   "volume24h": 2386
   },
   {
    "title": "Which country will be the next to send humans to the Moon?",
@@ -4025,15 +4025,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-19T13:50:56.002Z",
+  "generatedAt": "2026-12-19T14:50:56.407Z",
   "hours": [
-   {
-    "t": "2026-12-19T05:00:00-08:00",
-    "temp": 44,
-    "pop": 75,
-    "text": "Light Rain",
-    "wind": "3 mph SSE"
-   },
    {
     "t": "2026-12-19T06:00:00-08:00",
     "temp": 44,
@@ -4152,22 +4145,18 @@
     "pop": 29,
     "text": "Chance Light Rain",
     "wind": "2 mph NE"
+   },
+   {
+    "t": "2026-12-19T23:00:00-08:00",
+    "temp": 42,
+    "pop": 37,
+    "text": "Chance Light Rain",
+    "wind": "2 mph NNE"
    }
   ],
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-19T05:00:00-08:00",
-    "end": "2026-12-19T06:00:00-08:00",
-    "isDay": false,
-    "temp": 42,
-    "pop": 75,
-    "wind": "3 mph SSE",
-    "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy. Low around 42, with temperatures rising to around 44 overnight. South southeast wind around 3 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
-   },
-   {
-    "name": "Saturday",
+    "name": "Today",
     "start": "2026-12-19T06:00:00-08:00",
     "end": "2026-12-19T18:00:00-08:00",
     "isDay": true,
@@ -4178,7 +4167,7 @@
     "detail": "Rain likely. Cloudy, with a high near 45. East southeast wind around 5 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
-    "name": "Saturday Night",
+    "name": "Tonight",
     "start": "2026-12-19T18:00:00-08:00",
     "end": "2026-12-20T06:00:00-08:00",
     "isDay": false,
@@ -4219,7 +4208,7 @@
     "pop": 18,
     "wind": "0 to 6 mph S",
     "short": "Slight Chance Rain And Snow",
-    "detail": "A slight chance of rain and snow before 4pm. Partly sunny, with a high near 40. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "A slight chance of rain and snow before 4pm. Partly sunny, with a high near 40. South wind 0 to 6 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Monday Night",
@@ -4242,6 +4231,17 @@
     "wind": "2 mph SE",
     "short": "Mostly Sunny then Slight Chance Light Snow",
     "detail": "A slight chance of snow after 4pm. Mostly sunny, with a high near 38."
+   },
+   {
+    "name": "Tuesday Night",
+    "start": "2026-12-22T18:00:00-08:00",
+    "end": "2026-12-23T06:00:00-08:00",
+    "isDay": false,
+    "temp": 32,
+    "pop": 15,
+    "wind": "2 mph ESE",
+    "short": "Slight Chance Light Snow then Slight Chance Light Rain",
+    "detail": "A slight chance of snow before 7pm, then a slight chance of rain. Mostly cloudy, with a low around 32."
    }
   ]
  }
