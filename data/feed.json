@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T08:50:48.540Z",
+ "generatedAt": "2026-12-19T09:50:43.475Z",
  "sports": [
   {
    "league": "NFL",
@@ -31,7 +31,7 @@
       "record": "4-9"
      },
      "line": "SEA -11.5",
-     "total": 38.5,
+     "total": 39.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -39,7 +39,7 @@
      },
      "totalMove": {
       "open": 43.5,
-      "close": 38.5
+      "close": 39.5
      },
      "ml": {
       "away": {
@@ -48,7 +48,7 @@
       },
       "home": {
        "open": "-115",
-       "close": "+517"
+       "close": "+516"
       }
      }
     },
@@ -79,7 +79,7 @@
       "record": "11-2"
      },
      "line": "BUF -3",
-     "total": 56.5,
+     "total": 55.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
@@ -87,7 +87,7 @@
      },
      "totalMove": {
       "open": 51.5,
-      "close": 56.5
+      "close": 55.5
      },
      "ml": {
       "away": {
@@ -461,11 +461,11 @@
      "ml": {
       "away": {
        "open": "-142",
-       "close": "-189"
+       "close": "-186"
       },
       "home": {
        "open": "+120",
-       "close": "+158"
+       "close": "+156"
       }
      }
     },
@@ -605,11 +605,11 @@
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-305"
+       "close": "-306"
       },
       "home": {
        "open": "+180",
-       "close": "+248"
+       "close": "+249"
       }
      }
     },
@@ -749,11 +749,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+442"
+       "close": "+443"
       },
       "home": {
        "open": "-142",
-       "close": "-593"
+       "close": "-594"
       }
      }
     }
@@ -2000,11 +2000,11 @@
      "ml": {
       "away": {
        "open": "+575",
-       "close": "+600"
+       "close": "+625"
       },
       "home": {
        "open": "-850",
-       "close": "-900"
+       "close": "-950"
       }
      }
     },
@@ -3804,7 +3804,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 4361459
+   "volume24h": 4360691
   },
   {
    "title": "Knicks vs. Wizards",
@@ -3818,17 +3818,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 3005059
-  },
-  {
-   "title": "Cincinnati vs. Alabama",
-   "outcomes": [
-    {
-     "label": "3Q Moneyline",
-     "pct": 50
-    }
-   ],
-   "volume24h": 2225230
+   "volume24h": 3004704
   },
   {
    "title": "Magic vs. Nets",
@@ -3838,7 +3828,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 1579861
+   "volume24h": 1579195
   },
   {
    "title": "Jazz vs. Celtics",
@@ -3852,7 +3842,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1347976
+   "volume24h": 1345449
   },
   {
    "title": "Fed Decision in January?",
@@ -3866,17 +3856,7 @@
      "pct": 16
     }
    ],
-   "volume24h": 1318431
-  },
-  {
-   "title": "UConn vs. Florida Atlantic",
-   "outcomes": [
-    {
-     "label": "3Q Moneyline",
-     "pct": 50
-    }
-   ],
-   "volume24h": 1268156
+   "volume24h": 1317969
   },
   {
    "title": "Which characters will appear in Avengers: Doomsday?",
@@ -3890,7 +3870,31 @@
      "pct": 100
     }
    ],
-   "volume24h": 1119017
+   "volume24h": 1122078
+  },
+  {
+   "title": "Suns vs. Bucks",
+   "outcomes": [
+    {
+     "label": "Ryan Rollins: Rebounds O/U 1.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 1103888
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 22
+    },
+    {
+     "label": "↑ 55,000",
+     "pct": 18
+    }
+   ],
+   "volume24h": 936769
   }
  ],
  "kalshi": [
@@ -3906,7 +3910,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 26024
+   "volume24h": 26199
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -4009,15 +4013,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-19T08:50:50.025Z",
+  "generatedAt": "2026-12-19T09:50:45.105Z",
   "hours": [
-   {
-    "t": "2026-12-19T00:00:00-08:00",
-    "temp": 46,
-    "pop": 45,
-    "text": "Chance Light Rain",
-    "wind": "6 mph S"
-   },
    {
     "t": "2026-12-19T01:00:00-08:00",
     "temp": 45,
@@ -4136,19 +4133,26 @@
     "pop": 17,
     "text": "Slight Chance Light Rain",
     "wind": "3 mph E"
+   },
+   {
+    "t": "2026-12-19T18:00:00-08:00",
+    "temp": 43,
+    "pop": 14,
+    "text": "Cloudy",
+    "wind": "3 mph SE"
    }
   ],
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-19T00:00:00-08:00",
+    "name": "Tonight",
+    "start": "2026-12-18T22:00:00-08:00",
     "end": "2026-12-19T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
     "pop": 75,
-    "wind": "6 mph SE",
+    "wind": "3 to 7 mph SE",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy. Low around 42, with temperatures rising to around 44 overnight. Southeast wind around 6 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain. Cloudy. Low around 42, with temperatures rising to around 44 overnight. Southeast wind 3 to 7 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Saturday",
