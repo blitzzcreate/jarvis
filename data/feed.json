@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T14:50:46.456Z",
+ "generatedAt": "2026-12-20T15:50:43.565Z",
  "sports": [
   {
    "league": "NFL",
@@ -48,7 +48,7 @@
       },
       "home": {
        "open": "-575",
-       "close": "-990"
+       "close": "-1020"
       }
      }
     },
@@ -92,11 +92,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "+102"
+       "close": "+106"
       },
       "home": {
        "open": "+105",
-       "close": "-120"
+       "close": "-125"
       }
      }
     },
@@ -126,12 +126,12 @@
       "score": "0",
       "record": "7-5-1"
      },
-     "line": "NYG -3",
+     "line": "NYG -2.5",
      "total": 41.5,
      "book": "DraftKings",
      "spread": {
       "open": -4.5,
-      "close": -3
+      "close": -2.5
      },
      "totalMove": {
       "open": 40.5,
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+127"
+       "close": "+124"
       },
       "home": {
        "open": "-225",
-       "close": "-150"
+       "close": "-147"
       }
      }
     },
@@ -188,11 +188,11 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "+120"
+       "close": "+121"
       },
       "home": {
        "open": "+114",
-       "close": "-142"
+       "close": "-144"
       }
      }
     },
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+262"
+       "close": "+267"
       },
       "home": {
        "open": "-205",
-       "close": "-324"
+       "close": "-332"
       }
      }
     },
@@ -284,11 +284,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+223"
+       "close": "+237"
       },
       "home": {
        "open": "-185",
-       "close": "-272"
+       "close": "-291"
       }
      }
     },
@@ -319,7 +319,7 @@
       "record": "7-6"
      },
      "line": "CIN -3",
-     "total": 55.5,
+     "total": 56.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -327,16 +327,16 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 55.5
+      "close": 56.5
      },
      "ml": {
       "away": {
        "open": "-142",
-       "close": "-173"
+       "close": "-167"
       },
       "home": {
        "open": "+120",
-       "close": "+146"
+       "close": "+141"
       }
      }
     },
@@ -380,11 +380,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+173"
+       "close": "+171"
       },
       "home": {
        "open": "-155",
-       "close": "-207"
+       "close": "-205"
       }
      }
     },
@@ -415,7 +415,7 @@
       "record": "4-9"
      },
      "line": "NYJ -4.5",
-     "total": 43.5,
+     "total": 42.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -423,16 +423,16 @@
      },
      "totalMove": {
       "open": 41.5,
-      "close": 43.5
+      "close": 42.5
      },
      "ml": {
       "away": {
        "open": "-120",
-       "close": "-232"
+       "close": "-234"
       },
       "home": {
        "open": "+100",
-       "close": "+192"
+       "close": "+194"
       }
      }
     },
@@ -463,7 +463,7 @@
       "record": "5-8"
      },
      "line": "DEN -6.5",
-     "total": 45.5,
+     "total": 44.5,
      "book": "DraftKings",
      "spread": {
       "open": 4.5,
@@ -471,16 +471,16 @@
      },
      "totalMove": {
       "open": 41.5,
-      "close": 45.5
+      "close": 44.5
      },
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-292"
+       "close": "-294"
       },
       "home": {
        "open": "+180",
-       "close": "+238"
+       "close": "+240"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+180"
+       "close": "+181"
       },
       "home": {
        "open": "-238",
-       "close": "-216"
+       "close": "-217"
       }
      }
     },
@@ -558,12 +558,12 @@
       "score": "0",
       "record": "10-3"
      },
-     "line": "MIN -4.5",
+     "line": "MIN -3.5",
      "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
-      "close": -4.5
+      "close": -3.5
      },
      "totalMove": {
       "open": 46.5,
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "+163"
+       "close": "+157"
       },
       "home": {
        "open": "+105",
-       "close": "-195"
+       "close": "-188"
       }
      }
     },
@@ -706,7 +706,7 @@
       "record": "9-4"
      },
      "line": "KC -10.5",
-     "total": 37.5,
+     "total": 36.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -714,16 +714,16 @@
      },
      "totalMove": {
       "open": 45.5,
-      "close": 37.5
+      "close": 36.5
      },
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+446"
+       "close": "+435"
       },
       "home": {
        "open": "-142",
-       "close": "-600"
+       "close": "-582"
       }
      }
     }
@@ -873,7 +873,7 @@
      "id": "401891811",
      "date": "2026-12-20T13:00Z",
      "state": "in",
-     "detail": "1:09 - 2nd",
+     "detail": "0:27 - 3rd",
      "tv": "ESPN+, NHL Net",
      "away": {
       "id": "14",
@@ -882,7 +882,7 @@
       "short": "Senators",
       "loc": "Ottawa",
       "rank": null,
-      "score": "3",
+      "score": "5",
       "record": "22-10-5"
      },
      "home": {
@@ -892,7 +892,7 @@
       "short": "Blackhawks",
       "loc": "Chicago",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "13-20-2"
      },
      "line": "",
@@ -976,7 +976,7 @@
       "score": "0",
       "record": "12-18-5"
      },
-     "line": "TB -122",
+     "line": "TB -115",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -990,11 +990,11 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "-122"
+       "close": "-115"
       },
       "home": {
        "open": "+114",
-       "close": "+102"
+       "close": "-105"
       }
      }
     },
@@ -2346,12 +2346,12 @@
       "score": "0",
       "record": "9-3"
      },
-     "line": "AF -9.5",
+     "line": "AF -10",
      "total": 54.5,
      "book": "DraftKings",
      "spread": {
       "open": -7.5,
-      "close": -9.5
+      "close": -10
      },
      "totalMove": {
       "open": 53.5,
@@ -3663,35 +3663,35 @@
      "pct": 51
     }
    ],
-   "volume24h": 2399124
+   "volume24h": 2394805
   },
   {
    "title": "Sunderland AFC vs. Crystal Palace FC",
    "outcomes": [
     {
      "label": "Crystal Palace FC",
-     "pct": 84
+     "pct": 85
     },
     {
      "label": "Draw (Sunderland AFC vs. Crystal Palace FC)",
-     "pct": 13
+     "pct": 14
     }
    ],
-   "volume24h": 1237100
+   "volume24h": 1484358
   },
   {
-   "title": "Dolphins vs. Packers",
+   "title": "Torino FC vs. Cagliari Calcio - More Markets",
    "outcomes": [
     {
-     "label": "Packers O/U 10.5",
-     "pct": 97
+     "label": "O/U 0.5",
+     "pct": 100
     },
     {
-     "label": "O/U 24.5",
-     "pct": 95
+     "label": "1st Half O/U 0.5",
+     "pct": 100
     }
    ],
-   "volume24h": 796910
+   "volume24h": 1296224
   },
   {
    "title": "Venezia FC vs. AC Monza - More Markets",
@@ -3705,21 +3705,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 775907
+   "volume24h": 1292686
   },
   {
-   "title": "EPL: 2027 Champion",
+   "title": "Dolphins vs. Packers",
    "outcomes": [
     {
-     "label": "Arsenal",
-     "pct": 76
+     "label": "Packers O/U 10.5",
+     "pct": 97
     },
     {
-     "label": "Team A",
-     "pct": 50
+     "label": "O/U 24.5",
+     "pct": 96
     }
    ],
-   "volume24h": 659532
+   "volume24h": 1210545
+  },
+  {
+   "title": "Counter-Strike: Inner Circle Esports vs B8 (BO3) - DraculaN Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 1 Winner",
+     "pct": 100
+    },
+    {
+     "label": "Match Winner",
+     "pct": 64
+    }
+   ],
+   "volume24h": 984857
   },
   {
    "title": "Bitcoin above ___ on December 20?",
@@ -3733,35 +3747,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 637001
+   "volume24h": 695566
   },
   {
-   "title": "Which AI companies default before 2028?",
+   "title": "Brighton & Hove Albion FC vs. Ipswich Town FC",
    "outcomes": [
     {
-     "label": "Nscale",
-     "pct": 27
-    },
-    {
-     "label": "Applied Digital",
-     "pct": 23
-    }
-   ],
-   "volume24h": 562528
-  },
-  {
-   "title": "Counter-Strike: NAVI Junior vs QUAZAR (BO3) - European Pro League Playoffs",
-   "outcomes": [
-    {
-     "label": "Match Winner",
+     "label": "Brighton & Hove Albion FC",
      "pct": 100
     },
     {
-     "label": "O/U 2.5 Games",
-     "pct": 100
+     "label": "Draw (Brighton & Hove Albion FC vs. Ipswich Town FC)",
+     "pct": 0
     }
    ],
-   "volume24h": 562049
+   "volume24h": 675944
   }
  ],
  "kalshi": [
@@ -3769,15 +3769,15 @@
    "title": "When will Birch and Swinnerton-Dyer be resolved?",
    "outcomes": [
     {
-     "label": "Before 2028",
-     "pct": 96
+     "label": "Before 2030",
+     "pct": 99
     },
     {
-     "label": "Before 2031",
-     "pct": 93
+     "label": "Before 2028",
+     "pct": 96
     }
    ],
-   "volume24h": 17214
+   "volume24h": 17420
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3791,7 +3791,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 12024
+   "volume24h": 12055
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3805,7 +3805,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 6650
+   "volume24h": 6648
   },
   {
    "title": "When will all Millennium Prize Problems be solved?",
@@ -3833,7 +3833,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 2942
+   "volume24h": 2807
   },
   {
    "title": "Will the Collatz conjecture be resolved?",
@@ -3880,15 +3880,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-20T14:50:47.877Z",
+  "generatedAt": "2026-12-20T15:50:45.032Z",
   "hours": [
-   {
-    "t": "2026-12-20T06:00:00-08:00",
-    "temp": 40,
-    "pop": 9,
-    "text": "Cloudy",
-    "wind": "5 mph NNE"
-   },
    {
     "t": "2026-12-20T07:00:00-08:00",
     "temp": 40,
@@ -4007,6 +4000,13 @@
     "pop": 30,
     "text": "Chance Rain And Snow",
     "wind": "8 mph WNW"
+   },
+   {
+    "t": "2026-12-21T00:00:00-08:00",
+    "temp": 39,
+    "pop": 25,
+    "text": "Chance Rain And Snow",
+    "wind": "8 mph SW"
    }
   ],
   "periods": [
