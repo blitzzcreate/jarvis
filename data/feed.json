@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:50:47.120Z",
+ "generatedAt": "2026-12-20T13:50:51.883Z",
  "sports": [
   {
    "league": "NFL",
@@ -78,12 +78,12 @@
       "score": "0",
       "record": "2-11"
      },
-     "line": "IND -1.5",
+     "line": "TEN -1.5",
      "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
-      "close": 1.5
+      "close": -1.5
      },
      "totalMove": {
       "open": 47.5,
@@ -92,11 +92,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-107"
+       "close": "-104"
       },
       "home": {
        "open": "+105",
-       "close": "-110"
+       "close": "-113"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+126"
+       "close": "+127"
       },
       "home": {
        "open": "-225",
-       "close": "-149"
+       "close": "-150"
       }
      }
     },
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+263"
+       "close": "+262"
       },
       "home": {
        "open": "-205",
-       "close": "-326"
+       "close": "-324"
       }
      }
     },
@@ -288,7 +288,7 @@
       },
       "home": {
        "open": "-185",
-       "close": "-251"
+       "close": "-252"
       }
      }
     },
@@ -318,12 +318,12 @@
       "score": "0",
       "record": "7-6"
      },
-     "line": "CIN -3",
+     "line": "CIN -3.5",
      "total": 55.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
-      "close": 3
+      "close": 3.5
      },
      "totalMove": {
       "open": 47.5,
@@ -332,7 +332,7 @@
      "ml": {
       "away": {
        "open": "-142",
-       "close": "-174"
+       "close": "-175"
       },
       "home": {
        "open": "+120",
@@ -380,11 +380,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+167"
+       "close": "+169"
       },
       "home": {
        "open": "-155",
-       "close": "-200"
+       "close": "-202"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+181"
+       "close": "+180"
       },
       "home": {
        "open": "-238",
-       "close": "-217"
+       "close": "-216"
       }
      }
     },
@@ -559,7 +559,7 @@
       "record": "10-3"
      },
      "line": "MIN -4.5",
-     "total": 44.5,
+     "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -567,16 +567,16 @@
      },
      "totalMove": {
       "open": 46.5,
-      "close": 44.5
+      "close": 45.5
      },
      "ml": {
       "away": {
        "open": "-125",
-       "close": "+168"
+       "close": "+165"
       },
       "home": {
        "open": "+105",
-       "close": "-201"
+       "close": "-197"
       }
      }
     },
@@ -719,11 +719,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+445"
+       "close": "+446"
       },
       "home": {
        "open": "-142",
-       "close": "-598"
+       "close": "-600"
       }
      }
     }
@@ -872,10 +872,20 @@
     {
      "id": "401891811",
      "date": "2026-12-20T13:00Z",
-     "state": "pre",
-     "detail": "12/20 - 8:00 AM EST",
+     "state": "in",
+     "detail": "3:54 - 1st",
      "tv": "ESPN+, NHL Net",
      "away": {
+      "id": "14",
+      "abbr": "OTT",
+      "name": "Ottawa Senators",
+      "short": "Senators",
+      "loc": "Ottawa",
+      "rank": null,
+      "score": "2",
+      "record": "22-10-5"
+     },
+     "home": {
       "id": "4",
       "abbr": "CHI",
       "name": "Chicago Blackhawks",
@@ -885,37 +895,12 @@
       "score": "0",
       "record": "13-20-2"
      },
-     "home": {
-      "id": "14",
-      "abbr": "OTT",
-      "name": "Ottawa Senators",
-      "short": "Senators",
-      "loc": "Ottawa",
-      "rank": null,
-      "score": "0",
-      "record": "22-10-5"
-     },
-     "line": "OTT -305",
-     "total": 5.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -1.5,
-      "close": -1.5
-     },
-     "totalMove": {
-      "open": 5.5,
-      "close": 5.5
-     },
-     "ml": {
-      "away": {
-       "open": "+205",
-       "close": "+245"
-      },
-      "home": {
-       "open": "-250",
-       "close": "-305"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401892970",
@@ -1135,7 +1120,7 @@
       "score": "0",
       "record": "27-9-0"
      },
-     "line": "NJ -155",
+     "line": "NJ -162",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -1149,11 +1134,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+130"
+       "close": "+136"
       },
       "home": {
        "open": "-155",
-       "close": "-155"
+       "close": "-162"
       }
      }
     },
@@ -1332,12 +1317,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "WASH -9.5",
+     "line": "WASH -8.5",
      "total": 49.5,
      "book": "DraftKings",
      "spread": {
       "open": -4.5,
-      "close": -9.5
+      "close": -8.5
      },
      "totalMove": {
       "open": 49.5,
@@ -1778,11 +1763,11 @@
      "ml": {
       "away": {
        "open": "+300",
-       "close": "+300"
+       "close": "+310"
       },
       "home": {
        "open": "-380",
-       "close": "-380"
+       "close": "-395"
       }
      }
     },
@@ -2231,11 +2216,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "-148"
+       "close": "-142"
       },
       "home": {
        "open": "-125",
-       "close": "+124"
+       "close": "+120"
       }
      }
     },
@@ -3678,35 +3663,35 @@
      "pct": 51
     }
    ],
-   "volume24h": 2402291
+   "volume24h": 2400349
   },
   {
    "title": "ACF Fiorentina vs. Bologna FC 1909 - More Markets",
    "outcomes": [
     {
+     "label": "Bologna FC 1909 (-1.5)",
+     "pct": 100
+    },
+    {
      "label": "O/U 0.5",
      "pct": 100
-    },
-    {
-     "label": "1st Half O/U 0.5",
-     "pct": 100
     }
    ],
-   "volume24h": 743199
+   "volume24h": 1229946
   },
   {
-   "title": "Dota 2: Inner Circle vs Yellow Submarine (BO3) - EPL Masters Group B",
+   "title": "ACF Fiorentina vs. Bologna FC 1909",
    "outcomes": [
     {
-     "label": "Game 2 Winner",
+     "label": "Bologna FC 1909",
      "pct": 100
     },
     {
-     "label": "Match Winner",
-     "pct": 100
+     "label": "ACF Fiorentina",
+     "pct": 0
     }
    ],
-   "volume24h": 735111
+   "volume24h": 1088979
   },
   {
    "title": "EPL: 2027 Champion",
@@ -3720,21 +3705,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 656754
-  },
-  {
-   "title": "Which AI companies default before 2028?",
-   "outcomes": [
-    {
-     "label": "Nscale",
-     "pct": 26
-    },
-    {
-     "label": "Applied Digital",
-     "pct": 23
-    }
-   ],
-   "volume24h": 647690
+   "volume24h": 658100
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3748,31 +3719,49 @@
      "pct": 9
     }
    ],
-   "volume24h": 609499
+   "volume24h": 610575
   },
   {
-   "title": "ACF Fiorentina vs. Bologna FC 1909",
+   "title": "Which AI companies default before 2028?",
    "outcomes": [
     {
-     "label": "ACF Fiorentina",
-     "pct": 66
+     "label": "Nscale",
+     "pct": 28
     },
     {
-     "label": "Draw (ACF Fiorentina vs. Bologna FC 1909)",
-     "pct": 25
+     "label": "Applied Digital",
+     "pct": 23
     }
    ],
-   "volume24h": 549657
+   "volume24h": 608021
   },
   {
-   "title": "Will the U.S. invade Iran before 2027?",
+   "title": "NBA: 2027 Champion",
    "outcomes": [
     {
-     "label": "Yes",
-     "pct": 1
+     "label": "San Antonio Spurs",
+     "pct": 26
+    },
+    {
+     "label": "Boston Celtics",
+     "pct": 13
     }
    ],
-   "volume24h": 498896
+   "volume24h": 502263
+  },
+  {
+   "title": "Bitcoin above ___ on December 20?",
+   "outcomes": [
+    {
+     "label": "38,000",
+     "pct": 100
+    },
+    {
+     "label": "40,000",
+     "pct": 100
+    }
+   ],
+   "volume24h": 500540
   }
  ],
  "kalshi": [
@@ -3788,7 +3777,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 12034
+   "volume24h": 12024
   },
   {
    "title": "When will Birch and Swinnerton-Dyer be resolved?",
@@ -3858,7 +3847,7 @@
      "pct": 67
     }
    ],
-   "volume24h": 2298
+   "volume24h": 2263
   },
   {
    "title": "When will the Hodge Conjecture be resolved?",
@@ -3886,20 +3875,13 @@
      "pct": 7
     }
    ],
-   "volume24h": 1725
+   "volume24h": 1721
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-20T12:50:48.636Z",
+  "generatedAt": "2026-12-20T13:50:53.350Z",
   "hours": [
-   {
-    "t": "2026-12-20T04:00:00-08:00",
-    "temp": 40,
-    "pop": 5,
-    "text": "Cloudy",
-    "wind": "3 mph NE"
-   },
    {
     "t": "2026-12-20T05:00:00-08:00",
     "temp": 40,
@@ -4018,19 +4000,26 @@
     "pop": 61,
     "text": "Rain And Snow Likely",
     "wind": "12 mph NNW"
+   },
+   {
+    "t": "2026-12-20T22:00:00-08:00",
+    "temp": 39,
+    "pop": 39,
+    "text": "Chance Rain And Snow",
+    "wind": "9 mph NW"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-20T04:00:00-08:00",
+    "start": "2026-12-20T05:00:00-08:00",
     "end": "2026-12-20T06:00:00-08:00",
     "isDay": false,
     "temp": 38,
     "pop": 7,
-    "wind": "3 mph NE",
+    "wind": "3 mph NNE",
     "short": "Cloudy",
-    "detail": "Cloudy. Low around 38, with temperatures rising to around 40 overnight. Northeast wind around 3 mph. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Cloudy. Low around 38, with temperatures rising to around 40 overnight. North northeast wind around 3 mph. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Sunday",
