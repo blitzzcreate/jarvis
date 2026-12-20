@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T07:51:02.305Z",
+ "generatedAt": "2026-12-20T08:50:54.335Z",
  "sports": [
   {
    "league": "NFL",
@@ -79,7 +79,7 @@
       "record": "2-11"
      },
      "line": "IND -1.5",
-     "total": 47.5,
+     "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -87,7 +87,7 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 47.5
+      "close": 46.5
      },
      "ml": {
       "away": {
@@ -144,7 +144,7 @@
       },
       "home": {
        "open": "-225",
-       "close": "-147"
+       "close": "-146"
       }
      }
     },
@@ -175,7 +175,7 @@
       "record": "8-5"
      },
      "line": "PIT -2.5",
-     "total": 40.5,
+     "total": 39.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -183,7 +183,7 @@
      },
      "totalMove": {
       "open": 45.5,
-      "close": 40.5
+      "close": 39.5
      },
      "ml": {
       "away": {
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+261"
+       "close": "+268"
       },
       "home": {
        "open": "-205",
-       "close": "-322"
+       "close": "-332"
       }
      }
     },
@@ -271,7 +271,7 @@
       "record": "6-6-1"
      },
      "line": "WSH -5.5",
-     "total": 42.5,
+     "total": 43.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
@@ -279,7 +279,7 @@
      },
      "totalMove": {
       "open": 46.5,
-      "close": 42.5
+      "close": 43.5
      },
      "ml": {
       "away": {
@@ -288,7 +288,7 @@
       },
       "home": {
        "open": "-185",
-       "close": "-250"
+       "close": "-249"
       }
      }
     },
@@ -3539,29 +3539,25 @@
    "title": "Texas Tech vs. Miami (FL)",
    "outcomes": [
     {
-     "label": "Spread -0.5",
-     "pct": 100
-    },
-    {
-     "label": "Spread -1.5",
-     "pct": 100
+     "label": "1Q Moneyline",
+     "pct": 51
     }
    ],
-   "volume24h": 2413277
+   "volume24h": 2402789
   },
   {
    "title": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
    "outcomes": [
     {
      "label": "O/U 2.5 Games",
-     "pct": 58
+     "pct": 50
     },
     {
      "label": "Map 2 Winner",
-     "pct": 57
+     "pct": 49
     }
    ],
-   "volume24h": 1167577
+   "volume24h": 1576858
   },
   {
    "title": "EPL: 2027 Champion",
@@ -3575,21 +3571,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 725316
-  },
-  {
-   "title": "Presidential Election Winner 2028",
-   "outcomes": [
-    {
-     "label": "Jon Ossoff",
-     "pct": 16
-    },
-    {
-     "label": "Marco Rubio",
-     "pct": 9
-    }
-   ],
-   "volume24h": 588840
+   "volume24h": 724942
   },
   {
    "title": "Which AI companies default before 2028?",
@@ -3603,7 +3585,21 @@
      "pct": 23
     }
    ],
-   "volume24h": 581165
+   "volume24h": 654355
+  },
+  {
+   "title": "Presidential Election Winner 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 16
+    },
+    {
+     "label": "Marco Rubio",
+     "pct": 9
+    }
+   ],
+   "volume24h": 595234
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3617,7 +3613,7 @@
      "pct": 15
     }
    ],
-   "volume24h": 552325
+   "volume24h": 536225
   },
   {
    "title": "NBA: 2027 Champion",
@@ -3631,7 +3627,7 @@
      "pct": 13
     }
    ],
-   "volume24h": 498376
+   "volume24h": 499366
   },
   {
    "title": "Will the U.S. invade Iran before 2027?",
@@ -3641,7 +3637,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 485429
+   "volume24h": 485574
   }
  ],
  "kalshi": [
@@ -3671,7 +3667,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 5658
+   "volume24h": 5918
   },
   {
    "title": "When will all Millennium Prize Problems be solved?",
@@ -3699,7 +3695,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 2861
+   "volume24h": 2860
   },
   {
    "title": "Will the Collatz conjecture be resolved?",
@@ -3727,7 +3723,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 1937
+   "volume24h": 1947
   },
   {
    "title": "When will Kalen DeBoer leave Alabama?",
@@ -3756,15 +3752,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-20T07:51:03.592Z",
+  "generatedAt": "2026-12-20T08:50:55.730Z",
   "hours": [
-   {
-    "t": "2026-12-19T23:00:00-08:00",
-    "temp": 42,
-    "pop": 12,
-    "text": "Mostly Cloudy",
-    "wind": "2 mph SE"
-   },
    {
     "t": "2026-12-20T00:00:00-08:00",
     "temp": 42,
@@ -3881,6 +3870,13 @@
     "t": "2026-12-20T16:00:00-08:00",
     "temp": 38,
     "pop": 97,
+    "text": "Rain And Snow",
+    "wind": "13 mph N"
+   },
+   {
+    "t": "2026-12-20T17:00:00-08:00",
+    "temp": 38,
+    "pop": 96,
     "text": "Rain And Snow",
     "wind": "13 mph N"
    }
