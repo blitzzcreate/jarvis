@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T06:50:46.991Z",
+ "generatedAt": "2026-12-20T07:51:02.305Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,7 +44,7 @@
      "ml": {
       "away": {
        "open": "+425",
-       "close": "+620"
+       "close": "+630"
       },
       "home": {
        "open": "-575",
@@ -79,7 +79,7 @@
       "record": "2-11"
      },
      "line": "IND -1.5",
-     "total": 48.5,
+     "total": 47.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -87,7 +87,7 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 48.5
+      "close": 47.5
      },
      "ml": {
       "away": {
@@ -271,7 +271,7 @@
       "record": "6-6-1"
      },
      "line": "WSH -5.5",
-     "total": 41.5,
+     "total": 42.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
@@ -279,16 +279,16 @@
      },
      "totalMove": {
       "open": 46.5,
-      "close": 41.5
+      "close": 42.5
      },
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+208"
+       "close": "+206"
       },
       "home": {
        "open": "-185",
-       "close": "-252"
+       "close": "-250"
       }
      }
     },
@@ -719,11 +719,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+444"
+       "close": "+445"
       },
       "home": {
        "open": "-142",
-       "close": "-596"
+       "close": "-597"
       }
      }
     }
@@ -1451,11 +1451,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-118"
+       "close": "-120"
       },
       "home": {
        "open": "+105",
-       "close": "-102"
+       "close": "+100"
       }
      }
     },
@@ -1643,11 +1643,11 @@
      "ml": {
       "away": {
        "open": "+300",
-       "close": "+320"
+       "close": "+300"
       },
       "home": {
        "open": "-380",
-       "close": "-410"
+       "close": "-380"
       }
      }
     },
@@ -1739,11 +1739,11 @@
      "ml": {
       "away": {
        "open": "-166",
-       "close": "-166"
+       "close": "-175"
       },
       "home": {
        "open": "+140",
-       "close": "+140"
+       "close": "+145"
       }
      }
     },
@@ -3547,21 +3547,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 2414814
+   "volume24h": 2413277
   },
   {
-   "title": "What price will Bitcoin hit in 2026?",
+   "title": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
    "outcomes": [
     {
-     "label": "↓ 40,000",
-     "pct": 23
+     "label": "O/U 2.5 Games",
+     "pct": 58
     },
     {
-     "label": "↑ 55,000",
-     "pct": 15
+     "label": "Map 2 Winner",
+     "pct": 57
     }
    ],
-   "volume24h": 822022
+   "volume24h": 1167577
   },
   {
    "title": "EPL: 2027 Champion",
@@ -3575,21 +3575,7 @@
      "pct": 50
     }
    ],
-   "volume24h": 726296
-  },
-  {
-   "title": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
-   "outcomes": [
-    {
-     "label": "Map 2 Winner",
-     "pct": 54
-    },
-    {
-     "label": "Match Winner",
-     "pct": 53
-    }
-   ],
-   "volume24h": 667013
+   "volume24h": 725316
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3603,21 +3589,49 @@
      "pct": 9
     }
    ],
-   "volume24h": 617907
+   "volume24h": 588840
   },
   {
    "title": "Which AI companies default before 2028?",
    "outcomes": [
     {
      "label": "Nscale",
-     "pct": 25
+     "pct": 28
     },
     {
      "label": "Applied Digital",
      "pct": 23
     }
    ],
-   "volume24h": 555885
+   "volume24h": 581165
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 23
+    },
+    {
+     "label": "↑ 55,000",
+     "pct": 15
+    }
+   ],
+   "volume24h": 552325
+  },
+  {
+   "title": "NBA: 2027 Champion",
+   "outcomes": [
+    {
+     "label": "San Antonio Spurs",
+     "pct": 26
+    },
+    {
+     "label": "Boston Celtics",
+     "pct": 13
+    }
+   ],
+   "volume24h": 498376
   },
   {
    "title": "Will the U.S. invade Iran before 2027?",
@@ -3627,21 +3641,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 488334
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 47,500",
-     "pct": 84
-    },
-    {
-     "label": "↓ 45,000",
-     "pct": 74
-    }
-   ],
-   "volume24h": 482706
+   "volume24h": 485429
   }
  ],
  "kalshi": [
@@ -3699,7 +3699,7 @@
      "pct": 18
     }
    ],
-   "volume24h": 2839
+   "volume24h": 2861
   },
   {
    "title": "Will the Collatz conjecture be resolved?",
@@ -3741,7 +3741,7 @@
      "pct": 7
     }
    ],
-   "volume24h": 1704
+   "volume24h": 1725
   },
   {
    "title": "Starship launches humans to Mars before 2030?",
@@ -3756,15 +3756,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-20T06:50:48.420Z",
+  "generatedAt": "2026-12-20T07:51:03.592Z",
   "hours": [
-   {
-    "t": "2026-12-19T22:00:00-08:00",
-    "temp": 42,
-    "pop": 10,
-    "text": "Cloudy",
-    "wind": "2 mph SSE"
-   },
    {
     "t": "2026-12-19T23:00:00-08:00",
     "temp": 42,
@@ -3883,19 +3876,26 @@
     "pop": 78,
     "text": "Rain And Snow",
     "wind": "13 mph N"
+   },
+   {
+    "t": "2026-12-20T16:00:00-08:00",
+    "temp": 38,
+    "pop": 97,
+    "text": "Rain And Snow",
+    "wind": "13 mph N"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-19T22:00:00-08:00",
+    "start": "2026-12-19T23:00:00-08:00",
     "end": "2026-12-20T06:00:00-08:00",
     "isDay": false,
     "temp": 38,
     "pop": 12,
-    "wind": "3 mph E",
+    "wind": "3 mph ENE",
     "short": "Cloudy",
-    "detail": "Cloudy. Low around 38, with temperatures rising to around 40 overnight. East wind around 3 mph. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Cloudy. Low around 38, with temperatures rising to around 40 overnight. East northeast wind around 3 mph. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Sunday",
