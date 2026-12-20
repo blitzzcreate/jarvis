@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T08:50:54.335Z",
+ "generatedAt": "2026-12-20T09:50:52.073Z",
  "sports": [
   {
    "league": "NFL",
@@ -144,7 +144,7 @@
       },
       "home": {
        "open": "-225",
-       "close": "-146"
+       "close": "-147"
       }
      }
     },
@@ -188,11 +188,11 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "+119"
+       "close": "+120"
       },
       "home": {
        "open": "+114",
-       "close": "-141"
+       "close": "-142"
       }
      }
     },
@@ -222,12 +222,12 @@
       "score": "0",
       "record": "5-8"
      },
-     "line": "TB -7",
+     "line": "TB -6.5",
      "total": 42.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
-      "close": -7
+      "close": -6.5
      },
      "totalMove": {
       "open": 45.5,
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+268"
+       "close": "+264"
       },
       "home": {
        "open": "-205",
-       "close": "-332"
+       "close": "-326"
       }
      }
     },
@@ -384,7 +384,7 @@
       },
       "home": {
        "open": "-155",
-       "close": "-212"
+       "close": "-213"
       }
      }
     },
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "-120",
-       "close": "-217"
+       "close": "-216"
       },
       "home": {
        "open": "+100",
-       "close": "+181"
+       "close": "+180"
       }
      }
     },
@@ -559,7 +559,7 @@
       "record": "10-3"
      },
      "line": "MIN -4.5",
-     "total": 44.5,
+     "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -567,16 +567,16 @@
      },
      "totalMove": {
       "open": 46.5,
-      "close": 44.5
+      "close": 45.5
      },
      "ml": {
       "away": {
        "open": "-125",
-       "close": "+171"
+       "close": "+174"
       },
       "home": {
        "open": "+105",
-       "close": "-205"
+       "close": "-208"
       }
      }
     },
@@ -719,7 +719,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+445"
+       "close": "+444"
       },
       "home": {
        "open": "-142",
@@ -3549,43 +3549,57 @@
    "title": "Counter-Strike: FlyQuest vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
    "outcomes": [
     {
-     "label": "O/U 2.5 Games",
-     "pct": 50
+     "label": "Map 2 Winner",
+     "pct": 0
     },
     {
-     "label": "Map 2 Winner",
-     "pct": 49
+     "label": "Match Winner",
+     "pct": 0
     }
    ],
-   "volume24h": 1576858
+   "volume24h": 1700227
+  },
+  {
+   "title": "Counter-Strike: TYLOO vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 1 Winner",
+     "pct": 51
+    },
+    {
+     "label": "Match Winner",
+     "pct": 47
+    }
+   ],
+   "volume24h": 803797
   },
   {
    "title": "EPL: 2027 Champion",
    "outcomes": [
     {
      "label": "Arsenal",
-     "pct": 77
+     "pct": 76
     },
     {
      "label": "Team A",
      "pct": 50
     }
    ],
-   "volume24h": 724942
+   "volume24h": 727331
   },
   {
    "title": "Which AI companies default before 2028?",
    "outcomes": [
     {
      "label": "Nscale",
-     "pct": 28
+     "pct": 26
     },
     {
      "label": "Applied Digital",
      "pct": 23
     }
    ],
-   "volume24h": 654355
+   "volume24h": 653927
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3599,21 +3613,7 @@
      "pct": 9
     }
    ],
-   "volume24h": 595234
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 40,000",
-     "pct": 23
-    },
-    {
-     "label": "↑ 55,000",
-     "pct": 15
-    }
-   ],
-   "volume24h": 536225
+   "volume24h": 602465
   },
   {
    "title": "NBA: 2027 Champion",
@@ -3627,17 +3627,21 @@
      "pct": 13
     }
    ],
-   "volume24h": 499366
+   "volume24h": 490878
   },
   {
-   "title": "Will the U.S. invade Iran before 2027?",
+   "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
-     "label": "Yes",
-     "pct": 1
+     "label": "↓ 40,000",
+     "pct": 23
+    },
+    {
+     "label": "↑ 55,000",
+     "pct": 14
     }
    ],
-   "volume24h": 485574
+   "volume24h": 490678
   }
  ],
  "kalshi": [
@@ -3723,7 +3727,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 1947
+   "volume24h": 1773
   },
   {
    "title": "When will Kalen DeBoer leave Alabama?",
@@ -3752,15 +3756,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-20T08:50:55.730Z",
+  "generatedAt": "2026-12-20T09:50:53.680Z",
   "hours": [
-   {
-    "t": "2026-12-20T00:00:00-08:00",
-    "temp": 42,
-    "pop": 11,
-    "text": "Cloudy",
-    "wind": "2 mph E"
-   },
    {
     "t": "2026-12-20T01:00:00-08:00",
     "temp": 42,
@@ -3879,16 +3876,23 @@
     "pop": 96,
     "text": "Rain And Snow",
     "wind": "13 mph N"
+   },
+   {
+    "t": "2026-12-20T18:00:00-08:00",
+    "temp": 38,
+    "pop": 92,
+    "text": "Rain And Snow",
+    "wind": "14 mph N"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-19T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-20T01:00:00-08:00",
     "end": "2026-12-20T06:00:00-08:00",
     "isDay": false,
     "temp": 38,
-    "pop": 12,
+    "pop": 8,
     "wind": "3 mph ENE",
     "short": "Cloudy",
     "detail": "Cloudy. Low around 38, with temperatures rising to around 40 overnight. East northeast wind around 3 mph. New rainfall amounts less than a tenth of an inch possible."
