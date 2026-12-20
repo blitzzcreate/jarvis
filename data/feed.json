@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T11:50:50.425Z",
+ "generatedAt": "2026-12-20T12:50:47.120Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+425",
-       "close": "+620"
+       "close": "+640"
       },
       "home": {
        "open": "-575",
-       "close": "-930"
+       "close": "-970"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+185",
-       "close": "+128"
+       "close": "+126"
       },
       "home": {
        "open": "-225",
-       "close": "-152"
+       "close": "-149"
       }
      }
     },
@@ -188,11 +188,11 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "+118"
+       "close": "+119"
       },
       "home": {
        "open": "+114",
-       "close": "-140"
+       "close": "-141"
       }
      }
     },
@@ -223,7 +223,7 @@
       "record": "5-8"
      },
      "line": "TB -6.5",
-     "total": 42.5,
+     "total": 43.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
@@ -231,7 +231,7 @@
      },
      "totalMove": {
       "open": 45.5,
-      "close": 42.5
+      "close": 43.5
      },
      "ml": {
       "away": {
@@ -284,11 +284,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+206"
+       "close": "+208"
       },
       "home": {
        "open": "-185",
-       "close": "-249"
+       "close": "-251"
       }
      }
     },
@@ -332,11 +332,11 @@
      "ml": {
       "away": {
        "open": "-142",
-       "close": "-173"
+       "close": "-174"
       },
       "home": {
        "open": "+120",
-       "close": "+145"
+       "close": "+147"
       }
      }
     },
@@ -380,11 +380,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+171"
+       "close": "+167"
       },
       "home": {
        "open": "-155",
-       "close": "-205"
+       "close": "-200"
       }
      }
     },
@@ -462,12 +462,12 @@
       "score": "0",
       "record": "5-8"
      },
-     "line": "DEN -7",
+     "line": "DEN -6.5",
      "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 4.5,
-      "close": 7
+      "close": 6.5
      },
      "totalMove": {
       "open": 41.5,
@@ -476,11 +476,11 @@
      "ml": {
       "away": {
        "open": "-218",
-       "close": "-298"
+       "close": "-293"
       },
       "home": {
        "open": "+180",
-       "close": "+243"
+       "close": "+239"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "+195",
-       "close": "+180"
+       "close": "+181"
       },
       "home": {
        "open": "-238",
-       "close": "-216"
+       "close": "-217"
       }
      }
     },
@@ -895,7 +895,7 @@
       "score": "0",
       "record": "22-10-5"
      },
-     "line": "OTT -290",
+     "line": "OTT -305",
      "total": 5.5,
      "book": "DraftKings",
      "spread": {
@@ -909,11 +909,11 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+235"
+       "close": "+245"
       },
       "home": {
        "open": "-250",
-       "close": "-290"
+       "close": "-305"
       }
      }
     },
@@ -1135,7 +1135,7 @@
       "score": "0",
       "record": "27-9-0"
      },
-     "line": "NJ -162",
+     "line": "NJ -155",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -1149,11 +1149,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "+136"
+       "close": "+130"
       },
       "home": {
        "open": "-155",
-       "close": "-162"
+       "close": "-155"
       }
      }
     },
@@ -3678,21 +3678,35 @@
      "pct": 51
     }
    ],
-   "volume24h": 2402592
+   "volume24h": 2402291
   },
   {
-   "title": "Counter-Strike: TYLOO vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+   "title": "ACF Fiorentina vs. Bologna FC 1909 - More Markets",
    "outcomes": [
     {
-     "label": "Map 2 Winner",
-     "pct": 0
+     "label": "O/U 0.5",
+     "pct": 100
+    },
+    {
+     "label": "1st Half O/U 0.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 743199
+  },
+  {
+   "title": "Dota 2: Inner Circle vs Yellow Submarine (BO3) - EPL Masters Group B",
+   "outcomes": [
+    {
+     "label": "Game 2 Winner",
+     "pct": 100
     },
     {
      "label": "Match Winner",
-     "pct": 0
+     "pct": 100
     }
    ],
-   "volume24h": 2119369
+   "volume24h": 735111
   },
   {
    "title": "EPL: 2027 Champion",
@@ -3706,21 +3720,21 @@
      "pct": 50
     }
    ],
-   "volume24h": 708121
+   "volume24h": 656754
   },
   {
    "title": "Which AI companies default before 2028?",
    "outcomes": [
     {
-     "label": "Applied Digital",
-     "pct": 23
+     "label": "Nscale",
+     "pct": 26
     },
     {
-     "label": "Nscale",
-     "pct": 22
+     "label": "Applied Digital",
+     "pct": 23
     }
    ],
-   "volume24h": 640389
+   "volume24h": 647690
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3734,21 +3748,21 @@
      "pct": 9
     }
    ],
-   "volume24h": 599341
+   "volume24h": 609499
   },
   {
-   "title": "What price will Bitcoin hit in 2026?",
+   "title": "ACF Fiorentina vs. Bologna FC 1909",
    "outcomes": [
     {
-     "label": "↓ 40,000",
-     "pct": 23
+     "label": "ACF Fiorentina",
+     "pct": 66
     },
     {
-     "label": "↑ 55,000",
-     "pct": 14
+     "label": "Draw (ACF Fiorentina vs. Bologna FC 1909)",
+     "pct": 25
     }
    ],
-   "volume24h": 507744
+   "volume24h": 549657
   },
   {
    "title": "Will the U.S. invade Iran before 2027?",
@@ -3758,24 +3772,24 @@
      "pct": 1
     }
    ],
-   "volume24h": 504932
-  },
-  {
-   "title": "NBA: 2027 Champion",
-   "outcomes": [
-    {
-     "label": "San Antonio Spurs",
-     "pct": 26
-    },
-    {
-     "label": "Boston Celtics",
-     "pct": 13
-    }
-   ],
-   "volume24h": 491430
+   "volume24h": 498896
   }
  ],
  "kalshi": [
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 12034
+  },
   {
    "title": "When will Birch and Swinnerton-Dyer be resolved?",
    "outcomes": [
@@ -3785,10 +3799,10 @@
     },
     {
      "label": "Before 2027",
-     "pct": 94
+     "pct": 92
     }
    ],
-   "volume24h": 10775
+   "volume24h": 10883
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3802,7 +3816,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 5918
+   "volume24h": 5917
   },
   {
    "title": "When will all Millennium Prize Problems be solved?",
@@ -3858,21 +3872,7 @@
      "pct": 72
     }
    ],
-   "volume24h": 2005
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 1773
+   "volume24h": 2008
   },
   {
    "title": "When will Kalen DeBoer leave Alabama?",
@@ -3891,15 +3891,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-20T11:50:51.863Z",
+  "generatedAt": "2026-12-20T12:50:48.636Z",
   "hours": [
-   {
-    "t": "2026-12-20T03:00:00-08:00",
-    "temp": 41,
-    "pop": 4,
-    "text": "Mostly Cloudy",
-    "wind": "2 mph E"
-   },
    {
     "t": "2026-12-20T04:00:00-08:00",
     "temp": 40,
@@ -4018,19 +4011,26 @@
     "pop": 74,
     "text": "Rain And Snow Likely",
     "wind": "13 mph NNW"
+   },
+   {
+    "t": "2026-12-20T21:00:00-08:00",
+    "temp": 39,
+    "pop": 61,
+    "text": "Rain And Snow Likely",
+    "wind": "12 mph NNW"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-19T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-20T04:00:00-08:00",
     "end": "2026-12-20T06:00:00-08:00",
     "isDay": false,
     "temp": 38,
-    "pop": 12,
-    "wind": "3 mph ENE",
+    "pop": 7,
+    "wind": "3 mph NE",
     "short": "Cloudy",
-    "detail": "Cloudy. Low around 38, with temperatures rising to around 40 overnight. East northeast wind around 3 mph. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Cloudy. Low around 38, with temperatures rising to around 40 overnight. Northeast wind around 3 mph. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Sunday",
