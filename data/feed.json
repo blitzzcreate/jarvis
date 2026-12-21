@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T05:50:48.142Z",
+ "generatedAt": "2026-12-21T06:50:47.613Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+455"
+       "close": "+450"
       },
       "home": {
        "open": "-142",
-       "close": "-620"
+       "close": "-610"
       }
      }
     },
@@ -3554,20 +3554,6 @@
  ],
  "polymarket": [
   {
-   "title": "Pacers vs. Clippers",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 100
-    },
-    {
-     "label": "Spread -2.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 3427465
-  },
-  {
    "title": "Thunder vs. Hawks",
    "outcomes": [
     {
@@ -3579,7 +3565,7 @@
      "pct": 23
     }
    ],
-   "volume24h": 2370834
+   "volume24h": 2364667
   },
   {
    "title": "Suns vs. Grizzlies",
@@ -3589,7 +3575,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 1358400
+   "volume24h": 1357529
   },
   {
    "title": "What price will Bitcoin hit December 14-20?",
@@ -3603,35 +3589,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 567518
-  },
-  {
-   "title": "Will Satoshi move any Bitcoin by...?",
-   "outcomes": [
-    {
-     "label": "December 31, 2027",
-     "pct": 29
-    },
-    {
-     "label": "June 30, 2027",
-     "pct": 21
-    }
-   ],
-   "volume24h": 511979
+   "volume24h": 585551
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 28
+     "pct": 26
     },
     {
      "label": "↑ 55,000",
-     "pct": 11
+     "pct": 12
     }
    ],
-   "volume24h": 503851
+   "volume24h": 521510
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3645,21 +3617,49 @@
      "pct": 31
     }
    ],
-   "volume24h": 441116
+   "volume24h": 518320
+  },
+  {
+   "title": "Will Satoshi move any Bitcoin by...?",
+   "outcomes": [
+    {
+     "label": "December 31, 2027",
+     "pct": 26
+    },
+    {
+     "label": "June 30, 2027",
+     "pct": 20
+    }
+   ],
+   "volume24h": 509883
   },
   {
    "title": "Which AI companies default before 2028?",
    "outcomes": [
     {
      "label": "Nscale",
-     "pct": 28
+     "pct": 33
     },
     {
      "label": "Applied Digital",
      "pct": 23
     }
    ],
-   "volume24h": 440975
+   "volume24h": 443318
+  },
+  {
+   "title": "NBA: 2027 Champion",
+   "outcomes": [
+    {
+     "label": "San Antonio Spurs",
+     "pct": 26
+    },
+    {
+     "label": "Boston Celtics",
+     "pct": 13
+    }
+   ],
+   "volume24h": 437812
   }
  ],
  "kalshi": [
@@ -3675,7 +3675,7 @@
      "pct": 96
     }
    ],
-   "volume24h": 12341
+   "volume24h": 12336
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3703,7 +3703,7 @@
      "pct": 14
     }
    ],
-   "volume24h": 8579
+   "volume24h": 9686
   },
   {
    "title": "Will Alberta vote to secede from Canada?",
@@ -3713,7 +3713,7 @@
      "pct": 6
     }
    ],
-   "volume24h": 5011
+   "volume24h": 5000
   },
   {
    "title": "Will the U.S. enact universal basic income?",
@@ -3741,7 +3741,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 2560
+   "volume24h": 2548
   },
   {
    "title": "New York Senate Democratic primary: AOC vote percent",
@@ -3774,28 +3774,21 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-21T05:50:49.821Z",
+  "generatedAt": "2026-12-21T06:50:49.068Z",
   "hours": [
-   {
-    "t": "2026-12-20T21:00:00-08:00",
-    "temp": 38,
-    "pop": 88,
-    "text": "Rain And Snow",
-    "wind": "14 mph NNW"
-   },
    {
     "t": "2026-12-20T22:00:00-08:00",
     "temp": 39,
-    "pop": 70,
-    "text": "Rain And Snow Likely",
-    "wind": "12 mph NW"
+    "pop": 77,
+    "text": "Rain And Snow",
+    "wind": "13 mph NW"
    },
    {
     "t": "2026-12-20T23:00:00-08:00",
     "temp": 39,
-    "pop": 41,
+    "pop": 49,
     "text": "Chance Rain And Snow",
-    "wind": "10 mph WNW"
+    "wind": "10 mph NW"
    },
    {
     "t": "2026-12-21T00:00:00-08:00",
@@ -3807,100 +3800,107 @@
    {
     "t": "2026-12-21T01:00:00-08:00",
     "temp": 39,
-    "pop": 18,
+    "pop": 20,
     "text": "Slight Chance Rain And Snow",
-    "wind": "8 mph SSW"
+    "wind": "8 mph W"
    },
    {
     "t": "2026-12-21T02:00:00-08:00",
-    "temp": 37,
-    "pop": 14,
-    "text": "Mostly Cloudy",
-    "wind": "7 mph S"
+    "temp": 38,
+    "pop": 9,
+    "text": "Cloudy",
+    "wind": "7 mph SSW"
    },
    {
     "t": "2026-12-21T03:00:00-08:00",
     "temp": 37,
-    "pop": 14,
+    "pop": 5,
     "text": "Mostly Cloudy",
-    "wind": "6 mph S"
+    "wind": "7 mph S"
    },
    {
     "t": "2026-12-21T04:00:00-08:00",
     "temp": 37,
-    "pop": 10,
+    "pop": 7,
     "text": "Mostly Cloudy",
     "wind": "6 mph S"
    },
    {
     "t": "2026-12-21T05:00:00-08:00",
-    "temp": 36,
-    "pop": 10,
-    "text": "Partly Cloudy",
-    "wind": "6 mph SSW"
+    "temp": 35,
+    "pop": 9,
+    "text": "Mostly Clear",
+    "wind": "6 mph S"
    },
    {
     "t": "2026-12-21T06:00:00-08:00",
     "temp": 36,
-    "pop": 9,
+    "pop": 11,
     "text": "Mostly Sunny",
-    "wind": "6 mph SSW"
+    "wind": "6 mph S"
    },
    {
     "t": "2026-12-21T07:00:00-08:00",
     "temp": 36,
-    "pop": 16,
-    "text": "Slight Chance Rain And Snow",
-    "wind": "7 mph SSW"
+    "pop": 12,
+    "text": "Partly Sunny",
+    "wind": "7 mph S"
    },
    {
     "t": "2026-12-21T08:00:00-08:00",
     "temp": 36,
-    "pop": 13,
-    "text": "Mostly Sunny",
-    "wind": "7 mph SSW"
+    "pop": 15,
+    "text": "Slight Chance Rain And Snow",
+    "wind": "6 mph SSW"
    },
    {
     "t": "2026-12-21T09:00:00-08:00",
     "temp": 37,
-    "pop": 14,
-    "text": "Partly Sunny",
-    "wind": "7 mph SSW"
+    "pop": 18,
+    "text": "Slight Chance Rain And Snow",
+    "wind": "6 mph SSW"
    },
    {
     "t": "2026-12-21T10:00:00-08:00",
     "temp": 38,
-    "pop": 13,
-    "text": "Partly Sunny",
+    "pop": 17,
+    "text": "Slight Chance Light Rain",
     "wind": "6 mph SSW"
    },
    {
     "t": "2026-12-21T11:00:00-08:00",
     "temp": 38,
-    "pop": 13,
-    "text": "Mostly Sunny",
-    "wind": "6 mph SSW"
+    "pop": 15,
+    "text": "Slight Chance Light Rain",
+    "wind": "5 mph SW"
    },
    {
     "t": "2026-12-21T12:00:00-08:00",
     "temp": 39,
     "pop": 16,
     "text": "Slight Chance Light Rain",
-    "wind": "5 mph SSW"
+    "wind": "3 mph SW"
    },
    {
     "t": "2026-12-21T13:00:00-08:00",
     "temp": 40,
-    "pop": 24,
-    "text": "Slight Chance Light Rain",
-    "wind": "2 mph SW"
+    "pop": 13,
+    "text": "Mostly Sunny",
+    "wind": "2 mph W"
    },
    {
     "t": "2026-12-21T14:00:00-08:00",
     "temp": 40,
-    "pop": 3,
+    "pop": 9,
     "text": "Mostly Sunny",
-    "wind": "2 mph SW"
+    "wind": "1 mph WNW"
+   },
+   {
+    "t": "2026-12-21T15:00:00-08:00",
+    "temp": 40,
+    "pop": 4,
+    "text": "Partly Sunny",
+    "wind": "1 mph WNW"
    }
   ],
   "periods": [
