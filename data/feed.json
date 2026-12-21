@@ -1,9 +1,156 @@
 {
- "generatedAt": "2026-12-21T04:50:49.695Z",
+ "generatedAt": "2026-12-21T05:50:48.142Z",
  "sports": [
   {
    "league": "NFL",
    "games": [
+    {
+     "id": "401873139",
+     "date": "2026-12-22T01:15Z",
+     "state": "pre",
+     "detail": "12/21 - 8:15 PM EST",
+     "tv": "ESPN, ABC",
+     "away": {
+      "id": "17",
+      "abbr": "NE",
+      "name": "New England Patriots",
+      "short": "Patriots",
+      "loc": "New England",
+      "rank": null,
+      "score": "0",
+      "record": "7-6"
+     },
+     "home": {
+      "id": "12",
+      "abbr": "KC",
+      "name": "Kansas City Chiefs",
+      "short": "Chiefs",
+      "loc": "Kansas City",
+      "rank": null,
+      "score": "0",
+      "record": "9-4"
+     },
+     "line": "KC -10.5",
+     "total": 37.5,
+     "book": "DraftKings",
+     "spread": {
+      "open": -2.5,
+      "close": -10.5
+     },
+     "totalMove": {
+      "open": 45.5,
+      "close": 37.5
+     },
+     "ml": {
+      "away": {
+       "open": "+120",
+       "close": "+455"
+      },
+      "home": {
+       "open": "-142",
+       "close": "-620"
+      }
+     }
+    },
+    {
+     "id": "401873124",
+     "date": "2026-12-18T01:15Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "Prime Video",
+     "away": {
+      "id": "25",
+      "abbr": "SF",
+      "name": "San Francisco 49ers",
+      "short": "49ers",
+      "loc": "San Francisco",
+      "rank": null,
+      "score": "31",
+      "record": "13-1"
+     },
+     "home": {
+      "id": "24",
+      "abbr": "LAC",
+      "name": "Los Angeles Chargers",
+      "short": "Chargers",
+      "loc": "Los Angeles",
+      "rank": null,
+      "score": "21",
+      "record": "2-12"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873125",
+     "date": "2026-12-19T22:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "Fox",
+     "away": {
+      "id": "26",
+      "abbr": "SEA",
+      "name": "Seattle Seahawks",
+      "short": "Seahawks",
+      "loc": "Seattle",
+      "rank": null,
+      "score": "25",
+      "record": "9-5"
+     },
+     "home": {
+      "id": "21",
+      "abbr": "PHI",
+      "name": "Philadelphia Eagles",
+      "short": "Eagles",
+      "loc": "Philadelphia",
+      "rank": null,
+      "score": "17",
+      "record": "4-10"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873126",
+     "date": "2026-12-20T01:20Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "CBS",
+     "away": {
+      "id": "3",
+      "abbr": "CHI",
+      "name": "Chicago Bears",
+      "short": "Bears",
+      "loc": "Chicago",
+      "rank": null,
+      "score": "28",
+      "record": "11-3"
+     },
+     "home": {
+      "id": "2",
+      "abbr": "BUF",
+      "name": "Buffalo Bills",
+      "short": "Bills",
+      "loc": "Buffalo",
+      "rank": null,
+      "score": "34",
+      "record": "12-2"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
     {
      "id": "401873133",
      "date": "2026-12-20T18:00Z",
@@ -399,153 +546,6 @@
      "spread": null,
      "totalMove": null,
      "ml": null
-    },
-    {
-     "id": "401873124",
-     "date": "2026-12-18T01:15Z",
-     "state": "post",
-     "detail": "Final",
-     "tv": "Prime Video",
-     "away": {
-      "id": "25",
-      "abbr": "SF",
-      "name": "San Francisco 49ers",
-      "short": "49ers",
-      "loc": "San Francisco",
-      "rank": null,
-      "score": "31",
-      "record": "13-1"
-     },
-     "home": {
-      "id": "24",
-      "abbr": "LAC",
-      "name": "Los Angeles Chargers",
-      "short": "Chargers",
-      "loc": "Los Angeles",
-      "rank": null,
-      "score": "21",
-      "record": "2-12"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873125",
-     "date": "2026-12-19T22:00Z",
-     "state": "post",
-     "detail": "Final",
-     "tv": "Fox",
-     "away": {
-      "id": "26",
-      "abbr": "SEA",
-      "name": "Seattle Seahawks",
-      "short": "Seahawks",
-      "loc": "Seattle",
-      "rank": null,
-      "score": "25",
-      "record": "9-5"
-     },
-     "home": {
-      "id": "21",
-      "abbr": "PHI",
-      "name": "Philadelphia Eagles",
-      "short": "Eagles",
-      "loc": "Philadelphia",
-      "rank": null,
-      "score": "17",
-      "record": "4-10"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873126",
-     "date": "2026-12-20T01:20Z",
-     "state": "post",
-     "detail": "Final",
-     "tv": "CBS",
-     "away": {
-      "id": "3",
-      "abbr": "CHI",
-      "name": "Chicago Bears",
-      "short": "Bears",
-      "loc": "Chicago",
-      "rank": null,
-      "score": "28",
-      "record": "11-3"
-     },
-     "home": {
-      "id": "2",
-      "abbr": "BUF",
-      "name": "Buffalo Bills",
-      "short": "Bills",
-      "loc": "Buffalo",
-      "rank": null,
-      "score": "34",
-      "record": "12-2"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873139",
-     "date": "2026-12-22T01:15Z",
-     "state": "pre",
-     "detail": "12/21 - 8:15 PM EST",
-     "tv": "ESPN, ABC",
-     "away": {
-      "id": "17",
-      "abbr": "NE",
-      "name": "New England Patriots",
-      "short": "Patriots",
-      "loc": "New England",
-      "rank": null,
-      "score": "0",
-      "record": "7-6"
-     },
-     "home": {
-      "id": "12",
-      "abbr": "KC",
-      "name": "Kansas City Chiefs",
-      "short": "Chiefs",
-      "loc": "Kansas City",
-      "rank": null,
-      "score": "0",
-      "record": "9-4"
-     },
-     "line": "KC -10.5",
-     "total": 36.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -2.5,
-      "close": -10.5
-     },
-     "totalMove": {
-      "open": 45.5,
-      "close": 36.5
-     },
-     "ml": {
-      "away": {
-       "open": "+120",
-       "close": "+455"
-      },
-      "home": {
-       "open": "-142",
-       "close": "-620"
-      }
-     }
     }
    ]
   },
@@ -852,8 +852,8 @@
     {
      "id": "401910158",
      "date": "2026-12-21T03:00Z",
-     "state": "in",
-     "detail": "0.0 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "tv": "NBA League Pass, DAZN IND",
      "away": {
       "id": "11",
@@ -862,8 +862,8 @@
       "short": "Pacers",
       "loc": "Indiana",
       "rank": null,
-      "score": "105",
-      "record": "11-16"
+      "score": "132",
+      "record": "12-16"
      },
      "home": {
       "id": "12",
@@ -872,8 +872,8 @@
       "short": "Clippers",
       "loc": "LA",
       "rank": null,
-      "score": "98",
-      "record": "5-21"
+      "score": "124",
+      "record": "5-22"
      },
      "line": "",
      "total": null,
@@ -2725,72 +2725,6 @@
      "ml": null
     },
     {
-     "id": "401930158",
-     "date": "2026-12-21T02:30Z",
-     "state": "in",
-     "detail": "End of 2nd",
-     "tv": "MW+",
-     "away": {
-      "id": "47",
-      "abbr": "HOW",
-      "name": "Howard Bison",
-      "short": "Howard",
-      "loc": "Howard",
-      "rank": null,
-      "score": "67",
-      "record": "7-6"
-     },
-     "home": {
-      "id": "2638",
-      "abbr": "UTEP",
-      "name": "UTEP Miners",
-      "short": "UTEP",
-      "loc": "UTEP",
-      "rank": null,
-      "score": "80",
-      "record": "7-3"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401929008",
-     "date": "2026-12-21T03:00Z",
-     "state": "in",
-     "detail": "5:48 - 2nd",
-     "tv": "MW+",
-     "away": {
-      "id": "300",
-      "abbr": "UCI",
-      "name": "UC Irvine Anteaters",
-      "short": "UC Irvine",
-      "loc": "UC Irvine",
-      "rank": null,
-      "score": "53",
-      "record": "8-3"
-     },
-     "home": {
-      "id": "62",
-      "abbr": "HAW",
-      "name": "Hawai'i Rainbow Warriors",
-      "short": "Hawai'i",
-      "loc": "Hawai'i",
-      "rank": null,
-      "score": "56",
-      "record": "7-3"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401920928",
      "date": "2026-12-20T17:00Z",
      "state": "post",
@@ -3548,6 +3482,72 @@
      "spread": null,
      "totalMove": null,
      "ml": null
+    },
+    {
+     "id": "401925920",
+     "date": "2026-12-20T21:30Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "NBCSN",
+     "away": {
+      "id": "2502",
+      "abbr": "PRST",
+      "name": "Portland State Vikings",
+      "short": "Portland St",
+      "loc": "Portland State",
+      "rank": null,
+      "score": "76",
+      "record": "9-5"
+     },
+     "home": {
+      "id": "2483",
+      "abbr": "ORE",
+      "name": "Oregon Ducks",
+      "short": "Oregon",
+      "loc": "Oregon",
+      "rank": null,
+      "score": "86",
+      "record": "8-5"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401920163",
+     "date": "2026-12-20T22:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN+",
+     "away": {
+      "id": "3101",
+      "abbr": "UTU",
+      "name": "Utah Tech Trailblazers",
+      "short": "Utah Tech",
+      "loc": "Utah Tech",
+      "rank": null,
+      "score": "74",
+      "record": "7-7"
+     },
+     "home": {
+      "id": "2239",
+      "abbr": "CSUF",
+      "name": "Cal State Fullerton Titans",
+      "short": "Fullerton",
+      "loc": "Cal State Fullerton",
+      "rank": null,
+      "score": "96",
+      "record": "7-4"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   }
@@ -3557,15 +3557,15 @@
    "title": "Pacers vs. Clippers",
    "outcomes": [
     {
-     "label": "O/U 224.5",
+     "label": "Yes",
      "pct": 100
     },
     {
-     "label": "O/U 222.5",
+     "label": "Spread -2.5",
      "pct": 100
     }
    ],
-   "volume24h": 2681108
+   "volume24h": 3427465
   },
   {
    "title": "Thunder vs. Hawks",
@@ -3579,7 +3579,7 @@
      "pct": 23
     }
    ],
-   "volume24h": 2374590
+   "volume24h": 2370834
   },
   {
    "title": "Suns vs. Grizzlies",
@@ -3589,7 +3589,7 @@
      "pct": 10
     }
    ],
-   "volume24h": 1359929
+   "volume24h": 1358400
   },
   {
    "title": "What price will Bitcoin hit December 14-20?",
@@ -3603,49 +3603,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 603496
-  },
-  {
-   "title": "What price will Bitcoin hit on December 20?",
-   "outcomes": [
-    {
-     "label": "↓ 45,000",
-     "pct": 1
-    },
-    {
-     "label": "↑ 54,000",
-     "pct": 0
-    }
-   ],
-   "volume24h": 528308
-  },
-  {
-   "title": "NBA: 2027 Champion",
-   "outcomes": [
-    {
-     "label": "San Antonio Spurs",
-     "pct": 26
-    },
-    {
-     "label": "Boston Celtics",
-     "pct": 13
-    }
-   ],
-   "volume24h": 495052
+   "volume24h": 567518
   },
   {
    "title": "Will Satoshi move any Bitcoin by...?",
    "outcomes": [
     {
      "label": "December 31, 2027",
-     "pct": 30
+     "pct": 29
     },
     {
      "label": "June 30, 2027",
-     "pct": 23
+     "pct": 21
     }
    ],
-   "volume24h": 489623
+   "volume24h": 511979
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3656,24 +3628,154 @@
     },
     {
      "label": "↑ 55,000",
-     "pct": 12
+     "pct": 11
     }
    ],
-   "volume24h": 472757
+   "volume24h": 503851
+  },
+  {
+   "title": "Republican Presidential Nominee 2028",
+   "outcomes": [
+    {
+     "label": "Robert F. Kennedy Jr.",
+     "pct": 49
+    },
+    {
+     "label": "J.D. Vance",
+     "pct": 31
+    }
+   ],
+   "volume24h": 441116
+  },
+  {
+   "title": "Which AI companies default before 2028?",
+   "outcomes": [
+    {
+     "label": "Nscale",
+     "pct": 28
+    },
+    {
+     "label": "Applied Digital",
+     "pct": 23
+    }
+   ],
+   "volume24h": 440975
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "When will Birch and Swinnerton-Dyer be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 99
+    },
+    {
+     "label": "Before 2027",
+     "pct": 96
+    }
+   ],
+   "volume24h": 12341
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 11395
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 18
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 8579
+  },
+  {
+   "title": "Will Alberta vote to secede from Canada?",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 6
+    }
+   ],
+   "volume24h": 5011
+  },
+  {
+   "title": "Will the U.S. enact universal basic income?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2035",
+     "pct": 19
+    },
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 18
+    }
+   ],
+   "volume24h": 4115
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 33
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 2560
+  },
+  {
+   "title": "New York Senate Democratic primary: AOC vote percent",
+   "outcomes": [
+    {
+     "label": "At least 40%",
+     "pct": 93
+    },
+    {
+     "label": "At least 50%",
+     "pct": 90
+    }
+   ],
+   "volume24h": 1277
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 1237
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-21T04:50:50.894Z",
+  "generatedAt": "2026-12-21T05:50:49.821Z",
   "hours": [
-   {
-    "t": "2026-12-20T20:00:00-08:00",
-    "temp": 38,
-    "pop": 94,
-    "text": "Rain And Snow",
-    "wind": "13 mph NNW"
-   },
    {
     "t": "2026-12-20T21:00:00-08:00",
     "temp": 38,
@@ -3791,6 +3893,13 @@
     "temp": 40,
     "pop": 24,
     "text": "Slight Chance Light Rain",
+    "wind": "2 mph SW"
+   },
+   {
+    "t": "2026-12-21T14:00:00-08:00",
+    "temp": 40,
+    "pop": 3,
+    "text": "Mostly Sunny",
     "wind": "2 mph SW"
    }
   ],
