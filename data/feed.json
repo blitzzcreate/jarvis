@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T12:50:55.604Z",
+ "generatedAt": "2026-12-21T13:50:50.683Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,7 +44,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+449"
+       "close": "+448"
       },
       "home": {
        "open": "-142",
@@ -2005,7 +2005,7 @@
       "record": "7-5"
      },
      "line": "APP -7",
-     "total": 49.5,
+     "total": 50.5,
      "book": "DraftKings",
      "spread": {
       "open": 4,
@@ -2013,7 +2013,7 @@
      },
      "totalMove": {
       "open": 53.5,
-      "close": 49.5
+      "close": 50.5
      },
      "ml": {
       "away": {
@@ -2053,7 +2053,7 @@
       "record": "7-5"
      },
      "line": "TXST -14",
-     "total": 57.5,
+     "total": 56.5,
      "book": "DraftKings",
      "spread": {
       "open": -7.5,
@@ -2061,7 +2061,7 @@
      },
      "totalMove": {
       "open": 55.5,
-      "close": 57.5
+      "close": 56.5
      },
      "ml": {
       "away": {
@@ -3558,70 +3558,56 @@
    "outcomes": [
     {
      "label": "December 31, 2027",
-     "pct": 26
+     "pct": 25
     },
     {
      "label": "June 30, 2027",
-     "pct": 16
+     "pct": 17
     }
    ],
-   "volume24h": 733166
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 40,000",
-     "pct": 31
-    },
-    {
-     "label": "↓ 35,000",
-     "pct": 9
-    }
-   ],
-   "volume24h": 579643
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 47,500",
-     "pct": 63
-    },
-    {
-     "label": "↓ 42,500",
-     "pct": 58
-    }
-   ],
-   "volume24h": 570387
+   "volume24h": 751648
   },
   {
    "title": "Patriots vs. Chiefs",
    "outcomes": [
     {
      "label": "Chiefs O/U 10.5",
-     "pct": 92
+     "pct": 91
     },
     {
      "label": "O/U 24.5",
      "pct": 87
     }
    ],
-   "volume24h": 569648
+   "volume24h": 579066
   },
   {
-   "title": "Republican Presidential Nominee 2028",
+   "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "Robert F. Kennedy Jr.",
-     "pct": 49
+     "label": "↑ 47,500",
+     "pct": 61
     },
     {
-     "label": "J.D. Vance",
-     "pct": 31
+     "label": "↓ 42,500",
+     "pct": 59
     }
    ],
-   "volume24h": 496690
+   "volume24h": 555739
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 32
+    },
+    {
+     "label": "↓ 35,000",
+     "pct": 10
+    }
+   ],
+   "volume24h": 548513
   },
   {
    "title": "Which AI companies default before 2028?",
@@ -3635,7 +3621,21 @@
      "pct": 23
     }
    ],
-   "volume24h": 484750
+   "volume24h": 478855
+  },
+  {
+   "title": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 2 Winner",
+     "pct": 90
+    },
+    {
+     "label": "O/U 2.5 Games",
+     "pct": 89
+    }
+   ],
+   "volume24h": 465177
   },
   {
    "title": "Will Russia announce a new forced mobilization by...?",
@@ -3645,21 +3645,21 @@
      "pct": 3
     }
    ],
-   "volume24h": 457387
+   "volume24h": 459353
   },
   {
-   "title": "Bitcoin above ___ on December 21?",
+   "title": "Republican Presidential Nominee 2028",
    "outcomes": [
     {
-     "label": "36,000",
-     "pct": 100
+     "label": "Robert F. Kennedy Jr.",
+     "pct": 49
     },
     {
-     "label": "38,000",
-     "pct": 100
+     "label": "J.D. Vance",
+     "pct": 31
     }
    ],
-   "volume24h": 389833
+   "volume24h": 457633
   }
  ],
  "kalshi": [
@@ -3751,11 +3751,11 @@
      "pct": 67
     },
     {
-     "label": "Before Feb 1, 2027",
-     "pct": 52
+     "label": "Before Jan 15, 2027",
+     "pct": 51
     }
    ],
-   "volume24h": 1306
+   "volume24h": 1368
   },
   {
    "title": "New York Senate Democratic primary: AOC vote percent",
@@ -3766,23 +3766,16 @@
     },
     {
      "label": "At least 50%",
-     "pct": 90
+     "pct": 91
     }
    ],
-   "volume24h": 1277
+   "volume24h": 1321
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-21T12:50:57.146Z",
+  "generatedAt": "2026-12-21T13:50:52.194Z",
   "hours": [
-   {
-    "t": "2026-12-21T04:00:00-08:00",
-    "temp": 37,
-    "pop": 7,
-    "text": "Mostly Cloudy",
-    "wind": "6 mph S"
-   },
    {
     "t": "2026-12-21T05:00:00-08:00",
     "temp": 35,
@@ -3901,12 +3894,19 @@
     "pop": 1,
     "text": "Mostly Clear",
     "wind": "2 mph W"
+   },
+   {
+    "t": "2026-12-21T22:00:00-08:00",
+    "temp": 32,
+    "pop": 1,
+    "text": "Mostly Clear",
+    "wind": "1 mph SW"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-21T04:00:00-08:00",
+    "start": "2026-12-21T05:00:00-08:00",
     "end": "2026-12-21T06:00:00-08:00",
     "isDay": false,
     "temp": 35,
