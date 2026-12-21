@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:50:59.185Z",
+ "generatedAt": "2026-12-21T11:50:50.730Z",
  "sports": [
   {
    "league": "NFL",
@@ -3558,14 +3558,14 @@
    "outcomes": [
     {
      "label": "December 31, 2027",
-     "pct": 22
+     "pct": 25
     },
     {
      "label": "June 30, 2027",
-     "pct": 16
+     "pct": 17
     }
    ],
-   "volume24h": 629433
+   "volume24h": 685600
   },
   {
    "title": "Patriots vs. Chiefs",
@@ -3579,7 +3579,35 @@
      "pct": 87
     }
    ],
-   "volume24h": 562717
+   "volume24h": 563790
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 47,500",
+     "pct": 62
+    },
+    {
+     "label": "↓ 42,500",
+     "pct": 59
+    }
+   ],
+   "volume24h": 562292
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 32
+    },
+    {
+     "label": "↓ 35,000",
+     "pct": 9
+    }
+   ],
+   "volume24h": 559840
   },
   {
    "title": "What price will Bitcoin hit December 14-20?",
@@ -3593,35 +3621,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 562095
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 40,000",
-     "pct": 30
-    },
-    {
-     "label": "↓ 35,000",
-     "pct": 9
-    }
-   ],
-   "volume24h": 552343
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 45,000",
-     "pct": 95
-    },
-    {
-     "label": "↑ 47,500",
-     "pct": 64
-    }
-   ],
-   "volume24h": 548543
+   "volume24h": 532842
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3635,7 +3635,7 @@
      "pct": 31
     }
    ],
-   "volume24h": 475321
+   "volume24h": 475858
   },
   {
    "title": "Which AI companies default before 2028?",
@@ -3649,20 +3649,34 @@
      "pct": 23
     }
    ],
-   "volume24h": 465949
+   "volume24h": 467922
   },
   {
    "title": "Will Russia announce a new forced mobilization by...?",
    "outcomes": [
     {
      "label": "December 31",
-     "pct": 2
+     "pct": 3
     }
    ],
-   "volume24h": 452029
+   "volume24h": 457843
   }
  ],
  "kalshi": [
+  {
+   "title": "When will Birch and Swinnerton-Dyer be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 99
+    },
+    {
+     "label": "Before 2027",
+     "pct": 96
+    }
+   ],
+   "volume24h": 12353
+  },
   {
    "title": "2030 FIFA World Cup Champion",
    "outcomes": [
@@ -3676,20 +3690,6 @@
     }
    ],
    "volume24h": 12344
-  },
-  {
-   "title": "When will Birch and Swinnerton-Dyer be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 99
-    },
-    {
-     "label": "Before 2027",
-     "pct": 96
-    }
-   ],
-   "volume24h": 12336
   },
   {
    "title": "Who will be the next Speaker of the House?",
@@ -3774,15 +3774,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-21T10:51:00.599Z",
+  "generatedAt": "2026-12-21T11:50:52.095Z",
   "hours": [
-   {
-    "t": "2026-12-21T02:00:00-08:00",
-    "temp": 38,
-    "pop": 9,
-    "text": "Cloudy",
-    "wind": "7 mph SSW"
-   },
    {
     "t": "2026-12-21T03:00:00-08:00",
     "temp": 37,
@@ -3901,6 +3894,13 @@
     "pop": 1,
     "text": "Mostly Clear",
     "wind": "2 mph E"
+   },
+   {
+    "t": "2026-12-21T20:00:00-08:00",
+    "temp": 33,
+    "pop": 1,
+    "text": "Mostly Clear",
+    "wind": "2 mph W"
    }
   ],
   "periods": [
