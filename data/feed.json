@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T07:50:46.647Z",
+ "generatedAt": "2026-12-21T08:50:48.074Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,7 +44,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+451"
+       "close": "+450"
       },
       "home": {
        "open": "-142",
@@ -3554,28 +3554,18 @@
  ],
  "polymarket": [
   {
-   "title": "Thunder vs. Hawks",
+   "title": "Will Satoshi move any Bitcoin by...?",
    "outcomes": [
     {
-     "label": "Luguentz Dort: Steals O/U 1.5",
-     "pct": 100
+     "label": "December 31, 2027",
+     "pct": 23
     },
     {
-     "label": "Dyson Daniels: Steals O/U 2.5",
-     "pct": 23
+     "label": "June 30, 2027",
+     "pct": 11
     }
    ],
-   "volume24h": 2361922
-  },
-  {
-   "title": "Suns vs. Grizzlies",
-   "outcomes": [
-    {
-     "label": "Ryan Dunn: Steals O/U 1.5",
-     "pct": 10
-    }
-   ],
-   "volume24h": 1354513
+   "volume24h": 606772
   },
   {
    "title": "What price will Bitcoin hit December 14-20?",
@@ -3589,35 +3579,35 @@
      "pct": 0
     }
    ],
-   "volume24h": 574890
+   "volume24h": 556793
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 26
+     "pct": 28
     },
     {
      "label": "↑ 55,000",
-     "pct": 13
+     "pct": 11
     }
    ],
-   "volume24h": 522535
+   "volume24h": 530091
   },
   {
-   "title": "Will Satoshi move any Bitcoin by...?",
+   "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "December 31, 2027",
-     "pct": 25
+     "label": "↓ 45,000",
+     "pct": 89
     },
     {
-     "label": "June 30, 2027",
-     "pct": 19
+     "label": "↑ 47,500",
+     "pct": 71
     }
    ],
-   "volume24h": 519191
+   "volume24h": 493963
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3631,21 +3621,7 @@
      "pct": 31
     }
    ],
-   "volume24h": 473644
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 45,000",
-     "pct": 84
-    },
-    {
-     "label": "↑ 47,500",
-     "pct": 76
-    }
-   ],
-   "volume24h": 449669
+   "volume24h": 468919
   },
   {
    "title": "Will Russia announce a new forced mobilization by...?",
@@ -3655,10 +3631,52 @@
      "pct": 3
     }
    ],
-   "volume24h": 445918
+   "volume24h": 449572
+  },
+  {
+   "title": "Presidential Election Winner 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 17
+    },
+    {
+     "label": "Marco Rubio",
+     "pct": 10
+    }
+   ],
+   "volume24h": 356005
+  },
+  {
+   "title": "Which AI companies default before 2028?",
+   "outcomes": [
+    {
+     "label": "Nscale",
+     "pct": 31
+    },
+    {
+     "label": "Applied Digital",
+     "pct": 23
+    }
+   ],
+   "volume24h": 355059
   }
  ],
  "kalshi": [
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 18
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 13142
+  },
   {
    "title": "When will Birch and Swinnerton-Dyer be resolved?",
    "outcomes": [
@@ -3685,21 +3703,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 11395
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 18
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 9686
+   "volume24h": 11385
   },
   {
    "title": "Will Alberta vote to secede from Canada?",
@@ -3740,18 +3744,18 @@
    "volume24h": 2533
   },
   {
-   "title": "When will P vs NP be resolved?",
+   "title": "Will the Collatz conjecture be resolved?",
    "outcomes": [
     {
-     "label": "Before 2040",
-     "pct": 73
+     "label": "Before 2035",
+     "pct": 96
     },
     {
-     "label": "Before 2035",
-     "pct": 71
+     "label": "Before 2030",
+     "pct": 67
     }
    ],
-   "volume24h": 1299
+   "volume24h": 1359
   },
   {
    "title": "New York Senate Democratic primary: AOC vote percent",
@@ -3770,15 +3774,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-21T07:50:48.159Z",
+  "generatedAt": "2026-12-21T08:50:49.622Z",
   "hours": [
-   {
-    "t": "2026-12-20T23:00:00-08:00",
-    "temp": 39,
-    "pop": 49,
-    "text": "Chance Rain And Snow",
-    "wind": "10 mph NW"
-   },
    {
     "t": "2026-12-21T00:00:00-08:00",
     "temp": 39,
@@ -3897,6 +3894,13 @@
     "pop": 3,
     "text": "Mostly Sunny",
     "wind": "1 mph NW"
+   },
+   {
+    "t": "2026-12-21T17:00:00-08:00",
+    "temp": 37,
+    "pop": 2,
+    "text": "Sunny",
+    "wind": "1 mph ESE"
    }
   ],
   "periods": [
