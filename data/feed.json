@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T14:50:45.359Z",
+ "generatedAt": "2026-12-21T15:50:51.497Z",
  "sports": [
   {
    "league": "NFL",
@@ -31,7 +31,7 @@
       "record": "9-4"
      },
      "line": "KC -10.5",
-     "total": 37.5,
+     "total": 36.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -39,12 +39,12 @@
      },
      "totalMove": {
       "open": 45.5,
-      "close": 37.5
+      "close": 36.5
      },
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+448"
+       "close": "+453"
       },
       "home": {
        "open": "-142",
@@ -2052,16 +2052,16 @@
       "score": "0",
       "record": "7-5"
      },
-     "line": "TXST -13.5",
-     "total": 56.5,
+     "line": "TXST -14",
+     "total": 58.5,
      "book": "DraftKings",
      "spread": {
       "open": -7.5,
-      "close": -13.5
+      "close": -14
      },
      "totalMove": {
       "open": 55.5,
-      "close": 56.5
+      "close": 58.5
      },
      "ml": {
       "away": {
@@ -2114,11 +2114,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "-142"
+       "close": "-135"
       },
       "home": {
        "open": "-125",
-       "close": "+120"
+       "close": "+114"
       }
      }
     },
@@ -2341,7 +2341,7 @@
       "record": "11-2"
      },
      "line": "LIB -3",
-     "total": 44.5,
+     "total": 43.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2349,7 +2349,7 @@
      },
      "totalMove": {
       "open": 41.5,
-      "close": 44.5
+      "close": 43.5
      },
      "ml": {
       "away": {
@@ -3557,29 +3557,15 @@
    "title": "Counter-Strike: GLITCH vs NAVI Junior (BO3) - European Pro League Playoffs",
    "outcomes": [
     {
-     "label": "Map 2 Winner",
-     "pct": 100
-    },
-    {
      "label": "O/U 2.5 Games",
      "pct": 100
-    }
-   ],
-   "volume24h": 882071
-  },
-  {
-   "title": "Will Satoshi move any Bitcoin by...?",
-   "outcomes": [
-    {
-     "label": "December 31, 2027",
-     "pct": 25
     },
     {
-     "label": "June 30, 2027",
-     "pct": 18
+     "label": "Match Winner",
+     "pct": 0
     }
    ],
-   "volume24h": 751740
+   "volume24h": 1174009
   },
   {
    "title": "Patriots vs. Chiefs",
@@ -3593,49 +3579,63 @@
      "pct": 87
     }
    ],
-   "volume24h": 645831
+   "volume24h": 971392
+  },
+  {
+   "title": "Will Satoshi move any Bitcoin by...?",
+   "outcomes": [
+    {
+     "label": "December 31, 2027",
+     "pct": 26
+    },
+    {
+     "label": "June 30, 2027",
+     "pct": 18
+    }
+   ],
+   "volume24h": 754627
+  },
+  {
+   "title": "Dota 2: Team Lynx vs HULIGANI (BO3) - EPL Masters Group A",
+   "outcomes": [
+    {
+     "label": "Game Handicap: HULIGANI (-1.5) vs Team Lynx (+1.5)",
+     "pct": 100
+    },
+    {
+     "label": "Game 2 Winner",
+     "pct": 0
+    }
+   ],
+   "volume24h": 702352
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 35
+     "pct": 29
     },
     {
      "label": "↓ 35,000",
-     "pct": 9
+     "pct": 7
     }
    ],
-   "volume24h": 570218
+   "volume24h": 581984
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "↓ 42,500",
+     "label": "↑ 47,500",
      "pct": 63
     },
     {
-     "label": "↑ 47,500",
-     "pct": 56
+     "label": "↓ 42,500",
+     "pct": 54
     }
    ],
-   "volume24h": 563216
-  },
-  {
-   "title": "Which AI companies default before 2028?",
-   "outcomes": [
-    {
-     "label": "Nscale",
-     "pct": 33
-    },
-    {
-     "label": "Applied Digital",
-     "pct": 23
-    }
-   ],
-   "volume24h": 479515
+   "volume24h": 569012
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3649,140 +3649,28 @@
      "pct": 31
     }
    ],
-   "volume24h": 458661
+   "volume24h": 551943
   },
   {
-   "title": "Will Russia announce a new forced mobilization by...?",
+   "title": "Bitcoin above ___ on December 21?",
    "outcomes": [
     {
-     "label": "December 31",
-     "pct": 3
-    }
-   ],
-   "volume24h": 451359
-  }
- ],
- "kalshi": [
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
+     "label": "36,000",
      "pct": 100
     },
     {
-     "label": "Katherine Clark",
-     "pct": 1
+     "label": "38,000",
+     "pct": 100
     }
    ],
-   "volume24h": 20641
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 18
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 12344
-  },
-  {
-   "title": "When will Birch and Swinnerton-Dyer be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 99
-    },
-    {
-     "label": "Before 2027",
-     "pct": 96
-    }
-   ],
-   "volume24h": 5905
-  },
-  {
-   "title": "Will Alberta vote to secede from Canada?",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 6
-    }
-   ],
-   "volume24h": 5000
-  },
-  {
-   "title": "Will the U.S. enact universal basic income?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2035",
-     "pct": 19
-    },
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 18
-    }
-   ],
-   "volume24h": 4115
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 33
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 2737
-  },
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 96
-    },
-    {
-     "label": "Before 2030",
-     "pct": 67
-    }
-   ],
-   "volume24h": 1549
-  },
-  {
-   "title": "When will Aaron Glenn leave New York J?",
-   "outcomes": [
-    {
-     "label": "Before Sep 1, 2027",
-     "pct": 67
-    },
-    {
-     "label": "Before Jan 15, 2027",
-     "pct": 51
-    }
-   ],
-   "volume24h": 1368
+   "volume24h": 488923
   }
  ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-21T14:50:46.769Z",
+  "generatedAt": "2026-12-21T15:50:52.806Z",
   "hours": [
-   {
-    "t": "2026-12-21T06:00:00-08:00",
-    "temp": 36,
-    "pop": 11,
-    "text": "Mostly Cloudy",
-    "wind": "6 mph S"
-   },
    {
     "t": "2026-12-21T07:00:00-08:00",
     "temp": 36,
@@ -3901,19 +3789,26 @@
     "pop": 0,
     "text": "Clear",
     "wind": "2 mph S"
+   },
+   {
+    "t": "2026-12-22T00:00:00-08:00",
+    "temp": 31,
+    "pop": 0,
+    "text": "Mostly Clear",
+    "wind": "2 mph S"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-21T06:00:00-08:00",
+    "start": "2026-12-21T07:00:00-08:00",
     "end": "2026-12-21T18:00:00-08:00",
     "isDay": true,
     "temp": 40,
     "pop": 18,
-    "wind": "1 to 7 mph SW",
+    "wind": "1 to 7 mph WSW",
     "short": "Slight Chance Rain And Snow Showers",
-    "detail": "A slight chance of rain and snow showers between 8am and 4pm. Partly sunny. High near 40, with temperatures falling to around 37 in the afternoon. Southwest wind 1 to 7 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "A slight chance of rain and snow showers between 8am and 4pm. Partly sunny. High near 40, with temperatures falling to around 37 in the afternoon. West southwest wind 1 to 7 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Tonight",
