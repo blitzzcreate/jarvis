@@ -1,42 +1,9 @@
 {
- "generatedAt": "2026-12-21T03:50:50.135Z",
+ "generatedAt": "2026-12-21T04:50:49.695Z",
  "sports": [
   {
    "league": "NFL",
    "games": [
-    {
-     "id": "401873138",
-     "date": "2026-12-21T01:20Z",
-     "state": "in",
-     "detail": "9:08 - 4th",
-     "tv": "NBC",
-     "away": {
-      "id": "8",
-      "abbr": "DET",
-      "name": "Detroit Lions",
-      "short": "Lions",
-      "loc": "Detroit",
-      "rank": null,
-      "score": "24",
-      "record": "10-3"
-     },
-     "home": {
-      "id": "16",
-      "abbr": "MIN",
-      "name": "Minnesota Vikings",
-      "short": "Vikings",
-      "loc": "Minnesota",
-      "rank": null,
-      "score": "17",
-      "record": "10-3"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
     {
      "id": "401873133",
      "date": "2026-12-20T18:00Z",
@@ -392,6 +359,39 @@
       "rank": null,
       "score": "30",
       "record": "8-6"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
+    {
+     "id": "401873138",
+     "date": "2026-12-21T01:20Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "NBC",
+     "away": {
+      "id": "8",
+      "abbr": "DET",
+      "name": "Detroit Lions",
+      "short": "Lions",
+      "loc": "Detroit",
+      "rank": null,
+      "score": "27",
+      "record": "11-3"
+     },
+     "home": {
+      "id": "16",
+      "abbr": "MIN",
+      "name": "Minnesota Vikings",
+      "short": "Vikings",
+      "loc": "Minnesota",
+      "rank": null,
+      "score": "24",
+      "record": "10-4"
      },
      "line": "",
      "total": null,
@@ -853,7 +853,7 @@
      "id": "401910158",
      "date": "2026-12-21T03:00Z",
      "state": "in",
-     "detail": "7:41 - 2nd",
+     "detail": "0.0 - 3rd",
      "tv": "NBA League Pass, DAZN IND",
      "away": {
       "id": "11",
@@ -862,7 +862,7 @@
       "short": "Pacers",
       "loc": "Indiana",
       "rank": null,
-      "score": "45",
+      "score": "105",
       "record": "11-16"
      },
      "home": {
@@ -872,7 +872,7 @@
       "short": "Clippers",
       "loc": "LA",
       "rank": null,
-      "score": "45",
+      "score": "98",
       "record": "5-21"
      },
      "line": "",
@@ -2725,43 +2725,10 @@
      "ml": null
     },
     {
-     "id": "401911236",
-     "date": "2026-12-21T01:30Z",
-     "state": "in",
-     "detail": "0:33 - OT",
-     "tv": "CBSSN",
-     "away": {
-      "id": "2440",
-      "abbr": "NEV",
-      "name": "Nevada Wolf Pack",
-      "short": "Nevada",
-      "loc": "Nevada",
-      "rank": null,
-      "score": "87",
-      "record": "10-2"
-     },
-     "home": {
-      "id": "2350",
-      "abbr": "LUC",
-      "name": "Loyola Chicago Ramblers",
-      "short": "Loyola Chicago",
-      "loc": "Loyola Chicago",
-      "rank": null,
-      "score": "86",
-      "record": "8-4"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401930158",
      "date": "2026-12-21T02:30Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "End of 2nd",
      "tv": "MW+",
      "away": {
       "id": "47",
@@ -2770,7 +2737,7 @@
       "short": "Howard",
       "loc": "Howard",
       "rank": null,
-      "score": "31",
+      "score": "67",
       "record": "7-6"
      },
      "home": {
@@ -2780,7 +2747,7 @@
       "short": "UTEP",
       "loc": "UTEP",
       "rank": null,
-      "score": "32",
+      "score": "80",
       "record": "7-3"
      },
      "line": "",
@@ -2794,7 +2761,7 @@
      "id": "401929008",
      "date": "2026-12-21T03:00Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "5:48 - 2nd",
      "tv": "MW+",
      "away": {
       "id": "300",
@@ -2803,7 +2770,7 @@
       "short": "UC Irvine",
       "loc": "UC Irvine",
       "rank": null,
-      "score": "27",
+      "score": "53",
       "record": "8-3"
      },
      "home": {
@@ -2813,7 +2780,7 @@
       "short": "Hawai'i",
       "loc": "Hawai'i",
       "rank": null,
-      "score": "33",
+      "score": "56",
       "record": "7-3"
      },
      "line": "",
@@ -3548,34 +3515,57 @@
      "spread": null,
      "totalMove": null,
      "ml": null
+    },
+    {
+     "id": "401920360",
+     "date": "2026-12-20T21:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN+",
+     "away": {
+      "id": "94",
+      "abbr": "NKU",
+      "name": "Northern Kentucky Norse",
+      "short": "N Kentucky",
+      "loc": "Northern Kentucky",
+      "rank": null,
+      "score": "66",
+      "record": "8-6"
+     },
+     "home": {
+      "id": "108",
+      "abbr": "HARV",
+      "name": "Harvard Crimson",
+      "short": "Harvard",
+      "loc": "Harvard",
+      "rank": null,
+      "score": "58",
+      "record": "3-9"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   }
  ],
  "polymarket": [
   {
-   "title": "Lions vs. Vikings",
+   "title": "Pacers vs. Clippers",
    "outcomes": [
     {
-     "label": "O/U 34.5",
+     "label": "O/U 224.5",
      "pct": 100
     },
     {
-     "label": "O/U 36.5",
+     "label": "O/U 222.5",
      "pct": 100
     }
    ],
-   "volume24h": 6167694
-  },
-  {
-   "title": "Warriors vs. Bucks",
-   "outcomes": [
-    {
-     "label": "Ousmane Dieng: 3-Pointers Made O/U 2.5",
-     "pct": 0
-    }
-   ],
-   "volume24h": 3956824
+   "volume24h": 2681108
   },
   {
    "title": "Thunder vs. Hawks",
@@ -3586,38 +3576,10 @@
     },
     {
      "label": "Dyson Daniels: Steals O/U 2.5",
-     "pct": 10
+     "pct": 23
     }
    ],
-   "volume24h": 2375059
-  },
-  {
-   "title": "Pistons vs. Celtics",
-   "outcomes": [
-    {
-     "label": "Spread -2.5",
-     "pct": 100
-    },
-    {
-     "label": "Spread -1.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 2236309
-  },
-  {
-   "title": "Pacers vs. Clippers",
-   "outcomes": [
-    {
-     "label": "O/U 204.5",
-     "pct": 100
-    },
-    {
-     "label": "O/U 202.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 1543374
+   "volume24h": 2374590
   },
   {
    "title": "Suns vs. Grizzlies",
@@ -3627,21 +3589,35 @@
      "pct": 10
     }
    ],
-   "volume24h": 1363236
+   "volume24h": 1359929
   },
   {
    "title": "What price will Bitcoin hit December 14-20?",
    "outcomes": [
     {
-     "label": "↓ 44,000",
-     "pct": 1
+     "label": "↑ 62,000",
+     "pct": 0
     },
     {
-     "label": "↑ 62,000",
+     "label": "↑ 60,000",
      "pct": 0
     }
    ],
-   "volume24h": 604872
+   "volume24h": 603496
+  },
+  {
+   "title": "What price will Bitcoin hit on December 20?",
+   "outcomes": [
+    {
+     "label": "↓ 45,000",
+     "pct": 1
+    },
+    {
+     "label": "↑ 54,000",
+     "pct": 0
+    }
+   ],
+   "volume24h": 528308
   },
   {
    "title": "NBA: 2027 Champion",
@@ -3655,130 +3631,42 @@
      "pct": 13
     }
    ],
-   "volume24h": 503296
+   "volume24h": 495052
+  },
+  {
+   "title": "Will Satoshi move any Bitcoin by...?",
+   "outcomes": [
+    {
+     "label": "December 31, 2027",
+     "pct": 30
+    },
+    {
+     "label": "June 30, 2027",
+     "pct": 23
+    }
+   ],
+   "volume24h": 489623
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 28
+    },
+    {
+     "label": "↑ 55,000",
+     "pct": 12
+    }
+   ],
+   "volume24h": 472757
   }
  ],
- "kalshi": [
-  {
-   "title": "When will Birch and Swinnerton-Dyer be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 99
-    },
-    {
-     "label": "Before 2027",
-     "pct": 96
-    }
-   ],
-   "volume24h": 13121
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 11769
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 18
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 8657
-  },
-  {
-   "title": "Will Alberta vote to secede from Canada?",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 6
-    }
-   ],
-   "volume24h": 5011
-  },
-  {
-   "title": "Will the U.S. enact universal basic income?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 20
-    },
-    {
-     "label": "Before Jan 1, 2035",
-     "pct": 19
-    }
-   ],
-   "volume24h": 4104
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 3041
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 33
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 2572
-  },
-  {
-   "title": "When will Yang–Mills and the Mass Gap be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2029",
-     "pct": 81
-    },
-    {
-     "label": "Before 2028",
-     "pct": 80
-    }
-   ],
-   "volume24h": 1841
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-21T03:50:51.482Z",
+  "generatedAt": "2026-12-21T04:50:50.894Z",
   "hours": [
-   {
-    "t": "2026-12-20T19:00:00-08:00",
-    "temp": 38,
-    "pop": 97,
-    "text": "Rain And Snow",
-    "wind": "13 mph N"
-   },
    {
     "t": "2026-12-20T20:00:00-08:00",
     "temp": 38,
@@ -3897,6 +3785,13 @@
     "pop": 16,
     "text": "Slight Chance Light Rain",
     "wind": "5 mph SSW"
+   },
+   {
+    "t": "2026-12-21T13:00:00-08:00",
+    "temp": 40,
+    "pop": 24,
+    "text": "Slight Chance Light Rain",
+    "wind": "2 mph SW"
    }
   ],
   "periods": [
