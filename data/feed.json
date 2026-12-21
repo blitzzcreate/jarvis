@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T09:50:53.890Z",
+ "generatedAt": "2026-12-21T10:50:59.185Z",
  "sports": [
   {
    "league": "NFL",
@@ -3558,28 +3558,14 @@
    "outcomes": [
     {
      "label": "December 31, 2027",
-     "pct": 23
+     "pct": 22
     },
     {
      "label": "June 30, 2027",
-     "pct": 14
+     "pct": 16
     }
    ],
-   "volume24h": 622812
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↓ 40,000",
-     "pct": 29
-    },
-    {
-     "label": "↑ 55,000",
-     "pct": 10
-    }
-   ],
-   "volume24h": 577829
+   "volume24h": 629433
   },
   {
    "title": "Patriots vs. Chiefs",
@@ -3593,7 +3579,7 @@
      "pct": 87
     }
    ],
-   "volume24h": 561143
+   "volume24h": 562717
   },
   {
    "title": "What price will Bitcoin hit December 14-20?",
@@ -3607,21 +3593,35 @@
      "pct": 0
     }
    ],
-   "volume24h": 556408
+   "volume24h": 562095
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↓ 40,000",
+     "pct": 30
+    },
+    {
+     "label": "↓ 35,000",
+     "pct": 9
+    }
+   ],
+   "volume24h": 552343
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 45,000",
-     "pct": 91
+     "pct": 95
     },
     {
      "label": "↑ 47,500",
-     "pct": 66
+     "pct": 64
     }
    ],
-   "volume24h": 532105
+   "volume24h": 548543
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3635,17 +3635,7 @@
      "pct": 31
     }
    ],
-   "volume24h": 476152
-  },
-  {
-   "title": "Will Russia announce a new forced mobilization by...?",
-   "outcomes": [
-    {
-     "label": "December 31",
-     "pct": 3
-    }
-   ],
-   "volume24h": 447070
+   "volume24h": 475321
   },
   {
    "title": "Which AI companies default before 2028?",
@@ -3659,7 +3649,17 @@
      "pct": 23
     }
    ],
-   "volume24h": 428945
+   "volume24h": 465949
+  },
+  {
+   "title": "Will Russia announce a new forced mobilization by...?",
+   "outcomes": [
+    {
+     "label": "December 31",
+     "pct": 2
+    }
+   ],
+   "volume24h": 452029
   }
  ],
  "kalshi": [
@@ -3741,7 +3741,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 2748
+   "volume24h": 2626
   },
   {
    "title": "Will the Collatz conjecture be resolved?",
@@ -3774,15 +3774,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-21T09:50:55.383Z",
+  "generatedAt": "2026-12-21T10:51:00.599Z",
   "hours": [
-   {
-    "t": "2026-12-21T01:00:00-08:00",
-    "temp": 39,
-    "pop": 20,
-    "text": "Slight Chance Rain And Snow",
-    "wind": "8 mph W"
-   },
    {
     "t": "2026-12-21T02:00:00-08:00",
     "temp": 38,
@@ -3901,19 +3894,26 @@
     "pop": 2,
     "text": "Mostly Clear",
     "wind": "1 mph E"
+   },
+   {
+    "t": "2026-12-21T19:00:00-08:00",
+    "temp": 34,
+    "pop": 1,
+    "text": "Mostly Clear",
+    "wind": "2 mph E"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-21T01:00:00-08:00",
+    "start": "2026-12-21T02:00:00-08:00",
     "end": "2026-12-21T06:00:00-08:00",
     "isDay": false,
     "temp": 35,
-    "pop": 20,
-    "wind": "8 mph SSW",
-    "short": "Slight Chance Rain And Snow",
-    "detail": "A slight chance of rain and snow before 2am. Mostly cloudy, with a low around 35. South southwest wind around 8 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
+    "pop": 9,
+    "wind": "7 mph S",
+    "short": "Mostly Cloudy",
+    "detail": "Mostly cloudy, with a low around 35. South wind around 7 mph. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Monday",
