@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T11:50:55.536Z",
+ "generatedAt": "2026-12-22T12:50:50.667Z",
  "sports": [
   {
    "league": "NFL",
@@ -1858,7 +1858,7 @@
       "record": "8-4"
      },
      "line": "DEL -2.5",
-     "total": 56.5,
+     "total": 57.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -1866,7 +1866,7 @@
      },
      "totalMove": {
       "open": 55.5,
-      "close": 56.5
+      "close": 57.5
      },
      "ml": {
       "away": {
@@ -3407,46 +3407,60 @@
  ],
  "polymarket": [
   {
+   "title": "Republican Presidential Nominee 2028",
+   "outcomes": [
+    {
+     "label": "Robert F. Kennedy Jr.",
+     "pct": 49
+    },
+    {
+     "label": "J.D. Vance",
+     "pct": 29
+    }
+   ],
+   "volume24h": 807271
+  },
+  {
    "title": "Which AI companies default before 2028?",
    "outcomes": [
     {
      "label": "Nscale",
-     "pct": 27
+     "pct": 28
     },
     {
-     "label": "Applied Digital",
-     "pct": 23
+     "label": "CoreWeave",
+     "pct": 21
     }
    ],
-   "volume24h": 773679
+   "volume24h": 715560
   },
   {
    "title": "Elon Musk # tweets December 15 - December 22, 2026?",
    "outcomes": [
     {
      "label": "320-339",
-     "pct": 55
+     "pct": 56
     },
     {
      "label": "340-359",
-     "pct": 43
+     "pct": 39
     }
    ],
-   "volume24h": 700703
+   "volume24h": 700387
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 22
+     "pct": 24
     },
     {
      "label": "↓ 35,000",
      "pct": 6
     }
    ],
-   "volume24h": 687974
+   "volume24h": 668891
   },
   {
    "title": "French Presidential Election Winner",
@@ -3460,7 +3474,7 @@
      "pct": 31
     }
    ],
-   "volume24h": 662950
+   "volume24h": 665811
   },
   {
    "title": "Fed Decision in January?",
@@ -3474,63 +3488,155 @@
      "pct": 14
     }
    ],
-   "volume24h": 609505
-  },
-  {
-   "title": "Republican Presidential Nominee 2028",
-   "outcomes": [
-    {
-     "label": "Robert F. Kennedy Jr.",
-     "pct": 49
-    },
-    {
-     "label": "J.D. Vance",
-     "pct": 32
-    }
-   ],
-   "volume24h": 595421
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 47,500",
-     "pct": 62
-    },
-    {
-     "label": "↓ 42,500",
-     "pct": 48
-    }
-   ],
-   "volume24h": 585273
+   "volume24h": 614397
   },
   {
    "title": "Which company has best AI model end of 2026?",
    "outcomes": [
     {
      "label": "OpenAI",
-     "pct": 69
+     "pct": 71
     },
     {
      "label": "Anthropic",
-     "pct": 25
+     "pct": 23
     }
    ],
-   "volume24h": 584691
+   "volume24h": 586058
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 47,500",
+     "pct": 59
+    },
+    {
+     "label": "↓ 42,500",
+     "pct": 50
+    }
+   ],
+   "volume24h": 579027
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 50301
+  },
+  {
+   "title": "When will Yang–Mills and the Mass Gap be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2029",
+     "pct": 84
+    },
+    {
+     "label": "Before 2028",
+     "pct": 79
+    }
+   ],
+   "volume24h": 5543
+  },
+  {
+   "title": "Golfers to win a PGA Tour Major before 2030 ",
+   "outcomes": [
+    {
+     "label": "Bud Cauley",
+     "pct": 60
+    },
+    {
+     "label": "Andrew Novak",
+     "pct": 60
+    }
+   ],
+   "volume24h": 4774
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 34
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 2517
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 21
+    },
+    {
+     "label": "France",
+     "pct": 15
+    }
+   ],
+   "volume24h": 2258
+  },
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 83
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 82
+    }
+   ],
+   "volume24h": 1728
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 1308
+  },
+  {
+   "title": "When will Aaron Glenn leave New York J?",
+   "outcomes": [
+    {
+     "label": "Before Sep 1, 2027",
+     "pct": 67
+    },
+    {
+     "label": "Before Jan 15, 2027",
+     "pct": 51
+    }
+   ],
+   "volume24h": 660
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-22T11:50:57.170Z",
+  "generatedAt": "2026-12-22T12:50:52.343Z",
   "hours": [
-   {
-    "t": "2026-12-22T03:00:00-08:00",
-    "temp": 29,
-    "pop": 0,
-    "text": "Mostly Clear",
-    "wind": "2 mph S"
-   },
    {
     "t": "2026-12-22T04:00:00-08:00",
     "temp": 29,
@@ -3542,14 +3648,14 @@
     "t": "2026-12-22T05:00:00-08:00",
     "temp": 28,
     "pop": 0,
-    "text": "Mostly Clear",
+    "text": "Partly Cloudy",
     "wind": "2 mph SSE"
    },
    {
     "t": "2026-12-22T06:00:00-08:00",
     "temp": 28,
     "pop": 0,
-    "text": "Sunny",
+    "text": "Mostly Sunny",
     "wind": "2 mph SSE"
    },
    {
@@ -3563,21 +3669,21 @@
     "t": "2026-12-22T08:00:00-08:00",
     "temp": 28,
     "pop": 0,
-    "text": "Sunny",
+    "text": "Mostly Sunny",
     "wind": "2 mph S"
    },
    {
     "t": "2026-12-22T09:00:00-08:00",
     "temp": 29,
     "pop": 0,
-    "text": "Sunny",
+    "text": "Mostly Sunny",
     "wind": "2 mph SSE"
    },
    {
     "t": "2026-12-22T10:00:00-08:00",
     "temp": 30,
     "pop": 0,
-    "text": "Sunny",
+    "text": "Mostly Sunny",
     "wind": "2 mph SSE"
    },
    {
@@ -3649,6 +3755,13 @@
     "pop": 3,
     "text": "Mostly Cloudy",
     "wind": "2 mph SE"
+   },
+   {
+    "t": "2026-12-22T21:00:00-08:00",
+    "temp": 36,
+    "pop": 5,
+    "text": "Mostly Cloudy",
+    "wind": "2 mph ESE"
    }
   ],
   "periods": [
