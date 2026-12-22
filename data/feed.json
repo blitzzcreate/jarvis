@@ -1,42 +1,9 @@
 {
- "generatedAt": "2026-12-22T04:50:48.002Z",
+ "generatedAt": "2026-12-22T05:50:53.372Z",
  "sports": [
   {
    "league": "NFL",
    "games": [
-    {
-     "id": "401873139",
-     "date": "2026-12-22T01:15Z",
-     "state": "post",
-     "detail": "Final",
-     "tv": "ESPN, ABC",
-     "away": {
-      "id": "17",
-      "abbr": "NE",
-      "name": "New England Patriots",
-      "short": "Patriots",
-      "loc": "New England",
-      "rank": null,
-      "score": "23",
-      "record": "8-6"
-     },
-     "home": {
-      "id": "12",
-      "abbr": "KC",
-      "name": "Kansas City Chiefs",
-      "short": "Chiefs",
-      "loc": "Kansas City",
-      "rank": null,
-      "score": "20",
-      "record": "9-5"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
     {
      "id": "401873124",
      "date": "2026-12-18T01:15Z",
@@ -531,6 +498,39 @@
      "spread": null,
      "totalMove": null,
      "ml": null
+    },
+    {
+     "id": "401873139",
+     "date": "2026-12-22T01:15Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN, ABC",
+     "away": {
+      "id": "17",
+      "abbr": "NE",
+      "name": "New England Patriots",
+      "short": "Patriots",
+      "loc": "New England",
+      "rank": null,
+      "score": "23",
+      "record": "8-6"
+     },
+     "home": {
+      "id": "12",
+      "abbr": "KC",
+      "name": "Kansas City Chiefs",
+      "short": "Chiefs",
+      "loc": "Kansas City",
+      "rank": null,
+      "score": "20",
+      "record": "9-5"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   },
@@ -804,8 +804,8 @@
     {
      "id": "401910167",
      "date": "2026-12-22T03:00Z",
-     "state": "in",
-     "detail": "25.3 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "tv": "NBA TV, Spectrum Sports Net",
      "away": {
       "id": "11",
@@ -814,8 +814,8 @@
       "short": "Pacers",
       "loc": "Indiana",
       "rank": null,
-      "score": "78",
-      "record": "12-16"
+      "score": "108",
+      "record": "12-17"
      },
      "home": {
       "id": "13",
@@ -824,8 +824,8 @@
       "short": "Lakers",
       "loc": "Los Angeles",
       "rank": null,
-      "score": "84",
-      "record": "22-6"
+      "score": "109",
+      "record": "23-6"
      },
      "line": "",
      "total": null,
@@ -837,8 +837,8 @@
     {
      "id": "401910168",
      "date": "2026-12-22T03:30Z",
-     "state": "in",
-     "detail": "10:51 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "tv": "NBA League Pass, ClipperVision",
      "away": {
       "id": "7",
@@ -847,8 +847,8 @@
       "short": "Nuggets",
       "loc": "Denver",
       "rank": null,
-      "score": "61",
-      "record": "14-12"
+      "score": "126",
+      "record": "15-12"
      },
      "home": {
       "id": "12",
@@ -857,8 +857,8 @@
       "short": "Clippers",
       "loc": "LA",
       "rank": null,
-      "score": "46",
-      "record": "5-22"
+      "score": "88",
+      "record": "5-23"
      },
      "line": "",
      "total": null,
@@ -1007,8 +1007,8 @@
     {
      "id": "401892982",
      "date": "2026-12-22T03:00Z",
-     "state": "in",
-     "detail": "End of 2nd",
+     "state": "post",
+     "detail": "Final",
      "tv": "ESPN+, CARNHL",
      "away": {
       "id": "7",
@@ -1017,8 +1017,8 @@
       "short": "Hurricanes",
       "loc": "Carolina",
       "rank": null,
-      "score": "0",
-      "record": "27-5-3"
+      "score": "1",
+      "record": "27-6-3"
      },
      "home": {
       "id": "37",
@@ -1027,8 +1027,8 @@
       "short": "Golden Knights",
       "loc": "Vegas",
       "rank": null,
-      "score": "3",
-      "record": "19-8-9"
+      "score": "4",
+      "record": "20-8-9"
      },
      "line": "",
      "total": null,
@@ -1858,7 +1858,7 @@
       "record": "8-4"
      },
      "line": "DEL -2.5",
-     "total": 55.5,
+     "total": 56.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -1866,16 +1866,16 @@
      },
      "totalMove": {
       "open": 55.5,
-      "close": 55.5
+      "close": 56.5
      },
      "ml": {
       "away": {
        "open": "+105",
-       "close": "-130"
+       "close": "-135"
       },
       "home": {
        "open": "-125",
-       "close": "+110"
+       "close": "+114"
       }
      }
     },
@@ -2743,39 +2743,6 @@
      "ml": null
     },
     {
-     "id": "401932059",
-     "date": "2026-12-22T02:30Z",
-     "state": "in",
-     "detail": "4:24 - 2nd",
-     "tv": "YouTube",
-     "away": {
-      "id": "2309",
-      "abbr": "KENT",
-      "name": "Kent State Golden Flashes",
-      "short": "Kent State",
-      "loc": "Kent State",
-      "rank": null,
-      "score": "53",
-      "record": "9-3"
-     },
-     "home": {
-      "id": "2638",
-      "abbr": "UTEP",
-      "name": "UTEP Miners",
-      "short": "UTEP",
-      "loc": "UTEP",
-      "rank": null,
-      "score": "53",
-      "record": "8-3"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401911060",
      "date": "2026-12-21T16:00Z",
      "state": "post",
@@ -3401,80 +3368,99 @@
      "spread": null,
      "totalMove": null,
      "ml": null
+    },
+    {
+     "id": "401929051",
+     "date": "2026-12-21T22:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN+",
+     "away": {
+      "id": "3107",
+      "abbr": "EAWE",
+      "name": "East West Phantoms",
+      "short": "East West",
+      "loc": "East West",
+      "rank": null,
+      "score": "71",
+      "record": ""
+     },
+     "home": {
+      "id": "2710",
+      "abbr": "WIU",
+      "name": "Western Illinois Leathernecks",
+      "short": "W Illinois",
+      "loc": "Western Illinois",
+      "rank": null,
+      "score": "112",
+      "record": "4-11"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   }
  ],
  "polymarket": [
   {
-   "title": "Patriots vs. Chiefs",
-   "outcomes": [
-    {
-     "label": "Exact Margin: Patriots by 1-6",
-     "pct": 100
-    },
-    {
-     "label": "Patriots Total Touchdowns: O/U 1.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 7274051
-  },
-  {
    "title": "Pacers vs. Lakers",
    "outcomes": [
     {
-     "label": "Walker Kessler: Rebounds O/U 10.5",
+     "label": "Austin Reaves: Points O/U 14.5",
      "pct": 100
     },
     {
-     "label": "Luka Dončić: Points O/U 24.5",
+     "label": "Jake LaRavia: Points O/U 6.5",
      "pct": 100
     }
    ],
-   "volume24h": 2132179
+   "volume24h": 3645746
   },
   {
    "title": "Nuggets vs. Clippers",
    "outcomes": [
     {
-     "label": "Jamal Murray: Assists O/U 3.5",
+     "label": "Yes",
      "pct": 100
     },
     {
-     "label": "Brook Lopez: Points O/U 9.5",
+     "label": "Spread -9.5",
      "pct": 100
     }
    ],
-   "volume24h": 2052785
+   "volume24h": 2517473
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "↑ 47,500",
-     "pct": 67
+     "label": "↓ 42,500",
+     "pct": 58
     },
     {
-     "label": "↓ 42,500",
-     "pct": 47
+     "label": "↑ 47,500",
+     "pct": 55
     }
    ],
-   "volume24h": 701707
+   "volume24h": 699312
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 21
+     "pct": 27
     },
     {
      "label": "↓ 35,000",
      "pct": 7
     }
    ],
-   "volume24h": 684381
+   "volume24h": 685381
   },
   {
    "title": "French Presidential Election Winner",
@@ -3488,7 +3474,7 @@
      "pct": 30
     }
    ],
-   "volume24h": 661700
+   "volume24h": 663022
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3502,148 +3488,42 @@
      "pct": 32
     }
    ],
-   "volume24h": 620879
+   "volume24h": 635554
   },
   {
-   "title": "Which company has best AI model end of 2026?",
+   "title": "Elon Musk # tweets December 15 - December 22, 2026?",
    "outcomes": [
     {
-     "label": "OpenAI",
-     "pct": 69
+     "label": "320-339",
+     "pct": 55
     },
     {
-     "label": "Anthropic",
-     "pct": 25
+     "label": "340-359",
+     "pct": 37
     }
    ],
-   "volume24h": 543898
+   "volume24h": 564448
+  },
+  {
+   "title": "Fed Decision in January?",
+   "outcomes": [
+    {
+     "label": "25 bps increase",
+     "pct": 85
+    },
+    {
+     "label": "No change",
+     "pct": 14
+    }
+   ],
+   "volume24h": 559814
   }
  ],
- "kalshi": [
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 49995
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 18
-    },
-    {
-     "label": "France",
-     "pct": 15
-    }
-   ],
-   "volume24h": 6273
-  },
-  {
-   "title": "Golfers to win a PGA Tour Major before 2030 ",
-   "outcomes": [
-    {
-     "label": "Bud Cauley",
-     "pct": 60
-    },
-    {
-     "label": "Andrew Novak",
-     "pct": 60
-    }
-   ],
-   "volume24h": 4747
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 34
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 2706
-  },
-  {
-   "title": "When will Aaron Glenn leave New York J?",
-   "outcomes": [
-    {
-     "label": "Before Sep 1, 2027",
-     "pct": 67
-    },
-    {
-     "label": "Before Jan 15, 2027",
-     "pct": 51
-    }
-   ],
-   "volume24h": 1426
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 83
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 82
-    }
-   ],
-   "volume24h": 1421
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 1368
-  },
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 96
-    },
-    {
-     "label": "Before 2030",
-     "pct": 67
-    }
-   ],
-   "volume24h": 598
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-22T04:50:49.355Z",
+  "generatedAt": "2026-12-22T05:50:54.750Z",
   "hours": [
-   {
-    "t": "2026-12-21T20:00:00-08:00",
-    "temp": 32,
-    "pop": 1,
-    "text": "Mostly Clear",
-    "wind": "2 mph NW"
-   },
    {
     "t": "2026-12-21T21:00:00-08:00",
     "temp": 31,
@@ -3762,16 +3642,23 @@
     "pop": 0,
     "text": "Sunny",
     "wind": "1 mph S"
+   },
+   {
+    "t": "2026-12-22T14:00:00-08:00",
+    "temp": 35,
+    "pop": 0,
+    "text": "Mostly Sunny",
+    "wind": "1 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-21T20:00:00-08:00",
+    "start": "2026-12-21T21:00:00-08:00",
     "end": "2026-12-22T06:00:00-08:00",
     "isDay": false,
     "temp": 28,
-    "pop": 1,
+    "pop": 0,
     "wind": "2 mph W",
     "short": "Mostly Clear",
     "detail": "Mostly clear, with a low around 28. West wind around 2 mph."
