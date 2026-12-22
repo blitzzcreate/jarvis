@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:50:48.791Z",
+ "generatedAt": "2026-12-22T14:50:51.097Z",
  "sports": [
   {
    "league": "NFL",
@@ -1857,12 +1857,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "DEL -2.5",
+     "line": "DEL -3",
      "total": 57.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
-      "close": 2.5
+      "close": 3
      },
      "totalMove": {
       "open": 55.5,
@@ -1871,11 +1871,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "-135"
+       "close": "-148"
       },
       "home": {
        "open": "-125",
-       "close": "+114"
+       "close": "+124"
       }
      }
     },
@@ -3418,7 +3418,21 @@
      "pct": 29
     }
    ],
-   "volume24h": 818342
+   "volume24h": 816184
+  },
+  {
+   "title": "Elon Musk # tweets December 15 - December 22, 2026?",
+   "outcomes": [
+    {
+     "label": "320-339",
+     "pct": 56
+    },
+    {
+     "label": "340-359",
+     "pct": 43
+    }
+   ],
+   "volume24h": 733050
   },
   {
    "title": "Which AI companies default before 2028?",
@@ -3432,35 +3446,49 @@
      "pct": 21
     }
    ],
-   "volume24h": 726794
-  },
-  {
-   "title": "Elon Musk # tweets December 15 - December 22, 2026?",
-   "outcomes": [
-    {
-     "label": "320-339",
-     "pct": 55
-    },
-    {
-     "label": "340-359",
-     "pct": 42
-    }
-   ],
-   "volume24h": 712449
+   "volume24h": 729666
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 24
+     "pct": 23
     },
     {
      "label": "↓ 35,000",
      "pct": 6
     }
    ],
-   "volume24h": 671061
+   "volume24h": 635535
+  },
+  {
+   "title": "French Presidential Election Winner",
+   "outcomes": [
+    {
+     "label": "Marine Le Pen",
+     "pct": 47
+    },
+    {
+     "label": "David Lisnard",
+     "pct": 30
+    }
+   ],
+   "volume24h": 625557
+  },
+  {
+   "title": "Which company has best AI model end of 2026?",
+   "outcomes": [
+    {
+     "label": "OpenAI",
+     "pct": 74
+    },
+    {
+     "label": "Anthropic",
+     "pct": 19
+    }
+   ],
+   "volume24h": 625101
   },
   {
    "title": "Fed Decision in January?",
@@ -3474,35 +3502,7 @@
      "pct": 14
     }
    ],
-   "volume24h": 612839
-  },
-  {
-   "title": "Which company has best AI model end of 2026?",
-   "outcomes": [
-    {
-     "label": "OpenAI",
-     "pct": 74
-    },
-    {
-     "label": "Anthropic",
-     "pct": 18
-    }
-   ],
-   "volume24h": 603555
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 47,500",
-     "pct": 56
-    },
-    {
-     "label": "↓ 42,500",
-     "pct": 53
-    }
-   ],
-   "volume24h": 553704
+   "volume24h": 607623
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3516,21 +3516,14 @@
      "pct": 10
     }
    ],
-   "volume24h": 543255
+   "volume24h": 555300
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-22T13:50:50.208Z",
+  "generatedAt": "2026-12-22T14:50:52.631Z",
   "hours": [
-   {
-    "t": "2026-12-22T05:00:00-08:00",
-    "temp": 28,
-    "pop": 0,
-    "text": "Partly Cloudy",
-    "wind": "2 mph SSE"
-   },
    {
     "t": "2026-12-22T06:00:00-08:00",
     "temp": 28,
@@ -3649,22 +3642,18 @@
     "pop": 5,
     "text": "Partly Cloudy",
     "wind": "2 mph ESE"
+   },
+   {
+    "t": "2026-12-22T23:00:00-08:00",
+    "temp": 36,
+    "pop": 5,
+    "text": "Mostly Cloudy",
+    "wind": "3 mph ESE"
    }
   ],
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-22T05:00:00-08:00",
-    "end": "2026-12-22T06:00:00-08:00",
-    "isDay": false,
-    "temp": 28,
-    "pop": 0,
-    "wind": "2 mph SSE",
-    "short": "Partly Cloudy",
-    "detail": "Partly cloudy, with a low around 28. South southeast wind around 2 mph."
-   },
-   {
-    "name": "Tuesday",
+    "name": "Today",
     "start": "2026-12-22T06:00:00-08:00",
     "end": "2026-12-22T18:00:00-08:00",
     "isDay": true,
@@ -3675,7 +3664,7 @@
     "detail": "Mostly sunny. High near 37, with temperatures falling to around 35 in the afternoon. South southeast wind around 2 mph."
    },
    {
-    "name": "Tuesday Night",
+    "name": "Tonight",
     "start": "2026-12-22T18:00:00-08:00",
     "end": "2026-12-23T06:00:00-08:00",
     "isDay": false,
@@ -3716,7 +3705,7 @@
     "pop": 99,
     "wind": "6 to 15 mph SSE",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a high near 47. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+    "detail": "Rain. Cloudy, with a high near 47. South southeast wind 6 to 15 mph, with gusts as high as 26 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
    },
    {
     "name": "Thursday Night",
@@ -3727,7 +3716,7 @@
     "pop": 82,
     "wind": "8 mph SSE",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a low around 42."
+    "detail": "Rain. Mostly cloudy, with a low around 42. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Christmas Day",
@@ -3739,6 +3728,17 @@
     "wind": "6 to 12 mph S",
     "short": "Light Rain",
     "detail": "Rain before 4pm. Mostly cloudy, with a high near 48."
+   },
+   {
+    "name": "Friday Night",
+    "start": "2026-12-25T18:00:00-08:00",
+    "end": "2026-12-26T06:00:00-08:00",
+    "isDay": false,
+    "temp": 40,
+    "pop": 12,
+    "wind": "7 mph SE",
+    "short": "Mostly Cloudy",
+    "detail": "Mostly cloudy, with a low around 40."
    }
   ]
  }
