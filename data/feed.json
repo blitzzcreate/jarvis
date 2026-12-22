@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:50:51.097Z",
+ "generatedAt": "2026-12-22T15:50:50.507Z",
  "sports": [
   {
    "league": "NFL",
@@ -2386,7 +2386,7 @@
       "record": "6-6"
      },
      "line": "MRSH -3.5",
-     "total": 45.5,
+     "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2394,7 +2394,7 @@
      },
      "totalMove": {
       "open": 49.5,
-      "close": 45.5
+      "close": 46.5
      },
      "ml": {
       "away": {
@@ -3407,32 +3407,32 @@
  ],
  "polymarket": [
   {
-   "title": "Republican Presidential Nominee 2028",
-   "outcomes": [
-    {
-     "label": "Robert F. Kennedy Jr.",
-     "pct": 49
-    },
-    {
-     "label": "J.D. Vance",
-     "pct": 29
-    }
-   ],
-   "volume24h": 816184
-  },
-  {
    "title": "Elon Musk # tweets December 15 - December 22, 2026?",
    "outcomes": [
     {
      "label": "320-339",
-     "pct": 56
+     "pct": 74
     },
     {
      "label": "340-359",
-     "pct": 43
+     "pct": 27
     }
    ],
-   "volume24h": 733050
+   "volume24h": 759097
+  },
+  {
+   "title": "Dota 2: MODUS vs Kalmychata (BO3) - EPL Masters Group B",
+   "outcomes": [
+    {
+     "label": "O/U 2.5 Games",
+     "pct": 100
+    },
+    {
+     "label": "Match Winner",
+     "pct": 0
+    }
+   ],
+   "volume24h": 730680
   },
   {
    "title": "Which AI companies default before 2028?",
@@ -3446,35 +3446,35 @@
      "pct": 21
     }
    ],
-   "volume24h": 729666
+   "volume24h": 729409
+  },
+  {
+   "title": "Republican Presidential Nominee 2028",
+   "outcomes": [
+    {
+     "label": "Robert F. Kennedy Jr.",
+     "pct": 49
+    },
+    {
+     "label": "J.D. Vance",
+     "pct": 29
+    }
+   ],
+   "volume24h": 719595
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 23
+     "pct": 21
     },
     {
      "label": "↓ 35,000",
-     "pct": 6
+     "pct": 5
     }
    ],
-   "volume24h": 635535
-  },
-  {
-   "title": "French Presidential Election Winner",
-   "outcomes": [
-    {
-     "label": "Marine Le Pen",
-     "pct": 47
-    },
-    {
-     "label": "David Lisnard",
-     "pct": 30
-    }
-   ],
-   "volume24h": 625557
+   "volume24h": 658426
   },
   {
    "title": "Which company has best AI model end of 2026?",
@@ -3485,10 +3485,24 @@
     },
     {
      "label": "Anthropic",
-     "pct": 19
+     "pct": 17
     }
    ],
-   "volume24h": 625101
+   "volume24h": 637258
+  },
+  {
+   "title": "French Presidential Election Winner",
+   "outcomes": [
+    {
+     "label": "Marine Le Pen",
+     "pct": 47
+    },
+    {
+     "label": "David Lisnard",
+     "pct": 31
+    }
+   ],
+   "volume24h": 628774
   },
   {
    "title": "Fed Decision in January?",
@@ -3502,35 +3516,14 @@
      "pct": 14
     }
    ],
-   "volume24h": 607623
-  },
-  {
-   "title": "Presidential Election Winner 2028",
-   "outcomes": [
-    {
-     "label": "Jon Ossoff",
-     "pct": 16
-    },
-    {
-     "label": "Marco Rubio",
-     "pct": 10
-    }
-   ],
-   "volume24h": 555300
+   "volume24h": 628298
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-22T14:50:52.631Z",
+  "generatedAt": "2026-12-22T15:50:51.894Z",
   "hours": [
-   {
-    "t": "2026-12-22T06:00:00-08:00",
-    "temp": 28,
-    "pop": 0,
-    "text": "Mostly Sunny",
-    "wind": "2 mph SSE"
-   },
    {
     "t": "2026-12-22T07:00:00-08:00",
     "temp": 28,
@@ -3649,12 +3642,19 @@
     "pop": 5,
     "text": "Mostly Cloudy",
     "wind": "3 mph ESE"
+   },
+   {
+    "t": "2026-12-23T00:00:00-08:00",
+    "temp": 37,
+    "pop": 6,
+    "text": "Mostly Cloudy",
+    "wind": "3 mph ESE"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-22T06:00:00-08:00",
+    "start": "2026-12-22T07:00:00-08:00",
     "end": "2026-12-22T18:00:00-08:00",
     "isDay": true,
     "temp": 37,
