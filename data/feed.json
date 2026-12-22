@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T06:50:54.580Z",
+ "generatedAt": "2026-12-22T07:50:51.268Z",
  "sports": [
   {
    "league": "NFL",
@@ -1356,16 +1356,16 @@
       "score": "0",
       "record": "7-5"
      },
-     "line": "FLA -2.5",
-     "total": 47.5,
+     "line": "FLA -3",
+     "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
-      "close": 2.5
+      "close": 3
      },
      "totalMove": {
       "open": 47.5,
-      "close": 47.5
+      "close": 46.5
      },
      "ml": {
       "away": {
@@ -3407,6 +3407,20 @@
  ],
  "polymarket": [
   {
+   "title": "Which AI companies default before 2028?",
+   "outcomes": [
+    {
+     "label": "Nscale",
+     "pct": 29
+    },
+    {
+     "label": "Applied Digital",
+     "pct": 23
+    }
+   ],
+   "volume24h": 757207
+  },
+  {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
@@ -3418,21 +3432,7 @@
      "pct": 8
     }
    ],
-   "volume24h": 702184
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 42,500",
-     "pct": 60
-    },
-    {
-     "label": "↑ 47,500",
-     "pct": 52
-    }
-   ],
-   "volume24h": 690292
+   "volume24h": 702587
   },
   {
    "title": "French Presidential Election Winner",
@@ -3446,63 +3446,21 @@
      "pct": 30
     }
    ],
-   "volume24h": 662371
+   "volume24h": 663001
   },
   {
-   "title": "Which AI companies default before 2028?",
+   "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "Nscale",
-     "pct": 29
+     "label": "↓ 42,500",
+     "pct": 57
     },
     {
-     "label": "Applied Digital",
-     "pct": 23
+     "label": "↑ 47,500",
+     "pct": 54
     }
    ],
-   "volume24h": 627246
-  },
-  {
-   "title": "Elon Musk # tweets December 15 - December 22, 2026?",
-   "outcomes": [
-    {
-     "label": "320-339",
-     "pct": 46
-    },
-    {
-     "label": "340-359",
-     "pct": 45
-    }
-   ],
-   "volume24h": 615028
-  },
-  {
-   "title": "Republican Presidential Nominee 2028",
-   "outcomes": [
-    {
-     "label": "Robert F. Kennedy Jr.",
-     "pct": 49
-    },
-    {
-     "label": "J.D. Vance",
-     "pct": 32
-    }
-   ],
-   "volume24h": 593169
-  },
-  {
-   "title": "Which company has best AI model end of 2026?",
-   "outcomes": [
-    {
-     "label": "OpenAI",
-     "pct": 70
-    },
-    {
-     "label": "Anthropic",
-     "pct": 25
-    }
-   ],
-   "volume24h": 568318
+   "volume24h": 650645
   },
   {
    "title": "Fed Decision in January?",
@@ -3516,21 +3474,56 @@
      "pct": 14
     }
    ],
-   "volume24h": 561460
+   "volume24h": 614555
+  },
+  {
+   "title": "Elon Musk # tweets December 15 - December 22, 2026?",
+   "outcomes": [
+    {
+     "label": "320-339",
+     "pct": 53
+    },
+    {
+     "label": "340-359",
+     "pct": 41
+    }
+   ],
+   "volume24h": 614462
+  },
+  {
+   "title": "Republican Presidential Nominee 2028",
+   "outcomes": [
+    {
+     "label": "Robert F. Kennedy Jr.",
+     "pct": 49
+    },
+    {
+     "label": "J.D. Vance",
+     "pct": 32
+    }
+   ],
+   "volume24h": 592656
+  },
+  {
+   "title": "Which company has best AI model end of 2026?",
+   "outcomes": [
+    {
+     "label": "OpenAI",
+     "pct": 70
+    },
+    {
+     "label": "Anthropic",
+     "pct": 24
+    }
+   ],
+   "volume24h": 554039
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-22T06:50:56.040Z",
+  "generatedAt": "2026-12-22T07:50:52.570Z",
   "hours": [
-   {
-    "t": "2026-12-21T22:00:00-08:00",
-    "temp": 30,
-    "pop": 0,
-    "text": "Partly Cloudy",
-    "wind": "2 mph SE"
-   },
    {
     "t": "2026-12-21T23:00:00-08:00",
     "temp": 29,
@@ -3648,6 +3641,13 @@
     "temp": 36,
     "pop": 0,
     "text": "Mostly Sunny",
+    "wind": "1 mph ESE"
+   },
+   {
+    "t": "2026-12-22T16:00:00-08:00",
+    "temp": 37,
+    "pop": 1,
+    "text": "Partly Sunny",
     "wind": "1 mph ESE"
    }
   ],
