@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T08:50:45.190Z",
+ "generatedAt": "2026-12-22T09:50:51.719Z",
  "sports": [
   {
    "league": "NFL",
@@ -3418,21 +3418,35 @@
      "pct": 23
     }
    ],
-   "volume24h": 777464
+   "volume24h": 811378
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 22
+     "pct": 23
     },
     {
      "label": "↓ 35,000",
-     "pct": 7
+     "pct": 6
     }
    ],
-   "volume24h": 713576
+   "volume24h": 666021
+  },
+  {
+   "title": "Elon Musk # tweets December 15 - December 22, 2026?",
+   "outcomes": [
+    {
+     "label": "320-339",
+     "pct": 57
+    },
+    {
+     "label": "340-359",
+     "pct": 38
+    }
+   ],
+   "volume24h": 653220
   },
   {
    "title": "French Presidential Election Winner",
@@ -3446,35 +3460,7 @@
      "pct": 30
     }
    ],
-   "volume24h": 672846
-  },
-  {
-   "title": "Elon Musk # tweets December 15 - December 22, 2026?",
-   "outcomes": [
-    {
-     "label": "320-339",
-     "pct": 66
-    },
-    {
-     "label": "340-359",
-     "pct": 32
-    }
-   ],
-   "volume24h": 628783
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 47,500",
-     "pct": 64
-    },
-    {
-     "label": "↓ 42,500",
-     "pct": 48
-    }
-   ],
-   "volume24h": 622585
+   "volume24h": 645934
   },
   {
    "title": "Fed Decision in January?",
@@ -3488,7 +3474,21 @@
      "pct": 14
     }
    ],
-   "volume24h": 616153
+   "volume24h": 616108
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 47,500",
+     "pct": 61
+    },
+    {
+     "label": "↓ 42,500",
+     "pct": 50
+    }
+   ],
+   "volume24h": 612610
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3502,21 +3502,17 @@
      "pct": 32
     }
    ],
-   "volume24h": 597029
+   "volume24h": 591841
   },
   {
-   "title": "Which company has best AI model end of 2026?",
+   "title": "Trump out as President before 2027?",
    "outcomes": [
     {
-     "label": "OpenAI",
-     "pct": 68
-    },
-    {
-     "label": "Anthropic",
-     "pct": 28
+     "label": "Yes",
+     "pct": 0
     }
    ],
-   "volume24h": 561888
+   "volume24h": 569418
   }
  ],
  "kalshi": [
@@ -3560,21 +3556,21 @@
      "pct": 19
     }
    ],
-   "volume24h": 2761
+   "volume24h": 2599
   },
   {
    "title": "2030 FIFA World Cup Champion",
    "outcomes": [
     {
      "label": "Spain",
-     "pct": 16
+     "pct": 21
     },
     {
      "label": "France",
      "pct": 15
     }
    ],
-   "volume24h": 2295
+   "volume24h": 2258
   },
   {
    "title": "When will any company achieve AGI?",
@@ -3588,7 +3584,7 @@
      "pct": 82
     }
    ],
-   "volume24h": 1565
+   "volume24h": 1555
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3602,7 +3598,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 1323
+   "volume24h": 1308
   },
   {
    "title": "When will Aaron Glenn leave New York J?",
@@ -3616,7 +3612,7 @@
      "pct": 51
     }
    ],
-   "volume24h": 887
+   "volume24h": 660
   },
   {
    "title": "Next pandemic",
@@ -3635,15 +3631,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-22T08:50:46.724Z",
+  "generatedAt": "2026-12-22T09:50:53.079Z",
   "hours": [
-   {
-    "t": "2026-12-22T00:00:00-08:00",
-    "temp": 29,
-    "pop": 0,
-    "text": "Mostly Clear",
-    "wind": "2 mph S"
-   },
    {
     "t": "2026-12-22T01:00:00-08:00",
     "temp": 29,
@@ -3762,12 +3751,19 @@
     "pop": 2,
     "text": "Mostly Cloudy",
     "wind": "1 mph ESE"
+   },
+   {
+    "t": "2026-12-22T18:00:00-08:00",
+    "temp": 35,
+    "pop": 5,
+    "text": "Mostly Cloudy",
+    "wind": "1 mph SE"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-22T00:00:00-08:00",
+    "start": "2026-12-22T01:00:00-08:00",
     "end": "2026-12-22T06:00:00-08:00",
     "isDay": false,
     "temp": 28,
