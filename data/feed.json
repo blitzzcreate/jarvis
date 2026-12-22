@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T07:50:51.268Z",
+ "generatedAt": "2026-12-22T08:50:45.190Z",
  "sports": [
   {
    "league": "NFL",
@@ -3411,28 +3411,28 @@
    "outcomes": [
     {
      "label": "Nscale",
-     "pct": 29
+     "pct": 30
     },
     {
      "label": "Applied Digital",
      "pct": 23
     }
    ],
-   "volume24h": 757207
+   "volume24h": 777464
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 28
+     "pct": 22
     },
     {
      "label": "↓ 35,000",
-     "pct": 8
+     "pct": 7
     }
    ],
-   "volume24h": 702587
+   "volume24h": 713576
   },
   {
    "title": "French Presidential Election Winner",
@@ -3446,21 +3446,35 @@
      "pct": 30
     }
    ],
-   "volume24h": 663001
+   "volume24h": 672846
+  },
+  {
+   "title": "Elon Musk # tweets December 15 - December 22, 2026?",
+   "outcomes": [
+    {
+     "label": "320-339",
+     "pct": 66
+    },
+    {
+     "label": "340-359",
+     "pct": 32
+    }
+   ],
+   "volume24h": 628783
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "↓ 42,500",
-     "pct": 57
+     "label": "↑ 47,500",
+     "pct": 64
     },
     {
-     "label": "↑ 47,500",
-     "pct": 54
+     "label": "↓ 42,500",
+     "pct": 48
     }
    ],
-   "volume24h": 650645
+   "volume24h": 622585
   },
   {
    "title": "Fed Decision in January?",
@@ -3474,21 +3488,7 @@
      "pct": 14
     }
    ],
-   "volume24h": 614555
-  },
-  {
-   "title": "Elon Musk # tweets December 15 - December 22, 2026?",
-   "outcomes": [
-    {
-     "label": "320-339",
-     "pct": 53
-    },
-    {
-     "label": "340-359",
-     "pct": 41
-    }
-   ],
-   "volume24h": 614462
+   "volume24h": 616153
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3502,35 +3502,141 @@
      "pct": 32
     }
    ],
-   "volume24h": 592656
+   "volume24h": 597029
   },
   {
    "title": "Which company has best AI model end of 2026?",
    "outcomes": [
     {
      "label": "OpenAI",
-     "pct": 70
+     "pct": 68
     },
     {
      "label": "Anthropic",
-     "pct": 24
+     "pct": 28
     }
    ],
-   "volume24h": 554039
+   "volume24h": 561888
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 50301
+  },
+  {
+   "title": "Golfers to win a PGA Tour Major before 2030 ",
+   "outcomes": [
+    {
+     "label": "Bud Cauley",
+     "pct": 60
+    },
+    {
+     "label": "Andrew Novak",
+     "pct": 60
+    }
+   ],
+   "volume24h": 4747
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 34
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 2761
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 16
+    },
+    {
+     "label": "France",
+     "pct": 15
+    }
+   ],
+   "volume24h": 2295
+  },
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 83
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 82
+    }
+   ],
+   "volume24h": 1565
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 1323
+  },
+  {
+   "title": "When will Aaron Glenn leave New York J?",
+   "outcomes": [
+    {
+     "label": "Before Sep 1, 2027",
+     "pct": 67
+    },
+    {
+     "label": "Before Jan 15, 2027",
+     "pct": 51
+    }
+   ],
+   "volume24h": 887
+  },
+  {
+   "title": "Next pandemic",
+   "outcomes": [
+    {
+     "label": "Before 2029",
+     "pct": 26
+    },
+    {
+     "label": "Before 2030",
+     "pct": 23
+    }
+   ],
+   "volume24h": 337
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-22T07:50:52.570Z",
+  "generatedAt": "2026-12-22T08:50:46.724Z",
   "hours": [
-   {
-    "t": "2026-12-21T23:00:00-08:00",
-    "temp": 29,
-    "pop": 0,
-    "text": "Mostly Clear",
-    "wind": "2 mph SSE"
-   },
    {
     "t": "2026-12-22T00:00:00-08:00",
     "temp": 29,
@@ -3649,12 +3755,19 @@
     "pop": 1,
     "text": "Partly Sunny",
     "wind": "1 mph ESE"
+   },
+   {
+    "t": "2026-12-22T17:00:00-08:00",
+    "temp": 35,
+    "pop": 2,
+    "text": "Mostly Cloudy",
+    "wind": "1 mph ESE"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-21T22:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-22T00:00:00-08:00",
     "end": "2026-12-22T06:00:00-08:00",
     "isDay": false,
     "temp": 28,
