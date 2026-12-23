@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T14:50:59.224Z",
+ "generatedAt": "2026-12-23T15:51:03.684Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-350"
+       "close": "-371"
       },
       "home": {
        "open": "-135",
-       "close": "+281"
+       "close": "+296"
       }
      }
     },
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+225"
+       "close": "+224"
       },
       "home": {
        "open": "-250",
-       "close": "-274"
+       "close": "-273"
       }
      }
     },
@@ -480,7 +480,7 @@
       },
       "home": {
        "open": "+230",
-       "close": "-126"
+       "close": "-127"
       }
      }
     },
@@ -672,7 +672,7 @@
       },
       "home": {
        "open": "-155",
-       "close": "+151"
+       "close": "+152"
       }
      }
     },
@@ -764,11 +764,11 @@
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+199"
+       "close": "+202"
       },
       "home": {
        "open": "-245",
-       "close": "-240"
+       "close": "-245"
       }
      }
     }
@@ -1324,7 +1324,7 @@
       "record": "8-4"
      },
      "line": "ORE -3.5",
-     "total": 57.5,
+     "total": 56.5,
      "book": "DraftKings",
      "spread": {
       "open": -4,
@@ -1332,7 +1332,7 @@
      },
      "totalMove": {
       "open": 55.5,
-      "close": 57.5
+      "close": 56.5
      },
      "ml": {
       "away": {
@@ -2049,12 +2049,12 @@
       "score": "0",
       "record": "10-3"
      },
-     "line": "UL -3.5",
+     "line": "UL -4",
      "total": 48.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": 3.5
+      "close": 4
      },
      "totalMove": {
       "open": 51.5,
@@ -2063,11 +2063,11 @@
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-175"
+       "close": "-192"
       },
       "home": {
        "open": "-115",
-       "close": "+145"
+       "close": "+160"
       }
      }
     },
@@ -3610,7 +3610,7 @@
      "pct": 7
     }
    ],
-   "volume24h": 1308282
+   "volume24h": 1339099
   },
   {
    "title": "Fed Decision in January?",
@@ -3624,35 +3624,49 @@
      "pct": 12
     }
    ],
-   "volume24h": 1154414
+   "volume24h": 1210698
   },
   {
-   "title": "Presidential Election Winner 2028",
+   "title": "Dota 2: Inner Circle vs MODUS (BO3) - EPL Masters Group B",
    "outcomes": [
     {
-     "label": "Jon Ossoff",
-     "pct": 16
+     "label": "Game 2 Winner",
+     "pct": 100
     },
     {
-     "label": "JD Vance",
-     "pct": 9
+     "label": "O/U 2.5 Games",
+     "pct": 100
     }
    ],
-   "volume24h": 856405
+   "volume24h": 915323
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 40
+     "pct": 37
     },
     {
      "label": "↓ 42,500",
-     "pct": 33
+     "pct": 34
     }
    ],
-   "volume24h": 848639
+   "volume24h": 846812
+  },
+  {
+   "title": "Presidential Election Winner 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 15
+    },
+    {
+     "label": "JD Vance",
+     "pct": 9
+    }
+   ],
+   "volume24h": 793344
   },
   {
    "title": "Cloudflare CEO's encryption warning: what was found?",
@@ -3666,21 +3680,21 @@
      "pct": 13
     }
    ],
-   "volume24h": 776857
+   "volume24h": 755163
   },
   {
    "title": "Elon Musk # tweets December 21 - December 23, 2026?",
    "outcomes": [
     {
      "label": "140-164",
-     "pct": 67
+     "pct": 58
     },
     {
      "label": "165-189",
-     "pct": 33
+     "pct": 40
     }
    ],
-   "volume24h": 666623
+   "volume24h": 691191
   },
   {
    "title": "Bitcoin above ___ on December 23?",
@@ -3694,35 +3708,14 @@
      "pct": 100
     }
    ],
-   "volume24h": 567923
-  },
-  {
-   "title": "What price will Bitcoin hit December 21-27?",
-   "outcomes": [
-    {
-     "label": "↓ 44,000",
-     "pct": 36
-    },
-    {
-     "label": "↑ 50,000",
-     "pct": 23
-    }
-   ],
-   "volume24h": 556149
+   "volume24h": 600687
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-23T14:51:00.675Z",
+  "generatedAt": "2026-12-23T15:51:05.669Z",
   "hours": [
-   {
-    "t": "2026-12-23T06:00:00-08:00",
-    "temp": 39,
-    "pop": 29,
-    "text": "Chance Light Rain",
-    "wind": "3 mph ESE"
-   },
    {
     "t": "2026-12-23T07:00:00-08:00",
     "temp": 40,
@@ -3841,12 +3834,19 @@
     "pop": 100,
     "text": "Light Rain",
     "wind": "15 mph SSE"
+   },
+   {
+    "t": "2026-12-24T00:00:00-08:00",
+    "temp": 45,
+    "pop": 100,
+    "text": "Light Rain",
+    "wind": "16 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-23T06:00:00-08:00",
+    "start": "2026-12-23T07:00:00-08:00",
     "end": "2026-12-23T18:00:00-08:00",
     "isDay": true,
     "temp": 45,
