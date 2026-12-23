@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T10:51:11.867Z",
+ "generatedAt": "2026-12-23T11:50:59.897Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-363"
+       "close": "-351"
       },
       "home": {
        "open": "-135",
-       "close": "+290"
+       "close": "+282"
       }
      }
     },
@@ -284,11 +284,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+258"
+       "close": "+255"
       },
       "home": {
        "open": "-142",
-       "close": "-319"
+       "close": "-315"
       }
      }
     },
@@ -332,11 +332,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-149"
+       "close": "-150"
       },
       "home": {
        "open": "+105",
-       "close": "+126"
+       "close": "+127"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "+160",
-       "close": "-152"
+       "close": "-151"
       },
       "home": {
        "open": "-192",
-       "close": "+129"
+       "close": "+127"
       }
      }
     },
@@ -672,7 +672,7 @@
       },
       "home": {
        "open": "-155",
-       "close": "+151"
+       "close": "+152"
       }
      }
     },
@@ -1323,16 +1323,16 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "ORE -3",
-     "total": 56.5,
+     "line": "ORE -3.5",
+     "total": 57.5,
      "book": "DraftKings",
      "spread": {
       "open": -4,
-      "close": -3
+      "close": -3.5
      },
      "totalMove": {
       "open": 55.5,
-      "close": 56.5
+      "close": 57.5
      },
      "ml": {
       "away": {
@@ -2050,7 +2050,7 @@
       "record": "10-3"
      },
      "line": "UL -3",
-     "total": 48.5,
+     "total": 49.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -2058,16 +2058,16 @@
      },
      "totalMove": {
       "open": 51.5,
-      "close": 48.5
+      "close": 49.5
      },
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-162"
+       "close": "-166"
       },
       "home": {
        "open": "-115",
-       "close": "+136"
+       "close": "+140"
       }
      }
     },
@@ -3603,14 +3603,28 @@
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 14
+     "pct": 15
     },
     {
      "label": "↑ 55,000",
-     "pct": 11
+     "pct": 12
     }
    ],
-   "volume24h": 1068718
+   "volume24h": 1131444
+  },
+  {
+   "title": "Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - European Pro League Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 2 Winner",
+     "pct": 100
+    },
+    {
+     "label": "Match Winner",
+     "pct": 88
+    }
+   ],
+   "volume24h": 921518
   },
   {
    "title": "What price will Bitcoin hit in December?",
@@ -3621,10 +3635,10 @@
     },
     {
      "label": "↓ 42,500",
-     "pct": 27
+     "pct": 28
     }
    ],
-   "volume24h": 819620
+   "volume24h": 826979
   },
   {
    "title": "Cloudflare CEO's encryption warning: what was found?",
@@ -3635,24 +3649,10 @@
     },
     {
      "label": "RSA weakness",
-     "pct": 21
+     "pct": 18
     }
    ],
-   "volume24h": 785303
-  },
-  {
-   "title": "Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - European Pro League Playoffs",
-   "outcomes": [
-    {
-     "label": "Map 1 Winner",
-     "pct": 100
-    },
-    {
-     "label": "Match Winner",
-     "pct": 78
-    }
-   ],
-   "volume24h": 747571
+   "volume24h": 786381
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3666,172 +3666,52 @@
      "pct": 9
     }
    ],
-   "volume24h": 725884
+   "volume24h": 767292
+  },
+  {
+   "title": "M15 Antalya: Anton Kartsev vs Raffael Gasanov",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 0
+    }
+   ],
+   "volume24h": 701399
   },
   {
    "title": "Elon Musk # tweets December 21 - December 23, 2026?",
    "outcomes": [
     {
      "label": "140-164",
-     "pct": 64
+     "pct": 62
     },
     {
      "label": "165-189",
-     "pct": 34
+     "pct": 37
     }
    ],
-   "volume24h": 615372
+   "volume24h": 625345
   },
   {
    "title": "What price will Bitcoin hit December 21-27?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 36
-    },
-    {
-     "label": "↓ 44,000",
-     "pct": 28
-    }
-   ],
-   "volume24h": 568339
-  },
-  {
-   "title": "US-Iran effective ceasefire continues through...?",
-   "outcomes": [
-    {
-     "label": "December 22, 2026",
-     "pct": 98
-    },
-    {
-     "label": "December 25, 2026",
-     "pct": 92
-    }
-   ],
-   "volume24h": 558639
-  }
- ],
- "kalshi": [
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 82
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 8831
-  },
-  {
-   "title": "When will Yang–Mills and the Mass Gap be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2028",
-     "pct": 86
-    },
-    {
-     "label": "Before 2029",
-     "pct": 84
-    }
-   ],
-   "volume24h": 5512
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
      "pct": 34
     },
     {
-     "label": "Zendaya",
-     "pct": 18
+     "label": "↓ 44,000",
+     "pct": 31
     }
    ],
-   "volume24h": 4912
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 2649
-  },
-  {
-   "title": "Will there be a new Pro Basketball team added before 2030?",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 99
-    }
-   ],
-   "volume24h": 2500
-  },
-  {
-   "title": "Which Millennium Prize Problem will be solved next?",
-   "outcomes": [
-    {
-     "label": "Birch and Swinnerton-Dyer Conjecture",
-     "pct": 75
-    },
-    {
-     "label": "Yang–Mills Existence and Mass Gap Problem",
-     "pct": 15
-    }
-   ],
-   "volume24h": 2178
-  },
-  {
-   "title": "When will Kalen DeBoer leave Alabama?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2028",
-     "pct": 72
-    },
-    {
-     "label": "Before Jan 15, 2027",
-     "pct": 2
-    }
-   ],
-   "volume24h": 1535
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 778
+   "volume24h": 560796
   }
  ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-23T10:51:13.394Z",
+  "generatedAt": "2026-12-23T11:51:01.246Z",
   "hours": [
-   {
-    "t": "2026-12-23T02:00:00-08:00",
-    "temp": 39,
-    "pop": 15,
-    "text": "Slight Chance Light Rain",
-    "wind": "3 mph ESE"
-   },
    {
     "t": "2026-12-23T03:00:00-08:00",
     "temp": 39,
@@ -3950,19 +3830,26 @@
     "pop": 92,
     "text": "Light Rain",
     "wind": "12 mph SSE"
+   },
+   {
+    "t": "2026-12-23T20:00:00-08:00",
+    "temp": 44,
+    "pop": 100,
+    "text": "Light Rain",
+    "wind": "14 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-23T02:00:00-08:00",
+    "start": "2026-12-23T03:00:00-08:00",
     "end": "2026-12-23T06:00:00-08:00",
     "isDay": false,
     "temp": 36,
     "pop": 15,
     "wind": "3 mph ESE",
     "short": "Slight Chance Light Rain",
-    "detail": "A slight chance of rain. Cloudy. Low around 36, with temperatures rising to around 39 overnight. East southeast wind around 3 mph. Chance of precipitation is 20%."
+    "detail": "A slight chance of rain after 5am. Cloudy. Low around 36, with temperatures rising to around 39 overnight. East southeast wind around 3 mph. Chance of precipitation is 20%."
    },
    {
     "name": "Wednesday",
