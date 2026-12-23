@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T07:50:54.848Z",
+ "generatedAt": "2026-12-23T08:51:05.626Z",
  "sports": [
   {
    "league": "NFL",
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-181"
+       "close": "-175"
       },
       "home": {
        "open": "+105",
-       "close": "+152"
+       "close": "+147"
       }
      }
     },
@@ -284,11 +284,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+259"
+       "close": "+258"
       },
       "home": {
        "open": "-142",
-       "close": "-320"
+       "close": "-319"
       }
      }
     },
@@ -620,11 +620,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "+126"
+       "close": "+125"
       },
       "home": {
        "open": "-125",
-       "close": "-149"
+       "close": "-148"
       }
      }
     },
@@ -3599,102 +3599,88 @@
  ],
  "polymarket": [
   {
-   "title": "Arizona State vs. Washington",
-   "outcomes": [
-    {
-     "label": "1Q Moneyline",
-     "pct": 50
-    },
-    {
-     "label": "3Q Moneyline",
-     "pct": 0
-    }
-   ],
-   "volume24h": 1106149
-  },
-  {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 12
+     "pct": 13
     },
     {
      "label": "↑ 55,000",
-     "pct": 11
+     "pct": 10
     }
    ],
-   "volume24h": 976413
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 50,000",
-     "pct": 54
-    },
-    {
-     "label": "↑ 52,500",
-     "pct": 26
-    }
-   ],
-   "volume24h": 853650
+   "volume24h": 962274
   },
   {
    "title": "Presidential Election Winner 2028",
    "outcomes": [
     {
      "label": "Jon Ossoff",
-     "pct": 16
+     "pct": 15
     },
     {
      "label": "JD Vance",
      "pct": 9
     }
    ],
-   "volume24h": 679107
+   "volume24h": 915539
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 50,000",
+     "pct": 52
+    },
+    {
+     "label": "↓ 42,500",
+     "pct": 27
+    }
+   ],
+   "volume24h": 839663
   },
   {
    "title": "Elon Musk # tweets December 21 - December 23, 2026?",
    "outcomes": [
     {
-     "label": "165-189",
-     "pct": 51
+     "label": "140-164",
+     "pct": 56
     },
     {
-     "label": "140-164",
-     "pct": 42
+     "label": "165-189",
+     "pct": 40
     }
    ],
-   "volume24h": 572075
+   "volume24h": 596638
   },
   {
    "title": "US-Iran effective ceasefire continues through...?",
    "outcomes": [
     {
      "label": "December 22, 2026",
-     "pct": 97
+     "pct": 98
     },
     {
      "label": "December 25, 2026",
      "pct": 91
     }
    ],
-   "volume24h": 563709
+   "volume24h": 562723
   },
   {
    "title": "What price will Bitcoin hit December 21-27?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 39
+     "pct": 36
     },
     {
      "label": "↓ 44,000",
-     "pct": 28
+     "pct": 31
     }
    ],
-   "volume24h": 560794
+   "volume24h": 552614
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3708,21 +3694,28 @@
      "pct": 29
     }
    ],
-   "volume24h": 538884
+   "volume24h": 535029
+  },
+  {
+   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "outcomes": [
+    {
+     "label": "380-399",
+     "pct": 23
+    },
+    {
+     "label": "400-419",
+     "pct": 21
+    }
+   ],
+   "volume24h": 502106
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-23T07:50:56.049Z",
+  "generatedAt": "2026-12-23T08:51:06.830Z",
   "hours": [
-   {
-    "t": "2026-12-22T23:00:00-08:00",
-    "temp": 38,
-    "pop": 3,
-    "text": "Mostly Cloudy",
-    "wind": "3 mph ESE"
-   },
    {
     "t": "2026-12-23T00:00:00-08:00",
     "temp": 38,
@@ -3841,18 +3834,25 @@
     "pop": 76,
     "text": "Light Rain",
     "wind": "7 mph SSE"
+   },
+   {
+    "t": "2026-12-23T17:00:00-08:00",
+    "temp": 44,
+    "pop": 79,
+    "text": "Light Rain",
+    "wind": "8 mph SSE"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-22T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-23T00:00:00-08:00",
     "end": "2026-12-23T06:00:00-08:00",
     "isDay": false,
     "temp": 36,
     "pop": 15,
     "wind": "3 mph ESE",
-    "short": "Cloudy then Slight Chance Light Rain",
+    "short": "Slight Chance Light Rain",
     "detail": "A slight chance of rain after 2am. Cloudy. Low around 36, with temperatures rising to around 39 overnight. East southeast wind around 3 mph. Chance of precipitation is 20%."
    },
    {
