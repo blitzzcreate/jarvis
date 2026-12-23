@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T12:51:10.237Z",
+ "generatedAt": "2026-12-23T13:50:59.766Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-351"
+       "close": "-350"
       },
       "home": {
        "open": "-135",
-       "close": "+282"
+       "close": "+281"
       }
      }
     },
@@ -92,11 +92,11 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+150"
+       "close": "+147"
       },
       "home": {
        "open": "-120",
-       "close": "-178"
+       "close": "-175"
       }
      }
     },
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-324"
+       "close": "-330"
       },
       "home": {
        "open": "+105",
-       "close": "+262"
+       "close": "+266"
       }
      }
     },
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+225"
+       "close": "+224"
       },
       "home": {
        "open": "-250",
-       "close": "-274"
+       "close": "-273"
       }
      }
     },
@@ -511,7 +511,7 @@
       "record": "8-5-1"
      },
      "line": "CAR -3",
-     "total": 42.5,
+     "total": 43.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
@@ -519,7 +519,7 @@
      },
      "totalMove": {
       "open": 41.5,
-      "close": 42.5
+      "close": 43.5
      },
      "ml": {
       "away": {
@@ -528,7 +528,7 @@
       },
       "home": {
        "open": "-192",
-       "close": "+128"
+       "close": "+127"
       }
      }
     },
@@ -620,11 +620,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "+125"
+       "close": "+126"
       },
       "home": {
        "open": "-125",
-       "close": "-148"
+       "close": "-149"
       }
      }
     },
@@ -2194,7 +2194,7 @@
       "record": "11-2"
      },
      "line": "LIB -3.5",
-     "total": 43.5,
+     "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2202,7 +2202,7 @@
      },
      "totalMove": {
       "open": 41.5,
-      "close": 43.5
+      "close": 45.5
      },
      "ml": {
       "away": {
@@ -2482,7 +2482,7 @@
       "record": "6-6"
      },
      "line": "MRSH -3.5",
-     "total": 46.5,
+     "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2490,7 +2490,7 @@
      },
      "totalMove": {
       "open": 49.5,
-      "close": 46.5
+      "close": 45.5
      },
      "ml": {
       "away": {
@@ -3603,42 +3603,28 @@
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 14
+     "pct": 16
     },
     {
      "label": "↑ 55,000",
+     "pct": 10
+    }
+   ],
+   "volume24h": 1241999
+  },
+  {
+   "title": "Fed Decision in January?",
+   "outcomes": [
+    {
+     "label": "25 bps increase",
+     "pct": 88
+    },
+    {
+     "label": "No change",
      "pct": 12
     }
    ],
-   "volume24h": 1235735
-  },
-  {
-   "title": "Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - European Pro League Playoffs",
-   "outcomes": [
-    {
-     "label": "Map 3 Winner",
-     "pct": 100
-    },
-    {
-     "label": "Match Winner",
-     "pct": 100
-    }
-   ],
-   "volume24h": 1031413
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 50,000",
-     "pct": 54
-    },
-    {
-     "label": "↑ 52,500",
-     "pct": 26
-    }
-   ],
-   "volume24h": 830370
+   "volume24h": 912117
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3652,7 +3638,21 @@
      "pct": 9
     }
    ],
-   "volume24h": 822947
+   "volume24h": 862256
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 50,000",
+     "pct": 45
+    },
+    {
+     "label": "↓ 42,500",
+     "pct": 32
+    }
+   ],
+   "volume24h": 859130
   },
   {
    "title": "Cloudflare CEO's encryption warning: what was found?",
@@ -3662,11 +3662,11 @@
      "pct": 100
     },
     {
-     "label": "Implementation flaw",
-     "pct": 15
+     "label": "RSA weakness",
+     "pct": 13
     }
    ],
-   "volume24h": 787226
+   "volume24h": 788486
   },
   {
    "title": "Elon Musk # tweets December 21 - December 23, 2026?",
@@ -3677,24 +3677,24 @@
     },
     {
      "label": "165-189",
-     "pct": 40
+     "pct": 39
     }
    ],
-   "volume24h": 631870
+   "volume24h": 638886
   },
   {
    "title": "What price will Bitcoin hit December 21-27?",
    "outcomes": [
     {
-     "label": "↑ 50,000",
-     "pct": 37
+     "label": "↓ 44,000",
+     "pct": 33
     },
     {
-     "label": "↓ 44,000",
+     "label": "↑ 50,000",
      "pct": 27
     }
    ],
-   "volume24h": 557180
+   "volume24h": 558462
   },
   {
    "title": "US-Iran effective ceasefire continues through...?",
@@ -3708,7 +3708,7 @@
      "pct": 92
     }
    ],
-   "volume24h": 554966
+   "volume24h": 554673
   }
  ],
  "kalshi": [
@@ -3752,7 +3752,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 2804
+   "volume24h": 2713
   },
   {
    "title": "Will there be a new Pro Basketball team added before 2030?",
@@ -3804,7 +3804,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 778
+   "volume24h": 1069
   },
   {
    "title": "Will the Collatz conjecture be resolved?",
@@ -3823,15 +3823,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-23T12:51:11.793Z",
+  "generatedAt": "2026-12-23T13:51:01.917Z",
   "hours": [
-   {
-    "t": "2026-12-23T04:00:00-08:00",
-    "temp": 39,
-    "pop": 12,
-    "text": "Cloudy",
-    "wind": "3 mph ESE"
-   },
    {
     "t": "2026-12-23T05:00:00-08:00",
     "temp": 39,
@@ -3950,19 +3943,26 @@
     "pop": 100,
     "text": "Light Rain",
     "wind": "15 mph SSE"
+   },
+   {
+    "t": "2026-12-23T22:00:00-08:00",
+    "temp": 45,
+    "pop": 100,
+    "text": "Light Rain",
+    "wind": "15 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-23T04:00:00-08:00",
+    "start": "2026-12-23T05:00:00-08:00",
     "end": "2026-12-23T06:00:00-08:00",
     "isDay": false,
     "temp": 36,
     "pop": 15,
     "wind": "3 mph ESE",
     "short": "Slight Chance Light Rain",
-    "detail": "A slight chance of rain after 5am. Cloudy. Low around 36, with temperatures rising to around 39 overnight. East southeast wind around 3 mph. Chance of precipitation is 20%."
+    "detail": "A slight chance of rain. Cloudy. Low around 36, with temperatures rising to around 39 overnight. East southeast wind around 3 mph. Chance of precipitation is 20%."
    },
    {
     "name": "Wednesday",
