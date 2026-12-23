@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:50:59.766Z",
+ "generatedAt": "2026-12-23T14:50:59.224Z",
  "sports": [
   {
    "league": "NFL",
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-175"
+       "close": "-174"
       },
       "home": {
        "open": "+105",
-       "close": "+147"
+       "close": "+146"
       }
      }
     },
@@ -284,7 +284,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+255"
+       "close": "+256"
       },
       "home": {
        "open": "-142",
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+224"
+       "close": "+225"
       },
       "home": {
        "open": "-250",
-       "close": "-273"
+       "close": "-274"
       }
      }
     },
@@ -672,7 +672,7 @@
       },
       "home": {
        "open": "-155",
-       "close": "+152"
+       "close": "+151"
       }
      }
     },
@@ -2063,11 +2063,11 @@
      "ml": {
       "away": {
        "open": "-105",
-       "close": "-166"
+       "close": "-175"
       },
       "home": {
        "open": "-115",
-       "close": "+140"
+       "close": "+145"
       }
      }
     },
@@ -2098,7 +2098,7 @@
       "record": "9-3"
      },
      "line": "AF -10",
-     "total": 54.5,
+     "total": 53.5,
      "book": "DraftKings",
      "spread": {
       "open": -7.5,
@@ -2106,7 +2106,7 @@
      },
      "totalMove": {
       "open": 53.5,
-      "close": 54.5
+      "close": 53.5
      },
      "ml": {
       "away": {
@@ -3603,14 +3603,14 @@
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 16
+     "pct": 17
     },
     {
      "label": "↑ 55,000",
-     "pct": 10
+     "pct": 7
     }
    ],
-   "volume24h": 1241999
+   "volume24h": 1308282
   },
   {
    "title": "Fed Decision in January?",
@@ -3624,7 +3624,7 @@
      "pct": 12
     }
    ],
-   "volume24h": 912117
+   "volume24h": 1154414
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3638,21 +3638,21 @@
      "pct": 9
     }
    ],
-   "volume24h": 862256
+   "volume24h": 856405
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 45
+     "pct": 40
     },
     {
      "label": "↓ 42,500",
-     "pct": 32
+     "pct": 33
     }
    ],
-   "volume24h": 859130
+   "volume24h": 848639
   },
   {
    "title": "Cloudflare CEO's encryption warning: what was found?",
@@ -3666,172 +3666,56 @@
      "pct": 13
     }
    ],
-   "volume24h": 788486
+   "volume24h": 776857
   },
   {
    "title": "Elon Musk # tweets December 21 - December 23, 2026?",
    "outcomes": [
     {
      "label": "140-164",
-     "pct": 60
+     "pct": 67
     },
     {
      "label": "165-189",
-     "pct": 39
+     "pct": 33
     }
    ],
-   "volume24h": 638886
+   "volume24h": 666623
+  },
+  {
+   "title": "Bitcoin above ___ on December 23?",
+   "outcomes": [
+    {
+     "label": "32,000",
+     "pct": 100
+    },
+    {
+     "label": "34,000",
+     "pct": 100
+    }
+   ],
+   "volume24h": 567923
   },
   {
    "title": "What price will Bitcoin hit December 21-27?",
    "outcomes": [
     {
      "label": "↓ 44,000",
-     "pct": 33
+     "pct": 36
     },
     {
      "label": "↑ 50,000",
-     "pct": 27
+     "pct": 23
     }
    ],
-   "volume24h": 558462
-  },
-  {
-   "title": "US-Iran effective ceasefire continues through...?",
-   "outcomes": [
-    {
-     "label": "December 22, 2026",
-     "pct": 98
-    },
-    {
-     "label": "December 25, 2026",
-     "pct": 92
-    }
-   ],
-   "volume24h": 554673
+   "volume24h": 556149
   }
  ],
- "kalshi": [
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 82
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 8831
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 34
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 5112
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 2713
-  },
-  {
-   "title": "Will there be a new Pro Basketball team added before 2030?",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 99
-    }
-   ],
-   "volume24h": 2500
-  },
-  {
-   "title": "Which Millennium Prize Problem will be solved next?",
-   "outcomes": [
-    {
-     "label": "Birch and Swinnerton-Dyer Conjecture",
-     "pct": 75
-    },
-    {
-     "label": "Yang–Mills Existence and Mass Gap Problem",
-     "pct": 15
-    }
-   ],
-   "volume24h": 2178
-  },
-  {
-   "title": "When will Kalen DeBoer leave Alabama?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2028",
-     "pct": 72
-    },
-    {
-     "label": "Before Jan 15, 2027",
-     "pct": 2
-    }
-   ],
-   "volume24h": 1535
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 1069
-  },
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 96
-    },
-    {
-     "label": "Before 2030",
-     "pct": 67
-    }
-   ],
-   "volume24h": 768
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-23T13:51:01.917Z",
+  "generatedAt": "2026-12-23T14:51:00.675Z",
   "hours": [
-   {
-    "t": "2026-12-23T05:00:00-08:00",
-    "temp": 39,
-    "pop": 15,
-    "text": "Slight Chance Light Rain",
-    "wind": "3 mph ESE"
-   },
    {
     "t": "2026-12-23T06:00:00-08:00",
     "temp": 39,
@@ -3950,22 +3834,18 @@
     "pop": 100,
     "text": "Light Rain",
     "wind": "15 mph SSE"
+   },
+   {
+    "t": "2026-12-23T23:00:00-08:00",
+    "temp": 45,
+    "pop": 100,
+    "text": "Light Rain",
+    "wind": "15 mph SSE"
    }
   ],
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-23T05:00:00-08:00",
-    "end": "2026-12-23T06:00:00-08:00",
-    "isDay": false,
-    "temp": 36,
-    "pop": 15,
-    "wind": "3 mph ESE",
-    "short": "Slight Chance Light Rain",
-    "detail": "A slight chance of rain. Cloudy. Low around 36, with temperatures rising to around 39 overnight. East southeast wind around 3 mph. Chance of precipitation is 20%."
-   },
-   {
-    "name": "Wednesday",
+    "name": "Today",
     "start": "2026-12-23T06:00:00-08:00",
     "end": "2026-12-23T18:00:00-08:00",
     "isDay": true,
@@ -3976,7 +3856,7 @@
     "detail": "Rain. Cloudy, with a high near 45. Southeast wind 3 to 8 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
-    "name": "Wednesday Night",
+    "name": "Tonight",
     "start": "2026-12-23T18:00:00-08:00",
     "end": "2026-12-24T06:00:00-08:00",
     "isDay": false,
@@ -3995,7 +3875,7 @@
     "pop": 100,
     "wind": "6 to 15 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a high near 47. South wind 6 to 15 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+    "detail": "Rain. Mostly cloudy. High near 47, with temperatures falling to around 45 in the afternoon. South wind 6 to 15 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
    },
    {
     "name": "Thursday Night",
@@ -4017,7 +3897,7 @@
     "pop": 85,
     "wind": "7 to 12 mph S",
     "short": "Light Rain",
-    "detail": "Rain before 4pm. Mostly cloudy, with a high near 48. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain before 4pm. Mostly cloudy, with a high near 48. South wind 7 to 12 mph, with gusts as high as 21 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Friday Night",
@@ -4028,7 +3908,7 @@
     "pop": 21,
     "wind": "5 to 9 mph SE",
     "short": "Mostly Cloudy then Slight Chance Light Rain",
-    "detail": "A slight chance of rain after 4am. Mostly cloudy, with a low around 41."
+    "detail": "A slight chance of rain after 4am. Mostly cloudy, with a low around 41. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Saturday",
@@ -4040,6 +3920,17 @@
     "wind": "9 to 15 mph ESE",
     "short": "Light Rain",
     "detail": "Rain. Mostly cloudy, with a high near 48."
+   },
+   {
+    "name": "Saturday Night",
+    "start": "2026-12-26T18:00:00-08:00",
+    "end": "2026-12-27T06:00:00-08:00",
+    "isDay": false,
+    "temp": 42,
+    "pop": 88,
+    "wind": "10 to 14 mph SSE",
+    "short": "Light Rain",
+    "detail": "Rain. Mostly cloudy, with a low around 42."
    }
   ]
  }
