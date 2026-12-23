@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T06:50:44.721Z",
+ "generatedAt": "2026-12-23T07:50:54.848Z",
  "sports": [
   {
    "league": "NFL",
@@ -2111,11 +2111,11 @@
      "ml": {
       "away": {
        "open": "+225",
-       "close": "+280"
+       "close": "+295"
       },
       "home": {
        "open": "-278",
-       "close": "-355"
+       "close": "-375"
       }
      }
     },
@@ -2869,39 +2869,6 @@
      "ml": null
     },
     {
-     "id": "401925666",
-     "date": "2026-12-23T04:59Z",
-     "state": "in",
-     "detail": "4:02 - 2nd",
-     "tv": "MW+",
-     "away": {
-      "id": "2011",
-      "abbr": "ALST",
-      "name": "Alabama State Hornets",
-      "short": "Alabama St",
-      "loc": "Alabama State",
-      "rank": null,
-      "score": "57",
-      "record": "4-9"
-     },
-     "home": {
-      "id": "62",
-      "abbr": "HAW",
-      "name": "Hawai'i Rainbow Warriors",
-      "short": "Hawai'i",
-      "loc": "Hawai'i",
-      "rank": null,
-      "score": "69",
-      "record": "7-4"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401926156",
      "date": "2026-12-22T17:00Z",
      "state": "post",
@@ -3593,6 +3560,39 @@
      "spread": null,
      "totalMove": null,
      "ml": null
+    },
+    {
+     "id": "401909769",
+     "date": "2026-12-22T20:00Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "ESPN+",
+     "away": {
+      "id": "155",
+      "abbr": "UND",
+      "name": "North Dakota Fighting Hawks",
+      "short": "North Dakota",
+      "loc": "North Dakota",
+      "rank": null,
+      "score": "58",
+      "record": "8-8"
+     },
+     "home": {
+      "id": "38",
+      "abbr": "COLO",
+      "name": "Colorado Buffaloes",
+      "short": "Colorado",
+      "loc": "Colorado",
+      "rank": null,
+      "score": "106",
+      "record": "7-6"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   }
@@ -3602,43 +3602,43 @@
    "title": "Arizona State vs. Washington",
    "outcomes": [
     {
-     "label": "Spread -0.5",
-     "pct": 100
+     "label": "1Q Moneyline",
+     "pct": 50
     },
     {
-     "label": "Spread -1.5",
-     "pct": 100
+     "label": "3Q Moneyline",
+     "pct": 0
     }
    ],
-   "volume24h": 1106063
+   "volume24h": 1106149
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 14
+     "pct": 12
     },
     {
      "label": "↑ 55,000",
-     "pct": 10
+     "pct": 11
     }
    ],
-   "volume24h": 940729
+   "volume24h": 976413
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 52
+     "pct": 54
     },
     {
-     "label": "↓ 42,500",
-     "pct": 29
+     "label": "↑ 52,500",
+     "pct": 26
     }
    ],
-   "volume24h": 829519
+   "volume24h": 853650
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3652,7 +3652,21 @@
      "pct": 9
     }
    ],
-   "volume24h": 703439
+   "volume24h": 679107
+  },
+  {
+   "title": "Elon Musk # tweets December 21 - December 23, 2026?",
+   "outcomes": [
+    {
+     "label": "165-189",
+     "pct": 51
+    },
+    {
+     "label": "140-164",
+     "pct": 42
+    }
+   ],
+   "volume24h": 572075
   },
   {
    "title": "US-Iran effective ceasefire continues through...?",
@@ -3666,21 +3680,21 @@
      "pct": 91
     }
    ],
-   "volume24h": 570223
+   "volume24h": 563709
   },
   {
    "title": "What price will Bitcoin hit December 21-27?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 36
+     "pct": 39
     },
     {
      "label": "↓ 44,000",
-     "pct": 31
+     "pct": 28
     }
    ],
-   "volume24h": 562997
+   "volume24h": 560794
   },
   {
    "title": "Republican Presidential Nominee 2028",
@@ -3694,35 +3708,14 @@
      "pct": 29
     }
    ],
-   "volume24h": 530202
-  },
-  {
-   "title": "Elon Musk # tweets December 21 - December 23, 2026?",
-   "outcomes": [
-    {
-     "label": "140-164",
-     "pct": 67
-    },
-    {
-     "label": "165-189",
-     "pct": 28
-    }
-   ],
-   "volume24h": 517360
+   "volume24h": 538884
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-23T06:50:46.019Z",
+  "generatedAt": "2026-12-23T07:50:56.049Z",
   "hours": [
-   {
-    "t": "2026-12-22T22:00:00-08:00",
-    "temp": 37,
-    "pop": 2,
-    "text": "Mostly Cloudy",
-    "wind": "3 mph ESE"
-   },
    {
     "t": "2026-12-22T23:00:00-08:00",
     "temp": 38,
@@ -3841,19 +3834,26 @@
     "pop": 59,
     "text": "Light Rain Likely",
     "wind": "7 mph SSE"
+   },
+   {
+    "t": "2026-12-23T16:00:00-08:00",
+    "temp": 43,
+    "pop": 76,
+    "text": "Light Rain",
+    "wind": "7 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-22T22:00:00-08:00",
+    "start": "2026-12-22T23:00:00-08:00",
     "end": "2026-12-23T06:00:00-08:00",
     "isDay": false,
     "temp": 36,
     "pop": 15,
     "wind": "3 mph ESE",
-    "short": "Mostly Cloudy then Slight Chance Light Rain",
-    "detail": "A slight chance of rain after 2am. Mostly cloudy. Low around 36, with temperatures rising to around 39 overnight. East southeast wind around 3 mph. Chance of precipitation is 20%."
+    "short": "Cloudy then Slight Chance Light Rain",
+    "detail": "A slight chance of rain after 2am. Cloudy. Low around 36, with temperatures rising to around 39 overnight. East southeast wind around 3 mph. Chance of precipitation is 20%."
    },
    {
     "name": "Wednesday",
