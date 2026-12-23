@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T09:51:01.380Z",
+ "generatedAt": "2026-12-23T10:51:11.867Z",
  "sports": [
   {
    "league": "NFL",
@@ -3603,14 +3603,56 @@
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 13
+     "pct": 14
     },
     {
      "label": "↑ 55,000",
      "pct": 11
     }
    ],
-   "volume24h": 971868
+   "volume24h": 1068718
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 50,000",
+     "pct": 52
+    },
+    {
+     "label": "↓ 42,500",
+     "pct": 27
+    }
+   ],
+   "volume24h": 819620
+  },
+  {
+   "title": "Cloudflare CEO's encryption warning: what was found?",
+   "outcomes": [
+    {
+     "label": "Elliptic-curve weakness",
+     "pct": 100
+    },
+    {
+     "label": "RSA weakness",
+     "pct": 21
+    }
+   ],
+   "volume24h": 785303
+  },
+  {
+   "title": "Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - European Pro League Playoffs",
+   "outcomes": [
+    {
+     "label": "Map 1 Winner",
+     "pct": 100
+    },
+    {
+     "label": "Match Winner",
+     "pct": 78
+    }
+   ],
+   "volume24h": 747571
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3624,49 +3666,35 @@
      "pct": 9
     }
    ],
-   "volume24h": 824779
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 50,000",
-     "pct": 51
-    },
-    {
-     "label": "↓ 42,500",
-     "pct": 28
-    }
-   ],
-   "volume24h": 810862
+   "volume24h": 725884
   },
   {
    "title": "Elon Musk # tweets December 21 - December 23, 2026?",
    "outcomes": [
     {
      "label": "140-164",
-     "pct": 58
+     "pct": 64
     },
     {
      "label": "165-189",
-     "pct": 38
+     "pct": 34
     }
    ],
-   "volume24h": 603421
+   "volume24h": 615372
   },
   {
    "title": "What price will Bitcoin hit December 21-27?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 34
+     "pct": 36
     },
     {
      "label": "↓ 44,000",
-     "pct": 30
+     "pct": 28
     }
    ],
-   "volume24h": 565528
+   "volume24h": 568339
   },
   {
    "title": "US-Iran effective ceasefire continues through...?",
@@ -3677,38 +3705,10 @@
     },
     {
      "label": "December 25, 2026",
-     "pct": 91
+     "pct": 92
     }
    ],
-   "volume24h": 563270
-  },
-  {
-   "title": "Republican Presidential Nominee 2028",
-   "outcomes": [
-    {
-     "label": "Robert F. Kennedy Jr.",
-     "pct": 49
-    },
-    {
-     "label": "J.D. Vance",
-     "pct": 29
-    }
-   ],
-   "volume24h": 535092
-  },
-  {
-   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
-   "outcomes": [
-    {
-     "label": "380-399",
-     "pct": 23
-    },
-    {
-     "label": "400-419",
-     "pct": 22
-    }
-   ],
-   "volume24h": 508170
+   "volume24h": 558639
   }
  ],
  "kalshi": [
@@ -3724,7 +3724,7 @@
      "pct": 80
     }
    ],
-   "volume24h": 9005
+   "volume24h": 8831
   },
   {
    "title": "When will Yang–Mills and the Mass Gap be resolved?",
@@ -3807,31 +3807,24 @@
    "volume24h": 1535
   },
   {
-   "title": "When will Las Vegas receive a Pro Basketball expansion team?",
+   "title": "When will P vs NP be resolved?",
    "outcomes": [
     {
-     "label": "Before Feb 1, 2027",
-     "pct": 99
+     "label": "Before 2040",
+     "pct": 73
     },
     {
-     "label": "Before Mar 1, 2027",
-     "pct": 99
+     "label": "Before 2035",
+     "pct": 71
     }
    ],
-   "volume24h": 697
+   "volume24h": 778
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-23T09:51:02.780Z",
+  "generatedAt": "2026-12-23T10:51:13.394Z",
   "hours": [
-   {
-    "t": "2026-12-23T01:00:00-08:00",
-    "temp": 38,
-    "pop": 12,
-    "text": "Cloudy",
-    "wind": "3 mph ESE"
-   },
    {
     "t": "2026-12-23T02:00:00-08:00",
     "temp": 39,
@@ -3950,19 +3943,26 @@
     "pop": 78,
     "text": "Light Rain",
     "wind": "10 mph SSE"
+   },
+   {
+    "t": "2026-12-23T19:00:00-08:00",
+    "temp": 44,
+    "pop": 92,
+    "text": "Light Rain",
+    "wind": "12 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-23T01:00:00-08:00",
+    "start": "2026-12-23T02:00:00-08:00",
     "end": "2026-12-23T06:00:00-08:00",
     "isDay": false,
     "temp": 36,
     "pop": 15,
     "wind": "3 mph ESE",
     "short": "Slight Chance Light Rain",
-    "detail": "A slight chance of rain after 2am. Cloudy. Low around 36, with temperatures rising to around 39 overnight. East southeast wind around 3 mph. Chance of precipitation is 20%."
+    "detail": "A slight chance of rain. Cloudy. Low around 36, with temperatures rising to around 39 overnight. East southeast wind around 3 mph. Chance of precipitation is 20%."
    },
    {
     "name": "Wednesday",
