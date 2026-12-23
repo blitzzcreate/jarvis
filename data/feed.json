@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T11:50:59.897Z",
+ "generatedAt": "2026-12-23T12:51:10.237Z",
  "sports": [
   {
    "league": "NFL",
@@ -528,7 +528,7 @@
       },
       "home": {
        "open": "-192",
-       "close": "+127"
+       "close": "+128"
       }
      }
     },
@@ -2049,16 +2049,16 @@
       "score": "0",
       "record": "10-3"
      },
-     "line": "UL -3",
-     "total": 49.5,
+     "line": "UL -3.5",
+     "total": 48.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": 3
+      "close": 3.5
      },
      "totalMove": {
       "open": 51.5,
-      "close": 49.5
+      "close": 48.5
      },
      "ml": {
       "away": {
@@ -2111,11 +2111,11 @@
      "ml": {
       "away": {
        "open": "+225",
-       "close": "+295"
+       "close": "+285"
       },
       "home": {
        "open": "-278",
-       "close": "-375"
+       "close": "-360"
       }
      }
     },
@@ -3603,42 +3603,56 @@
    "outcomes": [
     {
      "label": "↓ 40,000",
-     "pct": 15
+     "pct": 14
     },
     {
      "label": "↑ 55,000",
      "pct": 12
     }
    ],
-   "volume24h": 1131444
+   "volume24h": 1235735
   },
   {
    "title": "Counter-Strike: Fire Flux Esports vs NAVI Junior (BO5) - European Pro League Playoffs",
    "outcomes": [
     {
-     "label": "Map 2 Winner",
+     "label": "Map 3 Winner",
      "pct": 100
     },
     {
      "label": "Match Winner",
-     "pct": 88
+     "pct": 100
     }
    ],
-   "volume24h": 921518
+   "volume24h": 1031413
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 52
+     "pct": 54
     },
     {
-     "label": "↓ 42,500",
-     "pct": 28
+     "label": "↑ 52,500",
+     "pct": 26
     }
    ],
-   "volume24h": 826979
+   "volume24h": 830370
+  },
+  {
+   "title": "Presidential Election Winner 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 16
+    },
+    {
+     "label": "JD Vance",
+     "pct": 9
+    }
+   ],
+   "volume24h": 822947
   },
   {
    "title": "Cloudflare CEO's encryption warning: what was found?",
@@ -3648,77 +3662,169 @@
      "pct": 100
     },
     {
-     "label": "RSA weakness",
-     "pct": 18
-    }
-   ],
-   "volume24h": 786381
-  },
-  {
-   "title": "Presidential Election Winner 2028",
-   "outcomes": [
-    {
-     "label": "Jon Ossoff",
+     "label": "Implementation flaw",
      "pct": 15
-    },
-    {
-     "label": "JD Vance",
-     "pct": 9
     }
    ],
-   "volume24h": 767292
-  },
-  {
-   "title": "M15 Antalya: Anton Kartsev vs Raffael Gasanov",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 0
-    }
-   ],
-   "volume24h": 701399
+   "volume24h": 787226
   },
   {
    "title": "Elon Musk # tweets December 21 - December 23, 2026?",
    "outcomes": [
     {
      "label": "140-164",
-     "pct": 62
+     "pct": 60
     },
     {
      "label": "165-189",
-     "pct": 37
+     "pct": 40
     }
    ],
-   "volume24h": 625345
+   "volume24h": 631870
   },
   {
    "title": "What price will Bitcoin hit December 21-27?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 34
+     "pct": 37
     },
     {
      "label": "↓ 44,000",
-     "pct": 31
+     "pct": 27
     }
    ],
-   "volume24h": 560796
+   "volume24h": 557180
+  },
+  {
+   "title": "US-Iran effective ceasefire continues through...?",
+   "outcomes": [
+    {
+     "label": "December 22, 2026",
+     "pct": 98
+    },
+    {
+     "label": "December 25, 2026",
+     "pct": 92
+    }
+   ],
+   "volume24h": 554966
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 82
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    }
+   ],
+   "volume24h": 8831
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 34
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 5112
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 2804
+  },
+  {
+   "title": "Will there be a new Pro Basketball team added before 2030?",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 99
+    }
+   ],
+   "volume24h": 2500
+  },
+  {
+   "title": "Which Millennium Prize Problem will be solved next?",
+   "outcomes": [
+    {
+     "label": "Birch and Swinnerton-Dyer Conjecture",
+     "pct": 75
+    },
+    {
+     "label": "Yang–Mills Existence and Mass Gap Problem",
+     "pct": 15
+    }
+   ],
+   "volume24h": 2178
+  },
+  {
+   "title": "When will Kalen DeBoer leave Alabama?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2028",
+     "pct": 72
+    },
+    {
+     "label": "Before Jan 15, 2027",
+     "pct": 2
+    }
+   ],
+   "volume24h": 1535
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 778
+  },
+  {
+   "title": "Will the Collatz conjecture be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 96
+    },
+    {
+     "label": "Before 2030",
+     "pct": 67
+    }
+   ],
+   "volume24h": 768
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-23T11:51:01.246Z",
+  "generatedAt": "2026-12-23T12:51:11.793Z",
   "hours": [
-   {
-    "t": "2026-12-23T03:00:00-08:00",
-    "temp": 39,
-    "pop": 13,
-    "text": "Cloudy",
-    "wind": "3 mph ESE"
-   },
    {
     "t": "2026-12-23T04:00:00-08:00",
     "temp": 39,
@@ -3837,12 +3943,19 @@
     "pop": 100,
     "text": "Light Rain",
     "wind": "14 mph SSE"
+   },
+   {
+    "t": "2026-12-23T21:00:00-08:00",
+    "temp": 44,
+    "pop": 100,
+    "text": "Light Rain",
+    "wind": "15 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-23T03:00:00-08:00",
+    "start": "2026-12-23T04:00:00-08:00",
     "end": "2026-12-23T06:00:00-08:00",
     "isDay": false,
     "temp": 36,
