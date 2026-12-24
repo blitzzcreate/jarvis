@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T16:51:06.471Z",
+ "generatedAt": "2026-12-24T17:51:10.154Z",
  "sports": [
   {
    "league": "NFL",
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-180"
+       "close": "-177"
       },
       "home": {
        "open": "+105",
-       "close": "+151"
+       "close": "+148"
       }
      }
     },
@@ -188,11 +188,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+172"
+       "close": "+174"
       },
       "home": {
        "open": "-120",
-       "close": "-206"
+       "close": "-208"
       }
      }
     },
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-387"
+       "close": "-379"
       },
       "home": {
        "open": "+105",
-       "close": "+307"
+       "close": "+302"
       }
      }
     },
@@ -284,11 +284,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+266"
+       "close": "+264"
       },
       "home": {
        "open": "-142",
-       "close": "-329"
+       "close": "-327"
       }
      }
     },
@@ -432,7 +432,7 @@
       },
       "home": {
        "open": "-250",
-       "close": "-276"
+       "close": "-277"
       }
      }
     },
@@ -476,11 +476,11 @@
      "ml": {
       "away": {
        "open": "-285",
-       "close": "+124"
+       "close": "+125"
       },
       "home": {
        "open": "+230",
-       "close": "-146"
+       "close": "-148"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "+160",
-       "close": "-156"
+       "close": "-151"
       },
       "home": {
        "open": "-192",
-       "close": "+132"
+       "close": "+128"
       }
      }
     },
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "+340",
-       "close": "+130"
+       "close": "+126"
       },
       "home": {
        "open": "-440",
-       "close": "-154"
+       "close": "-149"
       }
      }
     },
@@ -817,11 +817,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "-177"
+       "close": "-178"
       },
       "home": {
        "open": "-120",
-       "close": "+148"
+       "close": "+149"
       }
      }
     },
@@ -1595,11 +1595,11 @@
      "ml": {
       "away": {
        "open": "+170",
-       "close": "+170"
+       "close": "+180"
       },
       "home": {
        "open": "-205",
-       "close": "-205"
+       "close": "-218"
       }
      }
     },
@@ -2403,12 +2403,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "UNLV -3.5",
+     "line": "UNLV -4.5",
      "total": 50.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -3.5
+      "close": -4.5
      },
      "totalMove": {
       "open": 51.5,
@@ -2417,11 +2417,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "+150"
+       "close": "+170"
       },
       "home": {
        "open": "-135",
-       "close": "-180"
+       "close": "-205"
       }
      }
     },
@@ -2499,12 +2499,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "JMU -4.5",
+     "line": "JMU -5.5",
      "total": 51.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
-      "close": 4.5
+      "close": 5.5
      },
      "totalMove": {
       "open": 53.5,
@@ -3051,14 +3051,14 @@
    "outcomes": [
     {
      "label": "O/U 4.5 Rounds",
-     "pct": 78
+     "pct": 82
     },
     {
      "label": "Yes",
-     "pct": 74
+     "pct": 75
     }
    ],
-   "volume24h": 1692460
+   "volume24h": 2016338
   },
   {
    "title": "Hornets vs. Magic",
@@ -3068,35 +3068,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 1529102
-  },
-  {
-   "title": "Dota 2: LEGION vs Yellow Submarine (BO3) - EPL Masters Playoffs",
-   "outcomes": [
-    {
-     "label": "Match Winner",
-     "pct": 100
-    },
-    {
-     "label": "O/U 2.5 Games",
-     "pct": 100
-    }
-   ],
-   "volume24h": 1185054
+   "volume24h": 1522418
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 23
+     "pct": 21
     },
     {
      "label": "↑ 60,000",
      "pct": 5
     }
    ],
-   "volume24h": 1097514
+   "volume24h": 1151167
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 50,000",
+     "pct": 92
+    },
+    {
+     "label": "↓ 47,500",
+     "pct": 56
+    }
+   ],
+   "volume24h": 722720
   },
   {
    "title": "Fed Decision in January?",
@@ -3110,35 +3110,7 @@
      "pct": 12
     }
    ],
-   "volume24h": 724705
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 50,000",
-     "pct": 95
-    },
-    {
-     "label": "↑ 52,500",
-     "pct": 50
-    }
-   ],
-   "volume24h": 622958
-  },
-  {
-   "title": "Bitcoin above ___ on December 24?",
-   "outcomes": [
-    {
-     "label": "36,000",
-     "pct": 100
-    },
-    {
-     "label": "38,000",
-     "pct": 100
-    }
-   ],
-   "volume24h": 587520
+   "volume24h": 673165
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3152,21 +3124,38 @@
      "pct": 9
     }
    ],
-   "volume24h": 550300
+   "volume24h": 556676
+  },
+  {
+   "title": "Trump out as President before 2027?",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 0
+    }
+   ],
+   "volume24h": 484146
+  },
+  {
+   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "outcomes": [
+    {
+     "label": "380-399",
+     "pct": 39
+    },
+    {
+     "label": "400-419",
+     "pct": 32
+    }
+   ],
+   "volume24h": 432589
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T16:51:07.847Z",
+  "generatedAt": "2026-12-24T17:51:11.921Z",
   "hours": [
-   {
-    "t": "2026-12-24T08:00:00-08:00",
-    "temp": 46,
-    "pop": 100,
-    "text": "Light Rain",
-    "wind": "10 mph SSW"
-   },
    {
     "t": "2026-12-24T09:00:00-08:00",
     "temp": 45,
@@ -3285,19 +3274,26 @@
     "pop": 43,
     "text": "Chance Light Rain",
     "wind": "8 mph S"
+   },
+   {
+    "t": "2026-12-25T02:00:00-08:00",
+    "temp": 45,
+    "pop": 66,
+    "text": "Light Rain Likely",
+    "wind": "9 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-24T08:00:00-08:00",
+    "start": "2026-12-24T09:00:00-08:00",
     "end": "2026-12-24T18:00:00-08:00",
     "isDay": true,
     "temp": 46,
-    "pop": 100,
-    "wind": "5 to 10 mph SE",
+    "pop": 91,
+    "wind": "5 to 8 mph SE",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy. High near 46, with temperatures falling to around 44 in the afternoon. Southeast wind 5 to 10 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Mostly cloudy. High near 46, with temperatures falling to around 44 in the afternoon. Southeast wind 5 to 8 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Tonight",
