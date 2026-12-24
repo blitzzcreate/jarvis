@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:50:59.449Z",
+ "generatedAt": "2026-12-24T13:51:15.771Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-338"
+       "close": "-339"
       },
       "home": {
        "open": "-135",
-       "close": "+272"
+       "close": "+273"
       }
      }
     },
@@ -236,7 +236,7 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-371"
+       "close": "-372"
       },
       "home": {
        "open": "+105",
@@ -284,11 +284,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+266"
+       "close": "+265"
       },
       "home": {
        "open": "-142",
-       "close": "-329"
+       "close": "-328"
       }
      }
     },
@@ -432,7 +432,7 @@
       },
       "home": {
        "open": "-250",
-       "close": "-276"
+       "close": "-277"
       }
      }
     },
@@ -720,7 +720,7 @@
       },
       "home": {
        "open": "-142",
-       "close": "+165"
+       "close": "+166"
       }
      }
     },
@@ -764,11 +764,11 @@
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+215"
+       "close": "+227"
       },
       "home": {
        "open": "-245",
-       "close": "-261"
+       "close": "-277"
       }
      }
     }
@@ -2611,7 +2611,7 @@
       "record": "6-6"
      },
      "line": "WYO -1.5",
-     "total": 45.5,
+     "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2619,16 +2619,16 @@
      },
      "totalMove": {
       "open": 45.5,
-      "close": 45.5
+      "close": 46.5
      },
      "ml": {
       "away": {
        "open": "-148",
-       "close": "-118"
+       "close": "-112"
       },
       "home": {
        "open": "+124",
-       "close": "-102"
+       "close": "-108"
       }
      }
     },
@@ -3507,7 +3507,35 @@
      "pct": 100
     }
    ],
-   "volume24h": 1598729
+   "volume24h": 1549686
+  },
+  {
+   "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+   "outcomes": [
+    {
+     "label": "O/U 4.5 Rounds",
+     "pct": 76
+    },
+    {
+     "label": "Yes",
+     "pct": 72
+    }
+   ],
+   "volume24h": 1136606
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↑ 55,000",
+     "pct": 13
+    },
+    {
+     "label": "↓ 40,000",
+     "pct": 5
+    }
+   ],
+   "volume24h": 1065191
   },
   {
    "title": "Fed Decision in January?",
@@ -3521,49 +3549,21 @@
      "pct": 12
     }
    ],
-   "volume24h": 1387653
-  },
-  {
-   "title": "Boxing: Jake Paul vs. Cédric Doumbé",
-   "outcomes": [
-    {
-     "label": "O/U 4.5 Rounds",
-     "pct": 77
-    },
-    {
-     "label": "O/U 5.5 Rounds",
-     "pct": 75
-    }
-   ],
-   "volume24h": 1077480
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↑ 55,000",
-     "pct": 13
-    },
-    {
-     "label": "↓ 40,000",
-     "pct": 7
-    }
-   ],
-   "volume24h": 975660
+   "volume24h": 1021084
   },
   {
    "title": "Presidential Election Winner 2028",
    "outcomes": [
     {
      "label": "Jon Ossoff",
-     "pct": 15
+     "pct": 16
     },
     {
      "label": "Marco Rubio",
      "pct": 9
     }
    ],
-   "volume24h": 605214
+   "volume24h": 568202
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -3577,7 +3577,7 @@
      "pct": 14
     }
    ],
-   "volume24h": 549735
+   "volume24h": 558283
   },
   {
    "title": "Venezuela leader end of 2026?",
@@ -3591,35 +3591,141 @@
      "pct": 0
     }
    ],
-   "volume24h": 488686
+   "volume24h": 455484
   },
   {
-   "title": "What price will Bitcoin hit in December?",
+   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
    "outcomes": [
     {
-     "label": "↑ 50,000",
-     "pct": 65
+     "label": "380-399",
+     "pct": 38
     },
     {
-     "label": "↓ 45,000",
-     "pct": 36
+     "label": "360-379",
+     "pct": 26
     }
    ],
-   "volume24h": 433137
+   "volume24h": 427903
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "Will the Collatz conjecture be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 96
+    },
+    {
+     "label": "Before 2030",
+     "pct": 73
+    }
+   ],
+   "volume24h": 20416
+  },
+  {
+   "title": "Which Millennium Prize Problem will be solved next?",
+   "outcomes": [
+    {
+     "label": "Birch and Swinnerton-Dyer Conjecture",
+     "pct": 91
+    },
+    {
+     "label": "Yang–Mills Existence and Mass Gap Problem",
+     "pct": 5
+    }
+   ],
+   "volume24h": 13486
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 12326
+  },
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 82
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    }
+   ],
+   "volume24h": 6249
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 34
+    },
+    {
+     "label": "Zendaya",
+     "pct": 18
+    }
+   ],
+   "volume24h": 5879
+  },
+  {
+   "title": "When will Frank Ocean release a new album?",
+   "outcomes": [
+    {
+     "label": "2027",
+     "pct": 45
+    },
+    {
+     "label": "2029",
+     "pct": 40
+    }
+   ],
+   "volume24h": 4148
+  },
+  {
+   "title": "New York Senate Democratic primary: AOC vote percent",
+   "outcomes": [
+    {
+     "label": "At least 50%",
+     "pct": 84
+    },
+    {
+     "label": "At least 40%",
+     "pct": 69
+    }
+   ],
+   "volume24h": 3635
+  },
+  {
+   "title": "Next pandemic",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 22
+    },
+    {
+     "label": "Before 2029",
+     "pct": 17
+    }
+   ],
+   "volume24h": 3383
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T12:51:01.009Z",
+  "generatedAt": "2026-12-24T13:51:17.200Z",
   "hours": [
-   {
-    "t": "2026-12-24T04:00:00-08:00",
-    "temp": 46,
-    "pop": 48,
-    "text": "Chance Light Rain",
-    "wind": "16 mph S"
-   },
    {
     "t": "2026-12-24T05:00:00-08:00",
     "temp": 45,
@@ -3738,19 +3844,26 @@
     "pop": 28,
     "text": "Chance Light Rain",
     "wind": "7 mph S"
+   },
+   {
+    "t": "2026-12-24T22:00:00-08:00",
+    "temp": 44,
+    "pop": 34,
+    "text": "Chance Light Rain",
+    "wind": "7 mph S"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-24T04:00:00-08:00",
+    "start": "2026-12-24T05:00:00-08:00",
     "end": "2026-12-24T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
     "pop": 66,
-    "wind": "16 mph S",
+    "wind": "15 mph S",
     "short": "Light Rain Likely",
-    "detail": "Rain likely. Cloudy. Low around 42, with temperatures rising to around 45 overnight. South wind around 16 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain likely. Cloudy. Low around 42, with temperatures rising to around 45 overnight. South wind around 15 mph, with gusts as high as 24 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Thursday",
