@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T20:50:56.823Z",
+ "generatedAt": "2026-12-24T21:50:56.932Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-292"
+       "close": "-293"
       },
       "home": {
        "open": "-135",
-       "close": "+238"
+       "close": "+239"
       }
      }
     },
@@ -92,11 +92,11 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+141"
+       "close": "+143"
       },
       "home": {
        "open": "-120",
-       "close": "-167"
+       "close": "-170"
       }
      }
     },
@@ -140,7 +140,7 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-179"
+       "close": "-180"
       },
       "home": {
        "open": "+105",
@@ -188,11 +188,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+174"
+       "close": "+175"
       },
       "home": {
        "open": "-120",
-       "close": "-208"
+       "close": "-210"
       }
      }
     },
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-384"
+       "close": "-398"
       },
       "home": {
        "open": "+105",
-       "close": "+305"
+       "close": "+315"
       }
      }
     },
@@ -284,7 +284,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+265"
+       "close": "+266"
       },
       "home": {
        "open": "-142",
@@ -332,11 +332,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-153"
+       "close": "-152"
       },
       "home": {
        "open": "+105",
-       "close": "+129"
+       "close": "+128"
       }
      }
     },
@@ -380,7 +380,7 @@
      "ml": {
       "away": {
        "open": "-340",
-       "close": "-210"
+       "close": "-209"
       },
       "home": {
        "open": "+270",
@@ -432,7 +432,7 @@
       },
       "home": {
        "open": "-250",
-       "close": "-290"
+       "close": "-291"
       }
      }
     },
@@ -476,11 +476,11 @@
      "ml": {
       "away": {
        "open": "-285",
-       "close": "+124"
+       "close": "+127"
       },
       "home": {
        "open": "+230",
-       "close": "-147"
+       "close": "-150"
       }
      }
     },
@@ -528,7 +528,7 @@
       },
       "home": {
        "open": "-192",
-       "close": "+126"
+       "close": "+127"
       }
      }
     },
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "+340",
-       "close": "+126"
+       "close": "+135"
       },
       "home": {
        "open": "-440",
-       "close": "-149"
+       "close": "-160"
       }
      }
     },
@@ -764,11 +764,11 @@
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+227"
+       "close": "+224"
       },
       "home": {
        "open": "-245",
-       "close": "-277"
+       "close": "-273"
       }
      }
     }
@@ -817,11 +817,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "-203"
+       "close": "-216"
       },
       "home": {
        "open": "-120",
-       "close": "+169"
+       "close": "+180"
       }
      }
     },
@@ -948,7 +948,7 @@
       "record": "21-10"
      },
      "line": "MIN -5.5",
-     "total": 225.5,
+     "total": 224.5,
      "book": "DraftKings",
      "spread": {
       "open": 3.5,
@@ -956,16 +956,16 @@
      },
      "totalMove": {
       "open": 231.5,
-      "close": 225.5
+      "close": 224.5
      },
      "ml": {
       "away": {
        "open": "-170",
-       "close": "+183"
+       "close": "+187"
       },
       "home": {
        "open": "+142",
-       "close": "-220"
+       "close": "-226"
       }
      }
     },
@@ -2333,7 +2333,7 @@
      "id": "401874415",
      "date": "2026-12-24T19:30Z",
      "state": "in",
-     "detail": "1:55 - 2nd",
+     "detail": "2:51 - 3rd",
      "tv": "ESPN",
      "away": {
       "id": "2751",
@@ -2342,7 +2342,7 @@
       "short": "Wyoming",
       "loc": "Wyoming",
       "rank": null,
-      "score": "20",
+      "score": "27",
       "record": "7-5"
      },
      "home": {
@@ -2388,12 +2388,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "UNLV -5.5",
+     "line": "UNLV -6.5",
      "total": 50.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -5.5
+      "close": -6.5
      },
      "totalMove": {
       "open": 51.5,
@@ -2402,11 +2402,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "+180"
+       "close": "+195"
       },
       "home": {
        "open": "-135",
-       "close": "-218"
+       "close": "-238"
       }
      }
     },
@@ -2450,11 +2450,11 @@
      "ml": {
       "away": {
        "open": "-110",
-       "close": "+120"
+       "close": "+114"
       },
       "home": {
        "open": "-110",
-       "close": "-142"
+       "close": "-135"
       }
      }
     },
@@ -3035,25 +3035,15 @@
    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
    "outcomes": [
     {
-     "label": "O/U 4.5 Rounds",
-     "pct": 81
+     "label": "O/U 5.5 Rounds",
+     "pct": 92
     },
     {
-     "label": "O/U 5.5 Rounds",
-     "pct": 77
+     "label": "O/U 4.5 Rounds",
+     "pct": 82
     }
    ],
-   "volume24h": 3396966
-  },
-  {
-   "title": "Hornets vs. Magic",
-   "outcomes": [
-    {
-     "label": "Hornets O/U 92.5",
-     "pct": 60
-    }
-   ],
-   "volume24h": 1451169
+   "volume24h": 3668178
   },
   {
    "title": "Wyoming vs. Tulane",
@@ -3067,7 +3057,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1248851
+   "volume24h": 1432733
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3081,35 +3071,35 @@
      "pct": 7
     }
    ],
-   "volume24h": 1204788
+   "volume24h": 1221060
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 47,500",
-     "pct": 82
+     "pct": 79
     },
     {
      "label": "↑ 50,000",
-     "pct": 65
+     "pct": 66
     }
    ],
-   "volume24h": 817413
+   "volume24h": 825882
   },
   {
    "title": "Dota 2: Natus Vincere vs CyberHero (BO3) - EPL Masters Playoffs",
    "outcomes": [
     {
-     "label": "Game 1 Winner",
+     "label": "Game 2 Winner",
      "pct": 100
     },
     {
      "label": "Match Winner",
-     "pct": 99
+     "pct": 100
     }
    ],
-   "volume24h": 693118
+   "volume24h": 721051
   },
   {
    "title": "Fed Decision in January?",
@@ -3123,31 +3113,147 @@
      "pct": 12
     }
    ],
-   "volume24h": 602215
+   "volume24h": 545174
   },
   {
-   "title": "Trump out as President before 2027?",
+   "title": "Texans vs. Eagles",
+   "outcomes": [
+    {
+     "label": "Texans O/U 10.5",
+     "pct": 89
+    },
+    {
+     "label": "O/U 24.5",
+     "pct": 84
+    }
+   ],
+   "volume24h": 467924
+  },
+  {
+   "title": "Will Variational launch a token by ___ ?",
+   "outcomes": [
+    {
+     "label": "December 31, 2026",
+     "pct": 49
+    }
+   ],
+   "volume24h": 463457
+  }
+ ],
+ "kalshi": [
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 25
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 53347
+  },
+  {
+   "title": "Will the Collatz conjecture be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 96
+    },
+    {
+     "label": "Before 2030",
+     "pct": 73
+    }
+   ],
+   "volume24h": 20413
+  },
+  {
+   "title": "Which Millennium Prize Problem will be solved next?",
+   "outcomes": [
+    {
+     "label": "Birch and Swinnerton-Dyer Conjecture",
+     "pct": 96
+    },
+    {
+     "label": "P versus NP Problem",
+     "pct": 5
+    }
+   ],
+   "volume24h": 13492
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 79
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 11275
+  },
+  {
+   "title": "When will Frank Ocean release a new album?",
+   "outcomes": [
+    {
+     "label": "2029",
+     "pct": 40
+    },
+    {
+     "label": "2030",
+     "pct": 32
+    }
+   ],
+   "volume24h": 7284
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 20
+    },
+    {
+     "label": "France",
+     "pct": 16
+    }
+   ],
+   "volume24h": 2826
+  },
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 82
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    }
+   ],
+   "volume24h": 1996
+  },
+  {
+   "title": "Arkansas to Reach the CFP before the 2030 season",
    "outcomes": [
     {
      "label": "Yes",
-     "pct": 0
+     "pct": 42
     }
    ],
-   "volume24h": 456972
+   "volume24h": 956
   }
  ],
- "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T20:50:58.245Z",
+  "generatedAt": "2026-12-24T21:50:58.172Z",
   "hours": [
-   {
-    "t": "2026-12-24T12:00:00-08:00",
-    "temp": 45,
-    "pop": 90,
-    "text": "Light Rain",
-    "wind": "6 mph SW"
-   },
    {
     "t": "2026-12-24T13:00:00-08:00",
     "temp": 45,
@@ -3266,19 +3372,26 @@
     "pop": 86,
     "text": "Light Rain",
     "wind": "13 mph SSE"
+   },
+   {
+    "t": "2026-12-25T06:00:00-08:00",
+    "temp": 44,
+    "pop": 78,
+    "text": "Light Rain",
+    "wind": "13 mph SSW"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-24T11:00:00-08:00",
+    "start": "2026-12-24T10:00:00-08:00",
     "end": "2026-12-24T18:00:00-08:00",
     "isDay": true,
     "temp": 46,
-    "pop": 93,
-    "wind": "7 mph SW",
+    "pop": 98,
+    "wind": "5 to 8 mph SW",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a high near 46. Southwest wind around 7 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Mostly cloudy, with a high near 46. Southwest wind 5 to 8 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Tonight",
