@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T11:51:03.665Z",
+ "generatedAt": "2026-12-24T12:50:59.449Z",
  "sports": [
   {
    "league": "NFL",
@@ -140,7 +140,7 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-176"
+       "close": "-177"
       },
       "home": {
        "open": "+105",
@@ -480,7 +480,7 @@
       },
       "home": {
        "open": "+230",
-       "close": "-146"
+       "close": "-147"
       }
      }
     },
@@ -3507,7 +3507,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1615771
+   "volume24h": 1598729
   },
   {
    "title": "Fed Decision in January?",
@@ -3521,21 +3521,7 @@
      "pct": 12
     }
    ],
-   "volume24h": 1407455
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↑ 55,000",
-     "pct": 12
-    },
-    {
-     "label": "↓ 40,000",
-     "pct": 7
-    }
-   ],
-   "volume24h": 1075431
+   "volume24h": 1387653
   },
   {
    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
@@ -3546,10 +3532,24 @@
     },
     {
      "label": "O/U 5.5 Rounds",
-     "pct": 73
+     "pct": 75
     }
    ],
-   "volume24h": 1035363
+   "volume24h": 1077480
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↑ 55,000",
+     "pct": 13
+    },
+    {
+     "label": "↓ 40,000",
+     "pct": 7
+    }
+   ],
+   "volume24h": 975660
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3563,7 +3563,7 @@
      "pct": 9
     }
    ],
-   "volume24h": 655694
+   "volume24h": 605214
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -3577,7 +3577,7 @@
      "pct": 14
     }
    ],
-   "volume24h": 550477
+   "volume24h": 549735
   },
   {
    "title": "Venezuela leader end of 2026?",
@@ -3591,148 +3591,28 @@
      "pct": 0
     }
    ],
-   "volume24h": 488137
+   "volume24h": 488686
   },
   {
-   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "380-399",
+     "label": "↑ 50,000",
+     "pct": 65
+    },
+    {
+     "label": "↓ 45,000",
      "pct": 36
-    },
-    {
-     "label": "360-379",
-     "pct": 27
     }
    ],
-   "volume24h": 421256
+   "volume24h": 433137
   }
  ],
- "kalshi": [
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 96
-    },
-    {
-     "label": "Before 2030",
-     "pct": 73
-    }
-   ],
-   "volume24h": 20416
-  },
-  {
-   "title": "Which Millennium Prize Problem will be solved next?",
-   "outcomes": [
-    {
-     "label": "Birch and Swinnerton-Dyer Conjecture",
-     "pct": 91
-    },
-    {
-     "label": "Yang–Mills Existence and Mass Gap Problem",
-     "pct": 5
-    }
-   ],
-   "volume24h": 13486
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 12626
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 82
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 6249
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 34
-    },
-    {
-     "label": "Zendaya",
-     "pct": 18
-    }
-   ],
-   "volume24h": 6078
-  },
-  {
-   "title": "When will Frank Ocean release a new album?",
-   "outcomes": [
-    {
-     "label": "2027",
-     "pct": 45
-    },
-    {
-     "label": "2029",
-     "pct": 40
-    }
-   ],
-   "volume24h": 4243
-  },
-  {
-   "title": "New York Senate Democratic primary: AOC vote percent",
-   "outcomes": [
-    {
-     "label": "At least 50%",
-     "pct": 84
-    },
-    {
-     "label": "At least 40%",
-     "pct": 69
-    }
-   ],
-   "volume24h": 3635
-  },
-  {
-   "title": "Next pandemic",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 22
-    },
-    {
-     "label": "Before 2029",
-     "pct": 17
-    }
-   ],
-   "volume24h": 2799
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T11:51:05.488Z",
+  "generatedAt": "2026-12-24T12:51:01.009Z",
   "hours": [
-   {
-    "t": "2026-12-24T03:00:00-08:00",
-    "temp": 45,
-    "pop": 48,
-    "text": "Chance Light Rain",
-    "wind": "16 mph S"
-   },
    {
     "t": "2026-12-24T04:00:00-08:00",
     "temp": 46,
@@ -3851,19 +3731,26 @@
     "pop": 22,
     "text": "Slight Chance Light Rain",
     "wind": "7 mph SSE"
+   },
+   {
+    "t": "2026-12-24T21:00:00-08:00",
+    "temp": 44,
+    "pop": 28,
+    "text": "Chance Light Rain",
+    "wind": "7 mph S"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-24T03:00:00-08:00",
+    "start": "2026-12-24T04:00:00-08:00",
     "end": "2026-12-24T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
     "pop": 66,
     "wind": "16 mph S",
     "short": "Light Rain Likely",
-    "detail": "Rain likely. Cloudy. Low around 42, with temperatures rising to around 45 overnight. South wind around 16 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible."
+    "detail": "Rain likely. Cloudy. Low around 42, with temperatures rising to around 45 overnight. South wind around 16 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Thursday",
