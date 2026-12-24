@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T13:51:15.771Z",
+ "generatedAt": "2026-12-24T14:51:06.703Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-339"
+       "close": "-331"
       },
       "home": {
        "open": "-135",
-       "close": "+273"
+       "close": "+267"
       }
      }
     },
@@ -96,7 +96,7 @@
       },
       "home": {
        "open": "-120",
-       "close": "-173"
+       "close": "-172"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-177"
+       "close": "-180"
       },
       "home": {
        "open": "+105",
-       "close": "+148"
+       "close": "+151"
       }
      }
     },
@@ -175,7 +175,7 @@
       "record": "9-5"
      },
      "line": "SEA -3.5",
-     "total": 40.5,
+     "total": 39.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -183,7 +183,7 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 40.5
+      "close": 39.5
      },
      "ml": {
       "away": {
@@ -572,11 +572,11 @@
      "ml": {
       "away": {
        "open": "+340",
-       "close": "+131"
+       "close": "+132"
       },
       "home": {
        "open": "-440",
-       "close": "-155"
+       "close": "-156"
       }
      }
     },
@@ -620,11 +620,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "+132"
+       "close": "+129"
       },
       "home": {
        "open": "-125",
-       "close": "-157"
+       "close": "-153"
       }
      }
     },
@@ -672,7 +672,7 @@
       },
       "home": {
        "open": "-155",
-       "close": "+149"
+       "close": "+148"
       }
      }
     },
@@ -1639,7 +1639,7 @@
       "score": "0",
       "record": "19-15-0"
      },
-     "line": "WSH -185",
+     "line": "WSH -192",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -1653,11 +1653,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+154"
+       "close": "+160"
       },
       "home": {
        "open": "-185",
-       "close": "-185"
+       "close": "-192"
       }
      }
     },
@@ -1735,7 +1735,7 @@
       "score": "0",
       "record": "15-17-3"
      },
-     "line": "UTAH -115",
+     "line": "UTAH -118",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -1749,11 +1749,11 @@
      "ml": {
       "away": {
        "open": "-108",
-       "close": "-115"
+       "close": "-118"
       },
       "home": {
        "open": "-112",
-       "close": "-105"
+       "close": "-102"
       }
      }
     },
@@ -1885,7 +1885,7 @@
       "record": "8-4"
      },
      "line": "ORE -3.5",
-     "total": 56.5,
+     "total": 57.5,
      "book": "DraftKings",
      "spread": {
       "open": -4,
@@ -1893,7 +1893,7 @@
      },
      "totalMove": {
       "open": 55.5,
-      "close": 56.5
+      "close": 57.5
      },
      "ml": {
       "away": {
@@ -2378,11 +2378,11 @@
      "ml": {
       "away": {
        "open": "-225",
-       "close": "-162"
+       "close": "-155"
       },
       "home": {
        "open": "+185",
-       "close": "+136"
+       "close": "+130"
       }
      }
     },
@@ -2611,7 +2611,7 @@
       "record": "6-6"
      },
      "line": "WYO -1.5",
-     "total": 46.5,
+     "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2619,7 +2619,7 @@
      },
      "totalMove": {
       "open": 45.5,
-      "close": 46.5
+      "close": 45.5
      },
      "ml": {
       "away": {
@@ -2672,11 +2672,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "+130"
+       "close": "+136"
       },
       "home": {
        "open": "-135",
-       "close": "-155"
+       "close": "-162"
       }
      }
     },
@@ -2947,7 +2947,7 @@
       "record": "6-6"
      },
      "line": "VT -1.5",
-     "total": 49.5,
+     "total": 48.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
@@ -2955,7 +2955,7 @@
      },
      "totalMove": {
       "open": 50.5,
-      "close": 49.5
+      "close": 48.5
      },
      "ml": {
       "away": {
@@ -3507,7 +3507,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1549686
+   "volume24h": 1538503
   },
   {
    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
@@ -3521,21 +3521,21 @@
      "pct": 72
     }
    ],
-   "volume24h": 1136606
+   "volume24h": 1199996
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 13
+     "pct": 12
     },
     {
      "label": "↓ 40,000",
      "pct": 5
     }
    ],
-   "volume24h": 1065191
+   "volume24h": 1036450
   },
   {
    "title": "Fed Decision in January?",
@@ -3549,7 +3549,7 @@
      "pct": 12
     }
    ],
-   "volume24h": 1021084
+   "volume24h": 769202
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3563,7 +3563,7 @@
      "pct": 9
     }
    ],
-   "volume24h": 568202
+   "volume24h": 596049
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -3577,162 +3577,42 @@
      "pct": 14
     }
    ],
-   "volume24h": 558283
+   "volume24h": 556234
   },
   {
-   "title": "Venezuela leader end of 2026?",
+   "title": "Dota 2: LEGION vs Yellow Submarine (BO3) - EPL Masters Playoffs",
    "outcomes": [
     {
-     "label": "Nicolás Maduro",
-     "pct": 99
+     "label": "Game 2 Winner",
+     "pct": 59
     },
     {
-     "label": "Edmundo González",
-     "pct": 0
+     "label": "O/U 2.5 Games",
+     "pct": 58
     }
    ],
-   "volume24h": 455484
+   "volume24h": 501398
   },
   {
-   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "380-399",
-     "pct": 38
-    },
-    {
-     "label": "360-379",
-     "pct": 26
-    }
-   ],
-   "volume24h": 427903
-  }
- ],
- "kalshi": [
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 96
-    },
-    {
-     "label": "Before 2030",
-     "pct": 73
-    }
-   ],
-   "volume24h": 20416
-  },
-  {
-   "title": "Which Millennium Prize Problem will be solved next?",
-   "outcomes": [
-    {
-     "label": "Birch and Swinnerton-Dyer Conjecture",
-     "pct": 91
-    },
-    {
-     "label": "Yang–Mills Existence and Mass Gap Problem",
-     "pct": 5
-    }
-   ],
-   "volume24h": 13486
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 12326
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 82
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 6249
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 34
-    },
-    {
-     "label": "Zendaya",
-     "pct": 18
-    }
-   ],
-   "volume24h": 5879
-  },
-  {
-   "title": "When will Frank Ocean release a new album?",
-   "outcomes": [
-    {
-     "label": "2027",
-     "pct": 45
-    },
-    {
-     "label": "2029",
-     "pct": 40
-    }
-   ],
-   "volume24h": 4148
-  },
-  {
-   "title": "New York Senate Democratic primary: AOC vote percent",
-   "outcomes": [
-    {
-     "label": "At least 50%",
-     "pct": 84
-    },
-    {
-     "label": "At least 40%",
+     "label": "↑ 50,000",
      "pct": 69
-    }
-   ],
-   "volume24h": 3635
-  },
-  {
-   "title": "Next pandemic",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 22
     },
     {
-     "label": "Before 2029",
-     "pct": 17
+     "label": "↓ 45,000",
+     "pct": 34
     }
    ],
-   "volume24h": 3383
+   "volume24h": 448259
   }
  ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T13:51:17.200Z",
+  "generatedAt": "2026-12-24T14:51:07.981Z",
   "hours": [
-   {
-    "t": "2026-12-24T05:00:00-08:00",
-    "temp": 45,
-    "pop": 66,
-    "text": "Light Rain Likely",
-    "wind": "15 mph S"
-   },
    {
     "t": "2026-12-24T06:00:00-08:00",
     "temp": 46,
@@ -3851,6 +3731,13 @@
     "pop": 34,
     "text": "Chance Light Rain",
     "wind": "7 mph S"
+   },
+   {
+    "t": "2026-12-24T23:00:00-08:00",
+    "temp": 44,
+    "pop": 40,
+    "text": "Chance Light Rain",
+    "wind": "8 mph S"
    }
   ],
   "periods": [
