@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T22:50:52.016Z",
+ "generatedAt": "2026-12-24T23:50:50.899Z",
  "sports": [
   {
    "league": "NFL",
@@ -30,12 +30,12 @@
       "score": "0",
       "record": "4-10"
      },
-     "line": "HOU -6.5",
+     "line": "HOU -6",
      "total": 35.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
-      "close": 6.5
+      "close": 6
      },
      "totalMove": {
       "open": 41.5,
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-297"
+       "close": "-294"
       },
       "home": {
        "open": "-135",
-       "close": "+242"
+       "close": "+240"
       }
      }
     },
@@ -92,7 +92,7 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+146"
+       "close": "+145"
       },
       "home": {
        "open": "-120",
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-180"
+       "close": "-176"
       },
       "home": {
        "open": "+105",
-       "close": "+151"
+       "close": "+148"
       }
      }
     },
@@ -288,7 +288,7 @@
       },
       "home": {
        "open": "-142",
-       "close": "-329"
+       "close": "-328"
       }
      }
     },
@@ -432,7 +432,7 @@
       },
       "home": {
        "open": "-250",
-       "close": "-286"
+       "close": "-285"
       }
      }
     },
@@ -524,7 +524,7 @@
      "ml": {
       "away": {
        "open": "+160",
-       "close": "-149"
+       "close": "-150"
       },
       "home": {
        "open": "-192",
@@ -576,7 +576,7 @@
       },
       "home": {
        "open": "-440",
-       "close": "-160"
+       "close": "-161"
       }
      }
     },
@@ -624,7 +624,7 @@
       },
       "home": {
        "open": "-125",
-       "close": "-153"
+       "close": "-154"
       }
      }
     },
@@ -913,11 +913,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+126"
+       "close": "+137"
       },
       "home": {
        "open": "-120",
-       "close": "-149"
+       "close": "-162"
       }
      }
     },
@@ -948,7 +948,7 @@
       "record": "21-10"
      },
      "line": "MIN -5.5",
-     "total": 224.5,
+     "total": 223.5,
      "book": "DraftKings",
      "spread": {
       "open": 3.5,
@@ -956,16 +956,16 @@
      },
      "totalMove": {
       "open": 231.5,
-      "close": 224.5
+      "close": 223.5
      },
      "ml": {
       "away": {
        "open": "-170",
-       "close": "+187"
+       "close": "+177"
       },
       "home": {
        "open": "+142",
-       "close": "-225"
+       "close": "-213"
       }
      }
     },
@@ -995,25 +995,25 @@
       "score": "0",
       "record": "15-15"
      },
-     "line": "DEN -2.5",
-     "total": 235.5,
+     "line": "DEN -3.5",
+     "total": 236.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
-      "close": 2.5
+      "close": 3.5
      },
      "totalMove": {
       "open": 233.5,
-      "close": 235.5
+      "close": 236.5
      },
      "ml": {
       "away": {
        "open": "-135",
-       "close": "-146"
+       "close": "-156"
       },
       "home": {
        "open": "+114",
-       "close": "+123"
+       "close": "+132"
       }
      }
     }
@@ -2330,39 +2330,6 @@
      "ml": null
     },
     {
-     "id": "401874415",
-     "date": "2026-12-24T19:30Z",
-     "state": "in",
-     "detail": "2:00 - 4th",
-     "tv": "ESPN",
-     "away": {
-      "id": "2751",
-      "abbr": "WYO",
-      "name": "Wyoming Cowboys",
-      "short": "Wyoming",
-      "loc": "Wyoming",
-      "rank": null,
-      "score": "34",
-      "record": "7-5"
-     },
-     "home": {
-      "id": "2655",
-      "abbr": "TULN",
-      "name": "Tulane Green Wave",
-      "short": "Tulane",
-      "loc": "Tulane",
-      "rank": null,
-      "score": "26",
-      "record": "6-6"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401874416",
      "date": "2026-12-25T00:00Z",
      "state": "pre",
@@ -2388,12 +2355,12 @@
       "score": "0",
       "record": "8-4"
      },
-     "line": "UNLV -6.5",
+     "line": "UNLV -7",
      "total": 50.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -6.5
+      "close": -7
      },
      "totalMove": {
       "open": 51.5,
@@ -2402,11 +2369,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "+195"
+       "close": "+225"
       },
       "home": {
        "open": "-135",
-       "close": "-238"
+       "close": "-278"
       }
      }
     },
@@ -2889,6 +2856,54 @@
        "close": "+260"
       }
      }
+    },
+    {
+     "id": "401923399",
+     "date": "2027-01-02T21:30Z",
+     "state": "pre",
+     "detail": "1/2 - 4:30 PM EST",
+     "tv": "CW",
+     "away": {
+      "id": "195",
+      "abbr": "OHIO",
+      "name": "Ohio Bobcats",
+      "short": "Ohio",
+      "loc": "Ohio",
+      "rank": null,
+      "score": "0",
+      "record": "8-4"
+     },
+     "home": {
+      "id": "2449",
+      "abbr": "NDSU",
+      "name": "North Dakota State Bison",
+      "short": "N Dakota St",
+      "loc": "North Dakota State",
+      "rank": null,
+      "score": "0",
+      "record": "10-3"
+     },
+     "line": "NDSU -10",
+     "total": 44.5,
+     "book": "DraftKings",
+     "spread": {
+      "open": -10,
+      "close": -10
+     },
+     "totalMove": {
+      "open": 44.5,
+      "close": 44.5
+     },
+     "ml": {
+      "away": {
+       "open": "+320",
+       "close": "+310"
+      },
+      "home": {
+       "open": "-410",
+       "close": "-395"
+      }
+     }
     }
    ]
   },
@@ -3036,94 +3051,80 @@
    "outcomes": [
     {
      "label": "Doumbe by KO/TKO/DQ",
-     "pct": 90
+     "pct": 100
     },
     {
-     "label": "O/U 5.5 Rounds",
-     "pct": 81
+     "label": "O/U 4.5 Rounds",
+     "pct": 91
     }
    ],
-   "volume24h": 5271950
+   "volume24h": 6481999
   },
   {
    "title": "Wyoming vs. Tulane",
    "outcomes": [
     {
-     "label": "O/U 25.5",
+     "label": "Yes",
      "pct": 100
     },
     {
-     "label": "O/U 27.5",
+     "label": "Spread -7.5",
      "pct": 100
     }
    ],
-   "volume24h": 1721069
+   "volume24h": 1804836
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 14
+     "pct": 16
     },
     {
      "label": "↓ 40,000",
-     "pct": 6
+     "pct": 5
     }
    ],
-   "volume24h": 1243213
+   "volume24h": 1185173
   },
   {
    "title": "Will Variational launch a token by ___ ?",
    "outcomes": [
     {
      "label": "December 31, 2026",
-     "pct": 0
+     "pct": 1
     }
    ],
-   "volume24h": 992832
+   "volume24h": 1025403
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 73
+     "pct": 83
     },
     {
      "label": "↓ 47,500",
-     "pct": 71
+     "pct": 63
     }
    ],
-   "volume24h": 850001
+   "volume24h": 897405
   },
   {
-   "title": "Fed Decision in January?",
+   "title": "San Diego State vs. UNLV",
    "outcomes": [
     {
-     "label": "25 bps increase",
-     "pct": 88
+     "label": "O/U 31.5",
+     "pct": 91
     },
     {
-     "label": "No change",
-     "pct": 12
+     "label": "O/U 33.5",
+     "pct": 87
     }
    ],
-   "volume24h": 568107
-  },
-  {
-   "title": "What price will Bitcoin hit on December 24?",
-   "outcomes": [
-    {
-     "label": "↑ 50,000",
-     "pct": 18
-    },
-    {
-     "label": "↓ 47,000",
-     "pct": 8
-    }
-   ],
-   "volume24h": 492608
+   "volume24h": 681329
   },
   {
    "title": "Texans vs. Eagles",
@@ -3137,21 +3138,24 @@
      "pct": 84
     }
    ],
-   "volume24h": 488796
+   "volume24h": 665520
+  },
+  {
+   "title": "Trump out as President before 2027?",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 0
+    }
+   ],
+   "volume24h": 591363
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T22:50:53.931Z",
+  "generatedAt": "2026-12-24T23:50:52.399Z",
   "hours": [
-   {
-    "t": "2026-12-24T14:00:00-08:00",
-    "temp": 45,
-    "pop": 67,
-    "text": "Light Rain Likely",
-    "wind": "5 mph WSW"
-   },
    {
     "t": "2026-12-24T15:00:00-08:00",
     "temp": 46,
@@ -3270,19 +3274,26 @@
     "pop": 56,
     "text": "Light Rain Likely",
     "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-25T08:00:00-08:00",
+    "temp": 44,
+    "pop": 39,
+    "text": "Chance Light Rain",
+    "wind": "13 mph S"
    }
   ],
   "periods": [
    {
     "name": "Today",
-    "start": "2026-12-24T10:00:00-08:00",
+    "start": "2026-12-24T11:00:00-08:00",
     "end": "2026-12-24T18:00:00-08:00",
     "isDay": true,
     "temp": 46,
-    "pop": 98,
-    "wind": "5 to 8 mph SW",
+    "pop": 93,
+    "wind": "7 mph SW",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a high near 46. Southwest wind 5 to 8 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Mostly cloudy, with a high near 46. Southwest wind around 7 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Tonight",
