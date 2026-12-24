@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T07:51:13.395Z",
+ "generatedAt": "2026-12-24T08:51:00.869Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,7 +44,7 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-338"
+       "close": "-337"
       },
       "home": {
        "open": "-135",
@@ -144,7 +144,7 @@
       },
       "home": {
        "open": "+105",
-       "close": "+149"
+       "close": "+148"
       }
      }
     },
@@ -624,7 +624,7 @@
       },
       "home": {
        "open": "-125",
-       "close": "-156"
+       "close": "-157"
       }
      }
     },
@@ -668,7 +668,7 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "-178"
+       "close": "-177"
       },
       "home": {
        "open": "-155",
@@ -2611,7 +2611,7 @@
       "record": "6-6"
      },
      "line": "WYO -1.5",
-     "total": 46.5,
+     "total": 45.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2619,7 +2619,7 @@
      },
      "totalMove": {
       "open": 45.5,
-      "close": 46.5
+      "close": 45.5
      },
      "ml": {
       "away": {
@@ -2816,11 +2816,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+195"
+       "close": "+205"
       },
       "home": {
        "open": "-185",
-       "close": "-238"
+       "close": "-250"
       }
      }
     },
@@ -3507,7 +3507,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1623581
+   "volume24h": 1619682
   },
   {
    "title": "Fed Decision in January?",
@@ -3521,21 +3521,35 @@
      "pct": 11
     }
    ],
-   "volume24h": 1256364
+   "volume24h": 1257371
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 10
+     "pct": 11
     },
     {
      "label": "↓ 40,000",
-     "pct": 7
+     "pct": 6
     }
    ],
-   "volume24h": 1014068
+   "volume24h": 1205077
+  },
+  {
+   "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+   "outcomes": [
+    {
+     "label": "O/U 4.5 Rounds",
+     "pct": 80
+    },
+    {
+     "label": "O/U 5.5 Rounds",
+     "pct": 73
+    }
+   ],
+   "volume24h": 878070
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3549,31 +3563,7 @@
      "pct": 9
     }
    ],
-   "volume24h": 1000408
-  },
-  {
-   "title": "Boxing: Jake Paul vs. Cédric Doumbé",
-   "outcomes": [
-    {
-     "label": "O/U 4.5 Rounds",
-     "pct": 79
-    },
-    {
-     "label": "O/U 5.5 Rounds",
-     "pct": 73
-    }
-   ],
-   "volume24h": 861474
-  },
-  {
-   "title": "Liberty vs. New Mexico",
-   "outcomes": [
-    {
-     "label": "3Q Moneyline",
-     "pct": 0
-    }
-   ],
-   "volume24h": 739759
+   "volume24h": 760196
   },
   {
    "title": "Cloudflare CEO's encryption warning: what was found?",
@@ -3587,7 +3577,7 @@
      "pct": 20
     }
    ],
-   "volume24h": 688037
+   "volume24h": 688027
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -3601,21 +3591,141 @@
      "pct": 14
     }
    ],
-   "volume24h": 644413
+   "volume24h": 644382
+  },
+  {
+   "title": "Venezuela leader end of 2026?",
+   "outcomes": [
+    {
+     "label": "Nicolás Maduro",
+     "pct": 99
+    },
+    {
+     "label": "Delcy Rodríguez",
+     "pct": 1
+    }
+   ],
+   "volume24h": 470838
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "Will the Collatz conjecture be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 96
+    },
+    {
+     "label": "Before 2030",
+     "pct": 73
+    }
+   ],
+   "volume24h": 20506
+  },
+  {
+   "title": "Which Millennium Prize Problem will be solved next?",
+   "outcomes": [
+    {
+     "label": "Birch and Swinnerton-Dyer Conjecture",
+     "pct": 91
+    },
+    {
+     "label": "Yang–Mills Existence and Mass Gap Problem",
+     "pct": 5
+    }
+   ],
+   "volume24h": 13486
+  },
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 82
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    }
+   ],
+   "volume24h": 6249
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 34
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 6001
+  },
+  {
+   "title": "When will Frank Ocean release a new album?",
+   "outcomes": [
+    {
+     "label": "2027",
+     "pct": 45
+    },
+    {
+     "label": "2029",
+     "pct": 40
+    }
+   ],
+   "volume24h": 4288
+  },
+  {
+   "title": "New York Senate Democratic primary: AOC vote percent",
+   "outcomes": [
+    {
+     "label": "At least 50%",
+     "pct": 84
+    },
+    {
+     "label": "At least 40%",
+     "pct": 69
+    }
+   ],
+   "volume24h": 3635
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 73
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 2747
+  },
+  {
+   "title": "Next pandemic",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 22
+    },
+    {
+     "label": "Before 2029",
+     "pct": 17
+    }
+   ],
+   "volume24h": 2683
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T07:51:14.607Z",
+  "generatedAt": "2026-12-24T08:51:02.199Z",
   "hours": [
-   {
-    "t": "2026-12-23T23:00:00-08:00",
-    "temp": 44,
-    "pop": 98,
-    "text": "Light Rain",
-    "wind": "14 mph SSE"
-   },
    {
     "t": "2026-12-24T00:00:00-08:00",
     "temp": 44,
@@ -3733,6 +3843,13 @@
     "temp": 44,
     "pop": 28,
     "text": "Chance Light Rain",
+    "wind": "5 mph SE"
+   },
+   {
+    "t": "2026-12-24T17:00:00-08:00",
+    "temp": 44,
+    "pop": 22,
+    "text": "Slight Chance Light Rain",
     "wind": "5 mph SE"
    }
   ],
