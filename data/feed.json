@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T06:50:52.022Z",
+ "generatedAt": "2026-12-24T07:51:13.395Z",
  "sports": [
   {
    "league": "NFL",
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-351"
+       "close": "-371"
       },
       "home": {
        "open": "+105",
-       "close": "+281"
+       "close": "+296"
       }
      }
     },
@@ -284,11 +284,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+265"
+       "close": "+266"
       },
       "home": {
        "open": "-142",
-       "close": "-328"
+       "close": "-329"
       }
      }
     },
@@ -432,7 +432,7 @@
       },
       "home": {
        "open": "-250",
-       "close": "-277"
+       "close": "-276"
       }
      }
     },
@@ -576,7 +576,7 @@
       },
       "home": {
        "open": "-440",
-       "close": "-156"
+       "close": "-155"
       }
      }
     },
@@ -668,7 +668,7 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "-177"
+       "close": "-178"
       },
       "home": {
        "open": "-155",
@@ -716,11 +716,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "-202"
+       "close": "-198"
       },
       "home": {
        "open": "-142",
-       "close": "+169"
+       "close": "+165"
       }
      }
     },
@@ -3500,28 +3500,14 @@
  ],
  "polymarket": [
   {
-   "title": "Trail Blazers vs. Celtics",
-   "outcomes": [
-    {
-     "label": "Toumani Camara: Rebounds O/U 7.5",
-     "pct": 95
-    }
-   ],
-   "volume24h": 1812665
-  },
-  {
    "title": "Hornets vs. Magic",
    "outcomes": [
     {
      "label": "Hornets O/U 92.5",
      "pct": 100
-    },
-    {
-     "label": "1Q O/U 65.5",
-     "pct": 39
     }
    ],
-   "volume24h": 1629498
+   "volume24h": 1623581
   },
   {
    "title": "Fed Decision in January?",
@@ -3535,7 +3521,21 @@
      "pct": 11
     }
    ],
-   "volume24h": 1259631
+   "volume24h": 1256364
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↑ 55,000",
+     "pct": 10
+    },
+    {
+     "label": "↓ 40,000",
+     "pct": 7
+    }
+   ],
+   "volume24h": 1014068
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3549,21 +3549,7 @@
      "pct": 9
     }
    ],
-   "volume24h": 1002812
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↑ 55,000",
-     "pct": 10
-    },
-    {
-     "label": "↓ 40,000",
-     "pct": 8
-    }
-   ],
-   "volume24h": 909262
+   "volume24h": 1000408
   },
   {
    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
@@ -3577,21 +3563,17 @@
      "pct": 73
     }
    ],
-   "volume24h": 872864
+   "volume24h": 861474
   },
   {
    "title": "Liberty vs. New Mexico",
    "outcomes": [
     {
-     "label": "Spread -0.5",
-     "pct": 100
-    },
-    {
-     "label": "Spread -1.5",
-     "pct": 100
+     "label": "3Q Moneyline",
+     "pct": 0
     }
    ],
-   "volume24h": 733926
+   "volume24h": 739759
   },
   {
    "title": "Cloudflare CEO's encryption warning: what was found?",
@@ -3602,24 +3584,31 @@
     },
     {
      "label": "RSA weakness",
-     "pct": 19
+     "pct": 20
     }
    ],
-   "volume24h": 690461
+   "volume24h": 688037
+  },
+  {
+   "title": "Democratic Presidential Nominee 2028",
+   "outcomes": [
+    {
+     "label": "Jon Ossoff",
+     "pct": 23
+    },
+    {
+     "label": "Gavin Newsom",
+     "pct": 14
+    }
+   ],
+   "volume24h": 644413
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T06:50:53.555Z",
+  "generatedAt": "2026-12-24T07:51:14.607Z",
   "hours": [
-   {
-    "t": "2026-12-23T22:00:00-08:00",
-    "temp": 44,
-    "pop": 100,
-    "text": "Light Rain",
-    "wind": "13 mph SE"
-   },
    {
     "t": "2026-12-23T23:00:00-08:00",
     "temp": 44,
@@ -3738,19 +3727,26 @@
     "pop": 34,
     "text": "Chance Light Rain",
     "wind": "5 mph SE"
+   },
+   {
+    "t": "2026-12-24T16:00:00-08:00",
+    "temp": 44,
+    "pop": 28,
+    "text": "Chance Light Rain",
+    "wind": "5 mph SE"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-23T22:00:00-08:00",
+    "start": "2026-12-23T23:00:00-08:00",
     "end": "2026-12-24T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
-    "pop": 100,
-    "wind": "13 to 16 mph SSE",
+    "pop": 98,
+    "wind": "16 mph SSE",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy. Low around 42, with temperatures rising to around 45 overnight. South southeast wind 13 to 16 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+    "detail": "Rain. Cloudy. Low around 42, with temperatures rising to around 45 overnight. South southeast wind around 16 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
    },
    {
     "name": "Thursday",
