@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T08:51:00.869Z",
+ "generatedAt": "2026-12-24T09:51:07.258Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,7 +44,7 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-337"
+       "close": "-338"
       },
       "home": {
        "open": "-135",
@@ -96,7 +96,7 @@
       },
       "home": {
        "open": "-120",
-       "close": "-172"
+       "close": "-173"
       }
      }
     },
@@ -284,7 +284,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+266"
+       "close": "+265"
       },
       "home": {
        "open": "-142",
@@ -332,11 +332,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-149"
+       "close": "-153"
       },
       "home": {
        "open": "+105",
-       "close": "+126"
+       "close": "+129"
       }
      }
     },
@@ -2077,7 +2077,7 @@
       "record": "7-5"
      },
      "line": "FLA -3",
-     "total": 47.5,
+     "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2085,7 +2085,7 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 47.5
+      "close": 46.5
      },
      "ml": {
       "away": {
@@ -2898,12 +2898,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "UCF -3",
+     "line": "UCF -3.5",
      "total": 41.5,
      "book": "DraftKings",
      "spread": {
       "open": -3.5,
-      "close": -3
+      "close": -3.5
      },
      "totalMove": {
       "open": 41.5,
@@ -3504,10 +3504,10 @@
    "outcomes": [
     {
      "label": "Hornets O/U 92.5",
-     "pct": 100
+     "pct": 55
     }
    ],
-   "volume24h": 1619682
+   "volume24h": 1619359
   },
   {
    "title": "Fed Decision in January?",
@@ -3521,21 +3521,21 @@
      "pct": 11
     }
    ],
-   "volume24h": 1257371
+   "volume24h": 1242544
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 11
+     "pct": 12
     },
     {
      "label": "↓ 40,000",
-     "pct": 6
+     "pct": 7
     }
    ],
-   "volume24h": 1205077
+   "volume24h": 1208396
   },
   {
    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
@@ -3549,7 +3549,7 @@
      "pct": 73
     }
    ],
-   "volume24h": 878070
+   "volume24h": 894066
   },
   {
    "title": "Presidential Election Winner 2028",
@@ -3563,7 +3563,7 @@
      "pct": 9
     }
    ],
-   "volume24h": 760196
+   "volume24h": 763595
   },
   {
    "title": "Cloudflare CEO's encryption warning: what was found?",
@@ -3577,7 +3577,7 @@
      "pct": 20
     }
    ],
-   "volume24h": 688027
+   "volume24h": 687924
   },
   {
    "title": "Democratic Presidential Nominee 2028",
@@ -3591,7 +3591,7 @@
      "pct": 14
     }
    ],
-   "volume24h": 644382
+   "volume24h": 644067
   },
   {
    "title": "Venezuela leader end of 2026?",
@@ -3605,134 +3605,14 @@
      "pct": 1
     }
    ],
-   "volume24h": 470838
+   "volume24h": 470914
   }
  ],
- "kalshi": [
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 96
-    },
-    {
-     "label": "Before 2030",
-     "pct": 73
-    }
-   ],
-   "volume24h": 20506
-  },
-  {
-   "title": "Which Millennium Prize Problem will be solved next?",
-   "outcomes": [
-    {
-     "label": "Birch and Swinnerton-Dyer Conjecture",
-     "pct": 91
-    },
-    {
-     "label": "Yang–Mills Existence and Mass Gap Problem",
-     "pct": 5
-    }
-   ],
-   "volume24h": 13486
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 82
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 6249
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 34
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 6001
-  },
-  {
-   "title": "When will Frank Ocean release a new album?",
-   "outcomes": [
-    {
-     "label": "2027",
-     "pct": 45
-    },
-    {
-     "label": "2029",
-     "pct": 40
-    }
-   ],
-   "volume24h": 4288
-  },
-  {
-   "title": "New York Senate Democratic primary: AOC vote percent",
-   "outcomes": [
-    {
-     "label": "At least 50%",
-     "pct": 84
-    },
-    {
-     "label": "At least 40%",
-     "pct": 69
-    }
-   ],
-   "volume24h": 3635
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 73
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 2747
-  },
-  {
-   "title": "Next pandemic",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 22
-    },
-    {
-     "label": "Before 2029",
-     "pct": 17
-    }
-   ],
-   "volume24h": 2683
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T08:51:02.199Z",
+  "generatedAt": "2026-12-24T09:51:08.540Z",
   "hours": [
-   {
-    "t": "2026-12-24T00:00:00-08:00",
-    "temp": 44,
-    "pop": 87,
-    "text": "Light Rain",
-    "wind": "15 mph SSE"
-   },
    {
     "t": "2026-12-24T01:00:00-08:00",
     "temp": 44,
@@ -3851,19 +3731,26 @@
     "pop": 22,
     "text": "Slight Chance Light Rain",
     "wind": "5 mph SE"
+   },
+   {
+    "t": "2026-12-24T18:00:00-08:00",
+    "temp": 44,
+    "pop": 15,
+    "text": "Slight Chance Light Rain",
+    "wind": "6 mph SSE"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-23T23:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-24T01:00:00-08:00",
     "end": "2026-12-24T06:00:00-08:00",
     "isDay": false,
     "temp": 42,
-    "pop": 98,
+    "pop": 66,
     "wind": "16 mph SSE",
-    "short": "Light Rain",
-    "detail": "Rain. Cloudy. Low around 42, with temperatures rising to around 45 overnight. South southeast wind around 16 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+    "short": "Light Rain Likely",
+    "detail": "Rain likely. Cloudy. Low around 42, with temperatures rising to around 45 overnight. South southeast wind around 16 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible."
    },
    {
     "name": "Thursday",
