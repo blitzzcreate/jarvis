@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T21:50:56.932Z",
+ "generatedAt": "2026-12-24T22:50:52.016Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-293"
+       "close": "-297"
       },
       "home": {
        "open": "-135",
-       "close": "+239"
+       "close": "+242"
       }
      }
     },
@@ -79,7 +79,7 @@
       "record": "11-3"
      },
      "line": "CHI -3",
-     "total": 47.5,
+     "total": 48.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -87,16 +87,16 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 47.5
+      "close": 48.5
      },
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+143"
+       "close": "+146"
       },
       "home": {
        "open": "-120",
-       "close": "-170"
+       "close": "-173"
       }
      }
     },
@@ -188,11 +188,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+175"
+       "close": "+174"
       },
       "home": {
        "open": "-120",
-       "close": "-210"
+       "close": "-209"
       }
      }
     },
@@ -284,7 +284,7 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+266"
+       "close": "+265"
       },
       "home": {
        "open": "-142",
@@ -336,7 +336,7 @@
       },
       "home": {
        "open": "+105",
-       "close": "+128"
+       "close": "+129"
       }
      }
     },
@@ -428,11 +428,11 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+237"
+       "close": "+233"
       },
       "home": {
        "open": "-250",
-       "close": "-291"
+       "close": "-286"
       }
      }
     },
@@ -476,11 +476,11 @@
      "ml": {
       "away": {
        "open": "-285",
-       "close": "+127"
+       "close": "+126"
       },
       "home": {
        "open": "+230",
-       "close": "-150"
+       "close": "-149"
       }
      }
     },
@@ -524,11 +524,11 @@
      "ml": {
       "away": {
        "open": "+160",
-       "close": "-150"
+       "close": "-149"
       },
       "home": {
        "open": "-192",
-       "close": "+127"
+       "close": "+126"
       }
      }
     },
@@ -624,7 +624,7 @@
       },
       "home": {
        "open": "-125",
-       "close": "-154"
+       "close": "-153"
       }
      }
     },
@@ -668,11 +668,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "-177"
+       "close": "-178"
       },
       "home": {
        "open": "-155",
-       "close": "+148"
+       "close": "+149"
       }
      }
     },
@@ -965,7 +965,7 @@
       },
       "home": {
        "open": "+142",
-       "close": "-226"
+       "close": "-225"
       }
      }
     },
@@ -2062,7 +2062,7 @@
       "record": "12-1"
      },
      "line": "TEX -3",
-     "total": 51.5,
+     "total": 50.5,
      "book": "DraftKings",
      "spread": {
       "open": 3.5,
@@ -2070,7 +2070,7 @@
      },
      "totalMove": {
       "open": 51.5,
-      "close": 51.5
+      "close": 50.5
      },
      "ml": {
       "away": {
@@ -2333,7 +2333,7 @@
      "id": "401874415",
      "date": "2026-12-24T19:30Z",
      "state": "in",
-     "detail": "2:51 - 3rd",
+     "detail": "2:00 - 4th",
      "tv": "ESPN",
      "away": {
       "id": "2751",
@@ -2342,7 +2342,7 @@
       "short": "Wyoming",
       "loc": "Wyoming",
       "rank": null,
-      "score": "27",
+      "score": "34",
       "record": "7-5"
      },
      "home": {
@@ -2352,7 +2352,7 @@
       "short": "Tulane",
       "loc": "Tulane",
       "rank": null,
-      "score": "10",
+      "score": "26",
       "record": "6-6"
      },
      "line": "",
@@ -2485,7 +2485,7 @@
       "record": "6-6"
      },
      "line": "JMU -5.5",
-     "total": 51.5,
+     "total": 50.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -2493,7 +2493,7 @@
      },
      "totalMove": {
       "open": 53.5,
-      "close": 51.5
+      "close": 50.5
      },
      "ml": {
       "away": {
@@ -2532,12 +2532,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "UNC -6.5",
+     "line": "UNC -7",
      "total": 47.5,
      "book": "DraftKings",
      "spread": {
       "open": -4,
-      "close": -6.5
+      "close": -7
      },
      "totalMove": {
       "open": 48.5,
@@ -2546,11 +2546,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+205"
+       "close": "+210"
       },
       "home": {
        "open": "-185",
-       "close": "-250"
+       "close": "-258"
       }
      }
     },
@@ -3035,15 +3035,15 @@
    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
    "outcomes": [
     {
-     "label": "O/U 5.5 Rounds",
-     "pct": 92
+     "label": "Doumbe by KO/TKO/DQ",
+     "pct": 90
     },
     {
-     "label": "O/U 4.5 Rounds",
-     "pct": 82
+     "label": "O/U 5.5 Rounds",
+     "pct": 81
     }
    ],
-   "volume24h": 3668178
+   "volume24h": 5271950
   },
   {
    "title": "Wyoming vs. Tulane",
@@ -3057,49 +3057,45 @@
      "pct": 100
     }
    ],
-   "volume24h": 1432733
+   "volume24h": 1721069
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 11
+     "pct": 14
     },
     {
      "label": "↓ 40,000",
-     "pct": 7
+     "pct": 6
     }
    ],
-   "volume24h": 1221060
+   "volume24h": 1243213
+  },
+  {
+   "title": "Will Variational launch a token by ___ ?",
+   "outcomes": [
+    {
+     "label": "December 31, 2026",
+     "pct": 0
+    }
+   ],
+   "volume24h": 992832
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "↓ 47,500",
-     "pct": 79
-    },
-    {
      "label": "↑ 50,000",
-     "pct": 66
-    }
-   ],
-   "volume24h": 825882
-  },
-  {
-   "title": "Dota 2: Natus Vincere vs CyberHero (BO3) - EPL Masters Playoffs",
-   "outcomes": [
-    {
-     "label": "Game 2 Winner",
-     "pct": 100
+     "pct": 73
     },
     {
-     "label": "Match Winner",
-     "pct": 100
+     "label": "↓ 47,500",
+     "pct": 71
     }
    ],
-   "volume24h": 721051
+   "volume24h": 850001
   },
   {
    "title": "Fed Decision in January?",
@@ -3113,7 +3109,21 @@
      "pct": 12
     }
    ],
-   "volume24h": 545174
+   "volume24h": 568107
+  },
+  {
+   "title": "What price will Bitcoin hit on December 24?",
+   "outcomes": [
+    {
+     "label": "↑ 50,000",
+     "pct": 18
+    },
+    {
+     "label": "↓ 47,000",
+     "pct": 8
+    }
+   ],
+   "volume24h": 492608
   },
   {
    "title": "Texans vs. Eagles",
@@ -3127,140 +3137,14 @@
      "pct": 84
     }
    ],
-   "volume24h": 467924
-  },
-  {
-   "title": "Will Variational launch a token by ___ ?",
-   "outcomes": [
-    {
-     "label": "December 31, 2026",
-     "pct": 49
-    }
-   ],
-   "volume24h": 463457
+   "volume24h": 488796
   }
  ],
- "kalshi": [
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 25
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 53347
-  },
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 96
-    },
-    {
-     "label": "Before 2030",
-     "pct": 73
-    }
-   ],
-   "volume24h": 20413
-  },
-  {
-   "title": "Which Millennium Prize Problem will be solved next?",
-   "outcomes": [
-    {
-     "label": "Birch and Swinnerton-Dyer Conjecture",
-     "pct": 96
-    },
-    {
-     "label": "P versus NP Problem",
-     "pct": 5
-    }
-   ],
-   "volume24h": 13492
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 11275
-  },
-  {
-   "title": "When will Frank Ocean release a new album?",
-   "outcomes": [
-    {
-     "label": "2029",
-     "pct": 40
-    },
-    {
-     "label": "2030",
-     "pct": 32
-    }
-   ],
-   "volume24h": 7284
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 20
-    },
-    {
-     "label": "France",
-     "pct": 16
-    }
-   ],
-   "volume24h": 2826
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 82
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 1996
-  },
-  {
-   "title": "Arkansas to Reach the CFP before the 2030 season",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 42
-    }
-   ],
-   "volume24h": 956
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T21:50:58.172Z",
+  "generatedAt": "2026-12-24T22:50:53.931Z",
   "hours": [
-   {
-    "t": "2026-12-24T13:00:00-08:00",
-    "temp": 45,
-    "pop": 78,
-    "text": "Light Rain",
-    "wind": "6 mph WSW"
-   },
    {
     "t": "2026-12-24T14:00:00-08:00",
     "temp": 45,
@@ -3379,6 +3263,13 @@
     "pop": 78,
     "text": "Light Rain",
     "wind": "13 mph SSW"
+   },
+   {
+    "t": "2026-12-25T07:00:00-08:00",
+    "temp": 45,
+    "pop": 56,
+    "text": "Light Rain Likely",
+    "wind": "13 mph S"
    }
   ],
   "periods": [
