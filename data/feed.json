@@ -1,42 +1,9 @@
 {
- "generatedAt": "2026-12-25T04:50:49.117Z",
+ "generatedAt": "2026-12-25T05:50:55.898Z",
  "sports": [
   {
    "league": "NFL",
    "games": [
-    {
-     "id": "401873140",
-     "date": "2026-12-25T01:15Z",
-     "state": "post",
-     "detail": "Final",
-     "tv": "Prime Video",
-     "away": {
-      "id": "34",
-      "abbr": "HOU",
-      "name": "Houston Texans",
-      "short": "Texans",
-      "loc": "Houston",
-      "rank": null,
-      "score": "17",
-      "record": "6-9"
-     },
-     "home": {
-      "id": "21",
-      "abbr": "PHI",
-      "name": "Philadelphia Eagles",
-      "short": "Eagles",
-      "loc": "Philadelphia",
-      "rank": null,
-      "score": "13",
-      "record": "4-11"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
     {
      "id": "401873141",
      "date": "2026-12-25T18:00Z",
@@ -77,11 +44,11 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+143"
+       "close": "+141"
       },
       "home": {
        "open": "-120",
-       "close": "-170"
+       "close": "-167"
       }
      }
     },
@@ -173,13 +140,46 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+173"
+       "close": "+174"
       },
       "home": {
        "open": "-120",
-       "close": "-207"
+       "close": "-208"
       }
      }
+    },
+    {
+     "id": "401873140",
+     "date": "2026-12-25T01:15Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "Prime Video",
+     "away": {
+      "id": "34",
+      "abbr": "HOU",
+      "name": "Houston Texans",
+      "short": "Texans",
+      "loc": "Houston",
+      "rank": null,
+      "score": "17",
+      "record": "6-9"
+     },
+     "home": {
+      "id": "21",
+      "abbr": "PHI",
+      "name": "Philadelphia Eagles",
+      "short": "Eagles",
+      "loc": "Philadelphia",
+      "rank": null,
+      "score": "13",
+      "record": "4-11"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401873145",
@@ -221,11 +221,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-396"
+       "close": "-386"
       },
       "home": {
        "open": "+105",
-       "close": "+313"
+       "close": "+307"
       }
      }
     },
@@ -509,7 +509,7 @@
      "ml": {
       "away": {
        "open": "+160",
-       "close": "-150"
+       "close": "-149"
       },
       "home": {
        "open": "-192",
@@ -753,7 +753,7 @@
       },
       "home": {
        "open": "-245",
-       "close": "-274"
+       "close": "-273"
       }
      }
     }
@@ -789,7 +789,7 @@
       "record": "15-15"
      },
      "line": "SA -5.5",
-     "total": 213.5,
+     "total": 212.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -797,7 +797,7 @@
      },
      "totalMove": {
       "open": 229.5,
-      "close": 213.5
+      "close": 212.5
      },
      "ml": {
       "away": {
@@ -2546,11 +2546,11 @@
      "ml": {
       "away": {
        "open": "+136",
-       "close": "+136"
+       "close": "+142"
       },
       "home": {
        "open": "-162",
-       "close": "-162"
+       "close": "-170"
       }
      }
     },
@@ -3043,35 +3043,21 @@
      "pct": 11
     }
    ],
-   "volume24h": 6358939
-  },
-  {
-   "title": "San Diego State vs. UNLV",
-   "outcomes": [
-    {
-     "label": "Spread -0.5",
-     "pct": 100
-    },
-    {
-     "label": "Spread -1.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 1495812
+   "volume24h": 6346064
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 15
+     "pct": 18
     },
     {
      "label": "↓ 40,000",
-     "pct": 5
+     "pct": 4
     }
    ],
-   "volume24h": 1161499
+   "volume24h": 1217942
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3081,35 +3067,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 1100677
+   "volume24h": 1096542
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 82
+     "pct": 93
     },
     {
      "label": "↓ 47,500",
-     "pct": 64
+     "pct": 54
     }
    ],
-   "volume24h": 985553
-  },
-  {
-   "title": "What price will Bitcoin hit on December 24?",
-   "outcomes": [
-    {
-     "label": "↑ 55,000",
-     "pct": 0
-    },
-    {
-     "label": "↑ 54,000",
-     "pct": 0
-    }
-   ],
-   "volume24h": 618437
+   "volume24h": 993104
   },
   {
    "title": "Trump out as President before 2027?",
@@ -3119,35 +3091,169 @@
      "pct": 0
     }
    ],
-   "volume24h": 599917
+   "volume24h": 658626
   },
   {
    "title": "Elon Musk # tweets December 18 - December 25, 2026?",
    "outcomes": [
     {
      "label": "400-419",
-     "pct": 55
+     "pct": 61
     },
     {
      "label": "380-399",
-     "pct": 30
+     "pct": 25
     }
    ],
-   "volume24h": 560310
+   "volume24h": 562035
+  },
+  {
+   "title": "Fed Decision in January?",
+   "outcomes": [
+    {
+     "label": "25 bps increase",
+     "pct": 88
+    },
+    {
+     "label": "No change",
+     "pct": 12
+    }
+   ],
+   "volume24h": 474550
+  },
+  {
+   "title": "French Presidential Election Winner",
+   "outcomes": [
+    {
+     "label": "Marine Le Pen",
+     "pct": 48
+    },
+    {
+     "label": "David Lisnard",
+     "pct": 31
+    }
+   ],
+   "volume24h": 374233
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "When will Texas enact a state income tax?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 14
+    },
+    {
+     "label": "Before 2029",
+     "pct": 7
+    }
+   ],
+   "volume24h": 93891
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 24
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 50231
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 50158
+  },
+  {
+   "title": "When will Frank Ocean release a new album?",
+   "outcomes": [
+    {
+     "label": "2029",
+     "pct": 39
+    },
+    {
+     "label": "2030",
+     "pct": 32
+    }
+   ],
+   "volume24h": 15045
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 79
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 11741
+  },
+  {
+   "title": "Will the U.S. enact universal basic income?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2035",
+     "pct": 33
+    },
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 27
+    }
+   ],
+   "volume24h": 6238
+  },
+  {
+   "title": "When will all Millennium Prize Problems be solved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 79
+    },
+    {
+     "label": "Before 2035",
+     "pct": 75
+    }
+   ],
+   "volume24h": 6112
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 20
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 3689
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T04:50:50.419Z",
+  "generatedAt": "2026-12-25T05:50:57.342Z",
   "hours": [
-   {
-    "t": "2026-12-24T20:00:00-08:00",
-    "temp": 45,
-    "pop": 41,
-    "text": "Chance Light Rain",
-    "wind": "8 mph S"
-   },
    {
     "t": "2026-12-24T21:00:00-08:00",
     "temp": 45,
@@ -3266,19 +3372,26 @@
     "pop": 9,
     "text": "Partly Sunny",
     "wind": "10 mph S"
+   },
+   {
+    "t": "2026-12-25T14:00:00-08:00",
+    "temp": 48,
+    "pop": 10,
+    "text": "Partly Sunny",
+    "wind": "10 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-24T20:00:00-08:00",
+    "start": "2026-12-24T21:00:00-08:00",
     "end": "2026-12-25T06:00:00-08:00",
     "isDay": false,
     "temp": 44,
     "pop": 86,
-    "wind": "8 to 13 mph S",
+    "wind": "9 to 13 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a low around 44. South wind 8 to 13 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Mostly cloudy, with a low around 44. South wind 9 to 13 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Christmas Day",
