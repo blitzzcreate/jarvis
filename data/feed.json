@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T03:50:54.347Z",
+ "generatedAt": "2026-12-25T04:50:49.117Z",
  "sports": [
   {
    "league": "NFL",
@@ -7,8 +7,8 @@
     {
      "id": "401873140",
      "date": "2026-12-25T01:15Z",
-     "state": "in",
-     "detail": "7:52 - 4th",
+     "state": "post",
+     "detail": "Final",
      "tv": "Prime Video",
      "away": {
       "id": "34",
@@ -17,8 +17,8 @@
       "short": "Texans",
       "loc": "Houston",
       "rank": null,
-      "score": "10",
-      "record": "5-9"
+      "score": "17",
+      "record": "6-9"
      },
      "home": {
       "id": "21",
@@ -27,8 +27,8 @@
       "short": "Eagles",
       "loc": "Philadelphia",
       "rank": null,
-      "score": "10",
-      "record": "4-10"
+      "score": "13",
+      "record": "4-11"
      },
      "line": "",
      "total": null,
@@ -802,11 +802,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "-216"
+       "close": "-205"
       },
       "home": {
        "open": "-120",
-       "close": "+180"
+       "close": "+171"
       }
      }
     },
@@ -3043,31 +3043,7 @@
      "pct": 11
     }
    ],
-   "volume24h": 6567229
-  },
-  {
-   "title": "Texans vs. Eagles",
-   "outcomes": [
-    {
-     "label": "3Q Spread -2.5",
-     "pct": 100
-    },
-    {
-     "label": "4Q O/U 5.5",
-     "pct": 65
-    }
-   ],
-   "volume24h": 3038661
-  },
-  {
-   "title": "Wyoming vs. Tulane",
-   "outcomes": [
-    {
-     "label": "3Q Moneyline",
-     "pct": 45
-    }
-   ],
-   "volume24h": 1861858
+   "volume24h": 6358939
   },
   {
    "title": "San Diego State vs. UNLV",
@@ -3081,7 +3057,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1492464
+   "volume24h": 1495812
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3095,7 +3071,7 @@
      "pct": 5
     }
    ],
-   "volume24h": 1234358
+   "volume24h": 1161499
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3105,162 +3081,66 @@
      "pct": 0
     }
    ],
-   "volume24h": 1097571
+   "volume24h": 1100677
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 85
+     "pct": 82
     },
     {
      "label": "↓ 47,500",
-     "pct": 60
+     "pct": 64
     }
    ],
-   "volume24h": 975999
+   "volume24h": 985553
   },
   {
    "title": "What price will Bitcoin hit on December 24?",
    "outcomes": [
     {
-     "label": "↑ 50,000",
-     "pct": 8
+     "label": "↑ 55,000",
+     "pct": 0
     },
     {
-     "label": "↑ 55,000",
+     "label": "↑ 54,000",
      "pct": 0
     }
    ],
-   "volume24h": 601355
+   "volume24h": 618437
+  },
+  {
+   "title": "Trump out as President before 2027?",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 0
+    }
+   ],
+   "volume24h": 599917
+  },
+  {
+   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "outcomes": [
+    {
+     "label": "400-419",
+     "pct": 55
+    },
+    {
+     "label": "380-399",
+     "pct": 30
+    }
+   ],
+   "volume24h": 560310
   }
  ],
- "kalshi": [
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 24
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 50195
-  },
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 96
-    },
-    {
-     "label": "Before 2030",
-     "pct": 75
-    }
-   ],
-   "volume24h": 20485
-  },
-  {
-   "title": "When will Frank Ocean release a new album?",
-   "outcomes": [
-    {
-     "label": "2029",
-     "pct": 39
-    },
-    {
-     "label": "2030",
-     "pct": 32
-    }
-   ],
-   "volume24h": 12392
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 10997
-  },
-  {
-   "title": "Will the U.S. enact universal basic income?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2035",
-     "pct": 33
-    },
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 27
-    }
-   ],
-   "volume24h": 6238
-  },
-  {
-   "title": "When will all Millennium Prize Problems be solved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 75
-    }
-   ],
-   "volume24h": 6112
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 20
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 2622
-  },
-  {
-   "title": "Next pandemic",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 23
-    },
-    {
-     "label": "Before 2029",
-     "pct": 17
-    }
-   ],
-   "volume24h": 1458
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T03:50:55.825Z",
+  "generatedAt": "2026-12-25T04:50:50.419Z",
   "hours": [
-   {
-    "t": "2026-12-24T19:00:00-08:00",
-    "temp": 45,
-    "pop": 43,
-    "text": "Chance Light Rain",
-    "wind": "8 mph S"
-   },
    {
     "t": "2026-12-24T20:00:00-08:00",
     "temp": 45,
@@ -3379,19 +3259,26 @@
     "pop": 8,
     "text": "Partly Sunny",
     "wind": "12 mph S"
+   },
+   {
+    "t": "2026-12-25T13:00:00-08:00",
+    "temp": 47,
+    "pop": 9,
+    "text": "Partly Sunny",
+    "wind": "10 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-24T18:00:00-08:00",
+    "start": "2026-12-24T20:00:00-08:00",
     "end": "2026-12-25T06:00:00-08:00",
     "isDay": false,
     "temp": 44,
     "pop": 86,
-    "wind": "7 to 13 mph S",
+    "wind": "8 to 13 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a low around 44. South wind 7 to 13 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Mostly cloudy, with a low around 44. South wind 8 to 13 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Christmas Day",
