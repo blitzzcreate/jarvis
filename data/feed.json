@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T08:50:57.002Z",
+ "generatedAt": "2026-12-25T09:50:46.851Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,7 +44,7 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+144"
+       "close": "+145"
       },
       "home": {
        "open": "-120",
@@ -221,11 +221,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-386"
+       "close": "-388"
       },
       "home": {
        "open": "+105",
-       "close": "+307"
+       "close": "+308"
       }
      }
     },
@@ -369,7 +369,7 @@
       },
       "home": {
        "open": "+270",
-       "close": "+175"
+       "close": "+174"
       }
      }
     },
@@ -417,7 +417,7 @@
       },
       "home": {
        "open": "-250",
-       "close": "-284"
+       "close": "-285"
       }
      }
     },
@@ -509,7 +509,7 @@
      "ml": {
       "away": {
        "open": "+160",
-       "close": "-149"
+       "close": "-150"
       },
       "home": {
        "open": "-192",
@@ -802,11 +802,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "-205"
+       "close": "-215"
       },
       "home": {
        "open": "-120",
-       "close": "+171"
+       "close": "+179"
       }
      }
     },
@@ -850,11 +850,11 @@
      "ml": {
       "away": {
        "open": "+164",
-       "close": "+190"
+       "close": "+191"
       },
       "home": {
        "open": "-198",
-       "close": "-229"
+       "close": "-230"
       }
      }
     },
@@ -1273,7 +1273,7 @@
       "score": "0",
       "record": "19-10-8"
      },
-     "line": "NSH -155",
+     "line": "NSH -148",
      "total": 5.5,
      "book": "DraftKings",
      "spread": {
@@ -1287,11 +1287,11 @@
      "ml": {
       "away": {
        "open": "+124",
-       "close": "+130"
+       "close": "+124"
       },
       "home": {
        "open": "-148",
-       "close": "-155"
+       "close": "-148"
       }
      }
     },
@@ -2628,12 +2628,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "SC -14.5",
+     "line": "SC -15.5",
      "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": -11.5,
-      "close": -14.5
+      "close": -15.5
      },
      "totalMove": {
       "open": 45.5,
@@ -3032,20 +3032,6 @@
  ],
  "polymarket": [
   {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 47,500",
-     "pct": 52
-    },
-    {
-     "label": "↑ 52,500",
-     "pct": 47
-    }
-   ],
-   "volume24h": 1090193
-  },
-  {
    "title": "Will Variational launch a token by ___ ?",
    "outcomes": [
     {
@@ -3053,21 +3039,35 @@
      "pct": 0
     }
    ],
-   "volume24h": 1081087
+   "volume24h": 1076506
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 52,500",
+     "pct": 53
+    },
+    {
+     "label": "↓ 47,500",
+     "pct": 45
+    }
+   ],
+   "volume24h": 1067834
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 19
+     "pct": 22
     },
     {
      "label": "↑ 60,000",
      "pct": 4
     }
    ],
-   "volume24h": 862382
+   "volume24h": 856271
   },
   {
    "title": "Trump out as President before 2027?",
@@ -3077,7 +3077,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 641580
+   "volume24h": 640972
   },
   {
    "title": "Elon Musk # tweets December 18 - December 25, 2026?",
@@ -3091,7 +3091,7 @@
      "pct": 37
     }
    ],
-   "volume24h": 582350
+   "volume24h": 588702
   },
   {
    "title": "Fed Decision in January?",
@@ -3102,24 +3102,10 @@
     },
     {
      "label": "No change",
-     "pct": 12
+     "pct": 11
     }
    ],
-   "volume24h": 500589
-  },
-  {
-   "title": "French Presidential Election Winner",
-   "outcomes": [
-    {
-     "label": "Marine Le Pen",
-     "pct": 50
-    },
-    {
-     "label": "David Lisnard",
-     "pct": 30
-    }
-   ],
-   "volume24h": 432889
+   "volume24h": 504657
   },
   {
    "title": "Bitcoin above ___ on December 25?",
@@ -3133,7 +3119,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 410932
+   "volume24h": 440430
+  },
+  {
+   "title": "Seoul Knights vs. Seoul Thunders",
+   "outcomes": [
+    {
+     "label": "O/U 161.5",
+     "pct": 100
+    },
+    {
+     "label": "Yes",
+     "pct": 0
+    }
+   ],
+   "volume24h": 434019
   }
  ],
  "kalshi": [
@@ -3247,20 +3247,13 @@
      "pct": 16
     }
    ],
-   "volume24h": 3724
+   "volume24h": 3783
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T08:50:59.184Z",
+  "generatedAt": "2026-12-25T09:50:47.977Z",
   "hours": [
-   {
-    "t": "2026-12-25T00:00:00-08:00",
-    "temp": 45,
-    "pop": 76,
-    "text": "Light Rain",
-    "wind": "13 mph S"
-   },
    {
     "t": "2026-12-25T01:00:00-08:00",
     "temp": 45,
@@ -3379,12 +3372,19 @@
     "pop": 2,
     "text": "Partly Sunny",
     "wind": "7 mph SSE"
+   },
+   {
+    "t": "2026-12-25T18:00:00-08:00",
+    "temp": 45,
+    "pop": 1,
+    "text": "Mostly Cloudy",
+    "wind": "7 mph SSE"
    }
   ],
   "periods": [
    {
-    "name": "Overnight",
-    "start": "2026-12-25T00:00:00-08:00",
+    "name": "Tonight",
+    "start": "2026-12-24T22:00:00-08:00",
     "end": "2026-12-25T06:00:00-08:00",
     "isDay": false,
     "temp": 44,
