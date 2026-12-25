@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T15:50:51.864Z",
+ "generatedAt": "2026-12-25T16:50:56.663Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+151"
+       "close": "+154"
       },
       "home": {
        "open": "-120",
-       "close": "-180"
+       "close": "-183"
       }
      }
     },
@@ -92,11 +92,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-181"
+       "close": "-171"
       },
       "home": {
        "open": "+105",
-       "close": "+152"
+       "close": "+144"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+166"
+       "close": "+167"
       },
       "home": {
        "open": "-120",
-       "close": "-198"
+       "close": "-199"
       }
      }
     },
@@ -221,11 +221,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-398"
+       "close": "-395"
       },
       "home": {
        "open": "+105",
-       "close": "+315"
+       "close": "+313"
       }
      }
     },
@@ -413,11 +413,11 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+233"
+       "close": "+234"
       },
       "home": {
        "open": "-250",
-       "close": "-285"
+       "close": "-286"
       }
      }
     },
@@ -557,11 +557,11 @@
      "ml": {
       "away": {
        "open": "+340",
-       "close": "+135"
+       "close": "+136"
       },
       "home": {
        "open": "-440",
-       "close": "-161"
+       "close": "-162"
       }
      }
     },
@@ -605,11 +605,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "+130"
+       "close": "+129"
       },
       "home": {
        "open": "-125",
-       "close": "-154"
+       "close": "-153"
       }
      }
     },
@@ -688,7 +688,7 @@
       "record": "5-9"
      },
      "line": "JAX -3.5",
-     "total": 54.5,
+     "total": 55.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -696,16 +696,16 @@
      },
      "totalMove": {
       "open": 51.5,
-      "close": 54.5
+      "close": 55.5
      },
      "ml": {
       "away": {
        "open": "+120",
-       "close": "-204"
+       "close": "-206"
       },
       "home": {
        "open": "-142",
-       "close": "+171"
+       "close": "+172"
       }
      }
     },
@@ -802,11 +802,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "-197"
+       "close": "-185"
       },
       "home": {
        "open": "-120",
-       "close": "+164"
+       "close": "+155"
       }
      }
     },
@@ -884,12 +884,12 @@
       "score": "0",
       "record": "23-7"
      },
-     "line": "PHI -1.5",
+     "line": "LAL -1.5",
      "total": 219.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": 1.5
+      "close": -1.5
      },
      "totalMove": {
       "open": 234.5,
@@ -981,7 +981,7 @@
       "record": "15-15"
      },
      "line": "DEN -4.5",
-     "total": 234.5,
+     "total": 235.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -989,7 +989,7 @@
      },
      "totalMove": {
       "open": 233.5,
-      "close": 234.5
+      "close": 235.5
      },
      "ml": {
       "away": {
@@ -2450,11 +2450,11 @@
      "ml": {
       "away": {
        "open": "+154",
-       "close": "+210"
+       "close": "+220"
       },
       "home": {
        "open": "-185",
-       "close": "-258"
+       "close": "-270"
       }
      }
     },
@@ -3032,28 +3032,18 @@
  ],
  "polymarket": [
   {
-   "title": "Will Variational launch a token by ___ ?",
+   "title": "Packers vs. Bears",
    "outcomes": [
     {
-     "label": "December 31, 2026",
-     "pct": 0
-    }
-   ],
-   "volume24h": 1071511
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 47,500",
-     "pct": 63
+     "label": "O/U 26.5",
+     "pct": 96
     },
     {
-     "label": "↑ 52,500",
-     "pct": 35
+     "label": "O/U 24.5",
+     "pct": 95
     }
    ],
-   "volume24h": 935328
+   "volume24h": 1198408
   },
   {
    "title": "Spurs vs. Knicks",
@@ -3063,25 +3053,49 @@
      "pct": 94
     },
     {
-     "label": "O/U 190.5",
-     "pct": 92
+     "label": "1Q O/U 43.5",
+     "pct": 93
     }
    ],
-   "volume24h": 796738
+   "volume24h": 1121736
   },
   {
-   "title": "What price will Bitcoin hit in 2026?",
+   "title": "Will Variational launch a token by ___ ?",
    "outcomes": [
     {
-     "label": "↑ 55,000",
-     "pct": 13
-    },
-    {
-     "label": "↓ 40,000",
-     "pct": 4
+     "label": "December 31, 2026",
+     "pct": 0
     }
    ],
-   "volume24h": 725165
+   "volume24h": 1039625
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↓ 47,500",
+     "pct": 61
+    },
+    {
+     "label": "↑ 52,500",
+     "pct": 38
+    }
+   ],
+   "volume24h": 876448
+  },
+  {
+   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "outcomes": [
+    {
+     "label": "380-399",
+     "pct": 94
+    },
+    {
+     "label": "400-419",
+     "pct": 7
+    }
+   ],
+   "volume24h": 695190
   },
   {
    "title": "Bitcoin above ___ on December 25?",
@@ -3095,59 +3109,42 @@
      "pct": 100
     }
    ],
-   "volume24h": 670365
+   "volume24h": 693857
   },
   {
-   "title": "Trump out as President before 2027?",
+   "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
-     "label": "Yes",
-     "pct": 0
-    }
-   ],
-   "volume24h": 661179
-  },
-  {
-   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
-   "outcomes": [
-    {
-     "label": "380-399",
-     "pct": 65
+     "label": "↑ 55,000",
+     "pct": 15
     },
     {
-     "label": "400-419",
-     "pct": 36
+     "label": "↓ 40,000",
+     "pct": 4
     }
    ],
-   "volume24h": 641185
+   "volume24h": 644172
   },
   {
-   "title": "Packers vs. Bears",
+   "title": "French Presidential Election Winner",
    "outcomes": [
     {
-     "label": "Bears O/U 10.5",
-     "pct": 96
+     "label": "Marine Le Pen",
+     "pct": 50
     },
     {
-     "label": "O/U 24.5",
-     "pct": 95
+     "label": "David Lisnard",
+     "pct": 30
     }
    ],
-   "volume24h": 574723
+   "volume24h": 567420
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T15:50:53.392Z",
+  "generatedAt": "2026-12-25T16:50:58.188Z",
   "hours": [
-   {
-    "t": "2026-12-25T07:00:00-08:00",
-    "temp": 44,
-    "pop": 29,
-    "text": "Chance Light Rain",
-    "wind": "5 mph SSW"
-   },
    {
     "t": "2026-12-25T08:00:00-08:00",
     "temp": 44,
@@ -3266,6 +3263,13 @@
     "pop": 0,
     "text": "Mostly Cloudy",
     "wind": "13 mph ESE"
+   },
+   {
+    "t": "2026-12-26T01:00:00-08:00",
+    "temp": 42,
+    "pop": 1,
+    "text": "Mostly Cloudy",
+    "wind": "14 mph ESE"
    }
   ],
   "periods": [
