@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T07:50:55.765Z",
+ "generatedAt": "2026-12-25T08:50:57.002Z",
  "sports": [
   {
    "league": "NFL",
@@ -30,12 +30,12 @@
       "score": "0",
       "record": "11-3"
      },
-     "line": "CHI -3",
+     "line": "CHI -3.5",
      "total": 47.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -3
+      "close": -3.5
      },
      "totalMove": {
       "open": 47.5,
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+139"
+       "close": "+144"
       },
       "home": {
        "open": "-120",
-       "close": "-165"
+       "close": "-172"
       }
      }
     },
@@ -221,11 +221,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-388"
+       "close": "-386"
       },
       "home": {
        "open": "+105",
-       "close": "+308"
+       "close": "+307"
       }
      }
     },
@@ -705,7 +705,7 @@
       },
       "home": {
        "open": "-142",
-       "close": "+170"
+       "close": "+171"
       }
      }
     },
@@ -789,7 +789,7 @@
       "record": "15-15"
      },
      "line": "SA -5.5",
-     "total": 212.5,
+     "total": 213.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -797,7 +797,7 @@
      },
      "totalMove": {
       "open": 229.5,
-      "close": 212.5
+      "close": 213.5
      },
      "ml": {
       "away": {
@@ -3032,18 +3032,18 @@
  ],
  "polymarket": [
   {
-   "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+   "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "O/U 5.5 Rounds",
-     "pct": 100
+     "label": "↓ 47,500",
+     "pct": 52
     },
     {
-     "label": "O/U 6.5 Rounds",
-     "pct": 21
+     "label": "↑ 52,500",
+     "pct": 47
     }
    ],
-   "volume24h": 6311435
+   "volume24h": 1090193
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3053,35 +3053,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 1086367
+   "volume24h": 1081087
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 17
+     "pct": 19
     },
     {
-     "label": "↓ 40,000",
+     "label": "↑ 60,000",
      "pct": 4
     }
    ],
-   "volume24h": 1037272
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 50,000",
-     "pct": 88
-    },
-    {
-     "label": "↓ 47,500",
-     "pct": 56
-    }
-   ],
-   "volume24h": 1029841
+   "volume24h": 862382
   },
   {
    "title": "Trump out as President before 2027?",
@@ -3091,21 +3077,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 641574
+   "volume24h": 641580
   },
   {
    "title": "Elon Musk # tweets December 18 - December 25, 2026?",
    "outcomes": [
     {
      "label": "380-399",
-     "pct": 56
+     "pct": 60
     },
     {
      "label": "400-419",
-     "pct": 40
+     "pct": 37
     }
    ],
-   "volume24h": 574281
+   "volume24h": 582350
   },
   {
    "title": "Fed Decision in January?",
@@ -3119,35 +3105,155 @@
      "pct": 12
     }
    ],
-   "volume24h": 476436
+   "volume24h": 500589
   },
   {
-   "title": "What price will Bitcoin hit December 21-27?",
+   "title": "French Presidential Election Winner",
    "outcomes": [
     {
-     "label": "↑ 50,000",
-     "pct": 85
+     "label": "Marine Le Pen",
+     "pct": 50
     },
     {
-     "label": "↓ 48,000",
-     "pct": 42
+     "label": "David Lisnard",
+     "pct": 30
     }
    ],
-   "volume24h": 405191
+   "volume24h": 432889
+  },
+  {
+   "title": "Bitcoin above ___ on December 25?",
+   "outcomes": [
+    {
+     "label": "36,000",
+     "pct": 100
+    },
+    {
+     "label": "38,000",
+     "pct": 100
+    }
+   ],
+   "volume24h": 410932
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "When will Texas enact a state income tax?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 15
+    },
+    {
+     "label": "Before 2029",
+     "pct": 10
+    }
+   ],
+   "volume24h": 97346
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 52911
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 24
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 51246
+  },
+  {
+   "title": "When will Frank Ocean release a new album?",
+   "outcomes": [
+    {
+     "label": "2029",
+     "pct": 39
+    },
+    {
+     "label": "2030",
+     "pct": 32
+    }
+   ],
+   "volume24h": 16360
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 79
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 11838
+  },
+  {
+   "title": "Will the U.S. enact universal basic income?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2035",
+     "pct": 33
+    },
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 27
+    }
+   ],
+   "volume24h": 6238
+  },
+  {
+   "title": "When will all Millennium Prize Problems be solved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 79
+    },
+    {
+     "label": "Before 2035",
+     "pct": 75
+    }
+   ],
+   "volume24h": 6112
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 20
+    },
+    {
+     "label": "France",
+     "pct": 16
+    }
+   ],
+   "volume24h": 3724
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T07:50:56.904Z",
+  "generatedAt": "2026-12-25T08:50:59.184Z",
   "hours": [
-   {
-    "t": "2026-12-24T23:00:00-08:00",
-    "temp": 45,
-    "pop": 54,
-    "text": "Chance Light Rain",
-    "wind": "10 mph S"
-   },
    {
     "t": "2026-12-25T00:00:00-08:00",
     "temp": 45,
@@ -3266,12 +3372,19 @@
     "pop": 2,
     "text": "Partly Sunny",
     "wind": "7 mph SSE"
+   },
+   {
+    "t": "2026-12-25T17:00:00-08:00",
+    "temp": 47,
+    "pop": 2,
+    "text": "Partly Sunny",
+    "wind": "7 mph SSE"
    }
   ],
   "periods": [
    {
-    "name": "Tonight",
-    "start": "2026-12-24T22:00:00-08:00",
+    "name": "Overnight",
+    "start": "2026-12-25T00:00:00-08:00",
     "end": "2026-12-25T06:00:00-08:00",
     "isDay": false,
     "temp": 44,
