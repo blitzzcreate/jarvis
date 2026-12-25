@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T01:50:49.912Z",
+ "generatedAt": "2026-12-25T02:50:46.278Z",
  "sports": [
   {
    "league": "NFL",
@@ -8,7 +8,7 @@
      "id": "401873140",
      "date": "2026-12-25T01:15Z",
      "state": "in",
-     "detail": "15:00 - 2nd",
+     "detail": "Halftime",
      "tv": "Prime Video",
      "away": {
       "id": "34",
@@ -17,7 +17,7 @@
       "short": "Texans",
       "loc": "Houston",
       "rank": null,
-      "score": "7",
+      "score": "10",
       "record": "5-9"
      },
      "home": {
@@ -27,7 +27,7 @@
       "short": "Eagles",
       "loc": "Philadelphia",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "4-10"
      },
      "line": "",
@@ -273,7 +273,7 @@
       },
       "home": {
        "open": "-142",
-       "close": "-329"
+       "close": "-328"
       }
      }
     },
@@ -653,7 +653,7 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "-178"
+       "close": "-177"
       },
       "home": {
        "open": "-155",
@@ -753,7 +753,7 @@
       },
       "home": {
        "open": "-245",
-       "close": "-273"
+       "close": "-274"
       }
      }
     }
@@ -885,7 +885,7 @@
       "record": "23-7"
      },
      "line": "PHI -1.5",
-     "total": 220.5,
+     "total": 219.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -893,7 +893,7 @@
      },
      "totalMove": {
       "open": 234.5,
-      "close": 220.5
+      "close": 219.5
      },
      "ml": {
       "away": {
@@ -2318,7 +2318,7 @@
      "id": "401874416",
      "date": "2026-12-25T00:00Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "12:05 - 4th",
      "tv": "ESPN",
      "away": {
       "id": "21",
@@ -2337,7 +2337,7 @@
       "short": "UNLV",
       "loc": "UNLV",
       "rank": null,
-      "score": "26",
+      "score": "40",
       "record": "8-4"
      },
      "line": "",
@@ -3028,35 +3028,31 @@
      "pct": 98
     }
    ],
-   "volume24h": 6633981
+   "volume24h": 6579386
   },
   {
    "title": "Texans vs. Eagles",
    "outcomes": [
     {
-     "label": "1Q Spread -2.5",
+     "label": "1H Spread -1.5",
      "pct": 100
     },
     {
-     "label": "1Q Spread -3.5",
+     "label": "1H Spread -2.5",
      "pct": 100
     }
    ],
-   "volume24h": 1994989
+   "volume24h": 2402239
   },
   {
    "title": "Wyoming vs. Tulane",
    "outcomes": [
     {
-     "label": "1H Moneyline",
-     "pct": 100
-    },
-    {
-     "label": "1Q Moneyline",
-     "pct": 100
+     "label": "3Q Moneyline",
+     "pct": 45
     }
    ],
-   "volume24h": 1862082
+   "volume24h": 1862008
   },
   {
    "title": "San Diego State vs. UNLV",
@@ -3070,7 +3066,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1256743
+   "volume24h": 1384838
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3081,10 +3077,10 @@
     },
     {
      "label": "↓ 40,000",
-     "pct": 5
+     "pct": 4
     }
    ],
-   "volume24h": 1219291
+   "volume24h": 1232367
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3094,21 +3090,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 1026766
+   "volume24h": 1094537
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 85
+     "pct": 88
     },
     {
      "label": "↓ 47,500",
-     "pct": 60
+     "pct": 57
     }
    ],
-   "volume24h": 934306
+   "volume24h": 967968
   },
   {
    "title": "Trump out as President before 2027?",
@@ -3118,21 +3114,127 @@
      "pct": 0
     }
    ],
-   "volume24h": 595817
+   "volume24h": 601480
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 23
+    },
+    {
+     "label": "Zendaya",
+     "pct": 18
+    }
+   ],
+   "volume24h": 50929
+  },
+  {
+   "title": "Will the Collatz conjecture be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 96
+    },
+    {
+     "label": "Before 2030",
+     "pct": 73
+    }
+   ],
+   "volume24h": 20483
+  },
+  {
+   "title": "When will Frank Ocean release a new album?",
+   "outcomes": [
+    {
+     "label": "2029",
+     "pct": 40
+    },
+    {
+     "label": "2030",
+     "pct": 32
+    }
+   ],
+   "volume24h": 12732
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 79
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 10998
+  },
+  {
+   "title": "Will the U.S. enact universal basic income?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2035",
+     "pct": 33
+    },
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 27
+    }
+   ],
+   "volume24h": 6238
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 20
+    },
+    {
+     "label": "France",
+     "pct": 16
+    }
+   ],
+   "volume24h": 2622
+  },
+  {
+   "title": "Next pandemic",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 23
+    },
+    {
+     "label": "Before 2029",
+     "pct": 17
+    }
+   ],
+   "volume24h": 1458
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 877
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T01:50:51.381Z",
+  "generatedAt": "2026-12-25T02:50:47.680Z",
   "hours": [
-   {
-    "t": "2026-12-24T17:00:00-08:00",
-    "temp": 45,
-    "pop": 25,
-    "text": "Chance Light Rain",
-    "wind": "6 mph S"
-   },
    {
     "t": "2026-12-24T18:00:00-08:00",
     "temp": 45,
@@ -3251,20 +3353,16 @@
     "pop": 18,
     "text": "Slight Chance Light Rain",
     "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-25T11:00:00-08:00",
+    "temp": 45,
+    "pop": 13,
+    "text": "Partly Sunny",
+    "wind": "13 mph S"
    }
   ],
   "periods": [
-   {
-    "name": "This Afternoon",
-    "start": "2026-12-24T17:00:00-08:00",
-    "end": "2026-12-24T18:00:00-08:00",
-    "isDay": true,
-    "temp": 46,
-    "pop": 25,
-    "wind": "6 mph S",
-    "short": "Chance Light Rain",
-    "detail": "A chance of rain. Mostly cloudy, with a high near 46. South wind around 6 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
-   },
    {
     "name": "Tonight",
     "start": "2026-12-24T18:00:00-08:00",
@@ -3296,7 +3394,7 @@
     "pop": 68,
     "wind": "6 to 17 mph ESE",
     "short": "Mostly Cloudy then Light Rain Likely",
-    "detail": "Rain likely after 3am. Mostly cloudy, with a low around 41. East southeast wind 6 to 17 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Rain likely after 3am. Mostly cloudy. Low around 41, with temperatures rising to around 44 overnight. East southeast wind 6 to 17 mph, with gusts as high as 25 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Saturday",
@@ -3318,7 +3416,7 @@
     "pop": 89,
     "wind": "12 to 16 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a low around 44. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Mostly cloudy, with a low around 44. South wind 12 to 16 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Sunday",
@@ -3329,7 +3427,7 @@
     "pop": 23,
     "wind": "7 to 12 mph SE",
     "short": "Slight Chance Light Rain then Mostly Cloudy",
-    "detail": "A slight chance of rain before 10am. Mostly cloudy, with a high near 50."
+    "detail": "A slight chance of rain before 10am. Mostly cloudy, with a high near 50. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Sunday Night",
@@ -3341,6 +3439,17 @@
     "wind": "7 to 12 mph ESE",
     "short": "Mostly Cloudy then Chance Light Rain",
     "detail": "A chance of rain after 4am. Mostly cloudy, with a low around 45."
+   },
+   {
+    "name": "Monday",
+    "start": "2026-12-28T06:00:00-08:00",
+    "end": "2026-12-28T18:00:00-08:00",
+    "isDay": true,
+    "temp": 49,
+    "pop": 54,
+    "wind": "6 to 10 mph SE",
+    "short": "Chance Light Rain",
+    "detail": "A chance of rain. Mostly cloudy, with a high near 49."
    }
   ]
  }
