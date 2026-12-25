@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:50:50.899Z",
+ "generatedAt": "2026-12-25T00:50:58.489Z",
  "sports": [
   {
    "league": "NFL",
@@ -30,12 +30,12 @@
       "score": "0",
       "record": "4-10"
      },
-     "line": "HOU -6",
+     "line": "HOU -6.5",
      "total": 35.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
-      "close": 6
+      "close": 6.5
      },
      "totalMove": {
       "open": 41.5,
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "+114",
-       "close": "-294"
+       "close": "-287"
       },
       "home": {
        "open": "-135",
-       "close": "+240"
+       "close": "+235"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-176"
+       "close": "-182"
       },
       "home": {
        "open": "+105",
-       "close": "+148"
+       "close": "+153"
       }
      }
     },
@@ -236,11 +236,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-398"
+       "close": "-397"
       },
       "home": {
        "open": "+105",
-       "close": "+315"
+       "close": "+314"
       }
      }
     },
@@ -524,7 +524,7 @@
      "ml": {
       "away": {
        "open": "+160",
-       "close": "-150"
+       "close": "-149"
       },
       "home": {
        "open": "-192",
@@ -576,7 +576,7 @@
       },
       "home": {
        "open": "-440",
-       "close": "-161"
+       "close": "-160"
       }
      }
     },
@@ -995,25 +995,25 @@
       "score": "0",
       "record": "15-15"
      },
-     "line": "DEN -3.5",
-     "total": 236.5,
+     "line": "DEN -4.5",
+     "total": 234.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
-      "close": 3.5
+      "close": 4.5
      },
      "totalMove": {
       "open": 233.5,
-      "close": 236.5
+      "close": 234.5
      },
      "ml": {
       "away": {
        "open": "-135",
-       "close": "-156"
+       "close": "-191"
       },
       "home": {
        "open": "+114",
-       "close": "+132"
+       "close": "+160"
       }
      }
     }
@@ -2332,8 +2332,8 @@
     {
      "id": "401874416",
      "date": "2026-12-25T00:00Z",
-     "state": "pre",
-     "detail": "12/24 - 7:00 PM EST",
+     "state": "in",
+     "detail": "13:04 - 2nd",
      "tv": "ESPN",
      "away": {
       "id": "21",
@@ -2342,7 +2342,7 @@
       "short": "San Diego St",
       "loc": "San Diego State",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "6-7"
      },
      "home": {
@@ -2352,30 +2352,15 @@
       "short": "UNLV",
       "loc": "UNLV",
       "rank": null,
-      "score": "0",
+      "score": "14",
       "record": "8-4"
      },
-     "line": "UNLV -7",
-     "total": 50.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -1.5,
-      "close": -7
-     },
-     "totalMove": {
-      "open": 51.5,
-      "close": 50.5
-     },
-     "ml": {
-      "away": {
-       "open": "+114",
-       "close": "+225"
-      },
-      "home": {
-       "open": "-135",
-       "close": "-278"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401874417",
@@ -3054,11 +3039,11 @@
      "pct": 100
     },
     {
-     "label": "O/U 4.5 Rounds",
-     "pct": 91
+     "label": "O/U 5.5 Rounds",
+     "pct": 99
     }
    ],
-   "volume24h": 6481999
+   "volume24h": 6630327
   },
   {
    "title": "Wyoming vs. Tulane",
@@ -3072,7 +3057,7 @@
      "pct": 100
     }
    ],
-   "volume24h": 1804836
+   "volume24h": 1862134
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3086,45 +3071,7 @@
      "pct": 5
     }
    ],
-   "volume24h": 1185173
-  },
-  {
-   "title": "Will Variational launch a token by ___ ?",
-   "outcomes": [
-    {
-     "label": "December 31, 2026",
-     "pct": 1
-    }
-   ],
-   "volume24h": 1025403
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 50,000",
-     "pct": 83
-    },
-    {
-     "label": "↓ 47,500",
-     "pct": 63
-    }
-   ],
-   "volume24h": 897405
-  },
-  {
-   "title": "San Diego State vs. UNLV",
-   "outcomes": [
-    {
-     "label": "O/U 31.5",
-     "pct": 91
-    },
-    {
-     "label": "O/U 33.5",
-     "pct": 87
-    }
-   ],
-   "volume24h": 681329
+   "volume24h": 1205600
   },
   {
    "title": "Texans vs. Eagles",
@@ -3135,10 +3082,48 @@
     },
     {
      "label": "O/U 24.5",
-     "pct": 84
+     "pct": 85
     }
    ],
-   "volume24h": 665520
+   "volume24h": 1062001
+  },
+  {
+   "title": "Will Variational launch a token by ___ ?",
+   "outcomes": [
+    {
+     "label": "December 31, 2026",
+     "pct": 1
+    }
+   ],
+   "volume24h": 1030463
+  },
+  {
+   "title": "San Diego State vs. UNLV",
+   "outcomes": [
+    {
+     "label": "O/U 31.5",
+     "pct": 100
+    },
+    {
+     "label": "O/U 33.5",
+     "pct": 98
+    }
+   ],
+   "volume24h": 1002598
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 50,000",
+     "pct": 84
+    },
+    {
+     "label": "↓ 47,500",
+     "pct": 61
+    }
+   ],
+   "volume24h": 906965
   },
   {
    "title": "Trump out as President before 2027?",
@@ -3148,21 +3133,127 @@
      "pct": 0
     }
    ],
-   "volume24h": 591363
+   "volume24h": 596485
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margaret Qualley",
+     "pct": 23
+    },
+    {
+     "label": "Zendaya",
+     "pct": 19
+    }
+   ],
+   "volume24h": 51067
+  },
+  {
+   "title": "Will the Collatz conjecture be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2035",
+     "pct": 96
+    },
+    {
+     "label": "Before 2030",
+     "pct": 73
+    }
+   ],
+   "volume24h": 20362
+  },
+  {
+   "title": "When will Frank Ocean release a new album?",
+   "outcomes": [
+    {
+     "label": "2029",
+     "pct": 40
+    },
+    {
+     "label": "2030",
+     "pct": 32
+    }
+   ],
+   "volume24h": 12191
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 79
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 11275
+  },
+  {
+   "title": "Will the U.S. enact universal basic income?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2035",
+     "pct": 33
+    },
+    {
+     "label": "Before Jan 1, 2033",
+     "pct": 22
+    }
+   ],
+   "volume24h": 5450
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 20
+    },
+    {
+     "label": "France",
+     "pct": 16
+    }
+   ],
+   "volume24h": 2622
+  },
+  {
+   "title": "Next pandemic",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 23
+    },
+    {
+     "label": "Before 2029",
+     "pct": 17
+    }
+   ],
+   "volume24h": 1466
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 887
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-24T23:50:52.399Z",
+  "generatedAt": "2026-12-25T00:51:00.416Z",
   "hours": [
-   {
-    "t": "2026-12-24T15:00:00-08:00",
-    "temp": 46,
-    "pop": 59,
-    "text": "Light Rain Likely",
-    "wind": "6 mph SW"
-   },
    {
     "t": "2026-12-24T16:00:00-08:00",
     "temp": 46,
@@ -3281,19 +3372,26 @@
     "pop": 39,
     "text": "Chance Light Rain",
     "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-25T09:00:00-08:00",
+    "temp": 44,
+    "pop": 21,
+    "text": "Slight Chance Light Rain",
+    "wind": "14 mph S"
    }
   ],
   "periods": [
    {
-    "name": "Today",
-    "start": "2026-12-24T11:00:00-08:00",
+    "name": "This Afternoon",
+    "start": "2026-12-24T16:00:00-08:00",
     "end": "2026-12-24T18:00:00-08:00",
     "isDay": true,
     "temp": 46,
-    "pop": 93,
-    "wind": "7 mph SW",
-    "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a high near 46. Southwest wind around 7 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "pop": 51,
+    "wind": "6 mph S",
+    "short": "Chance Light Rain",
+    "detail": "A chance of rain. Mostly cloudy, with a high near 46. South wind around 6 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Tonight",
