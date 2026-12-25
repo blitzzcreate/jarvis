@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:50:49.644Z",
+ "generatedAt": "2026-12-25T23:51:04.998Z",
  "sports": [
   {
    "league": "NFL",
@@ -8,7 +8,7 @@
      "id": "401873142",
      "date": "2026-12-25T21:30Z",
      "state": "in",
-     "detail": "2:00 - 2nd",
+     "detail": "End of 3rd",
      "tv": "Netflix",
      "away": {
       "id": "2",
@@ -27,7 +27,7 @@
       "short": "Broncos",
       "loc": "Denver",
       "rank": null,
-      "score": "3",
+      "score": "9",
       "record": "11-3"
      },
      "line": "",
@@ -96,12 +96,12 @@
       "score": "0",
       "record": "9-5"
      },
-     "line": "SEA -4.5",
+     "line": "SEA -3.5",
      "total": 38.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -4.5
+      "close": -3.5
      },
      "totalMove": {
       "open": 47.5,
@@ -110,11 +110,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+176"
+       "close": "+168"
       },
       "home": {
        "open": "-120",
-       "close": "-211"
+       "close": "-201"
       }
      }
     },
@@ -239,11 +239,11 @@
      "ml": {
       "away": {
        "open": "+120",
-       "close": "+265"
+       "close": "+267"
       },
       "home": {
        "open": "-142",
-       "close": "-328"
+       "close": "-331"
       }
      }
     },
@@ -287,7 +287,7 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-172"
+       "close": "-171"
       },
       "home": {
        "open": "+105",
@@ -383,7 +383,7 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+222"
+       "close": "+223"
       },
       "home": {
        "open": "-250",
@@ -609,25 +609,25 @@
       "score": "0",
       "record": "9-5"
      },
-     "line": "SF -3",
-     "total": 47.5,
+     "line": "SF -2.5",
+     "total": 46.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
-      "close": 3
+      "close": 2.5
      },
      "totalMove": {
       "open": 46.5,
-      "close": 47.5
+      "close": 46.5
      },
      "ml": {
       "away": {
        "open": "+130",
-       "close": "-163"
+       "close": "-155"
       },
       "home": {
        "open": "-155",
-       "close": "+137"
+       "close": "+131"
       }
      }
     },
@@ -802,7 +802,7 @@
      "id": "401909099",
      "date": "2026-12-25T22:00Z",
      "state": "in",
-     "detail": "11:18 - 2nd",
+     "detail": "6:51 - 3rd",
      "tv": "ABC, ESPN",
      "away": {
       "id": "20",
@@ -811,7 +811,7 @@
       "short": "76ers",
       "loc": "Philadelphia",
       "rank": null,
-      "score": "26",
+      "score": "72",
       "record": "19-11"
      },
      "home": {
@@ -821,7 +821,7 @@
       "short": "Lakers",
       "loc": "Los Angeles",
       "rank": null,
-      "score": "41",
+      "score": "77",
       "record": "23-7"
      },
      "line": "",
@@ -871,11 +871,11 @@
      "ml": {
       "away": {
        "open": "-170",
-       "close": "+149"
+       "close": "+150"
       },
       "home": {
        "open": "+142",
-       "close": "-178"
+       "close": "-179"
       }
      }
     },
@@ -2279,11 +2279,11 @@
      "ml": {
       "away": {
        "open": "-110",
-       "close": "+120"
+       "close": "+114"
       },
       "home": {
        "open": "-110",
-       "close": "-142"
+       "close": "-135"
       }
      }
     },
@@ -2313,12 +2313,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "JMU -5.5",
+     "line": "JMU -6",
      "total": 50.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
-      "close": 5.5
+      "close": 6
      },
      "totalMove": {
       "open": 53.5,
@@ -2960,43 +2960,43 @@
    "title": "Bills vs. Broncos",
    "outcomes": [
     {
-     "label": "2Q O/U 5.5",
-     "pct": 100
+     "label": "Bills O/U 10.5",
+     "pct": 97
     },
     {
-     "label": "2Q O/U 6.5",
-     "pct": 100
+     "label": "3Q Spread -2.5",
+     "pct": 95
     }
    ],
-   "volume24h": 4010436
+   "volume24h": 5749712
   },
   {
    "title": "76ers vs. Lakers",
    "outcomes": [
     {
-     "label": "Austin Reaves: Assists O/U 1.5",
+     "label": "O/U 202.5",
      "pct": 100
     },
     {
-     "label": "Collin Sexton: 3-Pointers Made O/U 0.5",
+     "label": "Austin Reaves: Points O/U 14.5",
      "pct": 100
     }
    ],
-   "volume24h": 2033069
+   "volume24h": 2925808
   },
   {
    "title": "Dota 2: Froglings vs CyberHero (BO3) - EPL Masters Playoffs",
    "outcomes": [
     {
-     "label": "O/U 2.5 Games",
+     "label": "Match Winner",
      "pct": 100
     },
     {
-     "label": "Match Winner",
-     "pct": 98
+     "label": "O/U 2.5 Games",
+     "pct": 100
     }
    ],
-   "volume24h": 1064837
+   "volume24h": 1209197
   },
   {
    "title": "French Presidential Election Winner",
@@ -3010,35 +3010,7 @@
      "pct": 29
     }
    ],
-   "volume24h": 924625
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 47,500",
-     "pct": 50
-    },
-    {
-     "label": "↑ 52,500",
-     "pct": 43
-    }
-   ],
-   "volume24h": 695417
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↑ 55,000",
-     "pct": 17
-    },
-    {
-     "label": "↓ 40,000",
-     "pct": 3
-    }
-   ],
-   "volume24h": 621665
+   "volume24h": 841666
   },
   {
    "title": "Thunder vs. Timberwolves",
@@ -3052,7 +3024,35 @@
      "pct": 92
     }
    ],
-   "volume24h": 518249
+   "volume24h": 733110
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↓ 47,500",
+     "pct": 48
+    },
+    {
+     "label": "↑ 52,500",
+     "pct": 44
+    }
+   ],
+   "volume24h": 643481
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↑ 55,000",
+     "pct": 17
+    },
+    {
+     "label": "↓ 40,000",
+     "pct": 3
+    }
+   ],
+   "volume24h": 621962
   },
   {
    "title": "Will Satoshi move any Bitcoin by...?",
@@ -3063,24 +3063,17 @@
     },
     {
      "label": "June 30, 2027",
-     "pct": 19
+     "pct": 18
     }
    ],
-   "volume24h": 447299
+   "volume24h": 502221
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T22:50:51.298Z",
+  "generatedAt": "2026-12-25T23:51:06.476Z",
   "hours": [
-   {
-    "t": "2026-12-25T14:00:00-08:00",
-    "temp": 48,
-    "pop": 1,
-    "text": "Mostly Sunny",
-    "wind": "7 mph S"
-   },
    {
     "t": "2026-12-25T15:00:00-08:00",
     "temp": 49,
@@ -3199,19 +3192,26 @@
     "pop": 59,
     "text": "Light Rain Likely",
     "wind": "14 mph SSE"
+   },
+   {
+    "t": "2026-12-26T08:00:00-08:00",
+    "temp": 45,
+    "pop": 62,
+    "text": "Light Rain Likely",
+    "wind": "13 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Christmas Day",
-    "start": "2026-12-25T14:00:00-08:00",
+    "start": "2026-12-25T10:00:00-08:00",
     "end": "2026-12-25T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
-    "pop": 1,
-    "wind": "7 mph SSE",
+    "pop": 7,
+    "wind": "6 to 12 mph SSE",
     "short": "Mostly Sunny",
-    "detail": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South southeast wind around 7 mph."
+    "detail": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South southeast wind 6 to 12 mph."
    },
    {
     "name": "Tonight",
