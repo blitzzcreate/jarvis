@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T00:50:58.489Z",
+ "generatedAt": "2026-12-25T01:50:49.912Z",
  "sports": [
   {
    "league": "NFL",
@@ -7,8 +7,8 @@
     {
      "id": "401873140",
      "date": "2026-12-25T01:15Z",
-     "state": "pre",
-     "detail": "12/24 - 8:15 PM EST",
+     "state": "in",
+     "detail": "15:00 - 2nd",
      "tv": "Prime Video",
      "away": {
       "id": "34",
@@ -17,7 +17,7 @@
       "short": "Texans",
       "loc": "Houston",
       "rank": null,
-      "score": "0",
+      "score": "7",
       "record": "5-9"
      },
      "home": {
@@ -30,27 +30,12 @@
       "score": "0",
       "record": "4-10"
      },
-     "line": "HOU -6.5",
-     "total": 35.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -2.5,
-      "close": 6.5
-     },
-     "totalMove": {
-      "open": 41.5,
-      "close": 35.5
-     },
-     "ml": {
-      "away": {
-       "open": "+114",
-       "close": "-287"
-      },
-      "home": {
-       "open": "-135",
-       "close": "+235"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401873141",
@@ -92,7 +77,7 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+145"
+       "close": "+146"
       },
       "home": {
        "open": "-120",
@@ -140,11 +125,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-182"
+       "close": "-177"
       },
       "home": {
        "open": "+105",
-       "close": "+153"
+       "close": "+149"
       }
      }
     },
@@ -188,11 +173,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+174"
+       "close": "+173"
       },
       "home": {
        "open": "-120",
-       "close": "-209"
+       "close": "-207"
       }
      }
     },
@@ -288,7 +273,7 @@
       },
       "home": {
        "open": "-142",
-       "close": "-328"
+       "close": "-329"
       }
      }
     },
@@ -524,7 +509,7 @@
      "ml": {
       "away": {
        "open": "+160",
-       "close": "-149"
+       "close": "-150"
       },
       "home": {
        "open": "-192",
@@ -899,25 +884,25 @@
       "score": "0",
       "record": "23-7"
      },
-     "line": "LAL -3.5",
-     "total": 223.5,
+     "line": "PHI -1.5",
+     "total": 220.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -3.5
+      "close": 1.5
      },
      "totalMove": {
       "open": 234.5,
-      "close": 223.5
+      "close": 220.5
      },
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+137"
+       "close": "-114"
       },
       "home": {
        "open": "-120",
-       "close": "-162"
+       "close": "-104"
       }
      }
     },
@@ -996,7 +981,7 @@
       "record": "15-15"
      },
      "line": "DEN -4.5",
-     "total": 234.5,
+     "total": 233.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
@@ -1004,7 +989,7 @@
      },
      "totalMove": {
       "open": 233.5,
-      "close": 234.5
+      "close": 233.5
      },
      "ml": {
       "away": {
@@ -2333,7 +2318,7 @@
      "id": "401874416",
      "date": "2026-12-25T00:00Z",
      "state": "in",
-     "detail": "13:04 - 2nd",
+     "detail": "Halftime",
      "tv": "ESPN",
      "away": {
       "id": "21",
@@ -2342,7 +2327,7 @@
       "short": "San Diego St",
       "loc": "San Diego State",
       "rank": null,
-      "score": "7",
+      "score": "25",
       "record": "6-7"
      },
      "home": {
@@ -2352,7 +2337,7 @@
       "short": "UNLV",
       "loc": "UNLV",
       "rank": null,
-      "score": "14",
+      "score": "26",
       "record": "8-4"
      },
      "line": "",
@@ -3035,29 +3020,57 @@
    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
    "outcomes": [
     {
-     "label": "Doumbe by KO/TKO/DQ",
+     "label": "O/U 4.5 Rounds",
      "pct": 100
     },
     {
      "label": "O/U 5.5 Rounds",
-     "pct": 99
+     "pct": 98
     }
    ],
-   "volume24h": 6630327
+   "volume24h": 6633981
+  },
+  {
+   "title": "Texans vs. Eagles",
+   "outcomes": [
+    {
+     "label": "1Q Spread -2.5",
+     "pct": 100
+    },
+    {
+     "label": "1Q Spread -3.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 1994989
   },
   {
    "title": "Wyoming vs. Tulane",
    "outcomes": [
     {
-     "label": "Yes",
+     "label": "1H Moneyline",
      "pct": 100
     },
     {
-     "label": "Spread -7.5",
+     "label": "1Q Moneyline",
      "pct": 100
     }
    ],
-   "volume24h": 1862134
+   "volume24h": 1862082
+  },
+  {
+   "title": "San Diego State vs. UNLV",
+   "outcomes": [
+    {
+     "label": "O/U 31.5",
+     "pct": 100
+    },
+    {
+     "label": "O/U 33.5",
+     "pct": 100
+    }
+   ],
+   "volume24h": 1256743
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3071,59 +3084,31 @@
      "pct": 5
     }
    ],
-   "volume24h": 1205600
-  },
-  {
-   "title": "Texans vs. Eagles",
-   "outcomes": [
-    {
-     "label": "Texans O/U 10.5",
-     "pct": 89
-    },
-    {
-     "label": "O/U 24.5",
-     "pct": 85
-    }
-   ],
-   "volume24h": 1062001
+   "volume24h": 1219291
   },
   {
    "title": "Will Variational launch a token by ___ ?",
    "outcomes": [
     {
      "label": "December 31, 2026",
-     "pct": 1
+     "pct": 0
     }
    ],
-   "volume24h": 1030463
-  },
-  {
-   "title": "San Diego State vs. UNLV",
-   "outcomes": [
-    {
-     "label": "O/U 31.5",
-     "pct": 100
-    },
-    {
-     "label": "O/U 33.5",
-     "pct": 98
-    }
-   ],
-   "volume24h": 1002598
+   "volume24h": 1026766
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 84
+     "pct": 85
     },
     {
      "label": "↓ 47,500",
-     "pct": 61
+     "pct": 60
     }
    ],
-   "volume24h": 906965
+   "volume24h": 934306
   },
   {
    "title": "Trump out as President before 2027?",
@@ -3133,134 +3118,14 @@
      "pct": 0
     }
    ],
-   "volume24h": 596485
+   "volume24h": 595817
   }
  ],
- "kalshi": [
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 23
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 51067
-  },
-  {
-   "title": "Will the Collatz conjecture be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2035",
-     "pct": 96
-    },
-    {
-     "label": "Before 2030",
-     "pct": 73
-    }
-   ],
-   "volume24h": 20362
-  },
-  {
-   "title": "When will Frank Ocean release a new album?",
-   "outcomes": [
-    {
-     "label": "2029",
-     "pct": 40
-    },
-    {
-     "label": "2030",
-     "pct": 32
-    }
-   ],
-   "volume24h": 12191
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 11275
-  },
-  {
-   "title": "Will the U.S. enact universal basic income?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2035",
-     "pct": 33
-    },
-    {
-     "label": "Before Jan 1, 2033",
-     "pct": 22
-    }
-   ],
-   "volume24h": 5450
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 20
-    },
-    {
-     "label": "France",
-     "pct": 16
-    }
-   ],
-   "volume24h": 2622
-  },
-  {
-   "title": "Next pandemic",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 23
-    },
-    {
-     "label": "Before 2029",
-     "pct": 17
-    }
-   ],
-   "volume24h": 1466
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 887
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T00:51:00.416Z",
+  "generatedAt": "2026-12-25T01:50:51.381Z",
   "hours": [
-   {
-    "t": "2026-12-24T16:00:00-08:00",
-    "temp": 46,
-    "pop": 51,
-    "text": "Chance Light Rain",
-    "wind": "6 mph S"
-   },
    {
     "t": "2026-12-24T17:00:00-08:00",
     "temp": 45,
@@ -3379,19 +3244,26 @@
     "pop": 21,
     "text": "Slight Chance Light Rain",
     "wind": "14 mph S"
+   },
+   {
+    "t": "2026-12-25T10:00:00-08:00",
+    "temp": 45,
+    "pop": 18,
+    "text": "Slight Chance Light Rain",
+    "wind": "13 mph S"
    }
   ],
   "periods": [
    {
     "name": "This Afternoon",
-    "start": "2026-12-24T16:00:00-08:00",
+    "start": "2026-12-24T17:00:00-08:00",
     "end": "2026-12-24T18:00:00-08:00",
     "isDay": true,
     "temp": 46,
-    "pop": 51,
+    "pop": 25,
     "wind": "6 mph S",
     "short": "Chance Light Rain",
-    "detail": "A chance of rain. Mostly cloudy, with a high near 46. South wind around 6 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "A chance of rain. Mostly cloudy, with a high near 46. South wind around 6 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Tonight",
