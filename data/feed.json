@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T05:50:55.898Z",
+ "generatedAt": "2026-12-25T06:50:57.592Z",
  "sports": [
   {
    "league": "NFL",
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+174"
+       "close": "+173"
       },
       "home": {
        "open": "-120",
-       "close": "-208"
+       "close": "-207"
       }
      }
     },
@@ -221,11 +221,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-386"
+       "close": "-388"
       },
       "home": {
        "open": "+105",
-       "close": "+307"
+       "close": "+308"
       }
      }
     },
@@ -3036,14 +3036,14 @@
    "outcomes": [
     {
      "label": "O/U 5.5 Rounds",
-     "pct": 98
+     "pct": 100
     },
     {
-     "label": "O/U 7.5 Rounds",
-     "pct": 11
+     "label": "O/U 6.5 Rounds",
+     "pct": 0
     }
    ],
-   "volume24h": 6346064
+   "volume24h": 6320817
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3057,7 +3057,7 @@
      "pct": 4
     }
    ],
-   "volume24h": 1217942
+   "volume24h": 1163725
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3067,21 +3067,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 1096542
+   "volume24h": 1095766
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 93
+     "pct": 91
     },
     {
      "label": "↓ 47,500",
-     "pct": 54
+     "pct": 55
     }
    ],
-   "volume24h": 993104
+   "volume24h": 987999
   },
   {
    "title": "Trump out as President before 2027?",
@@ -3091,21 +3091,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 658626
+   "volume24h": 641693
   },
   {
    "title": "Elon Musk # tweets December 18 - December 25, 2026?",
    "outcomes": [
     {
      "label": "400-419",
-     "pct": 61
+     "pct": 56
     },
     {
      "label": "380-399",
-     "pct": 25
+     "pct": 32
     }
    ],
-   "volume24h": 562035
+   "volume24h": 564705
   },
   {
    "title": "Fed Decision in January?",
@@ -3119,148 +3119,28 @@
      "pct": 12
     }
    ],
-   "volume24h": 474550
+   "volume24h": 476323
   },
   {
-   "title": "French Presidential Election Winner",
+   "title": "What price will Bitcoin hit December 21-27?",
    "outcomes": [
     {
-     "label": "Marine Le Pen",
-     "pct": 48
+     "label": "↑ 50,000",
+     "pct": 87
     },
     {
-     "label": "David Lisnard",
-     "pct": 31
+     "label": "↓ 48,000",
+     "pct": 40
     }
    ],
-   "volume24h": 374233
+   "volume24h": 394357
   }
  ],
- "kalshi": [
-  {
-   "title": "When will Texas enact a state income tax?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 14
-    },
-    {
-     "label": "Before 2029",
-     "pct": 7
-    }
-   ],
-   "volume24h": 93891
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 24
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 50231
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 50158
-  },
-  {
-   "title": "When will Frank Ocean release a new album?",
-   "outcomes": [
-    {
-     "label": "2029",
-     "pct": 39
-    },
-    {
-     "label": "2030",
-     "pct": 32
-    }
-   ],
-   "volume24h": 15045
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 11741
-  },
-  {
-   "title": "Will the U.S. enact universal basic income?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2035",
-     "pct": 33
-    },
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 27
-    }
-   ],
-   "volume24h": 6238
-  },
-  {
-   "title": "When will all Millennium Prize Problems be solved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 75
-    }
-   ],
-   "volume24h": 6112
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 20
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 3689
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T05:50:57.342Z",
+  "generatedAt": "2026-12-25T06:50:59.337Z",
   "hours": [
-   {
-    "t": "2026-12-24T21:00:00-08:00",
-    "temp": 45,
-    "pop": 52,
-    "text": "Chance Light Rain",
-    "wind": "9 mph S"
-   },
    {
     "t": "2026-12-24T22:00:00-08:00",
     "temp": 45,
@@ -3379,19 +3259,26 @@
     "pop": 10,
     "text": "Partly Sunny",
     "wind": "10 mph S"
+   },
+   {
+    "t": "2026-12-25T15:00:00-08:00",
+    "temp": 48,
+    "pop": 15,
+    "text": "Slight Chance Light Rain",
+    "wind": "8 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-24T21:00:00-08:00",
+    "start": "2026-12-24T22:00:00-08:00",
     "end": "2026-12-25T06:00:00-08:00",
     "isDay": false,
     "temp": 44,
     "pop": 86,
-    "wind": "9 to 13 mph S",
+    "wind": "13 mph SSE",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a low around 44. South wind 9 to 13 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Mostly cloudy, with a low around 44. South southeast wind around 13 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Christmas Day",
