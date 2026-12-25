@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T02:50:46.278Z",
+ "generatedAt": "2026-12-25T03:50:54.347Z",
  "sports": [
   {
    "league": "NFL",
@@ -8,7 +8,7 @@
      "id": "401873140",
      "date": "2026-12-25T01:15Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "7:52 - 4th",
      "tv": "Prime Video",
      "away": {
       "id": "34",
@@ -27,7 +27,7 @@
       "short": "Eagles",
       "loc": "Philadelphia",
       "rank": null,
-      "score": "7",
+      "score": "10",
       "record": "4-10"
      },
      "line": "",
@@ -64,7 +64,7 @@
       "record": "11-3"
      },
      "line": "CHI -3",
-     "total": 48.5,
+     "total": 47.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -72,16 +72,16 @@
      },
      "totalMove": {
       "open": 47.5,
-      "close": 48.5
+      "close": 47.5
      },
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+146"
+       "close": "+143"
       },
       "home": {
        "open": "-120",
-       "close": "-173"
+       "close": "-170"
       }
      }
     },
@@ -221,11 +221,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-397"
+       "close": "-396"
       },
       "home": {
        "open": "+105",
-       "close": "+314"
+       "close": "+313"
       }
      }
     },
@@ -705,7 +705,7 @@
       },
       "home": {
        "open": "-142",
-       "close": "+171"
+       "close": "+170"
       }
      }
     },
@@ -2315,39 +2315,6 @@
      "ml": null
     },
     {
-     "id": "401874416",
-     "date": "2026-12-25T00:00Z",
-     "state": "in",
-     "detail": "12:05 - 4th",
-     "tv": "ESPN",
-     "away": {
-      "id": "21",
-      "abbr": "SDSU",
-      "name": "San Diego State Aztecs",
-      "short": "San Diego St",
-      "loc": "San Diego State",
-      "rank": null,
-      "score": "25",
-      "record": "6-7"
-     },
-     "home": {
-      "id": "2439",
-      "abbr": "UNLV",
-      "name": "UNLV Rebels",
-      "short": "UNLV",
-      "loc": "UNLV",
-      "rank": null,
-      "score": "40",
-      "record": "8-4"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
      "id": "401874417",
      "date": "2026-12-26T17:00Z",
      "state": "pre",
@@ -2874,6 +2841,54 @@
        "close": "-395"
       }
      }
+    },
+    {
+     "id": "401874395",
+     "date": "2027-01-03T00:30Z",
+     "state": "pre",
+     "detail": "1/2 - 7:30 PM EST",
+     "tv": "ABC",
+     "away": {
+      "id": "66",
+      "abbr": "ISU",
+      "name": "Iowa State Cyclones",
+      "short": "Iowa State",
+      "loc": "Iowa State",
+      "rank": null,
+      "score": "0",
+      "record": "6-6"
+     },
+     "home": {
+      "id": "99",
+      "abbr": "LSU",
+      "name": "LSU Tigers",
+      "short": "LSU",
+      "loc": "LSU",
+      "rank": null,
+      "score": "0",
+      "record": "7-5"
+     },
+     "line": "LSU -7",
+     "total": 52.5,
+     "book": "DraftKings",
+     "spread": {
+      "open": -6.5,
+      "close": -7
+     },
+     "totalMove": {
+      "open": 52.5,
+      "close": 52.5
+     },
+     "ml": {
+      "away": {
+       "open": "+200",
+       "close": "+225"
+      },
+      "home": {
+       "open": "-245",
+       "close": "-278"
+      }
+     }
     }
    ]
   },
@@ -3020,29 +3035,29 @@
    "title": "Boxing: Jake Paul vs. Cédric Doumbé",
    "outcomes": [
     {
-     "label": "O/U 4.5 Rounds",
-     "pct": 100
-    },
-    {
      "label": "O/U 5.5 Rounds",
      "pct": 98
+    },
+    {
+     "label": "O/U 7.5 Rounds",
+     "pct": 11
     }
    ],
-   "volume24h": 6579386
+   "volume24h": 6567229
   },
   {
    "title": "Texans vs. Eagles",
    "outcomes": [
     {
-     "label": "1H Spread -1.5",
+     "label": "3Q Spread -2.5",
      "pct": 100
     },
     {
-     "label": "1H Spread -2.5",
-     "pct": 100
+     "label": "4Q O/U 5.5",
+     "pct": 65
     }
    ],
-   "volume24h": 2402239
+   "volume24h": 3038661
   },
   {
    "title": "Wyoming vs. Tulane",
@@ -3052,35 +3067,35 @@
      "pct": 45
     }
    ],
-   "volume24h": 1862008
+   "volume24h": 1861858
   },
   {
    "title": "San Diego State vs. UNLV",
    "outcomes": [
     {
-     "label": "O/U 31.5",
+     "label": "Spread -0.5",
      "pct": 100
     },
     {
-     "label": "O/U 33.5",
+     "label": "Spread -1.5",
      "pct": 100
     }
    ],
-   "volume24h": 1384838
+   "volume24h": 1492464
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 16
+     "pct": 15
     },
     {
      "label": "↓ 40,000",
-     "pct": 4
+     "pct": 5
     }
    ],
-   "volume24h": 1232367
+   "volume24h": 1234358
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3090,31 +3105,35 @@
      "pct": 0
     }
    ],
-   "volume24h": 1094537
+   "volume24h": 1097571
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 88
+     "pct": 85
     },
     {
      "label": "↓ 47,500",
-     "pct": 57
+     "pct": 60
     }
    ],
-   "volume24h": 967968
+   "volume24h": 975999
   },
   {
-   "title": "Trump out as President before 2027?",
+   "title": "What price will Bitcoin hit on December 24?",
    "outcomes": [
     {
-     "label": "Yes",
+     "label": "↑ 50,000",
+     "pct": 8
+    },
+    {
+     "label": "↑ 55,000",
      "pct": 0
     }
    ],
-   "volume24h": 601480
+   "volume24h": 601355
   }
  ],
  "kalshi": [
@@ -3123,14 +3142,14 @@
    "outcomes": [
     {
      "label": "Margaret Qualley",
-     "pct": 23
+     "pct": 24
     },
     {
      "label": "Zendaya",
-     "pct": 18
+     "pct": 19
     }
    ],
-   "volume24h": 50929
+   "volume24h": 50195
   },
   {
    "title": "Will the Collatz conjecture be resolved?",
@@ -3141,24 +3160,24 @@
     },
     {
      "label": "Before 2030",
-     "pct": 73
+     "pct": 75
     }
    ],
-   "volume24h": 20483
+   "volume24h": 20485
   },
   {
    "title": "When will Frank Ocean release a new album?",
    "outcomes": [
     {
      "label": "2029",
-     "pct": 40
+     "pct": 39
     },
     {
      "label": "2030",
      "pct": 32
     }
    ],
-   "volume24h": 12732
+   "volume24h": 12392
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3172,7 +3191,7 @@
      "pct": 71
     }
    ],
-   "volume24h": 10998
+   "volume24h": 10997
   },
   {
    "title": "Will the U.S. enact universal basic income?",
@@ -3189,6 +3208,20 @@
    "volume24h": 6238
   },
   {
+   "title": "When will all Millennium Prize Problems be solved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 79
+    },
+    {
+     "label": "Before 2035",
+     "pct": 75
+    }
+   ],
+   "volume24h": 6112
+  },
+  {
    "title": "2030 FIFA World Cup Champion",
    "outcomes": [
     {
@@ -3197,7 +3230,7 @@
     },
     {
      "label": "France",
-     "pct": 16
+     "pct": 14
     }
    ],
    "volume24h": 2622
@@ -3215,33 +3248,12 @@
     }
    ],
    "volume24h": 1458
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 877
   }
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T02:50:47.680Z",
+  "generatedAt": "2026-12-25T03:50:55.825Z",
   "hours": [
-   {
-    "t": "2026-12-24T18:00:00-08:00",
-    "temp": 45,
-    "pop": 27,
-    "text": "Chance Light Rain",
-    "wind": "7 mph S"
-   },
    {
     "t": "2026-12-24T19:00:00-08:00",
     "temp": 45,
@@ -3360,6 +3372,13 @@
     "pop": 13,
     "text": "Partly Sunny",
     "wind": "13 mph S"
+   },
+   {
+    "t": "2026-12-25T12:00:00-08:00",
+    "temp": 47,
+    "pop": 8,
+    "text": "Partly Sunny",
+    "wind": "12 mph S"
    }
   ],
   "periods": [
