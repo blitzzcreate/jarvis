@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:50:56.115Z",
+ "generatedAt": "2026-12-25T19:50:52.565Z",
  "sports": [
   {
    "league": "NFL",
@@ -8,7 +8,7 @@
      "id": "401873141",
      "date": "2026-12-25T18:00Z",
      "state": "in",
-     "detail": "12:08 - 2nd",
+     "detail": "10:57 - 3rd",
      "tv": "Netflix",
      "away": {
       "id": "9",
@@ -17,7 +17,7 @@
       "short": "Packers",
       "loc": "Green Bay",
       "rank": null,
-      "score": "0",
+      "score": "10",
       "record": "8-6"
      },
      "home": {
@@ -125,11 +125,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+165"
+       "close": "+164"
       },
       "home": {
        "open": "-120",
-       "close": "-197"
+       "close": "-196"
       }
      }
     },
@@ -206,11 +206,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-404"
+       "close": "-405"
       },
       "home": {
        "open": "+105",
-       "close": "+319"
+       "close": "+320"
       }
      }
     },
@@ -398,11 +398,11 @@
      "ml": {
       "away": {
        "open": "+205",
-       "close": "+233"
+       "close": "+222"
       },
       "home": {
        "open": "-250",
-       "close": "-285"
+       "close": "-271"
       }
      }
     },
@@ -446,11 +446,11 @@
      "ml": {
       "away": {
        "open": "-285",
-       "close": "+132"
+       "close": "+128"
       },
       "home": {
        "open": "+230",
-       "close": "-156"
+       "close": "-152"
       }
      }
     },
@@ -750,8 +750,8 @@
     {
      "id": "401909097",
      "date": "2026-12-25T17:00Z",
-     "state": "in",
-     "detail": "2:49 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "tv": "ABC, ESPN",
      "away": {
       "id": "24",
@@ -760,8 +760,8 @@
       "short": "Spurs",
       "loc": "San Antonio",
       "rank": null,
-      "score": "65",
-      "record": "26-6"
+      "score": "93",
+      "record": "27-6"
      },
      "home": {
       "id": "18",
@@ -770,8 +770,8 @@
       "short": "Knicks",
       "loc": "New York",
       "rank": null,
-      "score": "56",
-      "record": "15-15"
+      "score": "91",
+      "record": "15-16"
      },
      "line": "",
      "total": null,
@@ -783,8 +783,8 @@
     {
      "id": "401909098",
      "date": "2026-12-25T19:30Z",
-     "state": "pre",
-     "detail": "12/25 - 2:30 PM EST",
+     "state": "in",
+     "detail": "10:52 - 1st",
      "tv": "ABC, ESPN",
      "away": {
       "id": "14",
@@ -793,7 +793,7 @@
       "short": "Heat",
       "loc": "Miami",
       "rank": null,
-      "score": "0",
+      "score": "2",
       "record": "20-10"
      },
      "home": {
@@ -803,30 +803,15 @@
       "short": "Celtics",
       "loc": "Boston",
       "rank": null,
-      "score": "0",
+      "score": "3",
       "record": "22-8"
      },
-     "line": "BOS -6.5",
-     "total": 226.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -5.5,
-      "close": -6.5
-     },
-     "totalMove": {
-      "open": 229.5,
-      "close": 226.5
-     },
-     "ml": {
-      "away": {
-       "open": "+164",
-       "close": "+191"
-      },
-      "home": {
-       "open": "-198",
-       "close": "-230"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401909099",
@@ -868,11 +853,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "-105"
+       "close": "-101"
       },
       "home": {
        "open": "-120",
-       "close": "-112"
+       "close": "-117"
       }
      }
     },
@@ -2372,11 +2357,11 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "-218"
+       "close": "-225"
       },
       "home": {
        "open": "+114",
-       "close": "+180"
+       "close": "+185"
       }
      }
     },
@@ -3005,29 +2990,29 @@
    "title": "Packers vs. Bears",
    "outcomes": [
     {
-     "label": "1Q Spread -2.5",
-     "pct": 100
+     "label": "O/U 24.5",
+     "pct": 95
     },
     {
-     "label": "1Q Spread -3.5",
-     "pct": 100
+     "label": "O/U 26.5",
+     "pct": 94
     }
    ],
-   "volume24h": 2964785
+   "volume24h": 5194393
   },
   {
    "title": "Spurs vs. Knicks",
    "outcomes": [
     {
-     "label": "Jalen Brunson: Points O/U 9.5",
+     "label": "Victor Wembanyama: Points O/U 29.5",
      "pct": 100
     },
     {
-     "label": "Karl-Anthony Towns: Points O/U 9.5",
+     "label": "Jalen Brunson: Points O/U 25.5",
      "pct": 100
     }
    ],
-   "volume24h": 2758091
+   "volume24h": 4319130
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3037,21 +3022,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 1028789
+   "volume24h": 1045615
   },
   {
-   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "title": "Heat vs. Celtics",
    "outcomes": [
     {
-     "label": "380-399",
-     "pct": 100
+     "label": "O/U 197.5",
+     "pct": 96
     },
     {
-     "label": "400-419",
-     "pct": 0
+     "label": "O/U 199.5",
+     "pct": 95
     }
    ],
-   "volume24h": 788313
+   "volume24h": 1036860
   },
   {
    "title": "What price will Bitcoin hit in December?",
@@ -3065,35 +3050,21 @@
      "pct": 57
     }
    ],
-   "volume24h": 707997
+   "volume24h": 698802
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 14
+     "pct": 13
     },
     {
      "label": "↓ 40,000",
      "pct": 4
     }
    ],
-   "volume24h": 643250
-  },
-  {
-   "title": "French Presidential Election Winner",
-   "outcomes": [
-    {
-     "label": "Marine Le Pen",
-     "pct": 50
-    },
-    {
-     "label": "David Lisnard",
-     "pct": 30
-    }
-   ],
-   "volume24h": 572891
+   "volume24h": 633839
   },
   {
    "title": "Bills vs. Broncos",
@@ -3107,238 +3078,132 @@
      "pct": 98
     }
    ],
-   "volume24h": 559170
+   "volume24h": 610257
+  },
+  {
+   "title": "76ers vs. Lakers",
+   "outcomes": [
+    {
+     "label": "1H O/U 98.5",
+     "pct": 91
+    },
+    {
+     "label": "O/U 198.5",
+     "pct": 89
+    }
+   ],
+   "volume24h": 593426
   }
  ],
- "kalshi": [
-  {
-   "title": "When will Texas enact a state income tax?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 15
-    },
-    {
-     "label": "Before 2029",
-     "pct": 10
-    }
-   ],
-   "volume24h": 97977
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 53126
-  },
-  {
-   "title": "When will Frank Ocean release a new album?",
-   "outcomes": [
-    {
-     "label": "2029",
-     "pct": 39
-    },
-    {
-     "label": "2030",
-     "pct": 32
-    }
-   ],
-   "volume24h": 15102
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margot Robbie",
-     "pct": 25
-    },
-    {
-     "label": "Margaret Qualley",
-     "pct": 23
-    }
-   ],
-   "volume24h": 9776
-  },
-  {
-   "title": "Will the U.S. enact universal basic income?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2035",
-     "pct": 33
-    },
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 27
-    }
-   ],
-   "volume24h": 6238
-  },
-  {
-   "title": "When will all Millennium Prize Problems be solved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 75
-    }
-   ],
-   "volume24h": 6119
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 82
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 4119
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 21
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 3128
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T18:50:57.797Z",
+  "generatedAt": "2026-12-25T19:50:53.717Z",
   "hours": [
    {
-    "t": "2026-12-25T10:00:00-08:00",
-    "temp": 44,
-    "pop": 21,
-    "text": "Slight Chance Light Rain",
-    "wind": "8 mph S"
-   },
-   {
     "t": "2026-12-25T11:00:00-08:00",
-    "temp": 45,
-    "pop": 9,
-    "text": "Partly Sunny",
-    "wind": "9 mph S"
+    "temp": 46,
+    "pop": 5,
+    "text": "Mostly Sunny",
+    "wind": "10 mph S"
    },
    {
     "t": "2026-12-25T12:00:00-08:00",
     "temp": 47,
-    "pop": 9,
+    "pop": 2,
     "text": "Mostly Sunny",
     "wind": "9 mph S"
    },
    {
     "t": "2026-12-25T13:00:00-08:00",
-    "temp": 47,
-    "pop": 11,
+    "temp": 48,
+    "pop": 1,
     "text": "Partly Sunny",
     "wind": "8 mph S"
    },
    {
     "t": "2026-12-25T14:00:00-08:00",
     "temp": 48,
-    "pop": 6,
-    "text": "Partly Sunny",
-    "wind": "8 mph S"
+    "pop": 1,
+    "text": "Mostly Sunny",
+    "wind": "7 mph S"
    },
    {
     "t": "2026-12-25T15:00:00-08:00",
-    "temp": 48,
-    "pop": 10,
-    "text": "Partly Sunny",
+    "temp": 49,
+    "pop": 1,
+    "text": "Mostly Sunny",
     "wind": "6 mph S"
    },
    {
     "t": "2026-12-25T16:00:00-08:00",
-    "temp": 48,
-    "pop": 5,
+    "temp": 47,
+    "pop": 0,
     "text": "Mostly Sunny",
-    "wind": "5 mph S"
+    "wind": "6 mph SSE"
    },
    {
     "t": "2026-12-25T17:00:00-08:00",
     "temp": 46,
-    "pop": 1,
-    "text": "Mostly Sunny",
-    "wind": "5 mph SE"
+    "pop": 0,
+    "text": "Sunny",
+    "wind": "6 mph ESE"
    },
    {
     "t": "2026-12-25T18:00:00-08:00",
-    "temp": 45,
+    "temp": 44,
     "pop": 0,
-    "text": "Partly Cloudy",
-    "wind": "5 mph SE"
+    "text": "Mostly Clear",
+    "wind": "6 mph ESE"
    },
    {
     "t": "2026-12-25T19:00:00-08:00",
-    "temp": 44,
+    "temp": 42,
     "pop": 0,
-    "text": "Mostly Cloudy",
-    "wind": "5 mph ESE"
+    "text": "Partly Cloudy",
+    "wind": "6 mph E"
    },
    {
     "t": "2026-12-25T20:00:00-08:00",
-    "temp": 42,
+    "temp": 41,
     "pop": 0,
     "text": "Mostly Cloudy",
-    "wind": "5 mph ESE"
+    "wind": "6 mph E"
    },
    {
     "t": "2026-12-25T21:00:00-08:00",
     "temp": 41,
     "pop": 0,
     "text": "Mostly Cloudy",
-    "wind": "6 mph ESE"
+    "wind": "6 mph E"
    },
    {
     "t": "2026-12-25T22:00:00-08:00",
     "temp": 41,
     "pop": 0,
     "text": "Mostly Cloudy",
-    "wind": "9 mph ESE"
+    "wind": "7 mph E"
    },
    {
     "t": "2026-12-25T23:00:00-08:00",
     "temp": 41,
     "pop": 0,
     "text": "Mostly Cloudy",
-    "wind": "12 mph ESE"
+    "wind": "9 mph E"
    },
    {
     "t": "2026-12-26T00:00:00-08:00",
     "temp": 41,
     "pop": 0,
     "text": "Mostly Cloudy",
-    "wind": "13 mph ESE"
+    "wind": "10 mph E"
    },
    {
     "t": "2026-12-26T01:00:00-08:00",
     "temp": 42,
     "pop": 1,
     "text": "Mostly Cloudy",
-    "wind": "14 mph ESE"
+    "wind": "13 mph E"
    },
    {
     "t": "2026-12-26T02:00:00-08:00",
@@ -3349,23 +3214,30 @@
    },
    {
     "t": "2026-12-26T03:00:00-08:00",
-    "temp": 44,
-    "pop": 3,
-    "text": "Cloudy",
+    "temp": 42,
+    "pop": 2,
+    "text": "Mostly Cloudy",
     "wind": "15 mph ESE"
+   },
+   {
+    "t": "2026-12-26T04:00:00-08:00",
+    "temp": 44,
+    "pop": 29,
+    "text": "Chance Light Rain",
+    "wind": "18 mph ESE"
    }
   ],
   "periods": [
    {
     "name": "Christmas Day",
-    "start": "2026-12-25T10:00:00-08:00",
+    "start": "2026-12-25T11:00:00-08:00",
     "end": "2026-12-25T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
-    "pop": 7,
-    "wind": "6 to 12 mph SSE",
+    "pop": 5,
+    "wind": "6 to 10 mph SSE",
     "short": "Mostly Sunny",
-    "detail": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South southeast wind 6 to 12 mph."
+    "detail": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South southeast wind 6 to 10 mph."
    },
    {
     "name": "Tonight",
