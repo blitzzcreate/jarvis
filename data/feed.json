@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:50:58.857Z",
+ "generatedAt": "2026-12-25T14:51:01.666Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+152"
+       "close": "+151"
       },
       "home": {
        "open": "-120",
-       "close": "-181"
+       "close": "-180"
       }
      }
     },
@@ -92,11 +92,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-180"
+       "close": "-181"
       },
       "home": {
        "open": "+105",
-       "close": "+151"
+       "close": "+152"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+167"
+       "close": "+169"
       },
       "home": {
        "open": "-120",
-       "close": "-199"
+       "close": "-201"
       }
      }
     },
@@ -932,12 +932,12 @@
       "score": "0",
       "record": "21-10"
      },
-     "line": "MIN -5.5",
+     "line": "MIN -4.5",
      "total": 223.5,
      "book": "DraftKings",
      "spread": {
       "open": 3.5,
-      "close": -5.5
+      "close": -4.5
      },
      "totalMove": {
       "open": 231.5,
@@ -946,11 +946,11 @@
      "ml": {
       "away": {
        "open": "-170",
-       "close": "+170"
+       "close": "+155"
       },
       "home": {
        "open": "+142",
-       "close": "-204"
+       "close": "-185"
       }
      }
     },
@@ -3036,14 +3036,14 @@
    "outcomes": [
     {
      "label": "↓ 47,500",
-     "pct": 55
+     "pct": 61
     },
     {
      "label": "↑ 52,500",
-     "pct": 41
+     "pct": 37
     }
    ],
-   "volume24h": 1096197
+   "volume24h": 1081760
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3053,21 +3053,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 1092531
+   "volume24h": 1081313
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 16
+     "pct": 14
     },
     {
      "label": "↓ 40,000",
-     "pct": 3
+     "pct": 4
     }
    ],
-   "volume24h": 799062
+   "volume24h": 767063
   },
   {
    "title": "Trump out as President before 2027?",
@@ -3077,7 +3077,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 641333
+   "volume24h": 643175
   },
   {
    "title": "Bitcoin above ___ on December 25?",
@@ -3091,21 +3091,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 598173
+   "volume24h": 638496
   },
   {
    "title": "Elon Musk # tweets December 18 - December 25, 2026?",
    "outcomes": [
     {
      "label": "380-399",
-     "pct": 64
+     "pct": 72
     },
     {
      "label": "400-419",
-     "pct": 34
+     "pct": 27
     }
    ],
-   "volume24h": 595232
+   "volume24h": 609147
   },
   {
    "title": "French Presidential Election Winner",
@@ -3119,7 +3119,7 @@
      "pct": 30
     }
    ],
-   "volume24h": 528658
+   "volume24h": 556513
   },
   {
    "title": "Will Satoshi move any Bitcoin by...?",
@@ -3130,137 +3130,17 @@
     },
     {
      "label": "June 30, 2027",
-     "pct": 19
+     "pct": 18
     }
    ],
-   "volume24h": 470227
+   "volume24h": 477244
   }
  ],
- "kalshi": [
-  {
-   "title": "When will Texas enact a state income tax?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 14
-    },
-    {
-     "label": "Before 2029",
-     "pct": 10
-    }
-   ],
-   "volume24h": 97351
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 53034
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margaret Qualley",
-     "pct": 24
-    },
-    {
-     "label": "Zendaya",
-     "pct": 19
-    }
-   ],
-   "volume24h": 51187
-  },
-  {
-   "title": "When will Frank Ocean release a new album?",
-   "outcomes": [
-    {
-     "label": "2029",
-     "pct": 39
-    },
-    {
-     "label": "2030",
-     "pct": 32
-    }
-   ],
-   "volume24h": 16796
-  },
-  {
-   "title": "Will the U.S. enact universal basic income?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2035",
-     "pct": 33
-    },
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 27
-    }
-   ],
-   "volume24h": 6238
-  },
-  {
-   "title": "When will all Millennium Prize Problems be solved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 75
-    }
-   ],
-   "volume24h": 6112
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 16
-    },
-    {
-     "label": "France",
-     "pct": 16
-    }
-   ],
-   "volume24h": 3786
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 1760
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T13:51:00.406Z",
+  "generatedAt": "2026-12-25T14:51:02.940Z",
   "hours": [
-   {
-    "t": "2026-12-25T05:00:00-08:00",
-    "temp": 44,
-    "pop": 83,
-    "text": "Light Rain",
-    "wind": "8 mph S"
-   },
    {
     "t": "2026-12-25T06:00:00-08:00",
     "temp": 44,
@@ -3379,20 +3259,16 @@
     "pop": 0,
     "text": "Mostly Cloudy",
     "wind": "9 mph ESE"
+   },
+   {
+    "t": "2026-12-25T23:00:00-08:00",
+    "temp": 41,
+    "pop": 0,
+    "text": "Mostly Cloudy",
+    "wind": "12 mph ESE"
    }
   ],
   "periods": [
-   {
-    "name": "Overnight",
-    "start": "2026-12-25T05:00:00-08:00",
-    "end": "2026-12-25T06:00:00-08:00",
-    "isDay": false,
-    "temp": 44,
-    "pop": 83,
-    "wind": "8 mph S",
-    "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a low around 44. South wind around 8 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
-   },
    {
     "name": "Christmas Day",
     "start": "2026-12-25T06:00:00-08:00",
@@ -3405,7 +3281,7 @@
     "detail": "A chance of rain before 11am. Partly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South wind 5 to 9 mph, with gusts as high as 21 mph. Chance of precipitation is 50%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
-    "name": "Friday Night",
+    "name": "Tonight",
     "start": "2026-12-25T18:00:00-08:00",
     "end": "2026-12-26T06:00:00-08:00",
     "isDay": false,
@@ -3424,7 +3300,7 @@
     "pop": 97,
     "wind": "8 to 15 mph SSE",
     "short": "Light Rain",
-    "detail": "Rain. Cloudy, with a high near 48. South southeast wind 8 to 15 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Cloudy. High near 48, with temperatures falling to around 46 in the afternoon. South southeast wind 8 to 15 mph, with gusts as high as 32 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Saturday Night",
@@ -3446,7 +3322,7 @@
     "pop": 30,
     "wind": "8 mph SE",
     "short": "Chance Light Rain then Mostly Cloudy",
-    "detail": "A chance of rain before 10am. Mostly cloudy, with a high near 50. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "A chance of rain before 10am. Mostly cloudy, with a high near 50. Southeast wind around 8 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Sunday Night",
@@ -3469,6 +3345,17 @@
     "wind": "5 to 9 mph SE",
     "short": "Chance Light Rain",
     "detail": "A chance of rain after 10am. Mostly cloudy, with a high near 49."
+   },
+   {
+    "name": "Monday Night",
+    "start": "2026-12-28T18:00:00-08:00",
+    "end": "2026-12-29T06:00:00-08:00",
+    "isDay": false,
+    "temp": 42,
+    "pop": 44,
+    "wind": "7 mph SE",
+    "short": "Chance Light Rain",
+    "detail": "A chance of rain. Cloudy, with a low around 42."
    }
   ]
  }
