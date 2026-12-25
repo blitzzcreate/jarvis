@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:50:56.096Z",
+ "generatedAt": "2026-12-25T13:50:58.857Z",
  "sports": [
   {
    "league": "NFL",
@@ -92,11 +92,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-177"
+       "close": "-180"
       },
       "home": {
        "open": "+105",
-       "close": "+149"
+       "close": "+151"
       }
      }
     },
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+169"
+       "close": "+167"
       },
       "home": {
        "open": "-120",
-       "close": "-202"
+       "close": "-199"
       }
      }
     },
@@ -207,12 +207,12 @@
       "score": "0",
       "record": "4-10"
      },
-     "line": "CIN -7.5",
+     "line": "CIN -8.5",
      "total": 53.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
-      "close": 7.5
+      "close": 8.5
      },
      "totalMove": {
       "open": 52.5,
@@ -688,7 +688,7 @@
       "record": "5-9"
      },
      "line": "JAX -3.5",
-     "total": 55.5,
+     "total": 54.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -696,7 +696,7 @@
      },
      "totalMove": {
       "open": 51.5,
-      "close": 55.5
+      "close": 54.5
      },
      "ml": {
       "away": {
@@ -3035,15 +3035,15 @@
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "↑ 52,500",
-     "pct": 52
+     "label": "↓ 47,500",
+     "pct": 55
     },
     {
-     "label": "↓ 47,500",
-     "pct": 46
+     "label": "↑ 52,500",
+     "pct": 41
     }
    ],
-   "volume24h": 1083228
+   "volume24h": 1096197
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3053,35 +3053,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 1079529
+   "volume24h": 1092531
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 22
+     "pct": 16
     },
     {
-     "label": "↑ 60,000",
-     "pct": 4
+     "label": "↓ 40,000",
+     "pct": 3
     }
    ],
-   "volume24h": 833552
-  },
-  {
-   "title": "Dota 2: RISE vs LEGION (BO3) - EPL Masters Playoffs",
-   "outcomes": [
-    {
-     "label": "Game Handicap: LEGION (-1.5) vs RISE (+1.5)",
-     "pct": 100
-    },
-    {
-     "label": "Game 2 Winner",
-     "pct": 0
-    }
-   ],
-   "volume24h": 667257
+   "volume24h": 799062
   },
   {
    "title": "Trump out as President before 2027?",
@@ -3091,21 +3077,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 640623
-  },
-  {
-   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
-   "outcomes": [
-    {
-     "label": "380-399",
-     "pct": 60
-    },
-    {
-     "label": "400-419",
-     "pct": 37
-    }
-   ],
-   "volume24h": 601691
+   "volume24h": 641333
   },
   {
    "title": "Bitcoin above ___ on December 25?",
@@ -3119,7 +3091,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 542328
+   "volume24h": 598173
+  },
+  {
+   "title": "Elon Musk # tweets December 18 - December 25, 2026?",
+   "outcomes": [
+    {
+     "label": "380-399",
+     "pct": 64
+    },
+    {
+     "label": "400-419",
+     "pct": 34
+    }
+   ],
+   "volume24h": 595232
   },
   {
    "title": "French Presidential Election Winner",
@@ -3133,7 +3119,21 @@
      "pct": 30
     }
    ],
-   "volume24h": 536114
+   "volume24h": 528658
+  },
+  {
+   "title": "Will Satoshi move any Bitcoin by...?",
+   "outcomes": [
+    {
+     "label": "December 31, 2027",
+     "pct": 25
+    },
+    {
+     "label": "June 30, 2027",
+     "pct": 19
+    }
+   ],
+   "volume24h": 470227
   }
  ],
  "kalshi": [
@@ -3163,7 +3163,7 @@
      "pct": 1
     }
    ],
-   "volume24h": 52921
+   "volume24h": 53034
   },
   {
    "title": "Next James Bond film: Actress cast as a Bond girl",
@@ -3191,7 +3191,7 @@
      "pct": 32
     }
    ],
-   "volume24h": 16349
+   "volume24h": 16796
   },
   {
    "title": "Will the U.S. enact universal basic income?",
@@ -3226,14 +3226,14 @@
    "outcomes": [
     {
      "label": "Spain",
-     "pct": 20
+     "pct": 16
     },
     {
      "label": "France",
      "pct": 16
     }
    ],
-   "volume24h": 3783
+   "volume24h": 3786
   },
   {
    "title": "When will P vs NP be resolved?",
@@ -3252,15 +3252,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T12:50:57.760Z",
+  "generatedAt": "2026-12-25T13:51:00.406Z",
   "hours": [
-   {
-    "t": "2026-12-25T04:00:00-08:00",
-    "temp": 44,
-    "pop": 46,
-    "text": "Chance Light Rain",
-    "wind": "9 mph S"
-   },
    {
     "t": "2026-12-25T05:00:00-08:00",
     "temp": 44,
@@ -3379,19 +3372,26 @@
     "pop": 0,
     "text": "Mostly Cloudy",
     "wind": "6 mph ESE"
+   },
+   {
+    "t": "2026-12-25T22:00:00-08:00",
+    "temp": 41,
+    "pop": 0,
+    "text": "Mostly Cloudy",
+    "wind": "9 mph ESE"
    }
   ],
   "periods": [
    {
     "name": "Overnight",
-    "start": "2026-12-25T03:00:00-08:00",
+    "start": "2026-12-25T05:00:00-08:00",
     "end": "2026-12-25T06:00:00-08:00",
     "isDay": false,
     "temp": 44,
     "pop": 83,
-    "wind": "9 mph S",
+    "wind": "8 mph S",
     "short": "Light Rain",
-    "detail": "Rain. Mostly cloudy, with a low around 44. South wind around 9 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "Rain. Cloudy, with a low around 44. South wind around 8 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Christmas Day",
