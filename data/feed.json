@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T11:50:55.750Z",
+ "generatedAt": "2026-12-25T12:50:56.096Z",
  "sports": [
   {
    "league": "NFL",
@@ -44,11 +44,11 @@
      "ml": {
       "away": {
        "open": "-102",
-       "close": "+155"
+       "close": "+152"
       },
       "home": {
        "open": "-120",
-       "close": "-184"
+       "close": "-181"
       }
      }
     },
@@ -653,7 +653,7 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "-178"
+       "close": "-177"
       },
       "home": {
        "open": "-155",
@@ -688,7 +688,7 @@
       "record": "5-9"
      },
      "line": "JAX -3.5",
-     "total": 54.5,
+     "total": 55.5,
      "book": "DraftKings",
      "spread": {
       "open": -2.5,
@@ -696,7 +696,7 @@
      },
      "totalMove": {
       "open": 51.5,
-      "close": 54.5
+      "close": 55.5
      },
      "ml": {
       "away": {
@@ -789,7 +789,7 @@
       "record": "15-15"
      },
      "line": "SA -5.5",
-     "total": 212.5,
+     "total": 213.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -797,7 +797,7 @@
      },
      "totalMove": {
       "open": 229.5,
-      "close": 212.5
+      "close": 213.5
      },
      "ml": {
       "away": {
@@ -946,11 +946,11 @@
      "ml": {
       "away": {
        "open": "-170",
-       "close": "+177"
+       "close": "+170"
       },
       "home": {
        "open": "+142",
-       "close": "-213"
+       "close": "-204"
       }
      }
     },
@@ -3032,16 +3032,6 @@
  ],
  "polymarket": [
   {
-   "title": "Will Variational launch a token by ___ ?",
-   "outcomes": [
-    {
-     "label": "December 31, 2026",
-     "pct": 0
-    }
-   ],
-   "volume24h": 1090304
-  },
-  {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
@@ -3050,10 +3040,20 @@
     },
     {
      "label": "↓ 47,500",
-     "pct": 47
+     "pct": 46
     }
    ],
-   "volume24h": 1077191
+   "volume24h": 1083228
+  },
+  {
+   "title": "Will Variational launch a token by ___ ?",
+   "outcomes": [
+    {
+     "label": "December 31, 2026",
+     "pct": 0
+    }
+   ],
+   "volume24h": 1079529
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3067,21 +3067,21 @@
      "pct": 4
     }
    ],
-   "volume24h": 816367
+   "volume24h": 833552
   },
   {
-   "title": "Counter-Strike: Kaleido Gaming vs Morningstar (BO3) - VOID Masters Group A",
+   "title": "Dota 2: RISE vs LEGION (BO3) - EPL Masters Playoffs",
    "outcomes": [
     {
-     "label": "O/U 2.5 Games",
+     "label": "Game Handicap: LEGION (-1.5) vs RISE (+1.5)",
      "pct": 100
     },
     {
-     "label": "Match Winner",
+     "label": "Game 2 Winner",
      "pct": 0
     }
    ],
-   "volume24h": 659094
+   "volume24h": 667257
   },
   {
    "title": "Trump out as President before 2027?",
@@ -3091,35 +3091,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 639930
+   "volume24h": 640623
   },
   {
    "title": "Elon Musk # tweets December 18 - December 25, 2026?",
    "outcomes": [
     {
      "label": "380-399",
-     "pct": 58
+     "pct": 60
     },
     {
      "label": "400-419",
-     "pct": 36
+     "pct": 37
     }
    ],
-   "volume24h": 600743
-  },
-  {
-   "title": "French Presidential Election Winner",
-   "outcomes": [
-    {
-     "label": "Marine Le Pen",
-     "pct": 50
-    },
-    {
-     "label": "David Lisnard",
-     "pct": 30
-    }
-   ],
-   "volume24h": 536709
+   "volume24h": 601691
   },
   {
    "title": "Bitcoin above ___ on December 25?",
@@ -3133,7 +3119,21 @@
      "pct": 100
     }
    ],
-   "volume24h": 531467
+   "volume24h": 542328
+  },
+  {
+   "title": "French Presidential Election Winner",
+   "outcomes": [
+    {
+     "label": "Marine Le Pen",
+     "pct": 50
+    },
+    {
+     "label": "David Lisnard",
+     "pct": 30
+    }
+   ],
+   "volume24h": 536114
   }
  ],
  "kalshi": [
@@ -3177,7 +3177,7 @@
      "pct": 19
     }
    ],
-   "volume24h": 51183
+   "volume24h": 51187
   },
   {
    "title": "When will Frank Ocean release a new album?",
@@ -3252,15 +3252,8 @@
  ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T11:50:57.544Z",
+  "generatedAt": "2026-12-25T12:50:57.760Z",
   "hours": [
-   {
-    "t": "2026-12-25T03:00:00-08:00",
-    "temp": 45,
-    "pop": 27,
-    "text": "Chance Light Rain",
-    "wind": "8 mph S"
-   },
    {
     "t": "2026-12-25T04:00:00-08:00",
     "temp": 44,
@@ -3379,6 +3372,13 @@
     "pop": 0,
     "text": "Mostly Cloudy",
     "wind": "5 mph ESE"
+   },
+   {
+    "t": "2026-12-25T21:00:00-08:00",
+    "temp": 41,
+    "pop": 0,
+    "text": "Mostly Cloudy",
+    "wind": "6 mph ESE"
    }
   ],
   "periods": [
