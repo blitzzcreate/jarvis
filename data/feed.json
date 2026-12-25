@@ -1,9 +1,42 @@
 {
- "generatedAt": "2026-12-25T21:51:00.947Z",
+ "generatedAt": "2026-12-25T22:50:49.644Z",
  "sports": [
   {
    "league": "NFL",
    "games": [
+    {
+     "id": "401873142",
+     "date": "2026-12-25T21:30Z",
+     "state": "in",
+     "detail": "2:00 - 2nd",
+     "tv": "Netflix",
+     "away": {
+      "id": "2",
+      "abbr": "BUF",
+      "name": "Buffalo Bills",
+      "short": "Bills",
+      "loc": "Buffalo",
+      "rank": null,
+      "score": "10",
+      "record": "12-2"
+     },
+     "home": {
+      "id": "7",
+      "abbr": "DEN",
+      "name": "Denver Broncos",
+      "short": "Broncos",
+      "loc": "Denver",
+      "rank": null,
+      "score": "3",
+      "record": "11-3"
+     },
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
+    },
     {
      "id": "401873141",
      "date": "2026-12-25T18:00Z",
@@ -29,39 +62,6 @@
       "rank": null,
       "score": "21",
       "record": "12-3"
-     },
-     "line": "",
-     "total": null,
-     "book": "",
-     "spread": null,
-     "totalMove": null,
-     "ml": null
-    },
-    {
-     "id": "401873142",
-     "date": "2026-12-25T21:30Z",
-     "state": "in",
-     "detail": "8:50 - 1st",
-     "tv": "Netflix",
-     "away": {
-      "id": "2",
-      "abbr": "BUF",
-      "name": "Buffalo Bills",
-      "short": "Bills",
-      "loc": "Buffalo",
-      "rank": null,
-      "score": "0",
-      "record": "12-2"
-     },
-     "home": {
-      "id": "7",
-      "abbr": "DEN",
-      "name": "Denver Broncos",
-      "short": "Broncos",
-      "loc": "Denver",
-      "rank": null,
-      "score": "3",
-      "record": "11-3"
      },
      "line": "",
      "total": null,
@@ -110,11 +110,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+178"
+       "close": "+176"
       },
       "home": {
        "open": "-120",
-       "close": "-213"
+       "close": "-211"
       }
      }
     },
@@ -191,11 +191,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-404"
+       "close": "-428"
       },
       "home": {
        "open": "+105",
-       "close": "+319"
+       "close": "+335"
       }
      }
     },
@@ -287,11 +287,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-170"
+       "close": "-172"
       },
       "home": {
        "open": "+105",
-       "close": "+143"
+       "close": "+144"
       }
      }
     },
@@ -575,7 +575,7 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "+131"
+       "close": "+130"
       },
       "home": {
        "open": "-125",
@@ -623,11 +623,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "-164"
+       "close": "-163"
       },
       "home": {
        "open": "-155",
-       "close": "+138"
+       "close": "+137"
       }
      }
     },
@@ -768,8 +768,8 @@
     {
      "id": "401909098",
      "date": "2026-12-25T19:30Z",
-     "state": "in",
-     "detail": "6:37 - 4th",
+     "state": "post",
+     "detail": "Final",
      "tv": "ABC, ESPN",
      "away": {
       "id": "14",
@@ -778,8 +778,8 @@
       "short": "Heat",
       "loc": "Miami",
       "rank": null,
-      "score": "74",
-      "record": "20-10"
+      "score": "85",
+      "record": "20-11"
      },
      "home": {
       "id": "2",
@@ -788,8 +788,8 @@
       "short": "Celtics",
       "loc": "Boston",
       "rank": null,
-      "score": "113",
-      "record": "22-8"
+      "score": "131",
+      "record": "23-8"
      },
      "line": "",
      "total": null,
@@ -801,8 +801,8 @@
     {
      "id": "401909099",
      "date": "2026-12-25T22:00Z",
-     "state": "pre",
-     "detail": "12/25 - 5:00 PM EST",
+     "state": "in",
+     "detail": "11:18 - 2nd",
      "tv": "ABC, ESPN",
      "away": {
       "id": "20",
@@ -811,7 +811,7 @@
       "short": "76ers",
       "loc": "Philadelphia",
       "rank": null,
-      "score": "0",
+      "score": "26",
       "record": "19-11"
      },
      "home": {
@@ -821,30 +821,15 @@
       "short": "Lakers",
       "loc": "Los Angeles",
       "rank": null,
-      "score": "0",
+      "score": "41",
       "record": "23-7"
      },
-     "line": "LAL -1.5",
-     "total": 218.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -1.5,
-      "close": -1.5
-     },
-     "totalMove": {
-      "open": 234.5,
-      "close": 218.5
-     },
-     "ml": {
-      "away": {
-       "open": "+100",
-       "close": "+109"
-      },
-      "home": {
-       "open": "-120",
-       "close": "-129"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401909100",
@@ -886,11 +871,11 @@
      "ml": {
       "away": {
        "open": "-170",
-       "close": "+155"
+       "close": "+149"
       },
       "home": {
        "open": "+142",
-       "close": "-185"
+       "close": "-178"
       }
      }
     },
@@ -2975,67 +2960,29 @@
    "title": "Bills vs. Broncos",
    "outcomes": [
     {
-     "label": "O/U 26.5",
-     "pct": 99
-    },
-    {
-     "label": "O/U 24.5",
-     "pct": 97
-    }
-   ],
-   "volume24h": 3384759
-  },
-  {
-   "title": "Heat vs. Celtics",
-   "outcomes": [
-    {
-     "label": "Spread -6.5",
+     "label": "2Q O/U 5.5",
      "pct": 100
     },
     {
-     "label": "Spread -5.5",
+     "label": "2Q O/U 6.5",
      "pct": 100
     }
    ],
-   "volume24h": 2757761
+   "volume24h": 4010436
   },
   {
    "title": "76ers vs. Lakers",
    "outcomes": [
     {
-     "label": "1H O/U 98.5",
-     "pct": 92
+     "label": "Austin Reaves: Assists O/U 1.5",
+     "pct": 100
     },
     {
-     "label": "1H O/U 100.5",
-     "pct": 91
+     "label": "Collin Sexton: 3-Pointers Made O/U 0.5",
+     "pct": 100
     }
    ],
-   "volume24h": 1422155
-  },
-  {
-   "title": "Will Variational launch a token by ___ ?",
-   "outcomes": [
-    {
-     "label": "December 31, 2026",
-     "pct": 0
-    }
-   ],
-   "volume24h": 911040
-  },
-  {
-   "title": "French Presidential Election Winner",
-   "outcomes": [
-    {
-     "label": "Marine Le Pen",
-     "pct": 50
-    },
-    {
-     "label": "David Lisnard",
-     "pct": 30
-    }
-   ],
-   "volume24h": 889747
+   "volume24h": 2033069
   },
   {
    "title": "Dota 2: Froglings vs CyberHero (BO3) - EPL Masters Playoffs",
@@ -3046,52 +2993,87 @@
     },
     {
      "label": "Match Winner",
-     "pct": 33
+     "pct": 98
     }
    ],
-   "volume24h": 782445
+   "volume24h": 1064837
+  },
+  {
+   "title": "French Presidential Election Winner",
+   "outcomes": [
+    {
+     "label": "Marine Le Pen",
+     "pct": 50
+    },
+    {
+     "label": "David Lisnard",
+     "pct": 29
+    }
+   ],
+   "volume24h": 924625
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
-     "label": "↑ 50,000",
-     "pct": 100
+     "label": "↓ 47,500",
+     "pct": 50
     },
     {
-     "label": "↓ 47,500",
-     "pct": 52
+     "label": "↑ 52,500",
+     "pct": 43
     }
    ],
-   "volume24h": 723752
+   "volume24h": 695417
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 16
+     "pct": 17
     },
     {
      "label": "↓ 40,000",
      "pct": 3
     }
    ],
-   "volume24h": 630990
+   "volume24h": 621665
+  },
+  {
+   "title": "Thunder vs. Timberwolves",
+   "outcomes": [
+    {
+     "label": "O/U 197.5",
+     "pct": 94
+    },
+    {
+     "label": "O/U 199.5",
+     "pct": 92
+    }
+   ],
+   "volume24h": 518249
+  },
+  {
+   "title": "Will Satoshi move any Bitcoin by...?",
+   "outcomes": [
+    {
+     "label": "December 31, 2027",
+     "pct": 25
+    },
+    {
+     "label": "June 30, 2027",
+     "pct": 19
+    }
+   ],
+   "volume24h": 447299
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T21:51:02.444Z",
+  "generatedAt": "2026-12-25T22:50:51.298Z",
   "hours": [
-   {
-    "t": "2026-12-25T13:00:00-08:00",
-    "temp": 48,
-    "pop": 1,
-    "text": "Partly Sunny",
-    "wind": "8 mph S"
-   },
    {
     "t": "2026-12-25T14:00:00-08:00",
     "temp": 48,
@@ -3210,19 +3192,26 @@
     "pop": 88,
     "text": "Light Rain",
     "wind": "15 mph SE"
+   },
+   {
+    "t": "2026-12-26T07:00:00-08:00",
+    "temp": 45,
+    "pop": 59,
+    "text": "Light Rain Likely",
+    "wind": "14 mph SSE"
    }
   ],
   "periods": [
    {
     "name": "Christmas Day",
-    "start": "2026-12-25T12:00:00-08:00",
+    "start": "2026-12-25T14:00:00-08:00",
     "end": "2026-12-25T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
-    "pop": 2,
-    "wind": "6 to 9 mph SSE",
+    "pop": 1,
+    "wind": "7 mph SSE",
     "short": "Mostly Sunny",
-    "detail": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South southeast wind 6 to 9 mph."
+    "detail": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South southeast wind around 7 mph."
    },
    {
     "name": "Tonight",
