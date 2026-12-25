@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T20:50:54.717Z",
+ "generatedAt": "2026-12-25T21:51:00.947Z",
  "sports": [
   {
    "league": "NFL",
@@ -7,8 +7,8 @@
     {
      "id": "401873141",
      "date": "2026-12-25T18:00Z",
-     "state": "in",
-     "detail": "2:55 - 4th",
+     "state": "post",
+     "detail": "Final",
      "tv": "Netflix",
      "away": {
       "id": "9",
@@ -17,8 +17,8 @@
       "short": "Packers",
       "loc": "Green Bay",
       "rank": null,
-      "score": "13",
-      "record": "8-6"
+      "score": "19",
+      "record": "8-7"
      },
      "home": {
       "id": "3",
@@ -28,7 +28,7 @@
       "loc": "Chicago",
       "rank": null,
       "score": "21",
-      "record": "11-3"
+      "record": "12-3"
      },
      "line": "",
      "total": null,
@@ -40,8 +40,8 @@
     {
      "id": "401873142",
      "date": "2026-12-25T21:30Z",
-     "state": "pre",
-     "detail": "12/25 - 4:30 PM EST",
+     "state": "in",
+     "detail": "8:50 - 1st",
      "tv": "Netflix",
      "away": {
       "id": "2",
@@ -60,30 +60,15 @@
       "short": "Broncos",
       "loc": "Denver",
       "rank": null,
-      "score": "0",
+      "score": "3",
       "record": "11-3"
      },
-     "line": "BUF -3",
-     "total": 53.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 1.5,
-      "close": 3
-     },
-     "totalMove": {
-      "open": 46.5,
-      "close": 53.5
-     },
-     "ml": {
-      "away": {
-       "open": "-125",
-       "close": "-168"
-      },
-      "home": {
-       "open": "+105",
-       "close": "+141"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401873143",
@@ -111,12 +96,12 @@
       "score": "0",
       "record": "9-5"
      },
-     "line": "SEA -3.5",
+     "line": "SEA -4.5",
      "total": 38.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": -3.5
+      "close": -4.5
      },
      "totalMove": {
       "open": 47.5,
@@ -125,11 +110,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+164"
+       "close": "+178"
       },
       "home": {
        "open": "-120",
-       "close": "-196"
+       "close": "-213"
       }
      }
     },
@@ -289,7 +274,7 @@
       "record": "4-10"
      },
      "line": "TB -3",
-     "total": 42.5,
+     "total": 41.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -297,16 +282,16 @@
      },
      "totalMove": {
       "open": 45.5,
-      "close": 42.5
+      "close": 41.5
      },
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-157"
+       "close": "-170"
       },
       "home": {
        "open": "+105",
-       "close": "+132"
+       "close": "+143"
       }
      }
     },
@@ -350,11 +335,11 @@
      "ml": {
       "away": {
        "open": "-340",
-       "close": "-209"
+       "close": "-213"
       },
       "home": {
        "open": "+270",
-       "close": "+174"
+       "close": "+178"
       }
      }
     },
@@ -590,11 +575,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "+130"
+       "close": "+131"
       },
       "home": {
        "open": "-125",
-       "close": "-154"
+       "close": "-155"
       }
      }
     },
@@ -638,11 +623,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "-177"
+       "close": "-164"
       },
       "home": {
        "open": "-155",
-       "close": "+149"
+       "close": "+138"
       }
      }
     },
@@ -784,7 +769,7 @@
      "id": "401909098",
      "date": "2026-12-25T19:30Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "6:37 - 4th",
      "tv": "ABC, ESPN",
      "away": {
       "id": "14",
@@ -793,7 +778,7 @@
       "short": "Heat",
       "loc": "Miami",
       "rank": null,
-      "score": "41",
+      "score": "74",
       "record": "20-10"
      },
      "home": {
@@ -803,7 +788,7 @@
       "short": "Celtics",
       "loc": "Boston",
       "rank": null,
-      "score": "60",
+      "score": "113",
       "record": "22-8"
      },
      "line": "",
@@ -853,11 +838,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "-101"
+       "close": "+109"
       },
       "home": {
        "open": "-120",
-       "close": "-117"
+       "close": "-129"
       }
      }
     },
@@ -2987,32 +2972,46 @@
  ],
  "polymarket": [
   {
-   "title": "Packers vs. Bears",
+   "title": "Bills vs. Broncos",
    "outcomes": [
     {
-     "label": "O/U 24.5",
-     "pct": 100
+     "label": "O/U 26.5",
+     "pct": 99
     },
     {
-     "label": "O/U 26.5",
-     "pct": 100
+     "label": "O/U 24.5",
+     "pct": 97
     }
    ],
-   "volume24h": 6218461
+   "volume24h": 3384759
   },
   {
    "title": "Heat vs. Celtics",
    "outcomes": [
     {
-     "label": "Jayson Tatum: Assists O/U 3.5",
+     "label": "Spread -6.5",
      "pct": 100
     },
     {
-     "label": "Jayson Tatum: 3-Pointers Made O/U 1.5",
+     "label": "Spread -5.5",
      "pct": 100
     }
    ],
-   "volume24h": 1880003
+   "volume24h": 2757761
+  },
+  {
+   "title": "76ers vs. Lakers",
+   "outcomes": [
+    {
+     "label": "1H O/U 98.5",
+     "pct": 92
+    },
+    {
+     "label": "1H O/U 100.5",
+     "pct": 91
+    }
+   ],
+   "volume24h": 1422155
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3022,7 +3021,7 @@
      "pct": 0
     }
    ],
-   "volume24h": 919328
+   "volume24h": 911040
   },
   {
    "title": "French Presidential Election Winner",
@@ -3036,77 +3035,56 @@
      "pct": 30
     }
    ],
-   "volume24h": 877018
+   "volume24h": 889747
   },
   {
-   "title": "Bills vs. Broncos",
+   "title": "Dota 2: Froglings vs CyberHero (BO3) - EPL Masters Playoffs",
    "outcomes": [
     {
-     "label": "O/U 24.5",
-     "pct": 98
+     "label": "O/U 2.5 Games",
+     "pct": 100
     },
     {
-     "label": "O/U 26.5",
-     "pct": 98
+     "label": "Match Winner",
+     "pct": 33
     }
    ],
-   "volume24h": 777756
+   "volume24h": 782445
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↑ 50,000",
-     "pct": 87
+     "pct": 100
     },
     {
      "label": "↓ 47,500",
-     "pct": 59
+     "pct": 52
     }
    ],
-   "volume24h": 701787
-  },
-  {
-   "title": "76ers vs. Lakers",
-   "outcomes": [
-    {
-     "label": "1H O/U 98.5",
-     "pct": 91
-    },
-    {
-     "label": "O/U 198.5",
-     "pct": 89
-    }
-   ],
-   "volume24h": 679193
+   "volume24h": 723752
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 13
+     "pct": 16
     },
     {
      "label": "↓ 40,000",
-     "pct": 4
+     "pct": 3
     }
    ],
-   "volume24h": 642323
+   "volume24h": 630990
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T20:50:56.208Z",
+  "generatedAt": "2026-12-25T21:51:02.444Z",
   "hours": [
-   {
-    "t": "2026-12-25T12:00:00-08:00",
-    "temp": 47,
-    "pop": 2,
-    "text": "Mostly Sunny",
-    "wind": "9 mph S"
-   },
    {
     "t": "2026-12-25T13:00:00-08:00",
     "temp": 48,
@@ -3225,6 +3203,13 @@
     "pop": 46,
     "text": "Chance Light Rain",
     "wind": "16 mph ESE"
+   },
+   {
+    "t": "2026-12-26T06:00:00-08:00",
+    "temp": 44,
+    "pop": 88,
+    "text": "Light Rain",
+    "wind": "15 mph SE"
    }
   ],
   "periods": [
