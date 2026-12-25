@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T14:51:01.666Z",
+ "generatedAt": "2026-12-25T15:50:51.864Z",
  "sports": [
   {
    "league": "NFL",
@@ -140,11 +140,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "+169"
+       "close": "+166"
       },
       "home": {
        "open": "-120",
-       "close": "-201"
+       "close": "-198"
       }
      }
     },
@@ -207,12 +207,12 @@
       "score": "0",
       "record": "4-10"
      },
-     "line": "CIN -8.5",
+     "line": "CIN -7.5",
      "total": 53.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
-      "close": 8.5
+      "close": 7.5
      },
      "totalMove": {
       "open": 52.5,
@@ -221,7 +221,7 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-399"
+       "close": "-398"
       },
       "home": {
        "open": "+105",
@@ -561,7 +561,7 @@
       },
       "home": {
        "open": "-440",
-       "close": "-160"
+       "close": "-161"
       }
      }
     },
@@ -749,11 +749,11 @@
      "ml": {
       "away": {
        "open": "+200",
-       "close": "+224"
+       "close": "+225"
       },
       "home": {
        "open": "-245",
-       "close": "-273"
+       "close": "-274"
       }
      }
     }
@@ -788,25 +788,25 @@
       "score": "0",
       "record": "15-15"
      },
-     "line": "SA -5.5",
-     "total": 213.5,
+     "line": "SA -4.5",
+     "total": 211.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
-      "close": 5.5
+      "close": 4.5
      },
      "totalMove": {
       "open": 229.5,
-      "close": 213.5
+      "close": 211.5
      },
      "ml": {
       "away": {
        "open": "+100",
-       "close": "-204"
+       "close": "-197"
       },
       "home": {
        "open": "-120",
-       "close": "+170"
+       "close": "+164"
       }
      }
     },
@@ -898,11 +898,11 @@
      "ml": {
       "away": {
        "open": "+100",
-       "close": "-114"
+       "close": "-110"
       },
       "home": {
        "open": "-120",
-       "close": "-104"
+       "close": "-108"
       }
      }
     },
@@ -3032,20 +3032,6 @@
  ],
  "polymarket": [
   {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↓ 47,500",
-     "pct": 61
-    },
-    {
-     "label": "↑ 52,500",
-     "pct": 37
-    }
-   ],
-   "volume24h": 1081760
-  },
-  {
    "title": "Will Variational launch a token by ___ ?",
    "outcomes": [
     {
@@ -3053,31 +3039,49 @@
      "pct": 0
     }
    ],
-   "volume24h": 1081313
+   "volume24h": 1071511
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↓ 47,500",
+     "pct": 63
+    },
+    {
+     "label": "↑ 52,500",
+     "pct": 35
+    }
+   ],
+   "volume24h": 935328
+  },
+  {
+   "title": "Spurs vs. Knicks",
+   "outcomes": [
+    {
+     "label": "O/U 188.5",
+     "pct": 94
+    },
+    {
+     "label": "O/U 190.5",
+     "pct": 92
+    }
+   ],
+   "volume24h": 796738
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 14
+     "pct": 13
     },
     {
      "label": "↓ 40,000",
      "pct": 4
     }
    ],
-   "volume24h": 767063
-  },
-  {
-   "title": "Trump out as President before 2027?",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 0
-    }
-   ],
-   "volume24h": 643175
+   "volume24h": 725165
   },
   {
    "title": "Bitcoin above ___ on December 25?",
@@ -3091,63 +3095,52 @@
      "pct": 100
     }
    ],
-   "volume24h": 638496
+   "volume24h": 670365
+  },
+  {
+   "title": "Trump out as President before 2027?",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "pct": 0
+    }
+   ],
+   "volume24h": 661179
   },
   {
    "title": "Elon Musk # tweets December 18 - December 25, 2026?",
    "outcomes": [
     {
      "label": "380-399",
-     "pct": 72
+     "pct": 65
     },
     {
      "label": "400-419",
-     "pct": 27
+     "pct": 36
     }
    ],
-   "volume24h": 609147
+   "volume24h": 641185
   },
   {
-   "title": "French Presidential Election Winner",
+   "title": "Packers vs. Bears",
    "outcomes": [
     {
-     "label": "Marine Le Pen",
-     "pct": 50
+     "label": "Bears O/U 10.5",
+     "pct": 96
     },
     {
-     "label": "David Lisnard",
-     "pct": 30
+     "label": "O/U 24.5",
+     "pct": 95
     }
    ],
-   "volume24h": 556513
-  },
-  {
-   "title": "Will Satoshi move any Bitcoin by...?",
-   "outcomes": [
-    {
-     "label": "December 31, 2027",
-     "pct": 25
-    },
-    {
-     "label": "June 30, 2027",
-     "pct": 18
-    }
-   ],
-   "volume24h": 477244
+   "volume24h": 574723
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T14:51:02.940Z",
+  "generatedAt": "2026-12-25T15:50:53.392Z",
   "hours": [
-   {
-    "t": "2026-12-25T06:00:00-08:00",
-    "temp": 44,
-    "pop": 53,
-    "text": "Chance Light Rain",
-    "wind": "8 mph S"
-   },
    {
     "t": "2026-12-25T07:00:00-08:00",
     "temp": 44,
@@ -3266,19 +3259,26 @@
     "pop": 0,
     "text": "Mostly Cloudy",
     "wind": "12 mph ESE"
+   },
+   {
+    "t": "2026-12-26T00:00:00-08:00",
+    "temp": 41,
+    "pop": 0,
+    "text": "Mostly Cloudy",
+    "wind": "13 mph ESE"
    }
   ],
   "periods": [
    {
     "name": "Christmas Day",
-    "start": "2026-12-25T06:00:00-08:00",
+    "start": "2026-12-25T07:00:00-08:00",
     "end": "2026-12-25T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
-    "pop": 53,
+    "pop": 30,
     "wind": "5 to 9 mph S",
     "short": "Chance Light Rain then Partly Sunny",
-    "detail": "A chance of rain before 11am. Partly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South wind 5 to 9 mph, with gusts as high as 21 mph. Chance of precipitation is 50%. New rainfall amounts between a tenth and quarter of an inch possible."
+    "detail": "A chance of rain before 11am. Partly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South wind 5 to 9 mph, with gusts as high as 21 mph. Chance of precipitation is 30%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Tonight",
