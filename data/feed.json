@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T19:50:52.565Z",
+ "generatedAt": "2026-12-25T20:50:54.717Z",
  "sports": [
   {
    "league": "NFL",
@@ -8,7 +8,7 @@
      "id": "401873141",
      "date": "2026-12-25T18:00Z",
      "state": "in",
-     "detail": "10:57 - 3rd",
+     "detail": "2:55 - 4th",
      "tv": "Netflix",
      "away": {
       "id": "9",
@@ -17,7 +17,7 @@
       "short": "Packers",
       "loc": "Green Bay",
       "rank": null,
-      "score": "10",
+      "score": "13",
       "record": "8-6"
      },
      "home": {
@@ -27,7 +27,7 @@
       "short": "Bears",
       "loc": "Chicago",
       "rank": null,
-      "score": "7",
+      "score": "21",
       "record": "11-3"
      },
      "line": "",
@@ -77,11 +77,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-169"
+       "close": "-168"
       },
       "home": {
        "open": "+105",
-       "close": "+142"
+       "close": "+141"
       }
      }
     },
@@ -206,11 +206,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-405"
+       "close": "-404"
       },
       "home": {
        "open": "+105",
-       "close": "+320"
+       "close": "+319"
       }
      }
     },
@@ -302,11 +302,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-153"
+       "close": "-157"
       },
       "home": {
        "open": "+105",
-       "close": "+130"
+       "close": "+132"
       }
      }
     },
@@ -494,11 +494,11 @@
      "ml": {
       "away": {
        "open": "+160",
-       "close": "-150"
+       "close": "-151"
       },
       "home": {
        "open": "-192",
-       "close": "+127"
+       "close": "+128"
       }
      }
     },
@@ -590,11 +590,11 @@
      "ml": {
       "away": {
        "open": "+105",
-       "close": "+129"
+       "close": "+130"
       },
       "home": {
        "open": "-125",
-       "close": "-153"
+       "close": "-154"
       }
      }
     },
@@ -784,7 +784,7 @@
      "id": "401909098",
      "date": "2026-12-25T19:30Z",
      "state": "in",
-     "detail": "10:52 - 1st",
+     "detail": "Halftime",
      "tv": "ABC, ESPN",
      "away": {
       "id": "14",
@@ -793,7 +793,7 @@
       "short": "Heat",
       "loc": "Miami",
       "rank": null,
-      "score": "2",
+      "score": "41",
       "record": "20-10"
      },
      "home": {
@@ -803,7 +803,7 @@
       "short": "Celtics",
       "loc": "Boston",
       "rank": null,
-      "score": "3",
+      "score": "60",
       "record": "22-8"
      },
      "line": "",
@@ -840,7 +840,7 @@
       "record": "23-7"
      },
      "line": "LAL -1.5",
-     "total": 219.5,
+     "total": 218.5,
      "book": "DraftKings",
      "spread": {
       "open": -1.5,
@@ -848,7 +848,7 @@
      },
      "totalMove": {
       "open": 234.5,
-      "close": 219.5
+      "close": 218.5
      },
      "ml": {
       "away": {
@@ -2991,28 +2991,28 @@
    "outcomes": [
     {
      "label": "O/U 24.5",
-     "pct": 95
+     "pct": 100
     },
     {
      "label": "O/U 26.5",
-     "pct": 94
+     "pct": 100
     }
    ],
-   "volume24h": 5194393
+   "volume24h": 6218461
   },
   {
-   "title": "Spurs vs. Knicks",
+   "title": "Heat vs. Celtics",
    "outcomes": [
     {
-     "label": "Victor Wembanyama: Points O/U 29.5",
+     "label": "Jayson Tatum: Assists O/U 3.5",
      "pct": 100
     },
     {
-     "label": "Jalen Brunson: Points O/U 25.5",
+     "label": "Jayson Tatum: 3-Pointers Made O/U 1.5",
      "pct": 100
     }
    ],
-   "volume24h": 4319130
+   "volume24h": 1880003
   },
   {
    "title": "Will Variational launch a token by ___ ?",
@@ -3022,49 +3022,21 @@
      "pct": 0
     }
    ],
-   "volume24h": 1045615
+   "volume24h": 919328
   },
   {
-   "title": "Heat vs. Celtics",
+   "title": "French Presidential Election Winner",
    "outcomes": [
     {
-     "label": "O/U 197.5",
-     "pct": 96
+     "label": "Marine Le Pen",
+     "pct": 50
     },
     {
-     "label": "O/U 199.5",
-     "pct": 95
+     "label": "David Lisnard",
+     "pct": 30
     }
    ],
-   "volume24h": 1036860
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "outcomes": [
-    {
-     "label": "↑ 50,000",
-     "pct": 88
-    },
-    {
-     "label": "↓ 47,500",
-     "pct": 57
-    }
-   ],
-   "volume24h": 698802
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "outcomes": [
-    {
-     "label": "↑ 55,000",
-     "pct": 13
-    },
-    {
-     "label": "↓ 40,000",
-     "pct": 4
-    }
-   ],
-   "volume24h": 633839
+   "volume24h": 877018
   },
   {
    "title": "Bills vs. Broncos",
@@ -3078,7 +3050,21 @@
      "pct": 98
     }
    ],
-   "volume24h": 610257
+   "volume24h": 777756
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "outcomes": [
+    {
+     "label": "↑ 50,000",
+     "pct": 87
+    },
+    {
+     "label": "↓ 47,500",
+     "pct": 59
+    }
+   ],
+   "volume24h": 701787
   },
   {
    "title": "76ers vs. Lakers",
@@ -3092,21 +3078,28 @@
      "pct": 89
     }
    ],
-   "volume24h": 593426
+   "volume24h": 679193
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "outcomes": [
+    {
+     "label": "↑ 55,000",
+     "pct": 13
+    },
+    {
+     "label": "↓ 40,000",
+     "pct": 4
+    }
+   ],
+   "volume24h": 642323
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-25T19:50:53.717Z",
+  "generatedAt": "2026-12-25T20:50:56.208Z",
   "hours": [
-   {
-    "t": "2026-12-25T11:00:00-08:00",
-    "temp": 46,
-    "pop": 5,
-    "text": "Mostly Sunny",
-    "wind": "10 mph S"
-   },
    {
     "t": "2026-12-25T12:00:00-08:00",
     "temp": 47,
@@ -3225,19 +3218,26 @@
     "pop": 29,
     "text": "Chance Light Rain",
     "wind": "18 mph ESE"
+   },
+   {
+    "t": "2026-12-26T05:00:00-08:00",
+    "temp": 44,
+    "pop": 46,
+    "text": "Chance Light Rain",
+    "wind": "16 mph ESE"
    }
   ],
   "periods": [
    {
     "name": "Christmas Day",
-    "start": "2026-12-25T11:00:00-08:00",
+    "start": "2026-12-25T12:00:00-08:00",
     "end": "2026-12-25T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
-    "pop": 5,
-    "wind": "6 to 10 mph SSE",
+    "pop": 2,
+    "wind": "6 to 9 mph SSE",
     "short": "Mostly Sunny",
-    "detail": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South southeast wind 6 to 10 mph."
+    "detail": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. South southeast wind 6 to 9 mph."
    },
    {
     "name": "Tonight",
