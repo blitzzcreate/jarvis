@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T02:50:55.428Z",
+ "generatedAt": "2026-12-26T03:50:48.020Z",
  "sports": [
   {
    "league": "NFL",
@@ -8,7 +8,7 @@
      "id": "401873143",
      "date": "2026-12-26T01:15Z",
      "state": "in",
-     "detail": "Halftime",
+     "detail": "8:40 - 4th",
      "tv": "Fox",
      "away": {
       "id": "14",
@@ -27,7 +27,7 @@
       "short": "Seahawks",
       "loc": "Seattle",
       "rank": null,
-      "score": "10",
+      "score": "17",
       "record": "9-5"
      },
      "line": "",
@@ -163,7 +163,7 @@
       "record": "4-10"
      },
      "line": "CIN -8.5",
-     "total": 53.5,
+     "total": 52.5,
      "book": "DraftKings",
      "spread": {
       "open": 1.5,
@@ -171,16 +171,16 @@
      },
      "totalMove": {
       "open": 52.5,
-      "close": 53.5
+      "close": 52.5
      },
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-435"
+       "close": "-415"
       },
       "home": {
        "open": "+105",
-       "close": "+341"
+       "close": "+326"
       }
      }
     },
@@ -608,11 +608,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "-153"
+       "close": "-157"
       },
       "home": {
        "open": "-155",
-       "close": "+129"
+       "close": "+132"
       }
      }
     },
@@ -819,8 +819,8 @@
     {
      "id": "401909100",
      "date": "2026-12-26T01:00Z",
-     "state": "in",
-     "detail": "59.7 - 3rd",
+     "state": "post",
+     "detail": "Final",
      "tv": "ABC, ESPN",
      "away": {
       "id": "25",
@@ -829,8 +829,8 @@
       "short": "Thunder",
       "loc": "Oklahoma City",
       "rank": null,
-      "score": "80",
-      "record": "16-14"
+      "score": "114",
+      "record": "17-14"
      },
      "home": {
       "id": "16",
@@ -839,8 +839,8 @@
       "short": "Timberwolves",
       "loc": "Minnesota",
       "rank": null,
-      "score": "77",
-      "record": "21-10"
+      "score": "107",
+      "record": "21-11"
      },
      "line": "",
      "total": null,
@@ -852,8 +852,8 @@
     {
      "id": "401909101",
      "date": "2026-12-26T03:30Z",
-     "state": "pre",
-     "detail": "12/25 - 10:30 PM EST",
+     "state": "in",
+     "detail": "8:09 - 1st",
      "tv": "ABC, ESPN",
      "away": {
       "id": "7",
@@ -862,7 +862,7 @@
       "short": "Nuggets",
       "loc": "Denver",
       "rank": null,
-      "score": "0",
+      "score": "1",
       "record": "16-12"
      },
      "home": {
@@ -872,30 +872,15 @@
       "short": "Warriors",
       "loc": "Golden State",
       "rank": null,
-      "score": "0",
+      "score": "9",
       "record": "15-15"
      },
-     "line": "DEN -3.5",
-     "total": 236.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 2.5,
-      "close": 3.5
-     },
-     "totalMove": {
-      "open": 233.5,
-      "close": 236.5
-     },
-     "ml": {
-      "away": {
-       "open": "-135",
-       "close": "-161"
-      },
-      "home": {
-       "open": "+114",
-       "close": "+135"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     }
    ]
   },
@@ -2283,12 +2268,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "JMU -6",
+     "line": "JMU -6.5",
      "total": 50.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
-      "close": 6
+      "close": 6.5
      },
      "totalMove": {
       "open": 53.5,
@@ -2331,12 +2316,12 @@
       "score": "0",
       "record": "6-6"
      },
-     "line": "UNC -7",
+     "line": "UNC -7.5",
      "total": 47.5,
      "book": "DraftKings",
      "spread": {
       "open": -4,
-      "close": -7
+      "close": -7.5
      },
      "totalMove": {
       "open": 48.5,
@@ -2930,43 +2915,43 @@
    "title": "Rams vs. Seahawks",
    "outcomes": [
     {
-     "label": "2Q Spread -2.5",
+     "label": "O/U 24.5",
      "pct": 100
     },
     {
-     "label": "2Q Spread -3.5",
+     "label": "O/U 26.5",
      "pct": 100
     }
    ],
-   "volume24h": 4067964
+   "volume24h": 4945725
   },
   {
    "title": "Thunder vs. Timberwolves",
    "outcomes": [
     {
-     "label": "Shai Gilgeous-Alexander: Assists O/U 4.5",
+     "label": "Yes",
      "pct": 100
     },
     {
-     "label": "Jared McCain: Points O/U 15.5",
+     "label": "O/U 219.5",
      "pct": 100
     }
    ],
-   "volume24h": 2795045
+   "volume24h": 4140258
   },
   {
    "title": "Nuggets vs. Warriors",
    "outcomes": [
     {
-     "label": "O/U 208.5",
-     "pct": 95
+     "label": "1Q O/U 45.5",
+     "pct": 93
     },
     {
      "label": "O/U 210.5",
-     "pct": 93
+     "pct": 92
     }
    ],
-   "volume24h": 943856
+   "volume24h": 2064587
   },
   {
    "title": "French Presidential Election Winner",
@@ -2980,35 +2965,35 @@
      "pct": 29
     }
    ],
-   "volume24h": 884147
+   "volume24h": 886334
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 47,500",
-     "pct": 55
+     "pct": 60
     },
     {
      "label": "↑ 52,500",
      "pct": 41
     }
    ],
-   "volume24h": 597742
+   "volume24h": 659021
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
    "outcomes": [
     {
      "label": "↑ 55,000",
-     "pct": 16
+     "pct": 17
     },
     {
      "label": "↓ 40,000",
-     "pct": 3
+     "pct": 5
     }
    ],
-   "volume24h": 571389
+   "volume24h": 593583
   },
   {
    "title": "Will Satoshi move any Bitcoin by...?",
@@ -3019,38 +3004,31 @@
     },
     {
      "label": "June 30, 2027",
-     "pct": 18
+     "pct": 17
     }
    ],
-   "volume24h": 538803
+   "volume24h": 576116
   },
   {
    "title": "What price will Bitcoin hit on December 25?",
    "outcomes": [
     {
      "label": "↓ 49,000",
-     "pct": 9
+     "pct": 8
     },
     {
-     "label": "↑ 51,000",
-     "pct": 3
+     "label": "↑ 57,000",
+     "pct": 0
     }
    ],
-   "volume24h": 500324
+   "volume24h": 518327
   }
  ],
  "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-26T02:50:56.730Z",
+  "generatedAt": "2026-12-26T03:50:49.260Z",
   "hours": [
-   {
-    "t": "2026-12-25T18:00:00-08:00",
-    "temp": 44,
-    "pop": 0,
-    "text": "Mostly Clear",
-    "wind": "6 mph ESE"
-   },
    {
     "t": "2026-12-25T19:00:00-08:00",
     "temp": 42,
@@ -3169,19 +3147,26 @@
     "pop": 61,
     "text": "Light Rain Likely",
     "wind": "9 mph S"
+   },
+   {
+    "t": "2026-12-26T12:00:00-08:00",
+    "temp": 45,
+    "pop": 37,
+    "text": "Chance Light Rain",
+    "wind": "9 mph S"
    }
   ],
   "periods": [
    {
     "name": "Tonight",
-    "start": "2026-12-25T18:00:00-08:00",
+    "start": "2026-12-25T19:00:00-08:00",
     "end": "2026-12-26T06:00:00-08:00",
     "isDay": false,
     "temp": 41,
     "pop": 46,
-    "wind": "6 to 18 mph ESE",
+    "wind": "6 to 18 mph E",
     "short": "Mostly Cloudy then Chance Light Rain",
-    "detail": "A chance of rain after 4am. Mostly cloudy. Low around 41, with temperatures rising to around 44 overnight. East southeast wind 6 to 18 mph, with gusts as high as 30 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "A chance of rain after 4am. Mostly cloudy. Low around 41, with temperatures rising to around 44 overnight. East wind 6 to 18 mph, with gusts as high as 30 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Saturday",
