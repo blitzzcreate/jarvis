@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:50:54.497Z",
+ "generatedAt": "2026-12-26T02:50:55.428Z",
  "sports": [
   {
    "league": "NFL",
@@ -8,7 +8,7 @@
      "id": "401873143",
      "date": "2026-12-26T01:15Z",
      "state": "in",
-     "detail": "End of 1st",
+     "detail": "Halftime",
      "tv": "Fox",
      "away": {
       "id": "14",
@@ -17,7 +17,7 @@
       "short": "Rams",
       "loc": "Los Angeles",
       "rank": null,
-      "score": "7",
+      "score": "10",
       "record": "8-6"
      },
      "home": {
@@ -27,7 +27,7 @@
       "short": "Seahawks",
       "loc": "Seattle",
       "rank": null,
-      "score": "3",
+      "score": "10",
       "record": "9-5"
      },
      "line": "",
@@ -176,11 +176,11 @@
      "ml": {
       "away": {
        "open": "-125",
-       "close": "-432"
+       "close": "-435"
       },
       "home": {
        "open": "+105",
-       "close": "+338"
+       "close": "+341"
       }
      }
     },
@@ -608,11 +608,11 @@
      "ml": {
       "away": {
        "open": "+130",
-       "close": "-157"
+       "close": "-153"
       },
       "home": {
        "open": "-155",
-       "close": "+133"
+       "close": "+129"
       }
      }
     },
@@ -820,7 +820,7 @@
      "id": "401909100",
      "date": "2026-12-26T01:00Z",
      "state": "in",
-     "detail": "7:01 - 2nd",
+     "detail": "59.7 - 3rd",
      "tv": "ABC, ESPN",
      "away": {
       "id": "25",
@@ -829,7 +829,7 @@
       "short": "Thunder",
       "loc": "Oklahoma City",
       "rank": null,
-      "score": "40",
+      "score": "80",
       "record": "16-14"
      },
      "home": {
@@ -839,7 +839,7 @@
       "short": "Timberwolves",
       "loc": "Minnesota",
       "rank": null,
-      "score": "44",
+      "score": "77",
       "record": "21-10"
      },
      "line": "",
@@ -875,25 +875,25 @@
       "score": "0",
       "record": "15-15"
      },
-     "line": "DEN -4.5",
-     "total": 235.5,
+     "line": "DEN -3.5",
+     "total": 236.5,
      "book": "DraftKings",
      "spread": {
       "open": 2.5,
-      "close": 4.5
+      "close": 3.5
      },
      "totalMove": {
       "open": 233.5,
-      "close": 235.5
+      "close": 236.5
      },
      "ml": {
       "away": {
        "open": "-135",
-       "close": "-185"
+       "close": "-161"
       },
       "home": {
        "open": "+114",
-       "close": "+155"
+       "close": "+135"
       }
      }
     }
@@ -1120,7 +1120,7 @@
       "score": "0",
       "record": "27-6-3"
      },
-     "line": "CAR -325",
+     "line": "CAR -345",
      "total": 6.5,
      "book": "DraftKings",
      "spread": {
@@ -1134,11 +1134,11 @@
      "ml": {
       "away": {
        "open": "+240",
-       "close": "+260"
+       "close": "+275"
       },
       "home": {
        "open": "-298",
-       "close": "-325"
+       "close": "-345"
       }
      }
     },
@@ -2297,11 +2297,11 @@
      "ml": {
       "away": {
        "open": "-135",
-       "close": "-225"
+       "close": "-245"
       },
       "home": {
        "open": "+114",
-       "close": "+185"
+       "close": "+200"
       }
      }
     },
@@ -2930,29 +2930,43 @@
    "title": "Rams vs. Seahawks",
    "outcomes": [
     {
-     "label": "1Q O/U 5.5",
+     "label": "2Q Spread -2.5",
      "pct": 100
     },
     {
-     "label": "1Q O/U 6.5",
+     "label": "2Q Spread -3.5",
      "pct": 100
     }
    ],
-   "volume24h": 3344513
+   "volume24h": 4067964
   },
   {
    "title": "Thunder vs. Timberwolves",
    "outcomes": [
     {
-     "label": "Isaiah Hartenstein: Rebounds O/U 1.5",
+     "label": "Shai Gilgeous-Alexander: Assists O/U 4.5",
      "pct": 100
     },
     {
-     "label": "1Q O/U 57.5",
+     "label": "Jared McCain: Points O/U 15.5",
      "pct": 100
     }
    ],
-   "volume24h": 2146303
+   "volume24h": 2795045
+  },
+  {
+   "title": "Nuggets vs. Warriors",
+   "outcomes": [
+    {
+     "label": "O/U 208.5",
+     "pct": 95
+    },
+    {
+     "label": "O/U 210.5",
+     "pct": 93
+    }
+   ],
+   "volume24h": 943856
   },
   {
    "title": "French Presidential Election Winner",
@@ -2966,21 +2980,21 @@
      "pct": 29
     }
    ],
-   "volume24h": 916271
+   "volume24h": 884147
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 47,500",
-     "pct": 46
+     "pct": 55
     },
     {
      "label": "↑ 52,500",
-     "pct": 44
+     "pct": 41
     }
    ],
-   "volume24h": 618934
+   "volume24h": 597742
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -2994,7 +3008,7 @@
      "pct": 3
     }
    ],
-   "volume24h": 593880
+   "volume24h": 571389
   },
   {
    "title": "Will Satoshi move any Bitcoin by...?",
@@ -3008,162 +3022,28 @@
      "pct": 18
     }
    ],
-   "volume24h": 502856
+   "volume24h": 538803
   },
   {
    "title": "What price will Bitcoin hit on December 25?",
    "outcomes": [
     {
-     "label": "↑ 51,000",
+     "label": "↓ 49,000",
      "pct": 9
     },
     {
-     "label": "↓ 49,000",
-     "pct": 5
+     "label": "↑ 51,000",
+     "pct": 3
     }
    ],
-   "volume24h": 486129
-  },
-  {
-   "title": "Nuggets vs. Warriors",
-   "outcomes": [
-    {
-     "label": "O/U 208.5",
-     "pct": 95
-    },
-    {
-     "label": "1Q O/U 45.5",
-     "pct": 93
-    }
-   ],
-   "volume24h": 417515
+   "volume24h": 500324
   }
  ],
- "kalshi": [
-  {
-   "title": "When will Texas enact a state income tax?",
-   "outcomes": [
-    {
-     "label": "Before 2030",
-     "pct": 15
-    },
-    {
-     "label": "Before 2029",
-     "pct": 10
-    }
-   ],
-   "volume24h": 99428
-  },
-  {
-   "title": "Who will be the next Speaker of the House?",
-   "outcomes": [
-    {
-     "label": "Hakeem Jeffries",
-     "pct": 100
-    },
-    {
-     "label": "Katherine Clark",
-     "pct": 1
-    }
-   ],
-   "volume24h": 52954
-  },
-  {
-   "title": "Next James Bond film: Actress cast as a Bond girl",
-   "outcomes": [
-    {
-     "label": "Margot Robbie",
-     "pct": 33
-    },
-    {
-     "label": "Margaret Qualley",
-     "pct": 24
-    }
-   ],
-   "volume24h": 9909
-  },
-  {
-   "title": "When will Frank Ocean release a new album?",
-   "outcomes": [
-    {
-     "label": "2029",
-     "pct": 39
-    },
-    {
-     "label": "2030",
-     "pct": 39
-    }
-   ],
-   "volume24h": 7495
-  },
-  {
-   "title": "When will all Millennium Prize Problems be solved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 75
-    }
-   ],
-   "volume24h": 6004
-  },
-  {
-   "title": "When will P vs NP be resolved?",
-   "outcomes": [
-    {
-     "label": "Before 2040",
-     "pct": 79
-    },
-    {
-     "label": "Before 2035",
-     "pct": 71
-    }
-   ],
-   "volume24h": 4318
-  },
-  {
-   "title": "When will any company achieve AGI?",
-   "outcomes": [
-    {
-     "label": "Before Jan 1, 2031",
-     "pct": 82
-    },
-    {
-     "label": "Before Jan 1, 2030",
-     "pct": 80
-    }
-   ],
-   "volume24h": 3816
-  },
-  {
-   "title": "2030 FIFA World Cup Champion",
-   "outcomes": [
-    {
-     "label": "Spain",
-     "pct": 21
-    },
-    {
-     "label": "France",
-     "pct": 14
-    }
-   ],
-   "volume24h": 1951
-  }
- ],
+ "kalshi": [],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-26T01:50:56.502Z",
+  "generatedAt": "2026-12-26T02:50:56.730Z",
   "hours": [
-   {
-    "t": "2026-12-25T17:00:00-08:00",
-    "temp": 46,
-    "pop": 0,
-    "text": "Sunny",
-    "wind": "6 mph ESE"
-   },
    {
     "t": "2026-12-25T18:00:00-08:00",
     "temp": 44,
@@ -3282,20 +3162,16 @@
     "pop": 63,
     "text": "Light Rain Likely",
     "wind": "9 mph SE"
+   },
+   {
+    "t": "2026-12-26T11:00:00-08:00",
+    "temp": 45,
+    "pop": 61,
+    "text": "Light Rain Likely",
+    "wind": "9 mph S"
    }
   ],
   "periods": [
-   {
-    "name": "Christmas Day",
-    "start": "2026-12-25T17:00:00-08:00",
-    "end": "2026-12-25T18:00:00-08:00",
-    "isDay": true,
-    "temp": 49,
-    "pop": 0,
-    "wind": "6 mph ESE",
-    "short": "Sunny",
-    "detail": "Sunny. High near 49, with temperatures falling to around 46 in the afternoon. East southeast wind around 6 mph."
-   },
    {
     "name": "Tonight",
     "start": "2026-12-25T18:00:00-08:00",
@@ -3349,7 +3225,7 @@
     "pop": 8,
     "wind": "6 to 9 mph E",
     "short": "Mostly Cloudy",
-    "detail": "Mostly cloudy, with a low around 45. New rainfall amounts less than a tenth of an inch possible."
+    "detail": "Mostly cloudy, with a low around 45. East wind 6 to 9 mph. New rainfall amounts less than a tenth of an inch possible."
    },
    {
     "name": "Monday",
@@ -3360,7 +3236,7 @@
     "pop": 74,
     "wind": "6 to 10 mph SE",
     "short": "Light Rain Likely",
-    "detail": "Rain likely after 10am. Mostly cloudy, with a high near 49."
+    "detail": "Rain likely after 10am. Mostly cloudy, with a high near 49. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible."
    },
    {
     "name": "Monday Night",
@@ -3372,6 +3248,17 @@
     "wind": "8 mph SSE",
     "short": "Light Rain Likely",
     "detail": "Rain likely. Mostly cloudy, with a low around 42."
+   },
+   {
+    "name": "Tuesday",
+    "start": "2026-12-29T06:00:00-08:00",
+    "end": "2026-12-29T18:00:00-08:00",
+    "isDay": true,
+    "temp": 49,
+    "pop": 66,
+    "wind": "6 to 10 mph ESE",
+    "short": "Light Rain Likely",
+    "detail": "Rain likely. Mostly cloudy, with a high near 49."
    }
   ]
  }
