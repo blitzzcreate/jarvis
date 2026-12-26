@@ -1,34 +1,34 @@
 {
- "generatedAt": "2026-12-26T00:50:49.561Z",
+ "generatedAt": "2026-12-26T01:50:54.497Z",
  "sports": [
   {
    "league": "NFL",
    "games": [
     {
-     "id": "401873142",
-     "date": "2026-12-25T21:30Z",
-     "state": "post",
-     "detail": "Final",
-     "tv": "Netflix",
+     "id": "401873143",
+     "date": "2026-12-26T01:15Z",
+     "state": "in",
+     "detail": "End of 1st",
+     "tv": "Fox",
      "away": {
-      "id": "2",
-      "abbr": "BUF",
-      "name": "Buffalo Bills",
-      "short": "Bills",
-      "loc": "Buffalo",
+      "id": "14",
+      "abbr": "LAR",
+      "name": "Los Angeles Rams",
+      "short": "Rams",
+      "loc": "Los Angeles",
       "rank": null,
-      "score": "24",
-      "record": "13-2"
+      "score": "7",
+      "record": "8-6"
      },
      "home": {
-      "id": "7",
-      "abbr": "DEN",
-      "name": "Denver Broncos",
-      "short": "Broncos",
-      "loc": "Denver",
+      "id": "26",
+      "abbr": "SEA",
+      "name": "Seattle Seahawks",
+      "short": "Seahawks",
+      "loc": "Seattle",
       "rank": null,
-      "score": "20",
-      "record": "11-4"
+      "score": "3",
+      "record": "9-5"
      },
      "line": "",
      "total": null,
@@ -71,52 +71,37 @@
      "ml": null
     },
     {
-     "id": "401873143",
-     "date": "2026-12-26T01:15Z",
-     "state": "pre",
-     "detail": "12/25 - 8:15 PM EST",
-     "tv": "Fox",
+     "id": "401873142",
+     "date": "2026-12-25T21:30Z",
+     "state": "post",
+     "detail": "Final",
+     "tv": "Netflix",
      "away": {
-      "id": "14",
-      "abbr": "LAR",
-      "name": "Los Angeles Rams",
-      "short": "Rams",
-      "loc": "Los Angeles",
+      "id": "2",
+      "abbr": "BUF",
+      "name": "Buffalo Bills",
+      "short": "Bills",
+      "loc": "Buffalo",
       "rank": null,
-      "score": "0",
-      "record": "8-6"
+      "score": "24",
+      "record": "13-2"
      },
      "home": {
-      "id": "26",
-      "abbr": "SEA",
-      "name": "Seattle Seahawks",
-      "short": "Seahawks",
-      "loc": "Seattle",
+      "id": "7",
+      "abbr": "DEN",
+      "name": "Denver Broncos",
+      "short": "Broncos",
+      "loc": "Denver",
       "rank": null,
-      "score": "0",
-      "record": "9-5"
+      "score": "20",
+      "record": "11-4"
      },
-     "line": "SEA -3.5",
-     "total": 38.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": -1.5,
-      "close": -3.5
-     },
-     "totalMove": {
-      "open": 47.5,
-      "close": 38.5
-     },
-     "ml": {
-      "away": {
-       "open": "+100",
-       "close": "+170"
-      },
-      "home": {
-       "open": "-120",
-       "close": "-204"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401873140",
@@ -834,8 +819,8 @@
     {
      "id": "401909100",
      "date": "2026-12-26T01:00Z",
-     "state": "pre",
-     "detail": "12/25 - 8:00 PM EST",
+     "state": "in",
+     "detail": "7:01 - 2nd",
      "tv": "ABC, ESPN",
      "away": {
       "id": "25",
@@ -844,7 +829,7 @@
       "short": "Thunder",
       "loc": "Oklahoma City",
       "rank": null,
-      "score": "0",
+      "score": "40",
       "record": "16-14"
      },
      "home": {
@@ -854,30 +839,15 @@
       "short": "Timberwolves",
       "loc": "Minnesota",
       "rank": null,
-      "score": "0",
+      "score": "44",
       "record": "21-10"
      },
-     "line": "MIN -4.5",
-     "total": 223.5,
-     "book": "DraftKings",
-     "spread": {
-      "open": 3.5,
-      "close": -4.5
-     },
-     "totalMove": {
-      "open": 231.5,
-      "close": 223.5
-     },
-     "ml": {
-      "away": {
-       "open": "-170",
-       "close": "+150"
-      },
-      "home": {
-       "open": "+142",
-       "close": "-179"
-      }
-     }
+     "line": "",
+     "total": null,
+     "book": "",
+     "spread": null,
+     "totalMove": null,
+     "ml": null
     },
     {
      "id": "401909101",
@@ -2957,46 +2927,32 @@
  ],
  "polymarket": [
   {
-   "title": "Bills vs. Broncos",
+   "title": "Rams vs. Seahawks",
    "outcomes": [
     {
-     "label": "Yes",
+     "label": "1Q O/U 5.5",
      "pct": 100
     },
     {
-     "label": "Spread -1.5",
+     "label": "1Q O/U 6.5",
      "pct": 100
     }
    ],
-   "volume24h": 7572904
-  },
-  {
-   "title": "76ers vs. Lakers",
-   "outcomes": [
-    {
-     "label": "Yes",
-     "pct": 100
-    },
-    {
-     "label": "O/U 226.5",
-     "pct": 100
-    }
-   ],
-   "volume24h": 4106229
+   "volume24h": 3344513
   },
   {
    "title": "Thunder vs. Timberwolves",
    "outcomes": [
     {
-     "label": "O/U 197.5",
-     "pct": 93
+     "label": "Isaiah Hartenstein: Rebounds O/U 1.5",
+     "pct": 100
     },
     {
-     "label": "O/U 199.5",
-     "pct": 92
+     "label": "1Q O/U 57.5",
+     "pct": 100
     }
    ],
-   "volume24h": 1037112
+   "volume24h": 2146303
   },
   {
    "title": "French Presidential Election Winner",
@@ -3010,21 +2966,21 @@
      "pct": 29
     }
    ],
-   "volume24h": 908701
+   "volume24h": 916271
   },
   {
    "title": "What price will Bitcoin hit in December?",
    "outcomes": [
     {
      "label": "↓ 47,500",
-     "pct": 48
+     "pct": 46
     },
     {
      "label": "↑ 52,500",
-     "pct": 43
+     "pct": 44
     }
    ],
-   "volume24h": 658890
+   "volume24h": 618934
   },
   {
    "title": "What price will Bitcoin hit in 2026?",
@@ -3038,21 +2994,7 @@
      "pct": 3
     }
    ],
-   "volume24h": 606858
-  },
-  {
-   "title": "Rams vs. Seahawks",
-   "outcomes": [
-    {
-     "label": "O/U 24.5",
-     "pct": 91
-    },
-    {
-     "label": "Seahawks O/U 10.5",
-     "pct": 89
-    }
-   ],
-   "volume24h": 523804
+   "volume24h": 593880
   },
   {
    "title": "Will Satoshi move any Bitcoin by...?",
@@ -3066,21 +3008,155 @@
      "pct": 18
     }
    ],
-   "volume24h": 502832
+   "volume24h": 502856
+  },
+  {
+   "title": "What price will Bitcoin hit on December 25?",
+   "outcomes": [
+    {
+     "label": "↑ 51,000",
+     "pct": 9
+    },
+    {
+     "label": "↓ 49,000",
+     "pct": 5
+    }
+   ],
+   "volume24h": 486129
+  },
+  {
+   "title": "Nuggets vs. Warriors",
+   "outcomes": [
+    {
+     "label": "O/U 208.5",
+     "pct": 95
+    },
+    {
+     "label": "1Q O/U 45.5",
+     "pct": 93
+    }
+   ],
+   "volume24h": 417515
   }
  ],
- "kalshi": [],
+ "kalshi": [
+  {
+   "title": "When will Texas enact a state income tax?",
+   "outcomes": [
+    {
+     "label": "Before 2030",
+     "pct": 15
+    },
+    {
+     "label": "Before 2029",
+     "pct": 10
+    }
+   ],
+   "volume24h": 99428
+  },
+  {
+   "title": "Who will be the next Speaker of the House?",
+   "outcomes": [
+    {
+     "label": "Hakeem Jeffries",
+     "pct": 100
+    },
+    {
+     "label": "Katherine Clark",
+     "pct": 1
+    }
+   ],
+   "volume24h": 52954
+  },
+  {
+   "title": "Next James Bond film: Actress cast as a Bond girl",
+   "outcomes": [
+    {
+     "label": "Margot Robbie",
+     "pct": 33
+    },
+    {
+     "label": "Margaret Qualley",
+     "pct": 24
+    }
+   ],
+   "volume24h": 9909
+  },
+  {
+   "title": "When will Frank Ocean release a new album?",
+   "outcomes": [
+    {
+     "label": "2029",
+     "pct": 39
+    },
+    {
+     "label": "2030",
+     "pct": 39
+    }
+   ],
+   "volume24h": 7495
+  },
+  {
+   "title": "When will all Millennium Prize Problems be solved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 79
+    },
+    {
+     "label": "Before 2035",
+     "pct": 75
+    }
+   ],
+   "volume24h": 6004
+  },
+  {
+   "title": "When will P vs NP be resolved?",
+   "outcomes": [
+    {
+     "label": "Before 2040",
+     "pct": 79
+    },
+    {
+     "label": "Before 2035",
+     "pct": 71
+    }
+   ],
+   "volume24h": 4318
+  },
+  {
+   "title": "When will any company achieve AGI?",
+   "outcomes": [
+    {
+     "label": "Before Jan 1, 2031",
+     "pct": 82
+    },
+    {
+     "label": "Before Jan 1, 2030",
+     "pct": 80
+    }
+   ],
+   "volume24h": 3816
+  },
+  {
+   "title": "2030 FIFA World Cup Champion",
+   "outcomes": [
+    {
+     "label": "Spain",
+     "pct": 21
+    },
+    {
+     "label": "France",
+     "pct": 14
+    }
+   ],
+   "volume24h": 1951
+  }
+ ],
  "weather": {
   "place": "Kirkland, WA",
-  "generatedAt": "2026-12-26T00:50:51.395Z",
+  "generatedAt": "2026-12-26T01:50:56.502Z",
   "hours": [
-   {
-    "t": "2026-12-25T16:00:00-08:00",
-    "temp": 47,
-    "pop": 0,
-    "text": "Mostly Sunny",
-    "wind": "6 mph SSE"
-   },
    {
     "t": "2026-12-25T17:00:00-08:00",
     "temp": 46,
@@ -3199,19 +3275,26 @@
     "pop": 63,
     "text": "Light Rain Likely",
     "wind": "12 mph SE"
+   },
+   {
+    "t": "2026-12-26T10:00:00-08:00",
+    "temp": 44,
+    "pop": 63,
+    "text": "Light Rain Likely",
+    "wind": "9 mph SE"
    }
   ],
   "periods": [
    {
     "name": "Christmas Day",
-    "start": "2026-12-25T16:00:00-08:00",
+    "start": "2026-12-25T17:00:00-08:00",
     "end": "2026-12-25T18:00:00-08:00",
     "isDay": true,
     "temp": 49,
     "pop": 0,
-    "wind": "6 mph SE",
-    "short": "Mostly Sunny",
-    "detail": "Mostly sunny. High near 49, with temperatures falling to around 46 in the afternoon. Southeast wind around 6 mph."
+    "wind": "6 mph ESE",
+    "short": "Sunny",
+    "detail": "Sunny. High near 49, with temperatures falling to around 46 in the afternoon. East southeast wind around 6 mph."
    },
    {
     "name": "Tonight",
